@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-6 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+7 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dge0Yz6g7PZ](../reels/Dge0Yz6g7PZ/)** — UI Peak: Interfaces You Can Feel — physics component library demo · @harshil_designer · 2026-12-03
+  - Screen-recorded launch demo of uipeak.io: live shader/spring/physics components (switches, stepper, segmented, hold-to-confirm) building to a button that catches fire — interfaces you can feel.
+  - Tags: ui-design, ux-design, microinteractions, component-library, shaders, spring-physics, web-design, design-system
 - **[DhUj0QZx38l](../reels/DhUj0QZx38l/)** — 36 Ways to Move a Cursor: cursor effect specimen · @builtbyzeroth · 2026-12-23
   - Thirty-six named cursor effects (dot trail, lag ring, gooey follow, magnetic snap, spotlight, click ripple) in a 6x6 specimen grid — the pointer as a designed surface, not a default.
   - Tags: ui-design, ux-design, microinteractions, cursor-effects, web-design, motion-design, creative-coding, design-system

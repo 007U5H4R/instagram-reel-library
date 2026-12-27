@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-9 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+10 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhQU2FijVt1](../reels/DhQU2FijVt1/)** — Four AI animation styles that survive losing colour: Higgsfield Anime Studio test · @grafikcem · 2026-12-22
+  - Seven-slide carousel testing four Higgsfield Anime Studio styles — Dry Ink Print (12fps), Neon Angular (24fps), Layered Paper (8fps), Pixel Grid (16fps) — each with own character, world, lens and palette: style identity beyond colour. Sponsored.
+  - Tags: ai-animation, 2d-animation, art-direction, style-menu, higgsfield, frame-rate, palette, creative-coding
 - **[Dfym_jPRnH7](../reels/Dfym_jPRnH7/)** — 10 Indian Art Styles made with Claude: folk-art style specimen · @bytepilot.ai · 2026-11-15
   - Ten traditional Indian art styles (Lipan, Gond, Kalighat, Mandana, Kalamkari, Phad, Rangoli, Pattachitra, Pichwai, Tanjore) rendering one identical elephant-and-lotus-pond scene, presented as Claude-made — a named cultural style menu.
   - Tags: design, illustration, indian-art, folk-art, ai-art, claude, prompting, style-menu

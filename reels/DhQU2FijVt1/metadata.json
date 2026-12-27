@@ -1,0 +1,42 @@
+{
+  "reel_id": "DhQU2FijVt1",
+  "source_url": "https://www.instagram.com/p/DhQU2FijVt1/",
+  "title": "Four AI animation styles that survive losing colour: Higgsfield Anime Studio test",
+  "category": "design-ui-ux",
+  "summary": "Seven-slide carousel testing four Higgsfield Anime Studio styles — Dry Ink Print (12fps), Neon Angular (24fps), Layered Paper (8fps), Pixel Grid (16fps) — each with own character, world, lens and palette: style identity beyond colour. Sponsored.",
+  "tags": [
+    "ai-animation",
+    "2d-animation",
+    "art-direction",
+    "style-menu",
+    "higgsfield",
+    "frame-rate",
+    "palette",
+    "creative-coding"
+  ],
+  "notes": "",
+  "creator_username": "grafikcem",
+  "caption": "Caption argues most AI animation looks identical because creators swap palettes on a generic anime face; describes a direction test in Higgsfield Anime Studio with four styles, each with its own character, world, lens and frame rate, seven HEX colours pulled per slide and the directing workflow on slide 06; CTA: comment 'ANIME' for a DM link (unlimited access up to 14 days). Hashtags include HiggsfieldCreator and Ad, so it is sponsored. (Summarised, not verbatim.)",
+  "published_at": "2026-12-22 07:00:02 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Carousel post (7 slides: 5 video, 2 image); no audio or speech returned by connector, stored transcript null.",
+  "metrics": {
+    "comments": 178,
+    "likes": 1203
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored narrative; on_screen_text empty in connector, slide text from stored narrative/caption, summarised)",
+  "transcription_provider": "none — carousel post, no speech, stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:17:48+00:00",
+  "provenance": {
+    "attribution": "posted by @grafikcem (Ali Cem Bozma, verified); caption hashtags mark it as sponsored (#Ad, #HiggsfieldCreator)",
+    "caption": "summarised, not stored verbatim",
+    "duration": "not applicable (carousel); per-slide video durations not returned",
+    "extraction": "instagram-cli post --url + media-understanding, 2026-12-27",
+    "format": "Instagram carousel post, 7 slides (5 video + 2 image per connector children); shared URL had img_index=4, whole carousel captured",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, slide order approximate",
+    "transcript": "no speech; stored transcript null, audio null"
+  },
+  "schema_version": 1
+}

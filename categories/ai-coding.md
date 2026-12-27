@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-9 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+10 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhDRcVjN9AM](../reels/DhDRcVjN9AM/)** — One Glass of Chai, Eight Animation Styles — Claude Code, No Video Model · @usarora.ai · 2026-12-17
+  - The same 4-second chai-stall scene rendered by Claude-written code in eight styles — pixel grunge to whiteboard — in a claimed 44 minutes across eight runs, with prompts/renderer offered free.
+  - Tags: claude-code, code-animation, animation-styles, prompting, motion-graphics, experiment
 - **[DfYJGHxKsL2](../reels/DfYJGHxKsL2/)** — AI Design Skills: A landing-page-design.md Skill for Premium AI Websites · @abhijayarora_ · 2026-11-05
   - An open-source design skill file is loaded into Claude or Codex so it interviews the user before building a non-generic landing page.
   - Tags: claude, codex, ai-design-skills, landing-pages, github, vibe-coding

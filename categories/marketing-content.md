@@ -2,8 +2,11 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-13 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+14 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhNUfQFxLMq](../reels/DhNUfQFxLMq/)** — Meet Rishita: Building The Blu Edit While Mentally Rebranding Every Business · @theblu.edit · 2026-12-21
+  - AI-avatar-style founder story for Ahmedabad agency The Blu Edit: Rishita's romantic view of marketing vs agency reality, five client personalities, and finally building her own presence.
+  - Tags: agency-story, brand-strategy, founder-story, creative-agency, personal-brand, ai-avatar
 - **[Dg_mSjVsBZR](../reels/Dg_mSjVsBZR/)** — Stop Asking Claude to Humanize: Build a Human-Voice Skill From Wikipedia's AI-Writing Tells · @julianames.ai · 2026-12-15
   - Creator shows 'humanize this text' still reads as AI, then has Claude list Wikipedia's 'Signs of AI writing', turns the tells into a reusable human-voice skill, and applies it to captions, posts and email.
   - Tags: claude, claude-skills, ai-writing, humanizer, writing-tells, skill-creator, content-marketing

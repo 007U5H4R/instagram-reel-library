@@ -2,8 +2,17 @@
 
 New models, AI products/tools, prompting techniques, model comparisons.
 
-5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhH2XMYCUnW](../reels/DhH2XMYCUnW/)** — Give Claude Ears: 3 Free Tools for Motion-Graphics Sound Effects · @pengjoon · 2026-12-19
+  - Peng Joon argues Claude motion graphics lack good SFX because Claude can't hear, and offers Earshot, sfxwright and the Openverse API (Freesound/CC0 only) via comment SOUND.
+  - Tags: claude, sound-effects, motion-graphics, earshot, sfxwright, openverse, freesound
+- **[DhOjdVPDbxu](../reels/DhOjdVPDbxu/)** — Forbidden Words You Should Never Say to Claude: Vague vs Specific Prompting · @damianodesu · 2026-12-21
+  - Three-slide carousel contrasting vague Claude requests with specific alternatives, split between Anthropic's prompting guide and lessons from Claude Code video/motion work.
+  - Tags: claude, prompt-engineering, claude-code, motion-graphics, instruction-clarity, carousel
+- **[DhGoJJCqIb_](../reels/DhGoJJCqIb_/)** — 20 Things to Ask Claude So Your Vibe-Coded Site Doesn't Get Sued · @julianames.ai · 2026-12-18
+  - A 20-point pre-launch prompt checklist for Claude/ChatGPT covering policies, consent, tracking, accessibility, claims, copyright and local laws, offered via comment LEGAL.
+  - Tags: claude, legal-checklist, website-launch, compliance, accessibility, vibe-coding
 - **[Dg5ep0Sxod9](../reels/Dg5ep0Sxod9/)** — 10 Animation Styles, One Character: Claude and ChatGPT Prompt Set · @cameratricks_ · 2026-12-13
   - One walking character holding a clapperboard morphs through 10 labelled animation styles, from claymation and anime to pixel art and toy bricks, ending with a comment-for-prompts CTA.
   - Tags: claude, chatgpt, animation-styles, prompt-library, character-consistency, claymation, anime, storybook

@@ -2,8 +2,23 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-35 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+40 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhLxAIrhddp](../reels/DhLxAIrhddp/)** — Softhour Planner: One Calm Dashboard for Habits, Sleep, Budget and 2027 Goals · @codewithimrannn · 2026-12-20
+  - Screen-recorded demo of Softhour Planner consolidating habits, sleep, mood check-in, breathing, life-balance, a growing forest, goals and vision board, in light or plum-night themes.
+  - Tags: life-planner, habit-tracker, dashboard-design, gamification, wellness-app, product-demo
+- **[DhNWBPUkk-u](../reels/DhNWBPUkk-u/)** — The Best Editing Prompts 2026 Edition: Five AI Photo-Editing Styles · @designbyanishka · 2026-12-21
+  - 11-slide carousel by Anishka showing five AI photo-editing styles with exact prompts and before/afters, from pixel-stretch artwork to a Minecraft-voxel Qutub Minar composite.
+  - Tags: ai-photo-editing, editing-prompts, prompt-pack, editorial-collage, pixel-stretch, carousel
+- **[DhQghd8CJpE](../reels/DhQghd8CJpE/)** — 10 High-Craft UI Transitions AI Won't Do Unless You Ask · @li.on.ai · 2026-12-22
+  - li.on.ai demonstrates ten named micro-interactions — toggle squash to liquid heart — arguing AI tools only produce them when explicitly asked.
+  - Tags: ui-transitions, microinteractions, motion-design, prompting, web-design, ai-design
+- **[Dgtu1cRyLXi](../reels/Dgtu1cRyLXi/)** — 10 App Navigations That Don't Feel Like AI Slop · @arshan.adili · 2026-12-08
+  - Arshan Adili lists ten alternatives to the generic vibe-coded tab bar, each shown as a phone screen recording, ending with a comment-NAV lead magnet.
+  - Tags: mobile-navigation, tab-bar, vibe-coding, ui-design, microinteractions, app-design
+- **[DhB18uut7Kn](../reels/DhB18uut7Kn/)** — 10 More High-Craft Transitions AI Won't Give You Unless You Ask (Part 2) · @theecommguy · 2026-12-16
+  - Part 2 of a high-craft transitions series: ten named motion details from dark-mode wipe to delete collapse, each demonstrated in an inset panel.
+  - Tags: ui-transitions, microinteractions, motion-design, prompting, web-design, ux
 - **[Dg4pTUNTSR7](../reels/Dg4pTUNTSR7/)** — Liquid Login Form Animation: Wave Reveal Between Login and Register · @_code_and_chill_ · 2026-12-13
   - Silent demo by @_code_and_chill_ of a liquid wave animation that reveals a Christmas-themed Pinevale University illustration and slides between login and register forms, with code shown below.
   - Tags: login-form, ui-animation, microinteractions, frontend, web-design, wave-transition, component-demo

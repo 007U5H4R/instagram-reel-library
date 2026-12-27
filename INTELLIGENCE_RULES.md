@@ -148,3 +148,13 @@ are reported as warnings. Original files under `reels/` are never modified.
   previous_decision; schema in `schemas/independence-approval.schema.json`).
   Validation hard-fails a confirmed label without a matching complete
   approval, and incomplete/unknown-reel approvals. No approvals exist yet.
+  Approval records are validated three ways in pipeline validation: against
+  the JSON schema (evidence = non-empty list of non-empty strings; date =
+  actual calendar date, `format: date`), against the mirrored application
+  rules (structural disagreement between the two is itself a hard failure),
+  and as a deterministic history chain — unique approval_ids,
+  previous_decision must reference an earlier valid record, a revocation
+  must reference the confirmed-independent approval it revokes and cover
+  only reels it still grants (no double/out-of-scope revocation, no
+  overlapping active grants, chain dates non-decreasing). Invalid records
+  grant and revoke nothing.

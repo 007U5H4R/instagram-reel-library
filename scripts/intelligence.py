@@ -101,7 +101,7 @@ PATTERN_DEFS=[
 
 
 # ---- v2: context-aware extraction, genuine normalisation, discovery, validation ----
-import argparse, collections, json, math, os, re, sys
+import argparse, collections, datetime, json, math, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INTEL = os.path.join(ROOT, "intelligence")
 DOMAIN_DIR = {d: d for d in ["design-ux","animation-motion","3d-rendering","ai-coding","ai-agents","marketing-content","other"]}
@@ -388,46 +388,149 @@ INDEPENDENCE_STATES=("confirmed-independent","not-detected-as-related","likely-r
 APPROVALS_PATH=os.path.join(INTEL,"taxonomy/independence-approvals.json")
 def load_independence_approvals(path=None):
     return read_json(path or APPROVALS_PATH,{"approvals":[]})
+APPROVAL_FIELDS=("approval_id","scope","decision","approver","reason","evidence","date","previous_decision")
+def _is_real_date(value):
+    """True only for a YYYY-MM-DD string naming an actual calendar date
+    (2026-02-30 matches the shape but is not a date)."""
+    if not isinstance(value,str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}",value): return False
+    try: datetime.date(int(value[0:4]),int(value[5:7]),int(value[8:10]))
+    except ValueError: return False
+    return True
 def validate_approval_record(rec,known_reels=None):
-    """Auditable human-confirmed independence: every field required."""
+    """Auditable human-confirmed independence: every field required.
+    Structural rules mirror schemas/independence-approval.schema.json exactly
+    (pipeline validation enforces both and hard-fails if they disagree);
+    known_reels adds the referential check a schema cannot express."""
     errs=[]
     if not isinstance(rec,dict): return ["approval record is not an object"]
-    for f in ("approval_id","scope","decision","approver","reason","evidence","date","previous_decision"):
+    for f in APPROVAL_FIELDS:
         if f not in rec: errs.append(f"approval missing field: {f}")
+    for f in rec:
+        if f not in APPROVAL_FIELDS: errs.append(f"approval additional field: {f}")
     if errs: return errs
-    if not str(rec["approval_id"]).strip(): errs.append("approval_id empty")
+    if not (isinstance(rec["approval_id"],str) and rec["approval_id"].strip()):
+        errs.append("approval_id must be a non-empty string")
     if rec["decision"] not in ("confirmed-independent","revoked"):
         errs.append(f"invalid approval decision: {rec['decision']}")
-    scope=rec["scope"] if isinstance(rec["scope"],dict) else {}
+    scope=rec["scope"]
+    if not isinstance(scope,dict):
+        errs.append("approval scope must be an object"); scope={}
+    else:
+        for f in ("type","reel_ids"):
+            if f not in scope: errs.append(f"approval scope missing field: {f}")
+        for f in scope:
+            if f not in ("type","reel_ids"): errs.append(f"approval scope additional field: {f}")
     if scope.get("type") not in ("reel","source_cluster"):
         errs.append("approval scope.type must be 'reel' or 'source_cluster'")
     rids=scope.get("reel_ids")
-    if not isinstance(rids,list) or not rids or not all(isinstance(r,str) and r for r in rids):
-        errs.append("approval scope.reel_ids must be a non-empty list of reel IDs")
+    if (not isinstance(rids,list) or not rids
+            or not all(isinstance(r,str) and r.strip() for r in rids)):
+        errs.append("approval scope.reel_ids must be a non-empty list of non-empty reel ID strings")
+    elif len(set(rids))!=len(rids):
+        errs.append("approval scope.reel_ids contains duplicates")
     elif known_reels is not None:
         unknown=[r for r in rids if r not in known_reels]
         if unknown: errs.append(f"approval references unknown reel(s): {unknown}")
-    if not str(rec["approver"]).strip(): errs.append("approver empty (human approver required)")
-    if not str(rec["reason"]).strip(): errs.append("reason empty")
+    if not (isinstance(rec["approver"],str) and rec["approver"].strip()):
+        errs.append("approver must be a non-empty string (human approver required)")
+    if not (isinstance(rec["reason"],str) and rec["reason"].strip()):
+        errs.append("reason must be a non-empty string")
     ev=rec["evidence"]
-    if not (isinstance(ev,list) and ev and all(str(x).strip() for x in ev)) and not str(ev).strip():
-        errs.append("evidence empty (positive evidence required)")
-    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(rec["date"])):
-        errs.append("date must be YYYY-MM-DD")
-    if rec["previous_decision"] is not None and not isinstance(rec["previous_decision"],str):
-        errs.append("previous_decision must be null or an approval_id string")
+    if not isinstance(ev,list) or not ev:
+        errs.append("evidence must be a non-empty list of non-empty strings (positive evidence required)")
+    elif not all(isinstance(x,str) and x.strip() for x in ev):
+        errs.append("every evidence item must be a non-empty string")
+    if not _is_real_date(rec["date"]):
+        errs.append("date must be an actual calendar date in YYYY-MM-DD form")
+    prev=rec["previous_decision"]
+    if prev is not None and not (isinstance(prev,str) and prev.strip()):
+        errs.append("previous_decision must be null or a non-empty approval_id string")
     return errs
-def approved_independence(approvals=None,known_reels=None):
-    """{reel_id: approval_id} from valid records, applied in file order;
-    a later 'revoked' record removes the grant. Invalid records grant nothing."""
+def approval_history(approvals=None,known_reels=None):
+    """Deterministic file-order chain validation + application.
+    Returns (granted {reel_id: approval_id}, errors). A record is applied
+    only if it is field-valid AND chain-consistent; invalid records grant
+    and revoke nothing (fail safely, no partial application). Rules:
+    approval_ids unique; previous_decision must reference an earlier valid
+    record (no self/forward/unknown references, no cycles by construction);
+    a revocation must reference the confirmed-independent approval it
+    revokes, cover only reels that approval still grants (no double or
+    out-of-scope revocation); a grant must not overlap a reel already
+    granted by another active approval; dates must not go backwards
+    along a chain."""
     data=approvals if approvals is not None else load_independence_approvals()
-    granted={}
-    for rec in data.get("approvals",[]):
-        if validate_approval_record(rec,known_reels): continue
-        for rid in rec["scope"]["reel_ids"]:
-            if rec["decision"]=="confirmed-independent": granted[rid]=rec["approval_id"]
+    if not isinstance(data,dict) or not isinstance(data.get("approvals"),list):
+        return {},["independence approvals must be an object with an 'approvals' list"]
+    granted={}; errors=[]; seen_ids=set(); valid={}  # approval_id -> record (applied)
+    for rec in data["approvals"]:
+        label=rec.get("approval_id","?") if isinstance(rec,dict) else "?"
+        field_errs=validate_approval_record(rec,known_reels)
+        if field_errs:
+            errors+=[f"independence approval {label}: {e}" for e in field_errs]
+            if isinstance(rec,dict) and isinstance(rec.get("approval_id"),str):
+                seen_ids.add(rec["approval_id"])  # reserved: later reuse is a duplicate
+            continue
+        aid=rec["approval_id"]; prev=rec["previous_decision"]; rids=rec["scope"]["reel_ids"]
+        chain_errs=[]
+        if aid in seen_ids: chain_errs.append(f"duplicate independence approval_id {aid}")
+        if prev is not None:
+            if prev==aid: chain_errs.append("previous_decision references itself")
+            elif prev not in seen_ids:
+                chain_errs.append(f"previous_decision references unknown or later approval_id {prev}")
+            elif prev not in valid:
+                chain_errs.append(f"previous_decision references invalid approval {prev}")
+            elif rec["date"]<valid[prev]["date"]:
+                chain_errs.append(f"date {rec['date']} precedes previous_decision {prev} date {valid[prev]['date']}")
+        if rec["decision"]=="revoked":
+            if prev is None:
+                chain_errs.append("revocation must set previous_decision to the approval it revokes")
+            elif prev in valid:
+                target=valid[prev]
+                if target["decision"]!="confirmed-independent":
+                    chain_errs.append(f"revocation references {prev}, which is not a confirmed-independent approval")
+                else:
+                    not_granted=[r for r in rids if granted.get(r)!=prev]
+                    if not_granted:
+                        chain_errs.append(f"revocation covers reel(s) not currently granted by {prev} "
+                                          f"(unknown, out of scope, or already revoked): {not_granted}")
+        else:  # confirmed-independent
+            overlap=[r for r in rids if r in granted]
+            if overlap:
+                chain_errs.append(f"grant overlaps reel(s) already granted by active approval(s) "
+                                  f"{sorted({granted[r] for r in overlap})}: {overlap}")
+        seen_ids.add(aid)
+        if chain_errs:
+            errors+=[f"independence approval {aid}: {e}" for e in chain_errs]
+            continue
+        valid[aid]=rec
+        for rid in rids:
+            if rec["decision"]=="confirmed-independent": granted[rid]=aid
             else: granted.pop(rid,None)
-    return granted
+    return granted,errors
+def approved_independence(approvals=None,known_reels=None):
+    """{reel_id: approval_id} from field- and chain-valid records only."""
+    return approval_history(approvals,known_reels)[0]
+def approval_validation_errors(data,known_reels=None,schema=None):
+    """Pipeline gate for independence approvals: every record is validated
+    against schemas/independence-approval.schema.json AND the application
+    rules; structural disagreement between the two is itself a hard error.
+    Referential (known reels) and chain rules are application-level."""
+    if schema is None:
+        schema=read_json(os.path.join(INTEL,"schemas/independence-approval.schema.json"),{})
+    if not isinstance(data,dict) or not isinstance(data.get("approvals"),list):
+        return ["independence approvals must be an object with an 'approvals' list"]
+    errors=[]
+    for rec in data["approvals"]:
+        label=rec.get("approval_id","?") if isinstance(rec,dict) else "?"
+        schema_errs=schema_errors(rec,schema)
+        app_errs=validate_approval_record(rec)  # structural only, mirrors schema
+        errors+=[f"independence approval {label} schema: {e}" for e in schema_errs]
+        if bool(schema_errs)!=bool(app_errs):
+            errors.append(f"independence approval {label}: schema and application validation disagree "
+                          f"(schema={schema_errs}, application={app_errs})")
+    _,history_errs=approval_history(data,known_reels)
+    errors+=history_errs
+    return errors
 def source_clusters(rids,indep):
     """THE source-cluster calculation (canonical, shared by summary +
     technique + pattern metrics): connected components over same known
@@ -989,7 +1092,15 @@ def by_id_sources(techs,tid):
 def schema_errors(obj,schema,path="$"):
     errs=[]
     t=schema.get("type")
-    if t=="object":
+    if isinstance(t,list):  # e.g. ["string","null"]: any one type may match
+        if any(not schema_errors(obj,{**schema,"type":tt},path) for tt in t):
+            return []
+        return [f"{path}: {obj!r} matches none of types {t}"]
+    if t=="null":
+        if obj is not None: errs.append(f"{path}: not null")
+    elif t=="boolean":
+        if not isinstance(obj,bool): errs.append(f"{path}: not boolean")
+    elif t=="object":
         if not isinstance(obj,dict): return [f"{path}: not object"]
         for k in schema.get("required",[]):
             if k not in obj: errs.append(f"{path}.{k}: required missing")
@@ -1007,7 +1118,14 @@ def schema_errors(obj,schema,path="$"):
             for i,v in enumerate(obj): errs+=schema_errors(v,schema["items"],f"{path}[{i}]")
     elif t=="string":
         if not isinstance(obj,str): errs.append(f"{path}: not string")
-        elif "pattern" in schema and not re.match(schema["pattern"],obj): errs.append(f"{path}: pattern mismatch")
+        else:
+            if "minLength" in schema and len(obj)<schema["minLength"]:
+                errs.append(f"{path}: shorter than minLength {schema['minLength']}")
+            # JSON Schema patterns are unanchored searches
+            if "pattern" in schema and not re.search(schema["pattern"],obj):
+                errs.append(f"{path}: pattern mismatch")
+            if schema.get("format")=="date" and not _is_real_date(obj):
+                errs.append(f"{path}: not an actual calendar date (format: date)")
     elif t=="integer":
         if not isinstance(obj,int) or isinstance(obj,bool): errs.append(f"{path}: not integer")
     elif t=="number":
@@ -1111,13 +1229,11 @@ def validate():
     # source-independence semantics: never confirmed from absence of similarity
     indep_data=read_json(os.path.join(INTEL,"taxonomy/source-independence.json"),{})
     approvals_data=load_independence_approvals()
-    approval_ids=set()
-    for rec in approvals_data.get("approvals",[]):
-        for e in validate_approval_record(rec,known_reels=ids):
-            hard.append(f"independence approval {rec.get('approval_id','?')}: {e}")
-        if rec.get("approval_id") in approval_ids:
-            hard.append(f"duplicate independence approval_id {rec.get('approval_id')}")
-        approval_ids.add(rec.get("approval_id"))
+    # every approval record: schema-enforced + application + chain validation
+    approval_errs=approval_validation_errors(approvals_data,known_reels=ids)
+    hard+=approval_errs
+    if not approval_errs:
+        passed.append("independence approval schema+application+chain validation")
     granted=approved_independence(approvals_data,known_reels=ids)
     for rid,info in indep_data.get("reels",{}).items():
         state=info.get("independence")

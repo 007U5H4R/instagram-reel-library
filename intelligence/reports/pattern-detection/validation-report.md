@@ -82,6 +82,7 @@
 - schema compliance (techniques+patterns)
 - unique IDs/names checked
 - core-reel + demonstrated recomputation
+- independence approval schema+application+chain validation
 - shared source-cluster calculation + terminology consistency
 - source-independence semantics checked
 - relationships inverse checked

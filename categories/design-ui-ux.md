@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-3 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+4 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Df3BsGshhwq](../reels/Df3BsGshhwq/)** — 20 Text Animations: text motion specimen · @crownzdesigns · 2026-11-17
+  - Twenty named text-animation styles (typewriter, mask rise, scramble decode, gradient flow, glitch, split halves) demonstrated in sequence — headline text as a motion-treatment menu.
+  - Tags: ui-design, ux-design, text-animation, motion-design, web-design, typography, creative-coding, design-system
 - **[DhZwbMQxax0](../reels/DhZwbMQxax0/)** — 36 Ways to Style a Word: type style specimen · @builtbyzeroth · 2026-12-25
   - Thirty-six named typographic treatments of the same word (halftone, chrome, reeded glass, overprint, blackletter) in a 6x6 specimen grid — typography as a treatment menu, not just font choice.
   - Tags: ui-design, ux-design, typography, type-styles, web-design, creative-coding, design-system

@@ -1654,34 +1654,35 @@
       ],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 2})",
+      "evidence_type": "demonstrated",
+      "confidence": 83,
+      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
       "evidence_quality": {
-        "demonstrated": 0,
+        "demonstrated": 1,
         "inferred": 5,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DfLKZF7usQe",
+        "DgKneS2s-pc",
         "Dgq1SwyiTUR",
         "MTeMFkdNVNE",
         "aq-qxoXvpes",
         "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 3,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
           "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -1714,6 +1715,33 @@
               "technologies": [
                 "canvas"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DgKneS2s-pc",
+          "matched": [
+            "exploded teardown",
+            "teardown"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "teardown",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Exploded teardown view of a duplex into two labelled levels.",
+              "technologies": []
+            },
+            {
+              "alias": "exploded teardown",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Exploded teardown view of a duplex into two labelled levels.",
+              "technologies": []
             }
           ]
         },
@@ -6199,10 +6227,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/45 sources demonstrated, 21 mentioned-only; 37 source clusters (capped per source cluster); independence: 45 reels / 37 creators / 45 content families / 37 source clusters (capped per source cluster; states {'likely-related': 17, 'not-detected-as-related': 28})",
+      "confidence_reason": "best evidence demonstrated; 5/46 sources demonstrated, 21 mentioned-only; 38 source clusters (capped per source cluster); independence: 46 reels / 38 creators / 46 content families / 38 source clusters (capped per source cluster; states {'likely-related': 17, 'not-detected-as-related': 29})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 19,
+        "inferred": 20,
         "mentioned": 21,
         "unknown": 0
       },
@@ -6219,6 +6247,7 @@
         "Dg-OFQPIRVm",
         "Dg2GAkOh_MM",
         "Dg5ep0Sxod9",
+        "DgKneS2s-pc",
         "Dg_mSjVsBZR",
         "DgdYBSSPhPP",
         "Dgq1SwyiTUR",
@@ -6254,22 +6283,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 45,
-        "unique_creators": 37,
+        "unique_reels": 46,
+        "unique_creators": 38,
         "unknown_creator_reels": 0,
-        "unique_content_families": 45,
-        "source_clusters": 37,
+        "unique_content_families": 46,
+        "source_clusters": 38,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.18,
+        "repeated_content_share": 0.17,
         "creator_concentration": 0.07,
         "independence_states": {
           "likely-related": 17,
-          "not-detected-as-related": 28
+          "not-detected-as-related": 29
         },
         "uncertainty_flags": [
           "17 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 45 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 46 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6512,6 +6541,33 @@
               "section": "C",
               "evidence_type": "inferred",
               "context": "Title card, ten sequential style vignettes in numbered order, closing grid of six styles, comment-keyword CTA.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DgKneS2s-pc",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is comment-gated lead generation aimed at real-estate agents,",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is comment-gated lead generation aimed at real-estate agents,",
               "technologies": []
             }
           ]
@@ -10557,31 +10613,32 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 87,
-      "confidence_reason": "best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
+      "confidence": 88,
+      "confidence_reason": "best evidence demonstrated; 3/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 2,
+        "demonstrated": 3,
         "inferred": 1,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
+        "DgKneS2s-pc",
         "Dgq1SwyiTUR",
         "Dha4nHfovpc",
         "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 1
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -10596,6 +10653,33 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "DgKneS2s-pc",
+          "matched": [
+            "before/after comparison",
+            "comparison divider"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comparison divider",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Before/after comparison divider for furnishing preview.",
+              "technologies": []
+            },
+            {
+              "alias": "before/after comparison",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Before/after comparison (unfurnished vs furnished, same room) is the",
+              "technologies": []
+            }
+          ]
+        },
         {
           "reel_id": "Dgq1SwyiTUR",
           "matched": [

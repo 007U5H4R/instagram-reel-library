@@ -1,5 +1,5 @@
 {
-  "count": 280,
+  "count": 283,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1479,6 +1479,93 @@
           "section": "other",
           "evidence_type": "inferred",
           "context": "A short product demo of a glassmorphism sidebar: icon rail expands smoothly into labelled navigation with workspace header, Cmd+K search, project counts (Solar rollout, Fleet electrification, Supplier audit), usage/upgrade card and user profile.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgKneS2s-pc",
+      "technique_id": "TECH-3D-014",
+      "technique_name": "Exploded Teardown View",
+      "matched_aliases": [
+        "exploded teardown",
+        "teardown"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "teardown",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Exploded teardown view of a duplex into two labelled levels.",
+          "technologies": []
+        },
+        {
+          "alias": "exploded teardown",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Exploded teardown view of a duplex into two labelled levels.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgKneS2s-pc",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is comment-gated lead generation aimed at real-estate agents,",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is comment-gated lead generation aimed at real-estate agents,",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgKneS2s-pc",
+      "technique_id": "TECH-UX-019",
+      "technique_name": "Before/After Comparison Divider",
+      "matched_aliases": [
+        "before/after comparison",
+        "comparison divider"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "comparison divider",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Before/after comparison divider for furnishing preview.",
+          "technologies": []
+        },
+        {
+          "alias": "before/after comparison",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Before/after comparison (unfurnished vs furnished, same room) is the",
           "technologies": []
         }
       ],

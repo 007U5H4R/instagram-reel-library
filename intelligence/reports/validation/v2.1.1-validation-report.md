@@ -1,11 +1,11 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 107/107
+- Indexed/processed reels: 108/108
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 280
+- Raw extractions: 283
 - Techniques: 70 (70 with evidence)
-- Patterns: 14 {'emerging': 4, 'recurring': 10}; pending review: 29
+- Patterns: 14 {'emerging': 4, 'recurring': 10}; pending review: 31
 
 ## Hard failures (0)
 
@@ -34,7 +34,7 @@
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.86
 - reels with zero techniques: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
 
-## Human review items (41)
+## Human review items (43)
 
 - reel DhXnvnPBoR1: incomplete source
 - reel DfoKAmLO2Oj: incomplete source
@@ -65,7 +65,9 @@
 - pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Volumetric Lighting & Atmosphere + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Volumetric Lighting & Atmosphere + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- pattern pending: Exploded Teardown View + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Procedural Texture & Geometry Generation + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance

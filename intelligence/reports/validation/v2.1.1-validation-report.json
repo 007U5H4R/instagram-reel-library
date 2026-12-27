@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 107,
-  "processed": 107,
+  "indexed_reels": 108,
+  "processed": 108,
   "incomplete_source": 6,
   "needs_review_reels": [
     "DhXnvnPBoR1",
@@ -20,7 +20,7 @@
     "MxwJXt3sjwM",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 280,
+  "raw_extractions": 283,
   "consolidated_techniques": 70,
   "techniques_with_evidence": 70,
   "patterns": 14,
@@ -28,15 +28,15 @@
     "emerging": 4,
     "recurring": 10
   },
-  "pending_review_patterns": 29,
+  "pending_review_patterns": 31,
   "zero_core_published": 0,
-  "candidates": 53,
+  "candidates": 54,
   "candidates_by_state": {
     "accepted": 1,
-    "needs-review": 23,
-    "rejected": 29
+    "needs-review": 25,
+    "rejected": 28
   },
-  "rejected_candidates": 29,
+  "rejected_candidates": 28,
   "hard_failures": [],
   "warnings": [
     "TECH-AG-005 mentioned-only evidence",
@@ -90,7 +90,9 @@
     "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Volumetric Lighting & Atmosphere + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Volumetric Lighting & Atmosphere + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: Exploded Teardown View + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Procedural Texture & Geometry Generation + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",

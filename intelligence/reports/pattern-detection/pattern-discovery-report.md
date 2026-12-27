@@ -9,7 +9,7 @@
 - PATTERN-AI-004 Reference-Grounded Generation: recurring, 24 reels/22 clusters, core 3, conf 59
 - PATTERN-ANIM-001 Code as Animation Medium: recurring, 9 reels/9 clusters, core 2, conf 59
 - PATTERN-ANIM-002 Style as Swappable Layer: recurring, 15 reels/12 clusters, core 2, conf 47
-- PATTERN-MK-001 Comment-Gated Distribution: emerging, 47 reels/39 clusters, core 1, conf 51
+- PATTERN-MK-001 Comment-Gated Distribution: emerging, 48 reels/40 clusters, core 1, conf 51
 - PATTERN-UX-001 Stateful Interaction Design: recurring, 13 reels/11 clusters, core 3, conf 63
 - PATTERN-UX-002 Pointer as Designed Surface: recurring, 9 reels/9 clusters, core 2, conf 54
 - PATTERN-UX-003 Named-Menu Specimen Design: recurring, 14 reels/11 clusters, core 2, conf 46
@@ -24,7 +24,7 @@
 
 - none met strict gates
 
-Candidate generation: 80 technique pairs (co-occurrence/Jaccard/lift/containment/semantic), 33 clusters, 53 evaluated candidates (Counter({'rejected': 29, 'needs-review': 23, 'accepted': 1})).
+Candidate generation: 80 technique pairs (co-occurrence/Jaccard/lift/containment/semantic), 33 clusters, 54 evaluated candidates (Counter({'rejected': 28, 'needs-review': 25, 'accepted': 1})).
 
 ## Candidates
 
@@ -54,10 +54,11 @@ Candidate generation: 80 technique pairs (co-occurrence/Jaccard/lift/containment
 - CAND-78A0758E [needs-review] Volumetric Lighting & Atmosphere + Named-Technique Prompting — core 3, clusters 6, dominant 0.83; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-7B6027FC [needs-review] Volumetric Lighting & Atmosphere + Motion Blur — core 3, clusters 6, dominant 0.83; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-7BB7516A [rejected] Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion + Subsurface Scattering + Volumetric Lighting & Atmosphere + Bloom & Post-Processing Grade — core 5, clusters 5, dominant 1.0; duplicate/semantically equivalent to an existing pattern technique set; dominant share >0.90: single-technique dominance
-- CAND-7F93C0E6 [rejected] GPU Particle Systems + Before/After Comparison Divider — core 3, clusters 6, dominant 1.0; dominant share >0.90: single-technique dominance
+- CAND-7F93C0E6 [needs-review] GPU Particle Systems + Before/After Comparison Divider — core 3, clusters 7, dominant 0.88; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-84D508E4 [rejected] Voiceover-Synced Animation + Sound Design for Motion Graphics — core 3, clusters 11, dominant 1.0; dominant share >0.90: single-technique dominance
 - CAND-869C5FB1 [needs-review] Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production + Reference-Frame Style Extraction + Sound Design for Motion Graphics + Faceless Documentary/Explainer Pipelines — core 7, clusters 14, dominant 0.73; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-8BCC7CFE [rejected] Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — core 4, clusters 10, dominant 0.92; dominant share >0.90: single-technique dominance
+- CAND-8CC092C3 [needs-review] Exploded Teardown View + Before/After Comparison Divider — core 3, clusters 7, dominant 0.86; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-950422FE [needs-review] Procedural Texture & Geometry Generation + Named-Technique Prompting — core 3, clusters 5, dominant 0.8; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-9823E847 [rejected] Ambient Occlusion + Volumetric Lighting & Atmosphere — core 3, clusters 5, dominant 1.0; dominant share >0.90: single-technique dominance
 - CAND-9AE7990E [rejected] Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production + Sound Design for Motion Graphics — core 6, clusters 12, dominant 0.92; dominant share >0.90: single-technique dominance
@@ -68,7 +69,7 @@ Candidate generation: 80 technique pairs (co-occurrence/Jaccard/lift/containment
 - CAND-B3AEF14C [needs-review] Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States + Animated Number Counters — core 5, clusters 15, dominant 0.67; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-B40AA44C [needs-review] Physically Based Rendering + Motion Blur — core 3, clusters 6, dominant 0.83; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-C02F6AA1 [rejected] Storyboard-First Video Production + Sound Design for Motion Graphics — core 4, clusters 11, dominant 1.0; dominant share >0.90: single-technique dominance
-- CAND-C4379E84 [needs-review] GPU Particle Systems + Exploded Teardown View + Physics-Based UI Motion + Before/After Comparison Divider — core 4, clusters 12, dominant 0.5; passes evidence gates; awaiting human review or strict auto-acceptance
+- CAND-C4379E84 [needs-review] GPU Particle Systems + Exploded Teardown View + Physics-Based UI Motion + Before/After Comparison Divider — core 5, clusters 13, dominant 0.47; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-C93B1E65 [rejected] GPU Particle Systems + Magnetic Cursor Interaction + Cursor Trail & Pointer Effects + Physics-Based UI Motion — core 3, clusters 12, dominant 0.54; duplicate/semantically equivalent to an existing pattern technique set
 - CAND-C9870432 [rejected] Physically Based Rendering + Ambient Occlusion — core 3, clusters 5, dominant 1.0; dominant share >0.90: single-technique dominance
 - CAND-CF99D689 [needs-review] Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion + Soft Shadows + Planar Reflections + Subsurface Scattering — core 4, clusters 6, dominant 0.83; passes evidence gates; awaiting human review or strict auto-acceptance
@@ -76,9 +77,9 @@ Candidate generation: 80 technique pairs (co-occurrence/Jaccard/lift/containment
 - CAND-DB3435AB [rejected] Human-in-the-Loop Approval Gates + Sound Design for Motion Graphics — core 4, clusters 12, dominant 0.92; dominant share >0.90: single-technique dominance
 - CAND-E3D188D1 [needs-review] Themed Toggle Switches + Physics-Based UI Motion — core 2, clusters 9, dominant 0.78; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-F36D1D1A [needs-review] Style-Menu Specimen Grids + Animated Loading States + Animated Number Counters — core 3, clusters 14, dominant 0.71; passes evidence gates; awaiting human review or strict auto-acceptance
-- CAND-F63ED7C6 [needs-review] GPU Particle Systems + Exploded Teardown View + Magnetic Cursor Interaction + Cursor Trail & Pointer Effects + Themed Toggle Switches + Physics-Based UI Motion — core 6, clusters 15, dominant 0.41; passes evidence gates; awaiting human review or strict auto-acceptance
+- CAND-F63ED7C6 [needs-review] GPU Particle Systems + Exploded Teardown View + Magnetic Cursor Interaction + Cursor Trail & Pointer Effects + Themed Toggle Switches + Physics-Based UI Motion — core 6, clusters 16, dominant 0.39; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-FB1FBC39 [needs-review] Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Maker/Checker Agent Patterns + Reference-Frame Style Extraction + Human-Voice / Anti-AI-Writing Editing + Dynamic Typography Transitions — core 10, clusters 23, dominant 0.85; passes evidence gates; awaiting human review or strict auto-acceptance
-- CAND-FD19EBFC [needs-review] Physically Based Rendering + Volumetric Lighting & Atmosphere + GPU Particle Systems + Exploded Teardown View + Code-Rendered Animation (No Video Model) + Magnetic Cursor Interaction — core 10, clusters 17, dominant 0.39; passes evidence gates; awaiting human review or strict auto-acceptance
+- CAND-FD19EBFC [needs-review] Physically Based Rendering + Volumetric Lighting & Atmosphere + GPU Particle Systems + Exploded Teardown View + Code-Rendered Animation (No Video Model) + Magnetic Cursor Interaction — core 10, clusters 18, dominant 0.37; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-FD29C95C [rejected] Subsurface Scattering + Named-Technique Prompting — core 3, clusters 4, dominant 1.0; dominant share >0.90: single-technique dominance
 - CAND-FD5D6F88 [needs-review] Human-in-the-Loop Approval Gates + Storyboard-First Video Production — core 3, clusters 6, dominant 0.83; passes evidence gates; awaiting human review or strict auto-acceptance
 
@@ -101,7 +102,9 @@ Candidate generation: 80 technique pairs (co-occurrence/Jaccard/lift/containment
 - Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - Volumetric Lighting & Atmosphere + Named-Technique Prompting: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - Volumetric Lighting & Atmosphere + Motion Blur: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- GPU Particle Systems + Before/After Comparison Divider: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- Exploded Teardown View + Before/After Comparison Divider: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - Procedural Texture & Geometry Generation + Named-Technique Prompting: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - Physically Based Rendering + Motion Blur: algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-49 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+50 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhXg4LbQBCe](../reels/DhXg4LbQBCe/)** — 660 frames, no video model: layered AI Christmas film · @uimukaram · 2026-12-25
+  - 660-frame Christmas film without a video model: ChatGPT key pictures plus Claude-coded vector layers/motion in Illustrator, human-directed.
+  - Tags: claude, chatgpt, illustrator, figma, motion-design, animation, vector-layers, keyframes, christmas, process
 - **[DgKneS2s-pc](../reels/DgKneS2s-pc/)** — 10 Claude animations for real estate agents · @matt_penny_applied_ai · 2026-11-25
   - Ten numbered Claude-built real-estate listing animations (maps, exploded plan, route, before/after, buy-vs-rent) in a specimen index with comment gate.
   - Tags: claude, real-estate, animation, maps, floor-plan, exploded-view, before-after, comment-gate, lead-generation, specimen

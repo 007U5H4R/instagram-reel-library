@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-10 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DgaprhGxfsr](../reels/DgaprhGxfsr/)** — 20 tools to make your website s-tier not slop: web animation library menu · @adam_ha_yes · 2026-12-01
+  - Face-to-camera list of 20 web animation/3D/UI libraries (Three.js, GSAP, Spline, Rive, Motion, R3F, Lenis, Lottie, shadcn/ui...) framed as anti-slop toolkit; menu not stack, no demos shown.
+  - Tags: web-design, animation-libraries, threejs, gsap, motion-design, creative-coding, ui-design, design-system
 - **[DhQU2FijVt1](../reels/DhQU2FijVt1/)** — Four AI animation styles that survive losing colour: Higgsfield Anime Studio test · @grafikcem · 2026-12-22
   - Seven-slide carousel testing four Higgsfield Anime Studio styles — Dry Ink Print (12fps), Neon Angular (24fps), Layered Paper (8fps), Pixel Grid (16fps) — each with own character, world, lens and palette: style identity beyond colour. Sponsored.
   - Tags: ai-animation, 2d-animation, art-direction, style-menu, higgsfield, frame-rate, palette, creative-coding

@@ -6,7 +6,7 @@ Build a 3D model/scene from a reference image, checking the build against the pi
 - **Mechanism:** trigger: image upload → output: editable 3D model
 - **Technologies (evidence-passage level only):** blender, claude
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 59 (best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution); independence: 2 reels / 2 creators / 2 content families (capped per family))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 59 (best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** image-to-3d, image into a 3d, turn any image into a 3d, tripo
 

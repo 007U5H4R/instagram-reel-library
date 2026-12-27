@@ -16,7 +16,7 @@ def tech(tid, name, reels, domain="design-ux", ev="demonstrated"):
 def indep_for(mapping):
     reels = {}
     for rid, creator in mapping.items():
-        reels[rid] = {"creator": creator, "creator_cluster": creator,
+        reels[rid] = {"creator": creator, "source_cluster": None,
                       "content_family": "FAM-" + rid, "family_size": 1,
                       "creator_reel_count": list(mapping.values()).count(creator),
                       "independence": "confirmed-independent"}

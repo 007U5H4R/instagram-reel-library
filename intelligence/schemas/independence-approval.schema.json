@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Human-confirmed independence approval record",
+  "description": "Enforced during pipeline validation (scripts/intelligence.py validate) together with the application-level rules in validate_approval_record()/approval_history(); structural disagreement between schema and application validation is a hard failure. Chain rules (previous_decision references, revocation targets, duplicate IDs) are application-level.",
+  "type": "object",
+  "required": [
+    "approval_id",
+    "scope",
+    "decision",
+    "approver",
+    "reason",
+    "evidence",
+    "date",
+    "previous_decision"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "approval_id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "type",
+        "reel_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "reel",
+            "source_cluster"
+          ]
+        },
+        "reel_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "decision": {
+      "enum": [
+        "confirmed-independent",
+        "revoked"
+      ]
+    },
+    "approver": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "previous_decision": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "pattern": "\\S"
+    }
+  }
+}

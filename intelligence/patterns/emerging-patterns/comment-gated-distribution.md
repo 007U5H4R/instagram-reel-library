@@ -3,8 +3,8 @@
 Keyword comments gate resources, converting content views into engagement and leads.
 
 - **Maturity:** emerging · **Review state:** published · **Confidence:** 51 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 46 reels / 38 creators / 46 independent clusters · **Core reels:** 1 across 1 creator clusters · **Dominant share:** 0.96
-- **Discovery:** existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 46 independent clusters, 1 core reels, dominant share 0.96.
+- **Recurrence:** 46 reels / 38 creators / 38 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.96
+- **Discovery:** existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 38 source clusters, 1 core reels, dominant share 0.96.
 
 ## Proof — shared mechanism
 
@@ -17,12 +17,12 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DfLK
 
 - Gated prompts vs gated tools/guides
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 2 excerpts across 1 core reels; Markdown may sample per reel)
 
 ### Core reel DfLKZF7usQe
 
-- TECH-MK-001 · analysis.md · inferred · matched `__comment_gate__`: The transcript simply lists the fifteen codes and the comment call to action.
-- TECH-MK-005 · analysis.md · inferred · matched `prompt library`: - Slash naming makes the set memorable and reusable as a personal prompt library.
+- TECH-MK-001 · analysis.md · other · inferred · matched `__comment_gate__`: The transcript simply lists the fifteen codes and the comment call to action.
+- TECH-MK-005 · analysis.md · B-takeaways · inferred · matched `prompt library`: - Slash naming makes the set memorable and reusable as a personal prompt library.
 
 ## Source reels
 

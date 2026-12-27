@@ -6,7 +6,7 @@ Live pane showing model, cost, context, subagents and permission checks during a
 - **Mechanism:** trigger: agent run → output: visible, controllable agents
 - **Technologies (evidence-passage level only):** claude code
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution); independence: 1 reels / 1 creators / 1 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** observability, permission gate, flightdeck, swimlane
 

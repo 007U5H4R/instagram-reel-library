@@ -6,7 +6,7 @@ Add designed SFX/music so motion graphics feel finished; tooling to source licen
 - **Mechanism:** trigger: edit stage → output: audible motion feedback
 - **Technologies (evidence-passage level only):** claude, remotion
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 4, 'mentioned': 5, 'unknown': 0} · **Confidence:** 79 (best evidence demonstrated; 2/11 sources demonstrated, 5 mentioned-only; 11 independent source reels (capped contribution); independence: 11 reels / 11 creators / 11 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 4, 'mentioned': 5, 'unknown': 0} · **Confidence:** 79 (best evidence demonstrated; 2/11 sources demonstrated, 5 mentioned-only; 11 source clusters (capped per source cluster); independence: 11 reels / 11 creators / 11 content families / 11 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 9}))
 - **Status:** discovered
 - **Aliases:** sound effects, sfx, sound design, earshot
 

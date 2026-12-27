@@ -6,7 +6,7 @@ Interactive element is attracted toward the pointer, signalling clickability thr
 - **Mechanism:** trigger: pointer proximity → output: element leans to cursor
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2}))
 - **Status:** discovered
 - **Aliases:** magnetic cursor, magnetic snap, magnetic type, magnetic button
 

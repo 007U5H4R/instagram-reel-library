@@ -6,7 +6,7 @@ Approve a numbered storyboard/scene plan before building, then add sound last.
 - **Mechanism:** trigger: production start → output: controlled video build
 - **Technologies (evidence-passage level only):** claude, remotion
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 1, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 1, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3}))
 - **Status:** discovered
 - **Aliases:** storyboard, scene plan, numbered storyboard
 

@@ -6,7 +6,7 @@ Configure a product visually layer-by-layer while price updates in real time.
 - **Mechanism:** trigger: option selection → output: configured product + price
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** mentioned {'demonstrated': 0, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 40 (best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 independent source reels (capped contribution); independence: 1 reels / 1 creators / 1 content families (capped per family))
+- **Evidence:** mentioned {'demonstrated': 0, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 40 (best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** visual builder, live price, build your ice cream, live pricing
 

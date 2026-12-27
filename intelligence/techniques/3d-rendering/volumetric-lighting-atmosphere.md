@@ -6,7 +6,7 @@ Visible light shafts/haze that give air depth.
 - **Mechanism:** trigger: scene render → output: atmospheric depth
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 4, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 4, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'not-detected-as-related': 4}))
 - **Status:** discovered
 - **Aliases:** volumetric, atmosphere, fog
 

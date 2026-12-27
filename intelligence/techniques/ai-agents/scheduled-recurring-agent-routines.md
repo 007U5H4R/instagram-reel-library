@@ -6,7 +6,7 @@ Agent re-runs a task on a schedule and resubmits/reports changes.
 - **Mechanism:** trigger: schedule → output: maintained outcome over time
 - **Technologies (evidence-passage level only):** claude, claude code
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution); independence: 3 reels / 3 creators / 3 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** weekly, routine, recheck, scheduled
 

@@ -6,7 +6,7 @@ KPI cards, charts and tables composed for at-a-glance operational reading.
 - **Mechanism:** trigger: data load → output: scannable metrics
 - **Technologies (evidence-passage level only):** anime.js, figma, shadcn
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 2/4 sources demonstrated, 0 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 2/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2}))
 - **Status:** discovered
 - **Aliases:** dashboard ui, dashboard design, dashboard animation, data visualisation, data visualization, kpi, chart selection, dashboards
 

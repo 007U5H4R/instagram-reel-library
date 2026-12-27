@@ -2,9 +2,9 @@
 
 Presenting N named variants in a grid turns taste into a selectable, promptable menu.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 49 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 14 reels / 11 creators / 14 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.86
-- **Discovery:** existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 14 independent clusters, 2 core reels, dominant share 0.86.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 46 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 14 reels / 11 creators / 11 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.86
+- **Discovery:** existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 11 source clusters, 2 core reels, dominant share 0.86.
 
 ## Proof — shared mechanism
 
@@ -18,24 +18,24 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Df3B
 
 - Menus of motion vs type vs loading variants
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 11 excerpts across 2 core reels; Markdown may sample per reel)
 
 ### Core reel Df3BsGshhwq
 
-- TECH-ANIM-002 · analysis.md · inferred · matched `named styles`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
-- TECH-ANIM-002 · analysis.md · inferred · matched `animation styles`: A fast-paced, music-only specimen Reel by @crownzdesigns demonstrating 20 named text-animation styles in sequence inside a simulated browser window, ending with all 20 running in a grid.
-- TECH-UX-010 · analysis.md · inferred · matched `text animation`: - Hook: title card '20 Text Animations' with empty numbered list (open loop).
-- TECH-UX-010 · analysis.md · inferred · matched `typewriter`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
-- TECH-UX-010 · analysis.md · inferred · matched `scramble decode`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
-- TECH-UX-010 · analysis.md · inferred · matched `mask rise`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
+- TECH-ANIM-002 · analysis.md · A · inferred · matched `animation styles`: A fast-paced, music-only specimen Reel by @crownzdesigns demonstrating 20 named text-animation styles in sequence inside a simulated browser window, ending with all 20 running in a grid.
+- TECH-ANIM-002 · analysis.md · B-takeaways · inferred · matched `named styles`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
+- TECH-UX-010 · analysis.md · B-takeaways · inferred · matched `mask rise`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
+- TECH-UX-010 · analysis.md · B-takeaways · inferred · matched `scramble decode`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
+- TECH-UX-010 · analysis.md · B-takeaways · inferred · matched `typewriter`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
+- TECH-UX-010 · analysis.md · C · inferred · matched `text animation`: - Hook: title card '20 Text Animations' with empty numbered list (open loop).
 
 ### Core reel DhZwbMQxax0
 
-- TECH-ANIM-002 · analysis.md · inferred · matched `specimen grid`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
-- TECH-UX-011 · analysis.md · inferred · matched `typographic treatment`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
-- TECH-UX-011 · analysis.md · inferred · matched `halftone`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
-- TECH-UX-011 · analysis.md · inferred · matched `blackletter`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
-- TECH-UX-011 · visual_analysis.md · demonstrated · matched `type style`: ['36 Ways to Style a Word', 'TYPE STYLE SPECIMEN VOL.
+- TECH-ANIM-002 · analysis.md · A · inferred · matched `specimen grid`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
+- TECH-UX-011 · analysis.md · A · inferred · matched `blackletter`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
+- TECH-UX-011 · analysis.md · A · inferred · matched `halftone`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
+- TECH-UX-011 · analysis.md · A · inferred · matched `typographic treatment`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
+- TECH-UX-011 · visual_analysis.md · visual · demonstrated · matched `type style`: ['36 Ways to Style a Word', 'TYPE STYLE SPECIMEN VOL.
 
 ## Source reels
 

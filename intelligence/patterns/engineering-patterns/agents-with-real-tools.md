@@ -3,8 +3,8 @@
 Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 43 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 9 reels / 8 creators / 8 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.89
-- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 8 independent clusters, 2 core reels, dominant share 0.89.
+- **Recurrence:** 9 reels / 8 creators / 8 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.89
+- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 8 source clusters, 2 core reels, dominant share 0.89.
 
 ## Proof — shared mechanism
 

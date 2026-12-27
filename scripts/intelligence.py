@@ -361,16 +361,95 @@ def confidence_for(evidence_types,source_count):
     score=base+round(share*10)+min(5,round(math.log2(max(1,source_count))))-round(mentioned_share*8)
     score=max(5,min(95,score))
     reason=(f"best evidence {best}; {evidence_types.count('demonstrated')}/{len(evidence_types)} sources demonstrated, "
-            f"{evidence_types.count('mentioned')} mentioned-only; {source_count} independent source clusters (capped per creator/family)")
+            f"{evidence_types.count('mentioned')} mentioned-only; {source_count} source clusters (capped per source cluster)")
     return score,reason
 
 
 # ---- v2.1.1: source independence (conservative semantics) ----
+# Canonical terminology (single definitions, used everywhere):
+#   creator        = normalised handle; counted as unique_creators.
+#   content family = reels unioned on recorded similarity reasons
+#                    (content_family / unique_content_families).
+#   source cluster = connected component over same known creator OR same
+#                    content family; unknown-creator reels form no cluster.
+#                    Counted ONLY via source_clusters() below — the summary,
+#                    technique metrics, pattern recurrence and core metrics
+#                    all call that one function. (Legacy names
+#                    source_clusters / core_source_clusters /
+#                    core_source_clusters / creator_cluster were retired:
+#                    the summary previously counted known creators while
+#                    pattern metrics counted creator-or-family components.)
 # Classifications: confirmed-independent is NEVER auto-assigned — absence of
-# detected similarity is not proof of independence. It is reserved for a
-# future human review decision with positive evidence. Auto-assigned states:
-# not-detected-as-related | likely-related | unknown-independence.
+# detected similarity is not proof of independence. It is granted only by an
+# explicit human approval record in taxonomy/independence-approvals.json.
+# Auto-assigned states: not-detected-as-related | likely-related |
+# unknown-independence.
 INDEPENDENCE_STATES=("confirmed-independent","not-detected-as-related","likely-related","unknown-independence")
+APPROVALS_PATH=os.path.join(INTEL,"taxonomy/independence-approvals.json")
+def load_independence_approvals(path=None):
+    return read_json(path or APPROVALS_PATH,{"approvals":[]})
+def validate_approval_record(rec,known_reels=None):
+    """Auditable human-confirmed independence: every field required."""
+    errs=[]
+    if not isinstance(rec,dict): return ["approval record is not an object"]
+    for f in ("approval_id","scope","decision","approver","reason","evidence","date","previous_decision"):
+        if f not in rec: errs.append(f"approval missing field: {f}")
+    if errs: return errs
+    if not str(rec["approval_id"]).strip(): errs.append("approval_id empty")
+    if rec["decision"] not in ("confirmed-independent","revoked"):
+        errs.append(f"invalid approval decision: {rec['decision']}")
+    scope=rec["scope"] if isinstance(rec["scope"],dict) else {}
+    if scope.get("type") not in ("reel","source_cluster"):
+        errs.append("approval scope.type must be 'reel' or 'source_cluster'")
+    rids=scope.get("reel_ids")
+    if not isinstance(rids,list) or not rids or not all(isinstance(r,str) and r for r in rids):
+        errs.append("approval scope.reel_ids must be a non-empty list of reel IDs")
+    elif known_reels is not None:
+        unknown=[r for r in rids if r not in known_reels]
+        if unknown: errs.append(f"approval references unknown reel(s): {unknown}")
+    if not str(rec["approver"]).strip(): errs.append("approver empty (human approver required)")
+    if not str(rec["reason"]).strip(): errs.append("reason empty")
+    ev=rec["evidence"]
+    if not (isinstance(ev,list) and ev and all(str(x).strip() for x in ev)) and not str(ev).strip():
+        errs.append("evidence empty (positive evidence required)")
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",str(rec["date"])):
+        errs.append("date must be YYYY-MM-DD")
+    if rec["previous_decision"] is not None and not isinstance(rec["previous_decision"],str):
+        errs.append("previous_decision must be null or an approval_id string")
+    return errs
+def approved_independence(approvals=None,known_reels=None):
+    """{reel_id: approval_id} from valid records, applied in file order;
+    a later 'revoked' record removes the grant. Invalid records grant nothing."""
+    data=approvals if approvals is not None else load_independence_approvals()
+    granted={}
+    for rec in data.get("approvals",[]):
+        if validate_approval_record(rec,known_reels): continue
+        for rid in rec["scope"]["reel_ids"]:
+            if rec["decision"]=="confirmed-independent": granted[rid]=rec["approval_id"]
+            else: granted.pop(rid,None)
+    return granted
+def source_clusters(rids,indep):
+    """THE source-cluster calculation (canonical, shared by summary +
+    technique + pattern metrics): connected components over same known
+    creator OR same content family. Unknown-creator reels form no cluster.
+    Returns sorted list of sorted member lists."""
+    info=indep["reels"]; rids=sorted(set(rids)); parent={r:r for r in rids}
+    def find(x):
+        while parent[x]!=x: parent[x]=parent[parent[x]]; x=parent[x]
+        return x
+    for i,a in enumerate(rids):
+        if a not in info: continue
+        for b in rids[i+1:]:
+            if b not in info: continue
+            same_creator=info[a]["creator"]==info[b]["creator"] and info[a]["creator"]!="unknown"
+            same_family=info[a]["content_family"]==info[b]["content_family"]
+            if same_creator or same_family:
+                ra,rb=find(a),find(b)
+                if ra!=rb: parent[max(ra,rb)]=min(ra,rb)
+    comps=collections.defaultdict(list)
+    for r in rids:
+        if r in info and info[r]["creator"]!="unknown": comps[find(r)].append(r)
+    return sorted((sorted(v) for v in comps.values()),key=lambda v:v[0])
 STOPWORDS=set("the a an and or of to in for with on how your you this that from into using use ai".split())
 def _tokens(text):
     return {w for w in re.findall(r"[a-z0-9]{3,}",(text or "").lower()) if w not in STOPWORDS}
@@ -380,8 +459,9 @@ def normalise_creator(handle):
     h=(handle or "").strip().lower().lstrip("@")
     h=re.sub(r"[^a-z0-9._]","",h)
     return h or "unknown"
-def source_independence(reels=None):
-    """Creator clusters + content families. Deterministic; uncertain = flagged."""
+def source_independence(reels=None,approvals=None):
+    """Creators, content families, source clusters. Deterministic; uncertain = flagged.
+    confirmed-independent only via human approval record (approvals param or file)."""
     reels=reels if reels is not None else load_index()
     parent={r["reel_id"]:r["reel_id"] for r in reels}
     def find(x):
@@ -433,17 +513,23 @@ def source_independence(reels=None):
         for rid in members: reel_family[rid]=fid
     creators=collections.defaultdict(list)
     for rid in rids: creators[info[rid]["creator"]].append(rid)
+    granted=approved_independence(approvals,known_reels=set(rids))
     reel_info={}
     for rid in rids:
         fam=families[reel_family[rid]]
         if info[rid]["creator"]=="unknown": indep="unknown-independence"
+        elif rid in granted: indep="confirmed-independent"  # human approval record only
         elif len(fam)>1 or len(creators[info[rid]["creator"]])>1:
             indep="likely-related"  # multi-reel family OR same-creator sibling in corpus
         else: indep="not-detected-as-related"  # NOT confirmed: no positive independence evidence
-        reel_info[rid]={"creator":info[rid]["creator"],"creator_cluster":info[rid]["creator"],
+        reel_info[rid]={"creator":info[rid]["creator"],"source_cluster":None,
                         "content_family":reel_family[rid],"family_size":len(fam),
                         "creator_reel_count":len(creators[info[rid]["creator"]]),
-                        "independence":indep}
+                        "independence":indep,
+                        "independence_approval":granted.get(rid) if indep=="confirmed-independent" else None}
+    clusters=source_clusters(rids,{"reels":reel_info})
+    for n,members in enumerate(clusters,1):
+        for rid in members: reel_info[rid]["source_cluster"]=f"SRC-{n:03d}"
     data={"reels":reel_info,
           "creators":{c:sorted(v) for c,v in sorted(creators.items())},
           "content_families":families,
@@ -452,10 +538,11 @@ def source_independence(reels=None):
                      "unknown_creator_reels":len(creators.get("unknown",[])),
                      "content_families":len(families),
                      "multi_reel_families":sum(1 for v in families.values() if len(v)>1),
-                     "independent_source_clusters":len({c for c in creators if c!="unknown"}),
+                     "source_clusters":len(clusters),
+                     "confirmed_independent_reels":sum(1 for r in rids if reel_info[r]["independence"]=="confirmed-independent"),
                      "independence_states":dict(sorted(collections.Counter(
                          reel_info[r]["independence"] for r in rids).items())),
-                     "largest_creator_clusters":sorted(({"creator":c,"reels":len(v)} for c,v in creators.items()),
+                     "largest_creators":sorted(({"creator":c,"reels":len(v)} for c,v in creators.items()),
                                                        key=lambda x:(-x["reels"],x["creator"]))[:10]}}
     return data
 def write_independence(data=None):
@@ -464,14 +551,15 @@ def write_independence(data=None):
     sm=data["summary"]
     md=("# Source Independence Report (v2.1.1)\n\n"
         f"- Reels: {sm['reels']} · unique creators: {sm['unique_creators']} · unknown-creator reels: {sm['unknown_creator_reels']}\n"
-        f"- Content families: {sm['content_families']} (multi-reel families: {sm['multi_reel_families']}) · independent source clusters (known creators): {sm['independent_source_clusters']}\n"
+        f"- Content families: {sm['content_families']} (multi-reel families: {sm['multi_reel_families']}) · source clusters: {sm['source_clusters']} · human-confirmed independent reels: {sm['confirmed_independent_reels']}\n"
         f"- Independence states: {sm['independence_states']}\n"
         "- `confirmed-independent` is never auto-assigned: absence of detected similarity is not proof of "
-        "independence. Singleton families are `not-detected-as-related`; multi-reel families are "
-        "`likely-related`; missing creator metadata is `unknown-independence` and never counts as an "
-        "independent cluster.\n\n"
-        "## Largest creator clusters\n\n"
-        +"\n".join(f"- @{c['creator']}: {c['reels']} reels" for c in sm["largest_creator_clusters"])
+        "independence. It requires an explicit human approval record in "
+        "`taxonomy/independence-approvals.json` (approver, reason, evidence, date). Singleton families are "
+        "`not-detected-as-related`; multi-reel families and same-creator siblings are `likely-related`; "
+        "missing creator metadata is `unknown-independence` and forms no source cluster.\n\n"
+        "## Largest source clusters\n\n"
+        +"\n".join(f"- @{c['creator']}: {c['reels']} reels" for c in sm["largest_creators"])
         +"\n\n## Content families (multi-reel only)\n\n"
         +("\n".join(f"- {fid}: {', '.join(m)}" for fid,m in data["content_families"].items() if len(m)>1) or "- none detected at current thresholds")
         +"\n\n## Method & uncertainty\n\n"
@@ -479,48 +567,34 @@ def write_independence(data=None):
         "nor assumed independent). Content families union reels only with a recorded reason: same-creator + "
         "title/summary Jaccard ≥0.50; same-creator series markers + similarity ≥0.30; near-duplicate "
         "title/caption/transcript Jaccard ≥0.75; or transcript similarity ≥0.50 (repeated demonstration). "
-        "Three distinct concepts: unique creators, content families, and independent source clusters "
-        "(connected components over same known creator OR same family; unknown creators form no cluster). "
-        "Recurrence/confidence use clusters with capped per-creator/family contribution; raw reel counts "
+        "Three distinct concepts: unique creators, content families, and source clusters "
+        "(connected components over same known creator OR same content family; unknown creators form no "
+        "source cluster). One shared calculation (`source_clusters()`) feeds this summary and every "
+        "technique/pattern metric. Recurrence/confidence count source clusters; raw reel counts "
         "remain visible. Series/campaign membership without textual similarity is unresolved uncertainty, "
         "flagged via `not-detected-as-related`, never upgraded to confirmed independence.\n")
     write_text(os.path.join(INTEL,"reports/source-independence/source-independence-report.md"),md)
     write_text(os.path.join(INTEL,"reports/source-independence/v2.1.1-source-independence-report.md"),md)
     return data
-def _independent_clusters(rids,indep):
-    """Components over same known creator OR same content family.
-    Unknown-creator reels form no cluster (never counted independent)."""
-    info=indep["reels"]; parent={r:r for r in rids}
-    def find(x):
-        while parent[x]!=x: parent[x]=parent[parent[x]]; x=parent[x]
-        return x
-    for i,a in enumerate(rids):
-        if a not in info: continue
-        for b in rids[i+1:]:
-            if b not in info: continue
-            same_creator=info[a]["creator"]==info[b]["creator"] and info[a]["creator"]!="unknown"
-            same_family=info[a]["content_family"]==info[b]["content_family"]
-            if same_creator or same_family:
-                ra,rb=find(a),find(b)
-                if ra!=rb: parent[max(ra,rb)]=min(ra,rb)
-    return {find(r) for r in rids if r in info and info[r]["creator"]!="unknown"}
 def independence_metrics(reel_ids,indep):
     rids=sorted(set(reel_ids)); info=indep["reels"]
     known=[r for r in rids if r in info and info[r]["creator"]!="unknown"]
     creators={info[r]["creator"] for r in known}
     families={info[r]["content_family"] for r in rids if r in info}
-    clusters=_independent_clusters(rids,indep)
+    clusters=source_clusters(rids,indep)
     creator_counts=collections.Counter(info[r]["creator"] for r in known)
     states=collections.Counter(info[r]["independence"] for r in rids if r in info)
     flags=[]
-    if states.get("unknown-independence"): flags.append(f"{states['unknown-independence']} reel(s) unknown-independence: excluded from clusters")
-    if states.get("likely-related"): flags.append(f"{states['likely-related']} reel(s) likely-related: capped to family/cluster contribution")
+    if states.get("unknown-independence"): flags.append(f"{states['unknown-independence']} reel(s) unknown-independence: excluded from source clusters")
+    if states.get("likely-related"): flags.append(f"{states['likely-related']} reel(s) likely-related: capped to content-family/source-cluster contribution")
     if states.get("not-detected-as-related"): flags.append("independence not established for not-detected-as-related reels (no positive evidence)")
+    if states.get("confirmed-independent"): flags.append(f"{states['confirmed-independent']} reel(s) confirmed-independent by human approval record (see independence-approvals.json)")
     if creator_counts and max(creator_counts.values())>1:
-        flags.append(f"creator concentration: top creator contributes {max(creator_counts.values())} of {len(rids)} reels, counted once per cluster")
+        flags.append(f"creator concentration: top creator contributes {max(creator_counts.values())} of {len(rids)} reels, counted once per source cluster")
     return {"unique_reels":len(rids),"unique_creators":len(creators),
             "unknown_creator_reels":len(rids)-len(known),
-            "unique_content_families":len(families),"independent_source_clusters":len(clusters),
+            "unique_content_families":len(families),"source_clusters":len(clusters),
+            "confirmed_independent_reels":states.get("confirmed-independent",0),
             "repeated_content_share":round(1-len(clusters)/max(1,len(rids)),2),
             "creator_concentration":round(max(creator_counts.values(),default=0)/max(1,len(rids)),2),
             "independence_states":dict(sorted(states.items())),"uncertainty_flags":flags}
@@ -539,8 +613,8 @@ def normalise():
         sources=sorted({r["reel_id"] for r in rows})
         ev_types=[r["evidence_type"] for r in rows]
         imetrics=independence_metrics(sources,indep)
-        conf,reason=confidence_for(ev_types,imetrics["independent_source_clusters"])
-        reason+=f"; independence: {imetrics['unique_reels']} reels / {imetrics['unique_creators']} creators / {imetrics['unique_content_families']} content families / {imetrics['independent_source_clusters']} independent clusters (capped per creator/family; states {imetrics['independence_states']})"
+        conf,reason=confidence_for(ev_types,imetrics["source_clusters"])
+        reason+=f"; independence: {imetrics['unique_reels']} reels / {imetrics['unique_creators']} creators / {imetrics['unique_content_families']} content families / {imetrics['source_clusters']} source clusters (capped per source cluster; states {imetrics['independence_states']})"
         best=max(ev_types,key=lambda e:EVIDENCE_RANK[e]) if ev_types else "unknown"
         rec={"id":reg["techniques"][name],"name":name,"description":d["description"],"domain":d["domain"],
              "mechanism":{"input":[],"trigger":d["trigger"],"output":d["output"]},
@@ -625,9 +699,7 @@ def evaluate_support(supporting,indep):
     sources=sorted({rid for t in supporting for rid in t["source_reels"]})
     core=core_reels_for(supporting)
     imetrics=independence_metrics(sources,indep)
-    core_creator_clusters=len({indep["reels"][r]["creator"] for r in core
-                               if r in indep["reels"] and indep["reels"][r]["creator"]!="unknown"})
-    core_clusters=len(_independent_clusters(core,indep))
+    core_clusters=len(source_clusters(core,indep))
     core_families=len({indep["reels"][r]["content_family"] for r in core if r in indep["reels"]})
     dominant=max((len(t["source_reels"]) for t in supporting),default=0)/max(1,len(sources))
     failures=[]
@@ -635,19 +707,19 @@ def evaluate_support(supporting,indep):
     if len(sources)<2: failures.append("fewer than two unique source reels")
     if not core: failures.append("zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only)")
     return {"source_reels":sources,"core_reels":core,"independence":imetrics,
-            "core_creator_clusters":core_creator_clusters,"core_independent_clusters":core_clusters,
+            "core_source_clusters":core_clusters,
             "core_content_families":core_families,
             "dominant_share":round(dominant,2),"gate_failures":failures}
 def maturity_for(ev):
-    # Recurrence counts independent clusters (same creator/family = one),
+    # Recurrence counts source clusters (same creator/family = one),
     # never raw reels; unknown creators contribute no cluster.
-    clusters=ev["independence"]["independent_source_clusters"]
+    clusters=ev["independence"]["source_clusters"]
     maturity="strong" if clusters>=15 else "recurring" if clusters>=6 else "emerging"
     caps=[]
-    if maturity in ("recurring","strong") and ev.get("core_independent_clusters",ev["core_creator_clusters"])<2:
-        maturity="emerging"; caps.append("capped at emerging: core evidence spans <2 independent clusters")
-    if maturity=="strong" and (len(ev["core_reels"])<3 or ev.get("core_independent_clusters",0)<3):
-        maturity="recurring"; caps.append("capped at recurring: strong requires ≥3 core reels across ≥3 independent clusters")
+    if maturity in ("recurring","strong") and ev["core_source_clusters"]<2:
+        maturity="emerging"; caps.append("capped at emerging: core evidence spans <2 source clusters")
+    if maturity=="strong" and (len(ev["core_reels"])<3 or ev["core_source_clusters"]<3):
+        maturity="recurring"; caps.append("capped at recurring: strong requires ≥3 core reels across ≥3 source clusters")
     if maturity=="strong" and ev["dominant_share"]>0.9:
         maturity="recurring"; caps.append("capped at recurring: dominant share >0.90 (single-technique dominance)")
     unknown=ev["independence"].get("unknown_creator_reels",0)
@@ -663,9 +735,9 @@ def pattern_record(reg,prefix,name,domain,principle,supporting,diffs,method,inde
         len({x["technique_id"] for x in g["excerpts"] if x["evidence_type"]=="demonstrated"})>=2
         for g in grouped)
     ev_type="demonstrated" if demonstrated_together else ("inferred" if ev["core_reels"] else "mentioned")
-    fam=ev["independence"]["independent_source_clusters"]
+    fam=ev["independence"]["source_clusters"]
     conf=round(40+min(20,fam)+(12 if ev["core_reels"] else 0)+min(10,len(ev["core_reels"])*2)
-               +min(8,ev["core_creator_clusters"]*2)-(15 if ev["dominant_share"]>0.75 else 0)
+               +min(8,ev["core_source_clusters"]*2)-(15 if ev["dominant_share"]>0.75 else 0)
                -(10 if ev_type!="demonstrated" else 0)
                -(5 if ev["independence"].get("unknown_creator_reels") else 0))
     conf=max(25,min(92,conf))
@@ -673,8 +745,8 @@ def pattern_record(reg,prefix,name,domain,principle,supporting,diffs,method,inde
             "description":principle,"domain":domain,"supporting_techniques":[t["id"] for t in supporting],
             "source_reels":ev["source_reels"],"core_reels":ev["core_reels"],
             "dominant_share":ev["dominant_share"],"independence":ev["independence"],
-            "core_creator_clusters":ev["core_creator_clusters"],
-            "core_independent_clusters":ev["core_independent_clusters"],
+            "core_source_clusters":ev["core_source_clusters"],
+            "core_source_clusters":ev["core_source_clusters"],
             "core_content_families":ev["core_content_families"],
             "common_principle":principle,"differences":diffs,"evidence_type":ev_type,
             "evidence_by_reel":grouped,
@@ -694,16 +766,16 @@ def pattern_record(reg,prefix,name,domain,principle,supporting,diffs,method,inde
                           "unique_creators":ev["independence"]["unique_creators"],
                           "unknown_creator_reels":ev["independence"]["unknown_creator_reels"],
                           "unique_content_families":ev["independence"]["unique_content_families"],
-                          "independent_source_clusters":fam,"core_reels":len(ev["core_reels"]),
-                          "core_creator_clusters":ev["core_creator_clusters"],
-                          "core_independent_clusters":ev["core_independent_clusters"],
+                          "source_clusters":fam,"core_reels":len(ev["core_reels"]),
+                          "core_source_clusters":ev["core_source_clusters"],
+                          "core_source_clusters":ev["core_source_clusters"],
                           "core_content_families":ev["core_content_families"],
                           "independence_states":ev["independence"]["independence_states"],
                           "uncertainty_flags":ev["independence"]["uncertainty_flags"],
                           "maturity_caps":caps},
             "review_state":"published","evidence_status":"core-evidenced" if ev["core_reels"] else "family-resemblance-only",
             "discovery_method":method,
-            "discovery_rationale":f"{method}: {len(supporting)} techniques, {len(ev['source_reels'])} reels / {ev['independence']['unique_creators']} creators / {fam} independent clusters, {len(ev['core_reels'])} core reels, dominant share {ev['dominant_share']}."}
+            "discovery_rationale":f"{method}: {len(supporting)} techniques, {len(ev['source_reels'])} reels / {ev['independence']['unique_creators']} creators / {fam} source clusters, {len(ev['core_reels'])} core reels, dominant share {ev['dominant_share']}."}
 def pair_metrics(techs):
     by_id={t["id"]:t for t in techs}; N=len(load_index()); pairs=[]
     ids=[t["id"] for t in techs if t["source_reels"]]
@@ -762,8 +834,8 @@ def discover_candidates(techs,indep,existing_sets):
             "technique_names":[by_id[i]["name"] for i in tech_ids],
             "state":state,"reasons":reasons or ["passes evidence gates; awaiting human review or strict auto-acceptance"],
             "metrics":{"source_reels":len(ev["source_reels"]),"core_reels":len(ev["core_reels"]),
-                       "core_creator_clusters":ev["core_creator_clusters"],
-                       "independent_source_clusters":ev["independence"]["independent_source_clusters"],
+                       "core_source_clusters":ev["core_source_clusters"],
+                       "source_clusters":ev["independence"]["source_clusters"],
                        "unique_creators":ev["independence"]["unique_creators"],
                        "dominant_share":ev["dominant_share"],"semantic_similarity":sem,
                        "pair_metrics":rel_pairs},
@@ -819,15 +891,15 @@ def patterns():
             c["reasons"]=["matched persistent review decision"] if c["state"]=="accepted" else c["reasons"]
             continue
         m=c["metrics"]
-        if (c["state"]=="needs-review" and m["core_reels"]>=3 and m["core_creator_clusters"]>=3
+        if (c["state"]=="needs-review" and m["core_reels"]>=3 and m["core_source_clusters"]>=3
                 and m["dominant_share"]<=0.7 and m["semantic_similarity"]>=0.2
-                and m["independent_source_clusters"]>=6):
+                and m["source_clusters"]>=6):
             supporting=[by_id[i] for i in c["supporting_techniques"]]
             shared=sorted(set.intersection(*[_mechanism_tokens(t) for t in supporting])) if supporting else []
             label=" ".join(shared[:3]) or "shared mechanism"
             name=f"Discovered: {label.title()} ({c['candidate_id']})"
             principle=(f"Algorithmically discovered: {', '.join(c['technique_names'])} co-occur in "
-                       f"{m['core_reels']} core reels across {m['core_creator_clusters']} creator clusters, "
+                       f"{m['core_reels']} core reels across {m['core_source_clusters']} source clusters, "
                        f"sharing mechanism terms: {', '.join(shared[:6]) or 'none lexical'}.")
             domain=collections.Counter(t["domain"] for t in supporting).most_common(1)[0][0]
             prefix={"design-ux":"UX","3d-rendering":"3D","animation-motion":"ANIM","ai-coding":"AI",
@@ -867,7 +939,7 @@ def patterns():
                 ev_md+=f"\n_Sample: {len(sample)} of {g['excerpt_count']} excerpts shown; complete provenance in `intelligence/taxonomy/patterns.json`._\n"
         md=(f"# {p['id']} — {p['name']}\n\n{p['common_principle']}\n\n"
             f"- **Maturity:** {p['evidence_maturity']} · **Review state:** {p['review_state']} · **Confidence:** {p['confidence']} · **Evidence:** {p['evidence_type']} ({p['evidence_status']})\n"
-            f"- **Recurrence:** {p['recurrence']['unique_reels']} reels / {p['recurrence']['unique_creators']} creators / {p['recurrence']['independent_source_clusters']} independent clusters · **Core reels:** {len(p['core_reels'])} across {p['core_creator_clusters']} creator clusters · **Dominant share:** {p['dominant_share']}\n"
+            f"- **Recurrence:** {p['recurrence']['unique_reels']} reels / {p['recurrence']['unique_creators']} creators / {p['recurrence']['source_clusters']} source clusters · **Core reels:** {len(p['core_reels'])} across {p['core_source_clusters']} source clusters · **Dominant share:** {p['dominant_share']}\n"
             f"- **Discovery:** {p['discovery_rationale']}\n\n## Proof — shared mechanism\n\n{proof_md}\n\n"
             f"Co-occurrence: {p['proof']['co_occurrence']}\n\n## Differences\n\n"
             +"\n".join(f"- {d}" for d in p["differences"])
@@ -881,14 +953,14 @@ def patterns():
                 if fn.endswith(".md") and (d,fn) not in expected: os.remove(os.path.join(dpath,fn))
     # reports
     md=("# Pattern Discovery Report (v2.1)\n\n## Process A — known patterns published\n\n"
-        +"\n".join(f"- {p['id']} {p['name']}: {p['evidence_maturity']}, {p['recurrence']['unique_reels']} reels/{p['recurrence']['independent_source_clusters']} clusters, core {len(p['core_reels'])}, conf {p['confidence']}" for p in out if p["discovery_method"]=="existing-pattern-matching")
+        +"\n".join(f"- {p['id']} {p['name']}: {p['evidence_maturity']}, {p['recurrence']['unique_reels']} reels/{p['recurrence']['source_clusters']} clusters, core {len(p['core_reels'])}, conf {p['confidence']}" for p in out if p["discovery_method"]=="existing-pattern-matching")
         +"\n\n## Process B — review-decision acceptances published\n\n"
         +"\n".join(f"- {p['id']} {p['name']}: {p['evidence_maturity']}, core {len(p['core_reels'])}, conf {p['confidence']}" for p in out if p["discovery_method"]=="co-occurrence-discovery-reviewed")
         +"\n\n## Process B — strict auto-accepted novel patterns\n\n"
         +("\n".join(f"- {p['id']} {p['name']}" for p in out if p["discovery_method"]=="algorithmic-discovery-auto-accepted") or "- none met strict gates")
         +f"\n\nCandidate generation: {len(pairs)} technique pairs (co-occurrence/Jaccard/lift/containment/semantic), {len(clusters)} clusters, {len(candidates)} evaluated candidates "
         f"({collections.Counter(c['state'] for c in candidates)}).\n"
-        +"\n## Candidates\n\n"+"\n".join(f"- {c['candidate_id']} [{c['state']}] {' + '.join(c['technique_names'])} — core {c['metrics']['core_reels']}, clusters {c['metrics']['independent_source_clusters']}, dominant {c['metrics']['dominant_share']}; {'; '.join(c['reasons'])}" for c in candidates)
+        +"\n## Candidates\n\n"+"\n".join(f"- {c['candidate_id']} [{c['state']}] {' + '.join(c['technique_names'])} — core {c['metrics']['core_reels']}, clusters {c['metrics']['source_clusters']}, dominant {c['metrics']['dominant_share']}; {'; '.join(c['reasons'])}" for c in candidates)
         +"\n\n## Pending review (incl. zero-core downgrades)\n\n"
         +"\n".join(f"- {p['name']}: {p['reason']}" for p in pending)+"\n")
     write_text(os.path.join(INTEL,"reports/pattern-detection/pattern-discovery-report.md"),md)
@@ -897,7 +969,7 @@ def patterns():
         "Complete machine-readable provenance for every core reel is stored in "
         "`intelligence/taxonomy/patterns.json` (`evidence_by_reel`, `evidence_coverage.complete=true`); "
         "Markdown pattern pages may show labelled per-reel samples only.\n\n"
-        +"\n".join(f"- {p['id']} {p['name']}: evidence={p['evidence_type']}, core={len(p['core_reels'])} reels/{p['core_creator_clusters']} creator clusters/{p['core_independent_clusters']} independent clusters, excerpts={p['evidence_coverage']['excerpts_total']} (complete)" for p in out)
+        +"\n".join(f"- {p['id']} {p['name']}: evidence={p['evidence_type']}, core={len(p['core_reels'])} reels/{p['core_source_clusters']} source clusters/{p['core_source_clusters']} source clusters, excerpts={p['evidence_coverage']['excerpts_total']} (complete)" for p in out)
         +"\n\n## Downgraded to pending review (zero-core / gate failures)\n\n"
         +"\n".join(f"- {p['name']}: {p['reason']}" for p in pending)
         +"\n\nRule: a pattern is `demonstrated` only when a core reel demonstrates ≥2 supporting techniques together; "
@@ -1038,17 +1110,48 @@ def validate():
     passed.append("core-reel + demonstrated recomputation")
     # source-independence semantics: never confirmed from absence of similarity
     indep_data=read_json(os.path.join(INTEL,"taxonomy/source-independence.json"),{})
+    approvals_data=load_independence_approvals()
+    approval_ids=set()
+    for rec in approvals_data.get("approvals",[]):
+        for e in validate_approval_record(rec,known_reels=ids):
+            hard.append(f"independence approval {rec.get('approval_id','?')}: {e}")
+        if rec.get("approval_id") in approval_ids:
+            hard.append(f"duplicate independence approval_id {rec.get('approval_id')}")
+        approval_ids.add(rec.get("approval_id"))
+    granted=approved_independence(approvals_data,known_reels=ids)
     for rid,info in indep_data.get("reels",{}).items():
         state=info.get("independence")
         if state not in INDEPENDENCE_STATES: hard.append(f"{rid} invalid independence state {state}")
-        if state=="confirmed-independent":
-            hard.append(f"{rid} confirmed-independent without positive evidence (auto-assignment forbidden)")
+        if state=="confirmed-independent" and granted.get(rid)!=info.get("independence_approval"):
+            hard.append(f"{rid} confirmed-independent without matching human approval record (auto-assignment forbidden)")
+        if state!="confirmed-independent" and info.get("independence_approval"):
+            hard.append(f"{rid} carries independence_approval but state is {state}")
         if info.get("creator")=="unknown" and state!="unknown-independence":
             hard.append(f"{rid} unknown creator must be unknown-independence")
-        if info.get("family_size",1)>1 and state!="likely-related":
+        if state!="confirmed-independent" and info.get("family_size",1)>1 and state!="likely-related":
             hard.append(f"{rid} multi-reel family must be likely-related")
-        if info.get("creator_reel_count",1)>1 and info.get("creator")!="unknown" and state!="likely-related":
+        if state!="confirmed-independent" and info.get("creator_reel_count",1)>1 and info.get("creator")!="unknown" and state!="likely-related":
             hard.append(f"{rid} same-creator sibling must be likely-related")
+    # summary and pattern metrics must use the same source-cluster calculation
+    if indep_data.get("reels"):
+        recomputed=len(source_clusters(sorted(indep_data["reels"]),indep_data))
+        if indep_data.get("summary",{}).get("source_clusters")!=recomputed:
+            hard.append(f"summary source_clusters {indep_data.get('summary',{}).get('source_clusters')} != shared-calculation {recomputed}")
+        for p in pats:
+            m=independence_metrics(p["source_reels"],indep_data)
+            if p.get("recurrence",{}).get("source_clusters")!=m["source_clusters"]:
+                hard.append(f"{p['id']} recurrence source_clusters != shared-calculation {m['source_clusters']}")
+            if p.get("core_source_clusters")!=len(source_clusters(p.get("core_reels",[]),indep_data)):
+                hard.append(f"{p['id']} core_source_clusters != shared-calculation")
+        legacy={"independent_source_clusters","core_independent_clusters","core_creator_clusters","creator_cluster","largest_creator_clusters"}
+        def _keys(o):
+            if isinstance(o,dict):
+                for k,v in o.items(): yield k; yield from _keys(v)
+            elif isinstance(o,list):
+                for v in o: yield from _keys(v)
+        found=legacy & (set(_keys(indep_data))|set(_keys(pats))|set(_keys(techs)))
+        if found: hard.append(f"legacy source-cluster terminology keys present: {sorted(found)}")
+        passed.append("shared source-cluster calculation + terminology consistency")
     if os.path.exists(os.path.join(INTEL,".rebuild-incomplete")):
         hard.append("rebuild incomplete marker present: derived data must not be treated as valid")
     passed.append("source-independence semantics checked")
@@ -1142,7 +1245,8 @@ def rebuild_preflight():
     if not os.path.isdir(os.path.join(ROOT,"reels")): problems.append("reels/ directory missing")
     for label,path in [("index.json",os.path.join(ROOT,"index.json")),
                        ("id-registry.json",os.path.join(INTEL,"taxonomy/id-registry.json")),
-                       ("review-decisions.json",os.path.join(INTEL,"taxonomy/review-decisions.json"))]:
+                       ("review-decisions.json",os.path.join(INTEL,"taxonomy/review-decisions.json")),
+                       ("independence-approvals.json",APPROVALS_PATH)]:
         if not os.path.exists(path): problems.append(f"{label} missing (preserved state required for rebuild)")
         else:
             try: json.load(open(path))

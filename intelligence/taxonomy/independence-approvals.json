@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Human-confirmed independence approvals. confirmed-independent is granted ONLY by a complete record here (approval_id, scope{type: reel|source_cluster, reel_ids}, decision: confirmed-independent|revoked, approver, reason, evidence, date, previous_decision). No approvals exist yet; absence of detected similarity is not proof of independence.",
+  "approvals": []
+}

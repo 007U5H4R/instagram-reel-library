@@ -31,7 +31,8 @@
         "unique_creators": 4,
         "unknown_creator_reels": 0,
         "unique_content_families": 4,
-        "independent_source_clusters": 4,
+        "source_clusters": 4,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.25,
         "independence_states": {
@@ -41,8 +42,7 @@
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
-      "core_creator_clusters": 4,
-      "core_independent_clusters": 4,
+      "core_source_clusters": 4,
       "core_content_families": 4,
       "common_principle": "Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.",
       "differences": [
@@ -423,10 +423,9 @@
         "unique_creators": 4,
         "unknown_creator_reels": 0,
         "unique_content_families": 4,
-        "independent_source_clusters": 4,
+        "source_clusters": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "core_independent_clusters": 4,
+        "core_source_clusters": 4,
         "core_content_families": 4,
         "independence_states": {
           "not-detected-as-related": 4
@@ -439,7 +438,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 6 techniques, 4 reels / 4 creators / 4 independent clusters, 4 core reels, dominant share 1.0."
+      "discovery_rationale": "existing-pattern-matching: 6 techniques, 4 reels / 4 creators / 4 source clusters, 4 core reels, dominant share 1.0."
     },
     {
       "id": "PATTERN-AG-001",
@@ -472,7 +471,8 @@
         "unique_creators": 8,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 8,
+        "source_clusters": 8,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.11,
         "creator_concentration": 0.22,
         "independence_states": {
@@ -480,13 +480,12 @@
           "not-detected-as-related": 5
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to family/cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 2,
-      "core_independent_clusters": 2,
+      "core_source_clusters": 2,
       "core_content_families": 2,
       "common_principle": "Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.",
       "differences": [
@@ -638,26 +637,25 @@
         "unique_creators": 8,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 8,
+        "source_clusters": 8,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "core_independent_clusters": 2,
+        "core_source_clusters": 2,
         "core_content_families": 2,
         "independence_states": {
           "likely-related": 4,
           "not-detected-as-related": 5
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to family/cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per source cluster"
         ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 8 independent clusters, 2 core reels, dominant share 0.89."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 8 source clusters, 2 core reels, dominant share 0.89."
     },
     {
       "id": "PATTERN-AI-002",
@@ -706,7 +704,8 @@
         "unique_creators": 21,
         "unknown_creator_reels": 0,
         "unique_content_families": 23,
-        "independent_source_clusters": 21,
+        "source_clusters": 21,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.09,
         "creator_concentration": 0.09,
         "independence_states": {
@@ -714,13 +713,12 @@
           "not-detected-as-related": 16
         },
         "uncertainty_flags": [
-          "7 reel(s) likely-related: capped to family/cluster contribution",
+          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 23 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 23 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 4,
-      "core_independent_clusters": 4,
+      "core_source_clusters": 4,
       "core_content_families": 4,
       "common_principle": "Reusable skill/style files package expertise so agents behave consistently across tasks and tools.",
       "differences": [
@@ -964,19 +962,18 @@
         "unique_creators": 21,
         "unknown_creator_reels": 0,
         "unique_content_families": 23,
-        "independent_source_clusters": 21,
+        "source_clusters": 21,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "core_independent_clusters": 4,
+        "core_source_clusters": 4,
         "core_content_families": 4,
         "independence_states": {
           "likely-related": 7,
           "not-detected-as-related": 16
         },
         "uncertainty_flags": [
-          "7 reel(s) likely-related: capped to family/cluster contribution",
+          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 23 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 23 reels, counted once per source cluster"
         ],
         "maturity_caps": [
           "capped at recurring: dominant share >0.90 (single-technique dominance)"
@@ -985,7 +982,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 23 reels / 21 creators / 21 independent clusters, 4 core reels, dominant share 0.96."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 23 reels / 21 creators / 21 source clusters, 4 core reels, dominant share 0.96."
     },
     {
       "id": "PATTERN-AI-003",
@@ -1019,7 +1016,8 @@
         "unique_creators": 10,
         "unknown_creator_reels": 0,
         "unique_content_families": 10,
-        "independent_source_clusters": 10,
+        "source_clusters": 10,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.1,
         "independence_states": {
@@ -1027,12 +1025,11 @@
           "not-detected-as-related": 7
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to family/cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
-      "core_creator_clusters": 1,
-      "core_independent_clusters": 1,
+      "core_source_clusters": 1,
       "core_content_families": 1,
       "common_principle": "Agents act, but humans/adversarial reviewers gate external or consequential actions.",
       "differences": [
@@ -1158,27 +1155,26 @@
         "unique_creators": 10,
         "unknown_creator_reels": 0,
         "unique_content_families": 10,
-        "independent_source_clusters": 10,
+        "source_clusters": 10,
         "core_reels": 1,
-        "core_creator_clusters": 1,
-        "core_independent_clusters": 1,
+        "core_source_clusters": 1,
         "core_content_families": 1,
         "independence_states": {
           "likely-related": 3,
           "not-detected-as-related": 7
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to family/cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ],
         "maturity_caps": [
-          "capped at emerging: core evidence spans <2 independent clusters"
+          "capped at emerging: core evidence spans <2 source clusters"
         ]
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 4 techniques, 10 reels / 10 creators / 10 independent clusters, 1 core reels, dominant share 0.5."
+      "discovery_rationale": "existing-pattern-matching: 4 techniques, 10 reels / 10 creators / 10 source clusters, 1 core reels, dominant share 0.5."
     },
     {
       "id": "PATTERN-AI-004",
@@ -1227,7 +1223,8 @@
         "unique_creators": 22,
         "unknown_creator_reels": 0,
         "unique_content_families": 24,
-        "independent_source_clusters": 22,
+        "source_clusters": 22,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.08,
         "creator_concentration": 0.08,
         "independence_states": {
@@ -1235,13 +1232,12 @@
           "not-detected-as-related": 16
         },
         "uncertainty_flags": [
-          "8 reel(s) likely-related: capped to family/cluster contribution",
+          "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 24 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 24 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 3,
-      "core_independent_clusters": 3,
+      "core_source_clusters": 3,
       "core_content_families": 3,
       "common_principle": "Grounding generation in real references (screens, frames, sites) prevents generic AI output.",
       "differences": [
@@ -1424,19 +1420,18 @@
         "unique_creators": 22,
         "unknown_creator_reels": 0,
         "unique_content_families": 24,
-        "independent_source_clusters": 22,
+        "source_clusters": 22,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "core_independent_clusters": 3,
+        "core_source_clusters": 3,
         "core_content_families": 3,
         "independence_states": {
           "likely-related": 8,
           "not-detected-as-related": 16
         },
         "uncertainty_flags": [
-          "8 reel(s) likely-related: capped to family/cluster contribution",
+          "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 24 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 24 reels, counted once per source cluster"
         ],
         "maturity_caps": [
           "capped at recurring: dominant share >0.90 (single-technique dominance)"
@@ -1445,7 +1440,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 22 independent clusters, 3 core reels, dominant share 0.92."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 22 source clusters, 3 core reels, dominant share 0.92."
     },
     {
       "id": "PATTERN-ANIM-001",
@@ -1478,7 +1473,8 @@
         "unique_creators": 9,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 9,
+        "source_clusters": 9,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.11,
         "independence_states": {
@@ -1486,12 +1482,11 @@
           "not-detected-as-related": 7
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to family/cluster contribution",
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
-      "core_creator_clusters": 2,
-      "core_independent_clusters": 2,
+      "core_source_clusters": 2,
       "core_content_families": 2,
       "common_principle": "Animation is written as deterministic code and rendered, replacing video-model generation.",
       "differences": [
@@ -1624,17 +1619,16 @@
         "unique_creators": 9,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 9,
+        "source_clusters": 9,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "core_independent_clusters": 2,
+        "core_source_clusters": 2,
         "core_content_families": 2,
         "independence_states": {
           "likely-related": 2,
           "not-detected-as-related": 7
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to family/cluster contribution",
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ],
         "maturity_caps": []
@@ -1642,7 +1636,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 independent clusters, 2 core reels, dominant share 0.56."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.56."
     },
     {
       "id": "PATTERN-ANIM-002",
@@ -1681,7 +1675,8 @@
         "unique_creators": 12,
         "unknown_creator_reels": 0,
         "unique_content_families": 15,
-        "independent_source_clusters": 12,
+        "source_clusters": 12,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.2,
         "creator_concentration": 0.27,
         "independence_states": {
@@ -1689,13 +1684,12 @@
           "not-detected-as-related": 10
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to family/cluster contribution",
+          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 15 reels, counted once per cluster"
+          "creator concentration: top creator contributes 4 of 15 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 2,
-      "core_independent_clusters": 2,
+      "core_source_clusters": 2,
       "core_content_families": 2,
       "common_principle": "One scene/character, many named styles: style is a promptable layer independent of content.",
       "differences": [
@@ -1847,26 +1841,25 @@
         "unique_creators": 12,
         "unknown_creator_reels": 0,
         "unique_content_families": 15,
-        "independent_source_clusters": 12,
+        "source_clusters": 12,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "core_independent_clusters": 2,
+        "core_source_clusters": 2,
         "core_content_families": 2,
         "independence_states": {
           "likely-related": 5,
           "not-detected-as-related": 10
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to family/cluster contribution",
+          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 15 reels, counted once per cluster"
+          "creator concentration: top creator contributes 4 of 15 reels, counted once per source cluster"
         ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 15 reels / 12 creators / 12 independent clusters, 2 core reels, dominant share 0.8."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 15 reels / 12 creators / 12 source clusters, 2 core reels, dominant share 0.8."
     },
     {
       "id": "PATTERN-ANIM-003",
@@ -1907,7 +1900,8 @@
         "unique_creators": 12,
         "unknown_creator_reels": 0,
         "unique_content_families": 12,
-        "independent_source_clusters": 12,
+        "source_clusters": 12,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.08,
         "independence_states": {
@@ -1915,12 +1909,11 @@
           "not-detected-as-related": 9
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to family/cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
-      "core_creator_clusters": 6,
-      "core_independent_clusters": 6,
+      "core_source_clusters": 6,
       "core_content_families": 6,
       "common_principle": "Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.",
       "differences": [
@@ -2317,17 +2310,16 @@
         "unique_creators": 12,
         "unknown_creator_reels": 0,
         "unique_content_families": 12,
-        "independent_source_clusters": 12,
+        "source_clusters": 12,
         "core_reels": 6,
-        "core_creator_clusters": 6,
-        "core_independent_clusters": 6,
+        "core_source_clusters": 6,
         "core_content_families": 6,
         "independence_states": {
           "likely-related": 3,
           "not-detected-as-related": 9
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to family/cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ],
         "maturity_caps": []
@@ -2335,7 +2327,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "co-occurrence-discovery-reviewed",
-      "discovery_rationale": "co-occurrence-discovery-reviewed: 4 techniques, 12 reels / 12 creators / 12 independent clusters, 6 core reels, dominant share 0.92.",
+      "discovery_rationale": "co-occurrence-discovery-reviewed: 4 techniques, 12 reels / 12 creators / 12 source clusters, 6 core reels, dominant share 0.92.",
       "review_decision": {
         "candidate_id": "CAND-476B441A",
         "decision": "accepted",
@@ -2410,7 +2402,8 @@
         "unique_creators": 38,
         "unknown_creator_reels": 0,
         "unique_content_families": 46,
-        "independent_source_clusters": 38,
+        "source_clusters": 38,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.17,
         "creator_concentration": 0.07,
         "independence_states": {
@@ -2418,13 +2411,12 @@
           "not-detected-as-related": 28
         },
         "uncertainty_flags": [
-          "18 reel(s) likely-related: capped to family/cluster contribution",
+          "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 46 reels, counted once per cluster"
+          "creator concentration: top creator contributes 3 of 46 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 1,
-      "core_independent_clusters": 1,
+      "core_source_clusters": 1,
       "core_content_families": 1,
       "common_principle": "Keyword comments gate resources, converting content views into engagement and leads.",
       "differences": [
@@ -2500,28 +2492,27 @@
         "unique_creators": 38,
         "unknown_creator_reels": 0,
         "unique_content_families": 46,
-        "independent_source_clusters": 38,
+        "source_clusters": 38,
         "core_reels": 1,
-        "core_creator_clusters": 1,
-        "core_independent_clusters": 1,
+        "core_source_clusters": 1,
         "core_content_families": 1,
         "independence_states": {
           "likely-related": 18,
           "not-detected-as-related": 28
         },
         "uncertainty_flags": [
-          "18 reel(s) likely-related: capped to family/cluster contribution",
+          "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 46 reels, counted once per cluster"
+          "creator concentration: top creator contributes 3 of 46 reels, counted once per source cluster"
         ],
         "maturity_caps": [
-          "capped at emerging: core evidence spans <2 independent clusters"
+          "capped at emerging: core evidence spans <2 source clusters"
         ]
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 38 independent clusters, 1 core reels, dominant share 0.96."
+      "discovery_rationale": "existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 38 source clusters, 1 core reels, dominant share 0.96."
     },
     {
       "id": "PATTERN-UX-001",
@@ -2561,7 +2552,8 @@
         "unique_creators": 11,
         "unknown_creator_reels": 0,
         "unique_content_families": 13,
-        "independent_source_clusters": 11,
+        "source_clusters": 11,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.15,
         "creator_concentration": 0.15,
         "independence_states": {
@@ -2569,13 +2561,12 @@
           "not-detected-as-related": 6
         },
         "uncertainty_flags": [
-          "7 reel(s) likely-related: capped to family/cluster contribution",
+          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 13 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 13 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 2,
-      "core_independent_clusters": 2,
+      "core_source_clusters": 2,
       "core_content_families": 3,
       "common_principle": "Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.",
       "differences": [
@@ -2820,26 +2811,25 @@
         "unique_creators": 11,
         "unknown_creator_reels": 0,
         "unique_content_families": 13,
-        "independent_source_clusters": 11,
+        "source_clusters": 11,
         "core_reels": 3,
-        "core_creator_clusters": 2,
-        "core_independent_clusters": 2,
+        "core_source_clusters": 2,
         "core_content_families": 3,
         "independence_states": {
           "likely-related": 7,
           "not-detected-as-related": 6
         },
         "uncertainty_flags": [
-          "7 reel(s) likely-related: capped to family/cluster contribution",
+          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 13 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 13 reels, counted once per source cluster"
         ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 11 independent clusters, 3 core reels, dominant share 0.54."
+      "discovery_rationale": "existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 11 source clusters, 3 core reels, dominant share 0.54."
     },
     {
       "id": "PATTERN-UX-002",
@@ -2872,7 +2862,8 @@
         "unique_creators": 9,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 9,
+        "source_clusters": 9,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.11,
         "independence_states": {
@@ -2880,12 +2871,11 @@
           "not-detected-as-related": 3
         },
         "uncertainty_flags": [
-          "6 reel(s) likely-related: capped to family/cluster contribution",
+          "6 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
-      "core_creator_clusters": 2,
-      "core_independent_clusters": 2,
+      "core_source_clusters": 2,
       "core_content_families": 2,
       "common_principle": "The cursor/pointer is treated as a designed feedback surface, not a default arrow.",
       "differences": [
@@ -3079,17 +3069,16 @@
         "unique_creators": 9,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 9,
+        "source_clusters": 9,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "core_independent_clusters": 2,
+        "core_source_clusters": 2,
         "core_content_families": 2,
         "independence_states": {
           "likely-related": 6,
           "not-detected-as-related": 3
         },
         "uncertainty_flags": [
-          "6 reel(s) likely-related: capped to family/cluster contribution",
+          "6 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ],
         "maturity_caps": []
@@ -3097,7 +3086,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 independent clusters, 2 core reels, dominant share 0.78."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.78."
     },
     {
       "id": "PATTERN-UX-003",
@@ -3135,7 +3124,8 @@
         "unique_creators": 11,
         "unknown_creator_reels": 0,
         "unique_content_families": 14,
-        "independent_source_clusters": 11,
+        "source_clusters": 11,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.21,
         "creator_concentration": 0.29,
         "independence_states": {
@@ -3143,13 +3133,12 @@
           "not-detected-as-related": 9
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to family/cluster contribution",
+          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 14 reels, counted once per cluster"
+          "creator concentration: top creator contributes 4 of 14 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 2,
-      "core_independent_clusters": 2,
+      "core_source_clusters": 2,
       "core_content_families": 2,
       "common_principle": "Presenting N named variants in a grid turns taste into a selectable, promptable menu.",
       "differences": [
@@ -3331,26 +3320,25 @@
         "unique_creators": 11,
         "unknown_creator_reels": 0,
         "unique_content_families": 14,
-        "independent_source_clusters": 11,
+        "source_clusters": 11,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "core_independent_clusters": 2,
+        "core_source_clusters": 2,
         "core_content_families": 2,
         "independence_states": {
           "likely-related": 5,
           "not-detected-as-related": 9
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to family/cluster contribution",
+          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 14 reels, counted once per cluster"
+          "creator concentration: top creator contributes 4 of 14 reels, counted once per source cluster"
         ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 11 independent clusters, 2 core reels, dominant share 0.86."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 11 source clusters, 2 core reels, dominant share 0.86."
     },
     {
       "id": "PATTERN-UX-004",
@@ -3383,7 +3371,8 @@
         "unique_creators": 8,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 8,
+        "source_clusters": 8,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.11,
         "creator_concentration": 0.22,
         "independence_states": {
@@ -3391,13 +3380,12 @@
           "not-detected-as-related": 5
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to family/cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 1,
-      "core_independent_clusters": 1,
+      "core_source_clusters": 1,
       "core_content_families": 1,
       "common_principle": "Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.",
       "differences": [
@@ -3493,28 +3481,27 @@
         "unique_creators": 8,
         "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 8,
+        "source_clusters": 8,
         "core_reels": 1,
-        "core_creator_clusters": 1,
-        "core_independent_clusters": 1,
+        "core_source_clusters": 1,
         "core_content_families": 1,
         "independence_states": {
           "likely-related": 4,
           "not-detected-as-related": 5
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to family/cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per source cluster"
         ],
         "maturity_caps": [
-          "capped at emerging: core evidence spans <2 independent clusters"
+          "capped at emerging: core evidence spans <2 source clusters"
         ]
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 8 independent clusters, 1 core reels, dominant share 0.44."
+      "discovery_rationale": "existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 8 source clusters, 1 core reels, dominant share 0.44."
     },
     {
       "id": "PATTERN-UX-006",
@@ -3553,7 +3540,8 @@
         "unique_creators": 11,
         "unknown_creator_reels": 0,
         "unique_content_families": 13,
-        "independent_source_clusters": 11,
+        "source_clusters": 11,
+        "confirmed_independent_reels": 0,
         "repeated_content_share": 0.15,
         "creator_concentration": 0.23,
         "independence_states": {
@@ -3561,13 +3549,12 @@
           "not-detected-as-related": 5
         },
         "uncertainty_flags": [
-          "8 reel(s) likely-related: capped to family/cluster contribution",
+          "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 13 reels, counted once per cluster"
+          "creator concentration: top creator contributes 3 of 13 reels, counted once per source cluster"
         ]
       },
-      "core_creator_clusters": 4,
-      "core_independent_clusters": 4,
+      "core_source_clusters": 4,
       "core_content_families": 4,
       "common_principle": "Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.",
       "differences": [
@@ -3771,26 +3758,25 @@
         "unique_creators": 11,
         "unknown_creator_reels": 0,
         "unique_content_families": 13,
-        "independent_source_clusters": 11,
+        "source_clusters": 11,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "core_independent_clusters": 4,
+        "core_source_clusters": 4,
         "core_content_families": 4,
         "independence_states": {
           "likely-related": 8,
           "not-detected-as-related": 5
         },
         "uncertainty_flags": [
-          "8 reel(s) likely-related: capped to family/cluster contribution",
+          "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 13 reels, counted once per cluster"
+          "creator concentration: top creator contributes 3 of 13 reels, counted once per source cluster"
         ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "co-occurrence-discovery-reviewed",
-      "discovery_rationale": "co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 11 independent clusters, 4 core reels, dominant share 0.54.",
+      "discovery_rationale": "co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 11 source clusters, 4 core reels, dominant share 0.54.",
       "review_decision": {
         "candidate_id": "CAND-B6AAE157",
         "decision": "accepted",
@@ -3818,8 +3804,8 @@
       "metrics": {
         "source_reels": 23,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 21,
+        "core_source_clusters": 4,
+        "source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.033,
@@ -3887,8 +3873,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.088,
@@ -3939,8 +3925,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 5,
-        "core_creator_clusters": 5,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 5,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.061,
@@ -4022,8 +4008,8 @@
       "metrics": {
         "source_reels": 22,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 20,
+        "core_source_clusters": 2,
+        "source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 1.0,
         "semantic_similarity": 0.031,
@@ -4088,8 +4074,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -4137,8 +4123,8 @@
       "metrics": {
         "source_reels": 3,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 3,
+        "core_source_clusters": 3,
+        "source_clusters": 3,
         "unique_creators": 3,
         "dominant_share": 1.0,
         "semantic_similarity": 0.087,
@@ -4185,8 +4171,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.13,
@@ -4234,8 +4220,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.033,
@@ -4284,8 +4270,8 @@
       "metrics": {
         "source_reels": 23,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 21,
+        "core_source_clusters": 3,
+        "source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.115,
@@ -4352,8 +4338,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 3,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.029,
@@ -4410,8 +4396,8 @@
       "metrics": {
         "source_reels": 8,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 7,
+        "core_source_clusters": 2,
+        "source_clusters": 7,
         "unique_creators": 7,
         "dominant_share": 1.0,
         "semantic_similarity": 0.062,
@@ -4462,8 +4448,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.032,
@@ -4520,8 +4506,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -4738,8 +4724,8 @@
       "metrics": {
         "source_reels": 6,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -4789,8 +4775,8 @@
       "metrics": {
         "source_reels": 11,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 3,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -4845,8 +4831,8 @@
       "metrics": {
         "source_reels": 13,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 10,
+        "core_source_clusters": 4,
+        "source_clusters": 10,
         "unique_creators": 10,
         "dominant_share": 0.92,
         "semantic_similarity": 0.0,
@@ -4904,8 +4890,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.136,
@@ -4957,8 +4943,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 6,
-        "core_creator_clusters": 6,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 6,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.061,
@@ -5085,8 +5071,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -5303,8 +5289,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.032,
@@ -5353,8 +5339,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -5403,8 +5389,8 @@
       "metrics": {
         "source_reels": 23,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 20,
+        "core_source_clusters": 3,
+        "source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 0.96,
         "semantic_similarity": 0.032,
@@ -5471,8 +5457,8 @@
       "metrics": {
         "source_reels": 11,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 4,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 1.0,
         "semantic_similarity": 0.061,
@@ -5532,8 +5518,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 3,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.58,
         "semantic_similarity": 0.067,
@@ -5649,8 +5635,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.071,
@@ -5698,8 +5684,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -5747,8 +5733,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 4,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.0,
@@ -5805,8 +5791,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -6032,8 +6018,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -6085,8 +6071,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 4,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.148,
@@ -6329,8 +6315,8 @@
       "metrics": {
         "source_reels": 30,
         "core_reels": 5,
-        "core_creator_clusters": 5,
-        "independent_source_clusters": 28,
+        "core_source_clusters": 5,
+        "source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.115,
@@ -6389,8 +6375,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -6458,8 +6444,8 @@
       "metrics": {
         "source_reels": 20,
         "core_reels": 7,
-        "core_creator_clusters": 5,
-        "independent_source_clusters": 17,
+        "core_source_clusters": 5,
+        "source_clusters": 17,
         "unique_creators": 17,
         "dominant_share": 0.6,
         "semantic_similarity": 0.069,
@@ -6576,8 +6562,8 @@
       "metrics": {
         "source_reels": 30,
         "core_reels": 8,
-        "core_creator_clusters": 8,
-        "independent_source_clusters": 28,
+        "core_source_clusters": 8,
+        "source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -6776,8 +6762,8 @@
       "metrics": {
         "source_reels": 30,
         "core_reels": 7,
-        "core_creator_clusters": 7,
-        "independent_source_clusters": 28,
+        "core_source_clusters": 7,
+        "source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -6925,8 +6911,8 @@
       "metrics": {
         "source_reels": 14,
         "core_reels": 7,
-        "core_creator_clusters": 7,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 7,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.79,
         "semantic_similarity": 0.061,
@@ -7112,8 +7098,8 @@
       "metrics": {
         "source_reels": 18,
         "core_reels": 5,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 16,
+        "core_source_clusters": 4,
+        "source_clusters": 16,
         "unique_creators": 16,
         "dominant_share": 0.39,
         "semantic_similarity": 0.067,
@@ -7256,8 +7242,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -7304,8 +7290,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -7370,8 +7356,8 @@
       "metrics": {
         "source_reels": 15,
         "core_reels": 7,
-        "core_creator_clusters": 7,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 7,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -7514,8 +7500,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -7579,8 +7565,8 @@
       "metrics": {
         "source_reels": 18,
         "core_reels": 5,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 15,
+        "core_source_clusters": 4,
+        "source_clusters": 15,
         "unique_creators": 15,
         "dominant_share": 0.67,
         "semantic_similarity": 0.069,
@@ -7675,8 +7661,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -7734,8 +7720,8 @@
       "metrics": {
         "source_reels": 13,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 4,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.54,
         "semantic_similarity": 0.032,
@@ -7847,8 +7833,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 4,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.148,
@@ -8054,8 +8040,8 @@
       "metrics": {
         "source_reels": 9,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 9,
+        "core_source_clusters": 2,
+        "source_clusters": 9,
         "unique_creators": 9,
         "dominant_share": 0.78,
         "semantic_similarity": 0.0,
@@ -8115,8 +8101,8 @@
       "metrics": {
         "source_reels": 17,
         "core_reels": 3,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 2,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.71,
         "semantic_similarity": 0.029,
@@ -8205,8 +8191,8 @@
       "metrics": {
         "source_reels": 16,
         "core_reels": 6,
-        "core_creator_clusters": 6,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 6,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.44,
         "semantic_similarity": 0.067,
@@ -8381,8 +8367,8 @@
       "metrics": {
         "source_reels": 26,
         "core_reels": 10,
-        "core_creator_clusters": 10,
-        "independent_source_clusters": 23,
+        "core_source_clusters": 10,
+        "source_clusters": 23,
         "unique_creators": 23,
         "dominant_share": 0.85,
         "semantic_similarity": 0.115,
@@ -8490,8 +8476,8 @@
       "metrics": {
         "source_reels": 6,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 6,
+        "core_source_clusters": 3,
+        "source_clusters": 6,
         "unique_creators": 6,
         "dominant_share": 0.83,
         "semantic_similarity": 0.032,
@@ -8530,8 +8516,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -8580,8 +8566,8 @@
       "metrics": {
         "source_reels": 23,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 21,
+        "core_source_clusters": 4,
+        "source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.033,
@@ -8649,8 +8635,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.088,
@@ -8701,8 +8687,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 5,
-        "core_creator_clusters": 5,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 5,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.061,
@@ -8784,8 +8770,8 @@
       "metrics": {
         "source_reels": 22,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 20,
+        "core_source_clusters": 2,
+        "source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 1.0,
         "semantic_similarity": 0.031,
@@ -8850,8 +8836,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -8899,8 +8885,8 @@
       "metrics": {
         "source_reels": 3,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 3,
+        "core_source_clusters": 3,
+        "source_clusters": 3,
         "unique_creators": 3,
         "dominant_share": 1.0,
         "semantic_similarity": 0.087,
@@ -8955,8 +8941,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 4,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.148,
@@ -9176,8 +9162,8 @@
       "metrics": {
         "source_reels": 30,
         "core_reels": 5,
-        "core_creator_clusters": 5,
-        "independent_source_clusters": 28,
+        "core_source_clusters": 5,
+        "source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.115,
@@ -9265,8 +9251,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.13,
@@ -9314,8 +9300,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -9364,8 +9350,8 @@
       "metrics": {
         "source_reels": 10,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 9,
+        "core_source_clusters": 3,
+        "source_clusters": 9,
         "unique_creators": 9,
         "dominant_share": 0.7,
         "semantic_similarity": 0.032,
@@ -9423,8 +9409,8 @@
       "metrics": {
         "source_reels": 20,
         "core_reels": 7,
-        "core_creator_clusters": 5,
-        "independent_source_clusters": 17,
+        "core_source_clusters": 5,
+        "source_clusters": 17,
         "unique_creators": 17,
         "dominant_share": 0.6,
         "semantic_similarity": 0.069,
@@ -9528,8 +9514,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.033,
@@ -9578,8 +9564,8 @@
       "metrics": {
         "source_reels": 23,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 21,
+        "core_source_clusters": 3,
+        "source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.115,
@@ -9654,8 +9640,8 @@
       "metrics": {
         "source_reels": 30,
         "core_reels": 8,
-        "core_creator_clusters": 8,
-        "independent_source_clusters": 28,
+        "core_source_clusters": 8,
+        "source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -9854,8 +9840,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 3,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.029,
@@ -9917,8 +9903,8 @@
       "metrics": {
         "source_reels": 30,
         "core_reels": 7,
-        "core_creator_clusters": 7,
-        "independent_source_clusters": 28,
+        "core_source_clusters": 7,
+        "source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -10081,8 +10067,8 @@
       "metrics": {
         "source_reels": 8,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 7,
+        "core_source_clusters": 2,
+        "source_clusters": 7,
         "unique_creators": 7,
         "dominant_share": 1.0,
         "semantic_similarity": 0.062,
@@ -10141,8 +10127,8 @@
       "metrics": {
         "source_reels": 14,
         "core_reels": 7,
-        "core_creator_clusters": 7,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 7,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.79,
         "semantic_similarity": 0.061,
@@ -10324,8 +10310,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.032,
@@ -10381,8 +10367,8 @@
       "metrics": {
         "source_reels": 18,
         "core_reels": 5,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 16,
+        "core_source_clusters": 4,
+        "source_clusters": 16,
         "unique_creators": 16,
         "dominant_share": 0.39,
         "semantic_similarity": 0.067,
@@ -10542,8 +10528,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -10592,8 +10578,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -10651,8 +10637,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -10869,8 +10855,8 @@
       "metrics": {
         "source_reels": 6,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -10920,8 +10906,8 @@
       "metrics": {
         "source_reels": 11,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 3,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -10984,8 +10970,8 @@
       "metrics": {
         "source_reels": 15,
         "core_reels": 7,
-        "core_creator_clusters": 7,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 7,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -11144,8 +11130,8 @@
       "metrics": {
         "source_reels": 13,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 10,
+        "core_source_clusters": 4,
+        "source_clusters": 10,
         "unique_creators": 10,
         "dominant_share": 0.92,
         "semantic_similarity": 0.0,
@@ -11203,8 +11189,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -11253,8 +11239,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.136,
@@ -11306,8 +11292,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 6,
-        "core_creator_clusters": 6,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 6,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.061,
@@ -11434,8 +11420,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -11652,8 +11638,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.032,
@@ -11702,8 +11688,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 4,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -11752,8 +11738,8 @@
       "metrics": {
         "source_reels": 23,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 20,
+        "core_source_clusters": 3,
+        "source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 0.96,
         "semantic_similarity": 0.032,
@@ -11824,8 +11810,8 @@
       "metrics": {
         "source_reels": 18,
         "core_reels": 5,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 15,
+        "core_source_clusters": 4,
+        "source_clusters": 15,
         "unique_creators": 15,
         "dominant_share": 0.67,
         "semantic_similarity": 0.069,
@@ -11937,8 +11923,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 3,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.0,
@@ -11987,8 +11973,8 @@
       "metrics": {
         "source_reels": 11,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 4,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 1.0,
         "semantic_similarity": 0.061,
@@ -12048,8 +12034,8 @@
       "metrics": {
         "source_reels": 13,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 4,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.54,
         "semantic_similarity": 0.032,
@@ -12171,8 +12157,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 11,
+        "core_source_clusters": 3,
+        "source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.58,
         "semantic_similarity": 0.067,
@@ -12288,8 +12274,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.071,
@@ -12345,8 +12331,8 @@
       "metrics": {
         "source_reels": 5,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 5,
+        "core_source_clusters": 4,
+        "source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 0.8,
         "semantic_similarity": 0.148,
@@ -12552,8 +12538,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
@@ -12601,8 +12587,8 @@
       "metrics": {
         "source_reels": 12,
         "core_reels": 4,
-        "core_creator_clusters": 4,
-        "independent_source_clusters": 12,
+        "core_source_clusters": 4,
+        "source_clusters": 12,
         "unique_creators": 12,
         "dominant_share": 0.92,
         "semantic_similarity": 0.0,
@@ -12659,8 +12645,8 @@
       "metrics": {
         "source_reels": 9,
         "core_reels": 2,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 9,
+        "core_source_clusters": 2,
+        "source_clusters": 9,
         "unique_creators": 9,
         "dominant_share": 0.78,
         "semantic_similarity": 0.0,
@@ -12714,8 +12700,8 @@
       "metrics": {
         "source_reels": 17,
         "core_reels": 3,
-        "core_creator_clusters": 2,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 2,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.71,
         "semantic_similarity": 0.029,
@@ -12808,8 +12794,8 @@
       "metrics": {
         "source_reels": 16,
         "core_reels": 6,
-        "core_creator_clusters": 6,
-        "independent_source_clusters": 14,
+        "core_source_clusters": 6,
+        "source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.44,
         "semantic_similarity": 0.067,
@@ -12976,8 +12962,8 @@
       "metrics": {
         "source_reels": 26,
         "core_reels": 10,
-        "core_creator_clusters": 10,
-        "independent_source_clusters": 23,
+        "core_source_clusters": 10,
+        "source_clusters": 23,
         "unique_creators": 23,
         "dominant_share": 0.85,
         "semantic_similarity": 0.115,
@@ -13114,8 +13100,8 @@
       "metrics": {
         "source_reels": 4,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 4,
+        "core_source_clusters": 3,
+        "source_clusters": 4,
         "unique_creators": 4,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -13163,8 +13149,8 @@
       "metrics": {
         "source_reels": 6,
         "core_reels": 3,
-        "core_creator_clusters": 3,
-        "independent_source_clusters": 6,
+        "core_source_clusters": 3,
+        "source_clusters": 6,
         "unique_creators": 6,
         "dominant_share": 0.83,
         "semantic_similarity": 0.032,

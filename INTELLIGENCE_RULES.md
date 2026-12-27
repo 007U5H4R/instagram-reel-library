@@ -83,13 +83,13 @@ are reported as warnings. Original files under `reels/` are never modified.
   rejected, all traceable in `taxonomy/patterns.json`. Human acceptances
   live in `taxonomy/review-decisions.json` (candidate ID, decision, reviewer,
   reason, date) and are re-validated against the gates every run. Strict
-  auto-acceptance requires ≥3 core reels, ≥3 core creator clusters,
-  dominant share ≤0.70, semantic similarity ≥0.20, ≥6 independent clusters.
+  auto-acceptance requires ≥3 core reels, ≥3 core source clusters,
+  dominant share ≤0.70, semantic similarity ≥0.20, ≥6 source clusters.
 - **Core-evidence gate:** a core reel evidences ≥2 supporting techniques.
   Zero-core patterns are family-resemblance-only: preserved with their IDs in
   pending-review, never published, never deleted. Recurring requires core
-  evidence across ≥2 creator clusters; strong requires ≥15 independent
-  clusters, ≥3 core reels, ≥3 core creator clusters, dominant share ≤0.90.
+  evidence across ≥2 source clusters; strong requires ≥15 independent
+  clusters, ≥3 core reels, ≥3 core source clusters, dominant share ≤0.90.
   Maturity, recurrence, confidence and review state are separate fields.
 - **Pattern proof:** evidence is grouped by core reel (technique, source
   file, section, classification, matched alias, context). A pattern is
@@ -97,9 +97,9 @@ are reported as warnings. Original files under `reels/` are never modified.
   techniques together; otherwise `inferred`.
 - **Source independence:** creator = normalised handle; content families
   union only on same-creator title/summary similarity ≥0.50 or near-duplicate
-  ≥0.75. Recurrence/confidence use independent clusters with capped
-  per-family contribution; raw reel counts stay visible. States:
-  confirmed-independent / likely-related / unknown-independence.
+  ≥0.75. Recurrence/confidence use source clusters with capped
+  per-family contribution; raw reel counts stay visible. States: confirmed-independent (human approval only, see below) /
+  not-detected-as-related / likely-related / unknown-independence.
 - **Safe CLI:** `--only` only with `extract`; `--rebuild` only with
   `all|extract` plus `--confirm-rebuild`; rebuild+only rejected; unknown
   reel IDs and missing/stale prerequisites fail non-zero before destructive
@@ -132,3 +132,19 @@ are reported as warnings. Original files under `reels/` are never modified.
   recomputes core reels from technique evidence and checks coverage,
   excerpt-set equality, duplicates, allowlisted source files and both
   directions of the demonstrated-together rule.
+
+- **Canonical source-cluster terminology:** creator (unique_creators),
+  content family (content_family), and source cluster (connected component
+  over same known creator OR same content family; unknown creators form no
+  source cluster) are the only terms. One shared calculation,
+  `source_clusters()`, feeds the summary, technique metrics, pattern
+  recurrence and core metrics — they cannot diverge. Legacy names
+  (independent_source_clusters, core_creator_clusters, creator_cluster)
+  are retired; validation hard-fails if they reappear in generated JSON.
+- **Human-confirmed independence:** `confirmed-independent` requires an
+  explicit approval record in `taxonomy/independence-approvals.json`
+  (approval_id, scope{type: reel|source_cluster, reel_ids}, decision
+  confirmed-independent|revoked, approver, reason, evidence, date,
+  previous_decision; schema in `schemas/independence-approval.schema.json`).
+  Validation hard-fails a confirmed label without a matching complete
+  approval, and incomplete/unknown-reel approvals. No approvals exist yet.

@@ -20,7 +20,7 @@ class TestIndependenceSemantics(unittest.TestCase):
         m = intel.independence_metrics([r["reel_id"] for r in reels], data)
         self.assertEqual(m["unique_reels"], 6)
         self.assertEqual(m["unique_creators"], 1)
-        self.assertEqual(m["independent_source_clusters"], 1)
+        self.assertEqual(m["source_clusters"], 1)
         self.assertTrue(all(v["independence"] == "likely-related"
                             for v in data["reels"].values()))
 
@@ -29,7 +29,7 @@ class TestIndependenceSemantics(unittest.TestCase):
         data = indep(reels)
         m = intel.independence_metrics([r["reel_id"] for r in reels], data)
         self.assertEqual(m["unique_creators"], 6)
-        self.assertEqual(m["independent_source_clusters"], 6)
+        self.assertEqual(m["source_clusters"], 6)
         # still never "confirmed" from absence of similarity
         self.assertNotIn("confirmed-independent", m["independence_states"])
 
@@ -49,7 +49,7 @@ class TestIndependenceSemantics(unittest.TestCase):
         m = intel.independence_metrics(["R1", "R2", "R3"], data)
         self.assertEqual(m["unique_creators"], 1)
         self.assertEqual(m["unknown_creator_reels"], 2)
-        self.assertEqual(m["independent_source_clusters"], 1)
+        self.assertEqual(m["source_clusters"], 1)
 
     def test_near_duplicate_different_creators(self):
         t = "magnetic cursor physics spring animation loading states dashboard"
@@ -58,7 +58,7 @@ class TestIndependenceSemantics(unittest.TestCase):
         self.assertEqual(data["summary"]["multi_reel_families"], 1)
         m = intel.independence_metrics(["R1", "R2"], data)
         self.assertEqual(m["unique_creators"], 2)
-        self.assertEqual(m["independent_source_clusters"], 1)
+        self.assertEqual(m["source_clusters"], 1)
 
     def test_repost_different_metadata(self):
         reels = [reel("R1", "alice", "spring physics cursor motion design system"),
@@ -73,7 +73,7 @@ class TestIndependenceSemantics(unittest.TestCase):
                  reel("R4", "", "mystery content")]
         data = indep(reels)
         m = intel.independence_metrics(["R1", "R2", "R3", "R4"], data)
-        self.assertEqual(m["independent_source_clusters"], 2)  # solo family + other; unknown excluded
+        self.assertEqual(m["source_clusters"], 2)  # solo family + other; unknown excluded
         self.assertIn("uncertainty_flags", m)
 
     def test_no_confirmed_independent_anywhere(self):
@@ -91,7 +91,7 @@ def tech(tid, name, reels, excerpts_per_reel=1, ev="demonstrated"):
                 for k in range(excerpts_per_reel)]} for r in reels]}
 
 def fake_indep(mapping):
-    return {"reels": {rid: {"creator": c, "creator_cluster": c,
+    return {"reels": {rid: {"creator": c, "source_cluster": None,
                             "content_family": "FAM-" + rid, "family_size": 1,
                             "creator_reel_count": list(mapping.values()).count(c),
                             "independence": "not-detected-as-related"}

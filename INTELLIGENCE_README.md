@@ -9,7 +9,7 @@ derived, evidence-graded and regenerable. Audits:
 - `intelligence/techniques/<domain>/*.md` — one record per technique (70)
 - `intelligence/patterns/<group>/*.md` — published patterns with grouped
   core-reel evidence proof (zero-core patterns are pending-review, not here)
-- `intelligence/taxonomy/{techniques,patterns,relationships,domains,id-registry,review-decisions,source-independence}.json`
+- `intelligence/taxonomy/{techniques,patterns,relationships,domains,id-registry,review-decisions,source-independence,independence-approvals}.json`
 - `intelligence/schemas/` — enforced JSON schemas
 - `intelligence/reports/{audit,extraction,normalisation,pattern-detection,validation,source-independence}/`
 - `scripts/intelligence.py` — sequential pipeline (see INTELLIGENCE_RULES.md)

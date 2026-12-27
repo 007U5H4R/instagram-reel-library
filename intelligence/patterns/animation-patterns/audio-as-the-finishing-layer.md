@@ -3,8 +3,8 @@
 Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 57 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 12 reels / 12 creators / 12 independent clusters · **Core reels:** 6 across 6 creator clusters · **Dominant share:** 0.92
-- **Discovery:** co-occurrence-discovery-reviewed: 4 techniques, 12 reels / 12 creators / 12 independent clusters, 6 core reels, dominant share 0.92.
+- **Recurrence:** 12 reels / 12 creators / 12 source clusters · **Core reels:** 6 across 6 source clusters · **Dominant share:** 0.92
+- **Discovery:** co-occurrence-discovery-reviewed: 4 techniques, 12 reels / 12 creators / 12 source clusters, 6 core reels, dominant share 0.92.
 
 ## Proof — shared mechanism
 

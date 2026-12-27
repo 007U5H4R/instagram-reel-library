@@ -3,8 +3,8 @@
 Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 63 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 13 reels / 11 creators / 11 independent clusters · **Core reels:** 3 across 2 creator clusters · **Dominant share:** 0.54
-- **Discovery:** existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 11 independent clusters, 3 core reels, dominant share 0.54.
+- **Recurrence:** 13 reels / 11 creators / 11 source clusters · **Core reels:** 3 across 2 source clusters · **Dominant share:** 0.54
+- **Discovery:** existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 11 source clusters, 3 core reels, dominant share 0.54.
 
 ## Proof — shared mechanism
 

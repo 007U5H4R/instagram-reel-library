@@ -3,8 +3,8 @@
 Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.
 
 - **Maturity:** emerging · **Review state:** published · **Confidence:** 47 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 4 reels / 4 creators / 4 independent clusters · **Core reels:** 4 across 4 creator clusters · **Dominant share:** 1.0
-- **Discovery:** existing-pattern-matching: 6 techniques, 4 reels / 4 creators / 4 independent clusters, 4 core reels, dominant share 1.0.
+- **Recurrence:** 4 reels / 4 creators / 4 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 1.0
+- **Discovery:** existing-pattern-matching: 6 techniques, 4 reels / 4 creators / 4 source clusters, 4 core reels, dominant share 1.0.
 
 ## Proof — shared mechanism
 

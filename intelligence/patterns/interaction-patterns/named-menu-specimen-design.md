@@ -3,8 +3,8 @@
 Presenting N named variants in a grid turns taste into a selectable, promptable menu.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 46 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 14 reels / 11 creators / 11 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.86
-- **Discovery:** existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 11 independent clusters, 2 core reels, dominant share 0.86.
+- **Recurrence:** 14 reels / 11 creators / 11 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.86
+- **Discovery:** existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 11 source clusters, 2 core reels, dominant share 0.86.
 
 ## Proof — shared mechanism
 

@@ -3,8 +3,8 @@
 Keyword comments gate resources, converting content views into engagement and leads.
 
 - **Maturity:** emerging · **Review state:** published · **Confidence:** 51 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 46 reels / 38 creators / 38 independent clusters · **Core reels:** 1 across 1 creator clusters · **Dominant share:** 0.96
-- **Discovery:** existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 38 independent clusters, 1 core reels, dominant share 0.96.
+- **Recurrence:** 46 reels / 38 creators / 38 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.96
+- **Discovery:** existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 38 source clusters, 1 core reels, dominant share 0.96.
 
 ## Proof — shared mechanism
 

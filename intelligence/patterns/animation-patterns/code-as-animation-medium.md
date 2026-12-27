@@ -3,8 +3,8 @@
 Animation is written as deterministic code and rendered, replacing video-model generation.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 9 reels / 9 creators / 9 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.56
-- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 independent clusters, 2 core reels, dominant share 0.56.
+- **Recurrence:** 9 reels / 9 creators / 9 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.56
+- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.56.
 
 ## Proof — shared mechanism
 

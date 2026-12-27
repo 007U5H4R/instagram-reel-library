@@ -3,8 +3,8 @@
 Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.
 
 - **Maturity:** emerging · **Review state:** published · **Confidence:** 64 · **Evidence:** demonstrated (core-evidenced)
-- **Recurrence:** 9 reels / 8 creators / 8 independent clusters · **Core reels:** 1 across 1 creator clusters · **Dominant share:** 0.44
-- **Discovery:** existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 8 independent clusters, 1 core reels, dominant share 0.44.
+- **Recurrence:** 9 reels / 8 creators / 8 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.44
+- **Discovery:** existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 8 source clusters, 1 core reels, dominant share 0.44.
 
 ## Proof — shared mechanism
 

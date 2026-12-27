@@ -3,8 +3,8 @@
 Agents act, but humans/adversarial reviewers gate external or consequential actions.
 
 - **Maturity:** emerging · **Review state:** published · **Confidence:** 56 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 10 reels / 10 creators / 10 independent clusters · **Core reels:** 1 across 1 creator clusters · **Dominant share:** 0.5
-- **Discovery:** existing-pattern-matching: 4 techniques, 10 reels / 10 creators / 10 independent clusters, 1 core reels, dominant share 0.5.
+- **Recurrence:** 10 reels / 10 creators / 10 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.5
+- **Discovery:** existing-pattern-matching: 4 techniques, 10 reels / 10 creators / 10 source clusters, 1 core reels, dominant share 0.5.
 
 ## Proof — shared mechanism
 

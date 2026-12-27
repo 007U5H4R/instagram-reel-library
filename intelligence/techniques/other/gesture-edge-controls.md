@@ -6,7 +6,7 @@ Device edges/gestures/shake as controls beyond the standard pointer/tap surface.
 - **Mechanism:** trigger: gesture → output: novel input channel
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 0, 'unknown': 0} · **Confidence:** 82 (best evidence demonstrated; 1/6 sources demonstrated, 0 mentioned-only; 5 independent source clusters (capped per creator/family); independence: 6 reels / 5 creators / 6 content families / 5 independent clusters (capped per creator/family; states {'likely-related': 3, 'not-detected-as-related': 3}))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 0, 'unknown': 0} · **Confidence:** 82 (best evidence demonstrated; 1/6 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 6 reels / 5 creators / 6 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3}))
 - **Status:** discovered
 - **Aliases:** trackpad, gesture, hold a key, accelerometer, shake
 

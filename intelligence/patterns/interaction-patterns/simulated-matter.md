@@ -3,8 +3,8 @@
 Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 79 · **Evidence:** demonstrated (core-evidenced)
-- **Recurrence:** 13 reels / 11 creators / 11 independent clusters · **Core reels:** 4 across 4 creator clusters · **Dominant share:** 0.54
-- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 11 independent clusters, 4 core reels, dominant share 0.54.
+- **Recurrence:** 13 reels / 11 creators / 11 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 0.54
+- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 11 source clusters, 4 core reels, dominant share 0.54.
 
 ## Proof — shared mechanism
 

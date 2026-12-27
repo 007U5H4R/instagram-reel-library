@@ -2,7 +2,7 @@
 
 - Reels: 106 · unique creators: 83 · unknown-creator reels: 0
 - Content families: 106 (multi-reel families: 0) · independent source clusters (known creators): 83
-- Independence states: {'not-detected-as-related': 106}
+- Independence states: {'likely-related': 38, 'not-detected-as-related': 68}
 - `confirmed-independent` is never auto-assigned: absence of detected similarity is not proof of independence. Singleton families are `not-detected-as-related`; multi-reel families are `likely-related`; missing creator metadata is `unknown-independence` and never counts as an independent cluster.
 
 ## Largest creator clusters

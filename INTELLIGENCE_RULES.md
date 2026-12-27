@@ -110,8 +110,8 @@ are reported as warnings. Original files under `reels/` are never modified.
 ## v2.1.1 Reliability & Evidence Integrity Hardening
 - **Independence semantics:** `confirmed-independent` is never auto-assigned;
   absence of detected similarity is not proof of independence. Auto states:
-  `not-detected-as-related` (singleton family, known creator),
-  `likely-related` (multi-reel family, reason recorded),
+  `not-detected-as-related` (singleton family, sole reel from that creator),
+  `likely-related` (multi-reel family or same-creator sibling, reason recorded),
   `unknown-independence` (missing creator; forms no cluster, never counts
   as independent). Unique creators, content families and independent source
   clusters (components over same known creator OR same family) are distinct;

@@ -6,7 +6,7 @@ Thousands of small elements simulated/rendered for spray, sparks, dust or portra
 - **Mechanism:** trigger: scene/event → output: dense dynamic detail
 - **Technologies (evidence-passage level only):** canvas
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 3, 'mentioned': 1, 'unknown': 0} · **Confidence:** 82 (best evidence demonstrated; 2/6 sources demonstrated, 1 mentioned-only; 5 independent source clusters (capped per creator/family); independence: 6 reels / 5 creators / 6 content families / 5 independent clusters (capped per creator/family; states {'not-detected-as-related': 6}))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 3, 'mentioned': 1, 'unknown': 0} · **Confidence:** 82 (best evidence demonstrated; 2/6 sources demonstrated, 1 mentioned-only; 5 independent source clusters (capped per creator/family); independence: 6 reels / 5 creators / 6 content families / 5 independent clusters (capped per creator/family; states {'likely-related': 4, 'not-detected-as-related': 2}))
 - **Status:** discovered
 - **Aliases:** gpu particle, particles, particle portrait, particle system
 

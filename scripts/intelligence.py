@@ -437,7 +437,8 @@ def source_independence(reels=None):
     for rid in rids:
         fam=families[reel_family[rid]]
         if info[rid]["creator"]=="unknown": indep="unknown-independence"
-        elif len(fam)>1: indep="likely-related"
+        elif len(fam)>1 or len(creators[info[rid]["creator"]])>1:
+            indep="likely-related"  # multi-reel family OR same-creator sibling in corpus
         else: indep="not-detected-as-related"  # NOT confirmed: no positive independence evidence
         reel_info[rid]={"creator":info[rid]["creator"],"creator_cluster":info[rid]["creator"],
                         "content_family":reel_family[rid],"family_size":len(fam),
@@ -1046,6 +1047,8 @@ def validate():
             hard.append(f"{rid} unknown creator must be unknown-independence")
         if info.get("family_size",1)>1 and state!="likely-related":
             hard.append(f"{rid} multi-reel family must be likely-related")
+        if info.get("creator_reel_count",1)>1 and info.get("creator")!="unknown" and state!="likely-related":
+            hard.append(f"{rid} same-creator sibling must be likely-related")
     if os.path.exists(os.path.join(INTEL,".rebuild-incomplete")):
         hard.append("rebuild incomplete marker present: derived data must not be treated as valid")
     passed.append("source-independence semantics checked")

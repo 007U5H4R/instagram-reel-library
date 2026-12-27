@@ -21,7 +21,7 @@ class TestIndependenceSemantics(unittest.TestCase):
         self.assertEqual(m["unique_reels"], 6)
         self.assertEqual(m["unique_creators"], 1)
         self.assertEqual(m["independent_source_clusters"], 1)
-        self.assertTrue(all(v["independence"] == "not-detected-as-related"
+        self.assertTrue(all(v["independence"] == "likely-related"
                             for v in data["reels"].values()))
 
     def test_six_reels_six_creators(self):

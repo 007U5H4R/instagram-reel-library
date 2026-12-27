@@ -6,7 +6,7 @@ Metrics animate between values (odometer, flip, scramble) so change is felt, not
 - **Mechanism:** trigger: value change → output: legible data transition
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 independent source clusters (capped per creator/family); independence: 3 reels / 3 creators / 3 content families / 3 independent clusters (capped per creator/family; states {'not-detected-as-related': 3}))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 independent source clusters (capped per creator/family); independence: 3 reels / 3 creators / 3 content families / 3 independent clusters (capped per creator/family; states {'likely-related': 2, 'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** number animation, odometer, count up, animated number, delta badge
 

@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-27T10:16:10.515719+00:00",
+  "indexed_reels": 106,
+  "processed": 106,
+  "incomplete_source": 6,
+  "needs_review": [
+    "DhXnvnPBoR1",
+    "DfoKAmLO2Oj",
+    "Dg-OFQPIRVm",
+    "Dg26UzwBxGW",
+    "vIJBKMYRRxM",
+    "vbNXhtxBNUc"
+  ],
+  "raw_extractions": 343,
+  "consolidated_techniques": 70,
+  "patterns": 15,
+  "patterns_by_status": {
+    "recurring": 6,
+    "strong": 8,
+    "emerging": 1
+  },
+  "rejected_pattern_candidates": [
+    {
+      "name": "Speculative Pattern: Desktop Companions Everywhere",
+      "reason": "only 2 independent source reels / 1 techniques",
+      "source_reels": [
+        "DfoKAmLO2Oj",
+        "Dfvask1IEgM"
+      ]
+    }
+  ],
+  "validation_failures": []
+}

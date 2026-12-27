@@ -1,0 +1,574 @@
+{
+  "patterns": [
+    {
+      "id": "PATTERN-UX-001",
+      "name": "Stateful Interaction Design",
+      "description": "Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.",
+      "domain": "design-ux",
+      "supporting_techniques": [
+        "TECH-UX-003",
+        "TECH-UX-004",
+        "TECH-UX-006",
+        "TECH-UX-015",
+        "TECH-UX-007"
+      ],
+      "source_reels": [
+        "Df3BsGshhwq",
+        "DfybnbITXu0",
+        "DghPd8WTK7o",
+        "DhB18uut7Kn",
+        "DhQghd8CJpE",
+        "DhR-3qwxFGy",
+        "DhSZ8pizkZl",
+        "DhUfLNXBP1G",
+        "DhcFn48gVcJ",
+        "DhcSMF-xDhd"
+      ],
+      "common_principle": "Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.",
+      "differences": [
+        "Different triggers (wait, value change, auth)",
+        "Different feedback channels (motion, number, object morph)"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "status": "recurring"
+    },
+    {
+      "id": "PATTERN-UX-002",
+      "name": "Pointer as Designed Surface",
+      "description": "The cursor/pointer is treated as a designed feedback surface, not a default arrow.",
+      "domain": "design-ux",
+      "supporting_techniques": [
+        "TECH-UX-001",
+        "TECH-UX-002",
+        "TECH-UX-008"
+      ],
+      "source_reels": [
+        "DfybnbITXu0",
+        "Dge0Yz6g7PZ",
+        "DgiB6tJs5LE",
+        "Dgq1SwyiTUR",
+        "DhB18uut7Kn",
+        "DhQghd8CJpE",
+        "DhSZ8pizkZl",
+        "DhUj0QZx38l",
+        "iUY_UQDmDqA"
+      ],
+      "common_principle": "The cursor/pointer is treated as a designed feedback surface, not a default arrow.",
+      "differences": [
+        "Attraction vs trail vs physics response"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 78,
+      "status": "recurring"
+    },
+    {
+      "id": "PATTERN-UX-003",
+      "name": "Named-Menu Specimen Design",
+      "description": "Presenting N named variants in a grid turns taste into a selectable, promptable menu.",
+      "domain": "design-ux",
+      "supporting_techniques": [
+        "TECH-ANIM-002",
+        "TECH-UX-011",
+        "TECH-UX-010"
+      ],
+      "source_reels": [
+        "1x38WvVdvO8",
+        "5f6LW1V72Do",
+        "Df3BsGshhwq",
+        "DfC09EUBJwJ",
+        "Dfym_jPRnH7",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "DhXnZ0qgwlm",
+        "DhZwbMQxax0",
+        "DhcFn48gVcJ",
+        "DhcSMF-xDhd",
+        "UUVVz6AmLn4",
+        "cDb-wPq0Iyk",
+        "eQEkqBqFF6s",
+        "g9xoKm5DEeU",
+        "kEXtgrjOxlM",
+        "t0-chnMIDQM",
+        "vOZ93oivUVQ"
+      ],
+      "common_principle": "Presenting N named variants in a grid turns taste into a selectable, promptable menu.",
+      "differences": [
+        "Menus of motion vs type vs loading variants"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 92,
+      "status": "strong"
+    },
+    {
+      "id": "PATTERN-UX-004",
+      "name": "Physical Metaphor Interfaces",
+      "description": "Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.",
+      "domain": "design-ux",
+      "supporting_techniques": [
+        "TECH-UX-016",
+        "TECH-UX-005",
+        "TECH-UX-007",
+        "TECH-UX-020"
+      ],
+      "source_reels": [
+        "DfybnbITXu0",
+        "DgdYBSSPhPP",
+        "DgiB6tJs5LE",
+        "DgsJZzqsIVx",
+        "DhQghd8CJpE",
+        "DhSZ8pizkZl",
+        "DhX6N4coHyk",
+        "Duv4RQZVtSo",
+        "t0-chnMIDQM"
+      ],
+      "common_principle": "Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.",
+      "differences": [
+        "Metaphor as delight vs as core gesture"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 78,
+      "status": "recurring"
+    },
+    {
+      "id": "PATTERN-3D-001",
+      "name": "Layered Realism Stack",
+      "description": "Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.",
+      "domain": "3d-rendering",
+      "supporting_techniques": [
+        "TECH-3D-001",
+        "TECH-3D-002",
+        "TECH-3D-003",
+        "TECH-3D-004",
+        "TECH-3D-008",
+        "TECH-3D-010"
+      ],
+      "source_reels": [
+        "DhTZ5Gayl9F",
+        "Dha4nHfovpc",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "common_principle": "Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.",
+      "differences": [
+        "Different renderers (three.js vs Blender)",
+        "Different layer subsets per scene"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 70,
+      "status": "emerging"
+    },
+    {
+      "id": "PATTERN-AI-001",
+      "name": "Specificity Over Adjectives",
+      "description": "Naming concrete techniques/checklists beats vague quality words when prompting AI systems.",
+      "domain": "ai-coding",
+      "supporting_techniques": [
+        "TECH-AI-001",
+        "TECH-AI-003",
+        "TECH-AI-010"
+      ],
+      "source_reels": [
+        "4IYe3bZytgs",
+        "CX-8UwttDUc",
+        "DfYJGHxKsL2",
+        "Dgtu1cRyLXi",
+        "DhGoJJCqIb_",
+        "DhOjdVPDbxu",
+        "DhQU2FijVt1",
+        "DhbFapateJF",
+        "KSRiO_MjPnM",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "ZFMkX0WAiC4",
+        "gaWJ7JPYFk4",
+        "uIiUlZZdinM",
+        "wRQjaZg6RKk"
+      ],
+      "common_principle": "Naming concrete techniques/checklists beats vague quality words when prompting AI systems.",
+      "differences": [
+        "Prompt-time specificity vs review-time audit"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 90,
+      "status": "strong"
+    },
+    {
+      "id": "PATTERN-AI-002",
+      "name": "Skills as Portable Expertise",
+      "description": "Reusable skill/style files package expertise so agents behave consistently across tasks and tools.",
+      "domain": "ai-coding",
+      "supporting_techniques": [
+        "TECH-AI-002",
+        "TECH-AG-005",
+        "TECH-ANIM-006"
+      ],
+      "source_reels": [
+        "2OCR_Cxlq_4",
+        "3Bqda-M-9mc",
+        "4IYe3bZytgs",
+        "5f6LW1V72Do",
+        "9289-uJnAwQ",
+        "DfYJGHxKsL2",
+        "DfZfHtXs31r",
+        "Dg_mSjVsBZR",
+        "DgsY_L_yGjK",
+        "DhVayFsq9ly",
+        "GtUjxhVbmro",
+        "KSRiO_MjPnM",
+        "MTeMFkdNVNE",
+        "MxwJXt3sjwM",
+        "OtbLL6OBNE4",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "aq-qxoXvpes",
+        "cDb-wPq0Iyk",
+        "eLbVFXri2JM",
+        "g9xoKm5DEeU",
+        "gN6wl-OX8-Q",
+        "kEXtgrjOxlM",
+        "oDaixpTfUHk",
+        "ol51oxOzOi4",
+        "qzQT1K8Z0yM",
+        "uIiUlZZdinM",
+        "vbNXhtxBNUc",
+        "wRQjaZg6RKk"
+      ],
+      "common_principle": "Reusable skill/style files package expertise so agents behave consistently across tasks and tools.",
+      "differences": [
+        "Hand-written rules vs extracted-from-examples skills"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 92,
+      "status": "strong"
+    },
+    {
+      "id": "PATTERN-AI-003",
+      "name": "Checked Autonomy",
+      "description": "Agents act, but humans/adversarial reviewers gate external or consequential actions.",
+      "domain": "ai-agents",
+      "supporting_techniques": [
+        "TECH-AG-003",
+        "TECH-AI-006",
+        "TECH-AG-006",
+        "TECH-AI-007"
+      ],
+      "source_reels": [
+        "1x38WvVdvO8",
+        "5f6LW1V72Do",
+        "6_MrVEXM06E",
+        "6cSkyeH_jl4",
+        "6yzYmd2aMVM",
+        "8JsFi_ZOvio",
+        "9EV68rINQ48",
+        "Dg26UzwBxGW",
+        "DgsY_L_yGjK",
+        "DhH2XMYCUnW",
+        "DhLxAIrhddp",
+        "DhOjdVPDbxu",
+        "DhQghd8CJpE",
+        "DhVayFsq9ly",
+        "DhW3sgxBaEz",
+        "Meun2jweYZo",
+        "aq-qxoXvpes",
+        "cDb-wPq0Iyk",
+        "coR_heX82LI",
+        "g9xoKm5DEeU",
+        "gaWJ7JPYFk4",
+        "oDaixpTfUHk",
+        "qzQT1K8Z0yM",
+        "t0-chnMIDQM",
+        "uIiUlZZdinM",
+        "vbNXhtxBNUc",
+        "wRQjaZg6RKk"
+      ],
+      "common_principle": "Agents act, but humans/adversarial reviewers gate external or consequential actions.",
+      "differences": [
+        "Human gate vs model-vs-model review vs hard limits"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 92,
+      "status": "strong"
+    },
+    {
+      "id": "PATTERN-ANIM-001",
+      "name": "Code as Animation Medium",
+      "description": "Animation is written as deterministic code and rendered, replacing video-model generation.",
+      "domain": "animation-motion",
+      "supporting_techniques": [
+        "TECH-ANIM-001",
+        "TECH-ANIM-004",
+        "TECH-ANIM-005"
+      ],
+      "source_reels": [
+        "6_MrVEXM06E",
+        "DhDRcVjN9AM",
+        "DhR-3qwxFGy",
+        "DhXnZ0qgwlm",
+        "DhcFn48gVcJ",
+        "ZxaMmG71g8c",
+        "cDb-wPq0Iyk",
+        "g9xoKm5DEeU",
+        "wRQjaZg6RKk"
+      ],
+      "common_principle": "Animation is written as deterministic code and rendered, replacing video-model generation.",
+      "differences": [
+        "UI motion vs explainer/documentary video"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 78,
+      "status": "recurring"
+    },
+    {
+      "id": "PATTERN-ANIM-002",
+      "name": "Style as Swappable Layer",
+      "description": "One scene/character, many named styles: style is a promptable layer independent of content.",
+      "domain": "animation-motion",
+      "supporting_techniques": [
+        "TECH-ANIM-002",
+        "TECH-ANIM-003",
+        "TECH-ANIM-006"
+      ],
+      "source_reels": [
+        "1x38WvVdvO8",
+        "5f6LW1V72Do",
+        "6_MrVEXM06E",
+        "Df3BsGshhwq",
+        "DfC09EUBJwJ",
+        "DfFGLzcon-T",
+        "Dfym_jPRnH7",
+        "DhDRcVjN9AM",
+        "DhH2XMYCUnW",
+        "DhQU2FijVt1",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "DhXnZ0qgwlm",
+        "DhZwbMQxax0",
+        "DhcFn48gVcJ",
+        "DhcSMF-xDhd",
+        "OtbLL6OBNE4",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "UUVVz6AmLn4",
+        "eQEkqBqFF6s",
+        "g9xoKm5DEeU",
+        "kEXtgrjOxlM",
+        "ol51oxOzOi4",
+        "t0-chnMIDQM",
+        "vOZ93oivUVQ",
+        "wRQjaZg6RKk"
+      ],
+      "common_principle": "One scene/character, many named styles: style is a promptable layer independent of content.",
+      "differences": [
+        "2D styles vs folk-art styles vs 3D styles"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 92,
+      "status": "strong"
+    },
+    {
+      "id": "PATTERN-MK-001",
+      "name": "Comment-Gated Distribution",
+      "description": "Keyword comments gate resources, converting content views into engagement and leads.",
+      "domain": "marketing-content",
+      "supporting_techniques": [
+        "TECH-MK-001",
+        "TECH-MK-005"
+      ],
+      "source_reels": [
+        "0phrAAtpfiY",
+        "8JsFi_ZOvio",
+        "DfLKZF7usQe",
+        "DfybnbITXu0",
+        "Dfym_jPRnH7",
+        "Dg2GAkOh_MM",
+        "DgiB6tJs5LE",
+        "Dgtu1cRyLXi",
+        "DhGoJJCqIb_",
+        "DhQU2FijVt1",
+        "DhSZ8pizkZl",
+        "DhUfLNXBP1G",
+        "DhVGcDlgVon",
+        "DhXnvnPBoR1",
+        "PQucl9LBAQ8",
+        "RaGn-CAHCPo",
+        "ZxaMmG71g8c",
+        "gaWJ7JPYFk4",
+        "iUY_UQDmDqA",
+        "oDaixpTfUHk",
+        "ol51oxOzOi4"
+      ],
+      "common_principle": "Keyword comments gate resources, converting content views into engagement and leads.",
+      "differences": [
+        "Gated prompts vs gated tools/guides"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 92,
+      "status": "strong"
+    },
+    {
+      "id": "PATTERN-MK-002",
+      "name": "Humanising AI Output",
+      "description": "Systematically removing AI tells (writing, design, video) so output reads handmade/human.",
+      "domain": "marketing-content",
+      "supporting_techniques": [
+        "TECH-MK-002",
+        "TECH-AI-003"
+      ],
+      "source_reels": [
+        "4IYe3bZytgs",
+        "CX-8UwttDUc",
+        "DfYJGHxKsL2",
+        "Dg_mSjVsBZR",
+        "DgsY_L_yGjK",
+        "Dgtu1cRyLXi",
+        "DhQU2FijVt1",
+        "KSRiO_MjPnM",
+        "UUVVz6AmLn4",
+        "ZFMkX0WAiC4",
+        "oDaixpTfUHk",
+        "uIiUlZZdinM",
+        "wRQjaZg6RKk"
+      ],
+      "common_principle": "Systematically removing AI tells (writing, design, video) so output reads handmade/human.",
+      "differences": [
+        "Text tells vs visual tells"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 86,
+      "status": "recurring"
+    },
+    {
+      "id": "PATTERN-UX-005",
+      "name": "Ambient Personal Dashboards",
+      "description": "Habit/life dashboards use theme, world and gentle gamification to sustain daily return.",
+      "domain": "design-ux",
+      "supporting_techniques": [
+        "TECH-UX-022",
+        "TECH-UX-021"
+      ],
+      "source_reels": [
+        "DfC09EUBJwJ",
+        "DghPd8WTK7o",
+        "DhB18uut7Kn",
+        "DhGoJJCqIb_",
+        "DhLxAIrhddp",
+        "DhNUfQFxLMq",
+        "DhTZ5Gayl9F",
+        "DhVayFsq9ly",
+        "DhXnvnPBoR1",
+        "DhcSMF-xDhd",
+        "H98apzTjz9U",
+        "t0-chnMIDQM"
+      ],
+      "common_principle": "Habit/life dashboards use theme, world and gentle gamification to sustain daily return.",
+      "differences": [
+        "Cozy themed vs operational KPI dashboards"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 84,
+      "status": "recurring"
+    },
+    {
+      "id": "PATTERN-AI-004",
+      "name": "Reference-Grounded Generation",
+      "description": "Grounding generation in real references (screens, frames, sites) prevents generic AI output.",
+      "domain": "ai-coding",
+      "supporting_techniques": [
+        "TECH-UX-024",
+        "TECH-ANIM-006",
+        "TECH-AI-002"
+      ],
+      "source_reels": [
+        "2OCR_Cxlq_4",
+        "3Bqda-M-9mc",
+        "4IYe3bZytgs",
+        "5f6LW1V72Do",
+        "9289-uJnAwQ",
+        "DfYJGHxKsL2",
+        "DfZfHtXs31r",
+        "Dg_mSjVsBZR",
+        "DgsY_L_yGjK",
+        "DhVayFsq9ly",
+        "GtUjxhVbmro",
+        "KSRiO_MjPnM",
+        "MTeMFkdNVNE",
+        "MxwJXt3sjwM",
+        "OtbLL6OBNE4",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "ZFMkX0WAiC4",
+        "ag5ziGt4NR8",
+        "aq-qxoXvpes",
+        "cDb-wPq0Iyk",
+        "eLbVFXri2JM",
+        "g9xoKm5DEeU",
+        "gN6wl-OX8-Q",
+        "kEXtgrjOxlM",
+        "oDaixpTfUHk",
+        "ol51oxOzOi4",
+        "qzQT1K8Z0yM",
+        "t0-chnMIDQM",
+        "uIiUlZZdinM",
+        "vbNXhtxBNUc",
+        "wRQjaZg6RKk"
+      ],
+      "common_principle": "Grounding generation in real references (screens, frames, sites) prevents generic AI output.",
+      "differences": [
+        "Design references vs motion references"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 92,
+      "status": "strong"
+    },
+    {
+      "id": "PATTERN-AG-001",
+      "name": "Agents With Real Tools",
+      "description": "Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.",
+      "domain": "ai-agents",
+      "supporting_techniques": [
+        "TECH-AI-008",
+        "TECH-AG-001",
+        "TECH-AG-004"
+      ],
+      "source_reels": [
+        "4IYe3bZytgs",
+        "6yzYmd2aMVM",
+        "DfFGLzcon-T",
+        "Dfvask1IEgM",
+        "DfybnbITXu0",
+        "Dfym_jPRnH7",
+        "DhQU2FijVt1",
+        "DhX6N4coHyk",
+        "DhZwbMQxax0",
+        "DhcSMF-xDhd",
+        "GtUjxhVbmro",
+        "Meun2jweYZo",
+        "UUVVz6AmLn4",
+        "ZFMkX0WAiC4",
+        "cDb-wPq0Iyk",
+        "gaWJ7JPYFk4",
+        "qzQT1K8Z0yM",
+        "t0-chnMIDQM"
+      ],
+      "common_principle": "Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.",
+      "differences": [
+        "Read-only data tools vs acting browser tools"
+      ],
+      "evidence_type": "demonstrated",
+      "confidence": 92,
+      "status": "strong"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "name": "Speculative Pattern: Desktop Companions Everywhere",
+      "reason": "only 2 independent source reels / 1 techniques",
+      "source_reels": [
+        "DfoKAmLO2Oj",
+        "Dfvask1IEgM"
+      ]
+    }
+  ]
+}

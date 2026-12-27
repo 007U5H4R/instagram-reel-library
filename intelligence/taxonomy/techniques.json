@@ -1,0 +1,5286 @@
+{
+  "techniques": [
+    {
+      "id": "TECH-3D-001",
+      "name": "Physically Based Rendering",
+      "description": "Material/lighting model using surface maps so light responds plausibly to roughness and micro-geometry.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "realistic surface response"
+      },
+      "technologies": [
+        "blender",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Dha4nHfovpc",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "aliases": [
+        "physically based",
+        "pbr",
+        "normal map",
+        "roughness map"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dha4nHfovpc",
+          "matched": [
+            "physically based",
+            "pbr"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "roughness map"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "pbr",
+            "roughness map"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "normal map"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-002",
+      "name": "Procedural Texture & Geometry Generation",
+      "description": "Generate surface detail or geometry from noise/functions instead of hand-made assets.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene setup",
+        "output": "varied detail without asset files"
+      },
+      "technologies": [
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "Dha4nHfovpc",
+        "DhbFapateJF",
+        "QrL8yWt7HMM"
+      ],
+      "aliases": [
+        "procedural noise",
+        "procedural texture",
+        "procedural geometry",
+        "procedural environment"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dha4nHfovpc",
+          "matched": [
+            "procedural geometry"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "procedural noise"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "procedural noise"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-003",
+      "name": "Ambient Occlusion",
+      "description": "Darken crevices/contact areas to ground objects in the scene.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "contact shading and depth"
+      },
+      "technologies": [
+        "blender",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "aliases": [
+        "ambient occlusion"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "ambient occlusion"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "ambient occlusion"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "ambient occlusion"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-004",
+      "name": "HDRI Environment Lighting",
+      "description": "Light a scene from a high-dynamic-range environment image for coherent reflections and ambience.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "coherent environmental light"
+      },
+      "technologies": [
+        "claude",
+        "three.js"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "DhbFapateJF"
+      ],
+      "aliases": [
+        "hdri"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "hdri"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-005",
+      "name": "Soft Shadows",
+      "description": "Feathered shadow edges that read as natural light falloff.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "natural grounding shadows"
+      },
+      "technologies": [
+        "claude",
+        "claude code"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "inferred",
+      "confidence": 62,
+      "source_reels": [
+        "mImbbszCjCI"
+      ],
+      "aliases": [
+        "soft shadow"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "mImbbszCjCI",
+          "matched": [
+            "soft shadow"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-006",
+      "name": "Planar Reflections",
+      "description": "Mirror-like reflection of the scene across a flat surface such as water or glass.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "mirrored surface reflection"
+      },
+      "technologies": [
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "DhbFapateJF",
+        "QrL8yWt7HMM"
+      ],
+      "aliases": [
+        "planar reflection"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "planar reflection"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "planar reflection"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-007",
+      "name": "Subsurface Scattering",
+      "description": "Light penetrating and scattering inside translucent material (snow, skin, wax).",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "translucent material glow"
+      },
+      "technologies": [
+        "blender",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "aliases": [
+        "subsurface scattering"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "subsurface scattering"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "subsurface scattering"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "subsurface scattering"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-008",
+      "name": "Volumetric Lighting & Atmosphere",
+      "description": "Visible light shafts/haze that give air depth.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "atmospheric depth"
+      },
+      "technologies": [
+        "blender",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Dha4nHfovpc",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "aliases": [
+        "volumetric",
+        "atmosphere",
+        "fog"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dha4nHfovpc",
+          "matched": [
+            "volumetric",
+            "atmosphere"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "volumetric",
+            "atmosphere"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "volumetric",
+            "fog"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "volumetric",
+            "fog"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-009",
+      "name": "GPU Particle Systems",
+      "description": "Thousands of small elements simulated/rendered for spray, sparks, dust or portraits.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene/event",
+        "output": "dense dynamic detail"
+      },
+      "technologies": [
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "elevenlabs",
+        "gsap",
+        "remotion",
+        "three.js",
+        "webgl"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 85,
+      "source_reels": [
+        "6_MrVEXM06E",
+        "Dgq1SwyiTUR",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "Dha4nHfovpc",
+        "DhbFapateJF",
+        "DhcSMF-xDhd",
+        "iUY_UQDmDqA"
+      ],
+      "aliases": [
+        "gpu particle",
+        "particles",
+        "particle portrait",
+        "particle system"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "particles"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "Dgq1SwyiTUR",
+          "matched": [
+            "particle portrait"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhR-3qwxFGy",
+          "matched": [
+            "particles"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhUj0QZx38l",
+          "matched": [
+            "particles"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dha4nHfovpc",
+          "matched": [
+            "particles"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "particles"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "particles"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "iUY_UQDmDqA",
+          "matched": [
+            "particle portrait"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-010",
+      "name": "Bloom & Post-Processing Grade",
+      "description": "Glow on highlights plus filmic tone mapping/grade as a final image pass.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "final render pass",
+        "output": "cinematic finished image"
+      },
+      "technologies": [
+        "blender",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhTZ5Gayl9F",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "aliases": [
+        "bloom",
+        "aces"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhTZ5Gayl9F",
+          "matched": [
+            "bloom"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "bloom",
+            "aces"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "bloom",
+            "aces"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-011",
+      "name": "Motion Blur",
+      "description": "Directional blur on fast movement to sell speed.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "fast motion",
+        "output": "perceived velocity"
+      },
+      "technologies": [
+        "blender",
+        "canvas",
+        "claude",
+        "three.js",
+        "yt-dlp"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "Dha4nHfovpc",
+        "DhbFapateJF",
+        "DhcSMF-xDhd",
+        "RsUVvO-knGo"
+      ],
+      "aliases": [
+        "motion blur"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dha4nHfovpc",
+          "matched": [
+            "motion blur"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "motion blur"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "motion blur"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "motion blur"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-012",
+      "name": "Caustics & Fresnel Effects",
+      "description": "Light patterns through refractive surfaces and view-angle reflectivity.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "scene render",
+        "output": "water/glass realism"
+      },
+      "technologies": [
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "QrL8yWt7HMM"
+      ],
+      "aliases": [
+        "caustics",
+        "fresnel"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "caustics",
+            "fresnel"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-013",
+      "name": "Image-to-3D Reconstruction",
+      "description": "Build a 3D model/scene from a reference image, checking the build against the picture.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "image upload",
+        "output": "editable 3D model"
+      },
+      "technologies": [
+        "blender",
+        "claude",
+        "claude code",
+        "three.js"
+      ],
+      "complexity": "high",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "aq-qxoXvpes",
+        "wJmfPQi9IwE"
+      ],
+      "aliases": [
+        "image-to-3d",
+        "image into a 3d",
+        "turn any image into a 3d",
+        "tripo"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "aq-qxoXvpes",
+          "matched": [
+            "image-to-3d",
+            "image into a 3d",
+            "turn any image into a 3d"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "wJmfPQi9IwE",
+          "matched": [
+            "image-to-3d",
+            "tripo"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-3D-014",
+      "name": "Exploded Teardown View",
+      "description": "Separate a product/scene into parts along axes, then reassemble, to explain construction.",
+      "domain": "3d-rendering",
+      "mechanism": {
+        "input": [],
+        "trigger": "user scroll/click",
+        "output": "part-by-part understanding"
+      },
+      "technologies": [
+        "blender",
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "composio",
+        "ffmpeg",
+        "firecrawl",
+        "gsap",
+        "perplexity",
+        "playwright",
+        "posthog"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "DfLKZF7usQe",
+        "Dgq1SwyiTUR",
+        "DhLxAIrhddp",
+        "DhVGcDlgVon",
+        "DhXnvnPBoR1",
+        "MTeMFkdNVNE",
+        "Meun2jweYZo",
+        "aq-qxoXvpes",
+        "iUY_UQDmDqA"
+      ],
+      "aliases": [
+        "exploded view",
+        "teardown",
+        "exploded teardown"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DfLKZF7usQe",
+          "matched": [
+            "exploded view"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dgq1SwyiTUR",
+          "matched": [
+            "exploded view"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhLxAIrhddp",
+          "matched": [
+            "teardown"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhVGcDlgVon",
+          "matched": [
+            "teardown"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhXnvnPBoR1",
+          "matched": [
+            "teardown"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "MTeMFkdNVNE",
+          "matched": [
+            "teardown"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Meun2jweYZo",
+          "matched": [
+            "teardown"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "aq-qxoXvpes",
+          "matched": [
+            "teardown",
+            "exploded teardown"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "iUY_UQDmDqA",
+          "matched": [
+            "exploded view"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AG-001",
+      "name": "Browser-Using Agents",
+      "description": "Agent operates a real browser to complete multi-step web tasks (forms, opt-outs).",
+      "domain": "ai-agents",
+      "mechanism": {
+        "input": [],
+        "trigger": "task instruction",
+        "output": "completed web workflow"
+      },
+      "technologies": [
+        "claude",
+        "composio",
+        "firecrawl",
+        "perplexity",
+        "playwright",
+        "posthog"
+      ],
+      "complexity": "high",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Meun2jweYZo",
+        "gaWJ7JPYFk4"
+      ],
+      "aliases": [
+        "browser agent",
+        "chrome connector",
+        "submit requests",
+        "playwright"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Meun2jweYZo",
+          "matched": [
+            "playwright"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gaWJ7JPYFk4",
+          "matched": [
+            "browser agent",
+            "chrome connector",
+            "submit requests"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AG-002",
+      "name": "Scheduled Recurring Agent Routines",
+      "description": "Agent re-runs a task on a schedule and resubmits/reports changes.",
+      "domain": "ai-agents",
+      "mechanism": {
+        "input": [],
+        "trigger": "schedule",
+        "output": "maintained outcome over time"
+      },
+      "technologies": [
+        "claude",
+        "claude code",
+        "next.js",
+        "react"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "DfFGLzcon-T",
+        "Dg26UzwBxGW",
+        "DhTZ5Gayl9F",
+        "DhW3sgxBaEz",
+        "MTeMFkdNVNE",
+        "gaWJ7JPYFk4",
+        "i9fcB987iH0",
+        "oDaixpTfUHk"
+      ],
+      "aliases": [
+        "weekly",
+        "routine",
+        "recheck",
+        "scheduled"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DfFGLzcon-T",
+          "matched": [
+            "weekly"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dg26UzwBxGW",
+          "matched": [
+            "weekly",
+            "routine"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhTZ5Gayl9F",
+          "matched": [
+            "weekly",
+            "routine"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhW3sgxBaEz",
+          "matched": [
+            "routine"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "MTeMFkdNVNE",
+          "matched": [
+            "routine"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gaWJ7JPYFk4",
+          "matched": [
+            "weekly",
+            "routine",
+            "recheck"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "i9fcB987iH0",
+          "matched": [
+            "routine"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "oDaixpTfUHk",
+          "matched": [
+            "weekly"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AG-003",
+      "name": "Human-in-the-Loop Approval Gates",
+      "description": "Agent drafts/prepares; human approves before anything external happens.",
+      "domain": "ai-agents",
+      "mechanism": {
+        "input": [],
+        "trigger": "external action",
+        "output": "safe automation"
+      },
+      "technologies": [
+        "blender",
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "composio",
+        "elevenlabs",
+        "expo",
+        "figma",
+        "firecrawl",
+        "gemini",
+        "higgsfield"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "1x38WvVdvO8",
+        "6_MrVEXM06E",
+        "DhW3sgxBaEz",
+        "Meun2jweYZo",
+        "aq-qxoXvpes",
+        "cDb-wPq0Iyk",
+        "g9xoKm5DEeU",
+        "gaWJ7JPYFk4",
+        "oDaixpTfUHk",
+        "qzQT1K8Z0yM",
+        "t0-chnMIDQM",
+        "uIiUlZZdinM",
+        "vbNXhtxBNUc",
+        "wRQjaZg6RKk"
+      ],
+      "aliases": [
+        "human-approved",
+        "nothing posts without",
+        "you hit post",
+        "approval"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "1x38WvVdvO8",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhW3sgxBaEz",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Meun2jweYZo",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "aq-qxoXvpes",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "cDb-wPq0Iyk",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "g9xoKm5DEeU",
+          "matched": [
+            "human-approved"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "gaWJ7JPYFk4",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "oDaixpTfUHk",
+          "matched": [
+            "nothing posts without",
+            "you hit post",
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "qzQT1K8Z0yM",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "t0-chnMIDQM",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "uIiUlZZdinM",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vbNXhtxBNUc",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "wRQjaZg6RKk",
+          "matched": [
+            "approval"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AG-004",
+      "name": "Persistent Interactive Tool Sessions",
+      "description": "Keep interactive tools alive in persistent sessions the agent can drive over time.",
+      "domain": "ai-agents",
+      "mechanism": {
+        "input": [],
+        "trigger": "long task",
+        "output": "stateful tool use"
+      },
+      "technologies": [
+        "claude",
+        "claude code",
+        "expo",
+        "gemini",
+        "vercel"
+      ],
+      "complexity": "high",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "Dfvask1IEgM",
+        "DhX6N4coHyk",
+        "GtUjxhVbmro",
+        "UUVVz6AmLn4",
+        "qzQT1K8Z0yM"
+      ],
+      "aliases": [
+        "tmux",
+        "persistent",
+        "interactive tools"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dfvask1IEgM",
+          "matched": [
+            "persistent"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhX6N4coHyk",
+          "matched": [
+            "persistent"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "GtUjxhVbmro",
+          "matched": [
+            "persistent"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "UUVVz6AmLn4",
+          "matched": [
+            "persistent"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "qzQT1K8Z0yM",
+          "matched": [
+            "tmux",
+            "persistent",
+            "interactive tools"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AG-005",
+      "name": "Knowledge Extraction Into Skills",
+      "description": "Convert source material (videos/docs) into step-by-step, self-checking agent skills.",
+      "domain": "ai-agents",
+      "mechanism": {
+        "input": [],
+        "trigger": "source material",
+        "output": "repeatable agent workflow"
+      },
+      "technologies": [
+        "claude",
+        "claude code"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "2OCR_Cxlq_4"
+      ],
+      "aliases": [
+        "knowledge extraction",
+        "turn lessons",
+        "extraction prompt",
+        "self-checking skill"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "2OCR_Cxlq_4",
+          "matched": [
+            "turn lessons",
+            "extraction prompt",
+            "self-checking skill"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AG-006",
+      "name": "Guardrails & Safety Limits for Agents",
+      "description": "Explicit limits, permission checks and default-off risky capabilities for autonomous agents.",
+      "domain": "ai-agents",
+      "mechanism": {
+        "input": [],
+        "trigger": "agent setup",
+        "output": "bounded autonomy"
+      },
+      "technologies": [
+        "apify",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "composio",
+        "elevenlabs",
+        "firecrawl",
+        "next.js",
+        "perplexity",
+        "playwright",
+        "posthog",
+        "react"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "6_MrVEXM06E",
+        "6cSkyeH_jl4",
+        "6yzYmd2aMVM",
+        "9EV68rINQ48",
+        "Dg26UzwBxGW",
+        "DgsY_L_yGjK",
+        "DhH2XMYCUnW",
+        "DhLxAIrhddp",
+        "DhOjdVPDbxu",
+        "DhQghd8CJpE",
+        "DhVayFsq9ly",
+        "Meun2jweYZo",
+        "coR_heX82LI",
+        "vbNXhtxBNUc"
+      ],
+      "aliases": [
+        "guardrail",
+        "safety",
+        "permissions"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "permissions"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "6cSkyeH_jl4",
+          "matched": [
+            "permissions"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "6yzYmd2aMVM",
+          "matched": [
+            "permissions"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "9EV68rINQ48",
+          "matched": [
+            "safety"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dg26UzwBxGW",
+          "matched": [
+            "permissions"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgsY_L_yGjK",
+          "matched": [
+            "safety"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhH2XMYCUnW",
+          "matched": [
+            "safety"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhLxAIrhddp",
+          "matched": [
+            "safety"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhOjdVPDbxu",
+          "matched": [
+            "permissions"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhQghd8CJpE",
+          "matched": [
+            "safety"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhVayFsq9ly",
+          "matched": [
+            "safety"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Meun2jweYZo",
+          "matched": [
+            "permissions"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "coR_heX82LI",
+          "matched": [
+            "safety",
+            "permissions"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vbNXhtxBNUc",
+          "matched": [
+            "safety"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-001",
+      "name": "Named-Technique Prompting",
+      "description": "Replace vague quality adjectives with named, checkable techniques in prompts.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "prompt writing",
+        "output": "concrete generated output"
+      },
+      "technologies": [
+        "blender",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhOjdVPDbxu",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "aliases": [
+        "named technique",
+        "twelve words",
+        "12 words",
+        "specific prompt",
+        "vague vs specific",
+        "forbidden words",
+        "say these"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhOjdVPDbxu",
+          "matched": [
+            "vague vs specific",
+            "forbidden words"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "named technique",
+            "twelve words",
+            "say these"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "12 words"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "12 words",
+            "say these"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-002",
+      "name": "Skill Files as Reusable Workflows",
+      "description": "Package instructions/design rules into reusable skill/style files the agent loads per task.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "task start",
+        "output": "consistent agent behaviour"
+      },
+      "technologies": [
+        "blender",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "elevenlabs",
+        "expo",
+        "figma",
+        "gemini",
+        "higgsfield",
+        "lottie",
+        "react"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "2OCR_Cxlq_4",
+        "3Bqda-M-9mc",
+        "4IYe3bZytgs",
+        "5f6LW1V72Do",
+        "9289-uJnAwQ",
+        "DfYJGHxKsL2",
+        "DfZfHtXs31r",
+        "Dg_mSjVsBZR",
+        "DgsY_L_yGjK",
+        "DhVayFsq9ly",
+        "GtUjxhVbmro",
+        "KSRiO_MjPnM",
+        "MTeMFkdNVNE",
+        "MxwJXt3sjwM",
+        "aq-qxoXvpes",
+        "cDb-wPq0Iyk",
+        "eLbVFXri2JM",
+        "g9xoKm5DEeU",
+        "gN6wl-OX8-Q",
+        "kEXtgrjOxlM",
+        "oDaixpTfUHk",
+        "ol51oxOzOi4",
+        "qzQT1K8Z0yM",
+        "uIiUlZZdinM",
+        "vbNXhtxBNUc"
+      ],
+      "aliases": [
+        "skill file",
+        "claude skill",
+        "skills",
+        "skill.md",
+        "design.md",
+        "landing-page-design"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "2OCR_Cxlq_4",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "3Bqda-M-9mc",
+          "matched": [
+            "design.md"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "4IYe3bZytgs",
+          "matched": [
+            "design.md"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "5f6LW1V72Do",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "9289-uJnAwQ",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfYJGHxKsL2",
+          "matched": [
+            "skill file",
+            "skills",
+            "design.md",
+            "landing-page-design"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfZfHtXs31r",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dg_mSjVsBZR",
+          "matched": [
+            "skill file",
+            "claude skill",
+            "skills",
+            "skill.md"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgsY_L_yGjK",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhVayFsq9ly",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "GtUjxhVbmro",
+          "matched": [
+            "skills",
+            "design.md"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "KSRiO_MjPnM",
+          "matched": [
+            "claude skill",
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "MTeMFkdNVNE",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "MxwJXt3sjwM",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "aq-qxoXvpes",
+          "matched": [
+            "claude skill"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "cDb-wPq0Iyk",
+          "matched": [
+            "claude skill",
+            "skills"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "eLbVFXri2JM",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "g9xoKm5DEeU",
+          "matched": [
+            "claude skill",
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gN6wl-OX8-Q",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "kEXtgrjOxlM",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "oDaixpTfUHk",
+          "matched": [
+            "claude skill",
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ol51oxOzOi4",
+          "matched": [
+            "claude skill"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "qzQT1K8Z0yM",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "uIiUlZZdinM",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vbNXhtxBNUc",
+          "matched": [
+            "claude skill"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-003",
+      "name": "Anti-Slop Design Audits",
+      "description": "Audit generated design/ideas for generic AI tells and force a less obvious direction.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "review stage",
+        "output": "distinctive output"
+      },
+      "technologies": [
+        "chatgpt",
+        "claude",
+        "claude code",
+        "figma",
+        "higgsfield",
+        "react"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "4IYe3bZytgs",
+        "CX-8UwttDUc",
+        "DfYJGHxKsL2",
+        "Dgtu1cRyLXi",
+        "DhQU2FijVt1",
+        "KSRiO_MjPnM",
+        "ZFMkX0WAiC4",
+        "uIiUlZZdinM",
+        "wRQjaZg6RKk"
+      ],
+      "aliases": [
+        "ai slop",
+        "unslop",
+        "anti-ai-slop",
+        "hallmark",
+        "average ideas",
+        "antialgorithm"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "4IYe3bZytgs",
+          "matched": [
+            "unslop",
+            "anti-ai-slop",
+            "hallmark"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "CX-8UwttDUc",
+          "matched": [
+            "average ideas",
+            "antialgorithm"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfYJGHxKsL2",
+          "matched": [
+            "ai slop"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dgtu1cRyLXi",
+          "matched": [
+            "ai slop"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhQU2FijVt1",
+          "matched": [
+            "ai slop"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "KSRiO_MjPnM",
+          "matched": [
+            "ai slop",
+            "unslop"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ZFMkX0WAiC4",
+          "matched": [
+            "ai slop"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "uIiUlZZdinM",
+          "matched": [
+            "ai slop",
+            "anti-ai-slop",
+            "hallmark"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "wRQjaZg6RKk",
+          "matched": [
+            "hallmark"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-004",
+      "name": "Harness & Prompt Auditing",
+      "description": "Audit agent configuration (prompts, skills, hooks) to remove bloat and ritual rules.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "config review",
+        "output": "leaner, cheaper agent runs"
+      },
+      "technologies": [
+        "claude",
+        "claude code",
+        "swiftui"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhVayFsq9ly",
+        "gN6wl-OX8-Q"
+      ],
+      "aliases": [
+        "harness",
+        "prompt-audit",
+        "claude.md",
+        "bloated prompt"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhVayFsq9ly",
+          "matched": [
+            "harness",
+            "prompt-audit",
+            "claude.md"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gN6wl-OX8-Q",
+          "matched": [
+            "harness"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-005",
+      "name": "Model Routing by Task Difficulty",
+      "description": "Route everyday work to cheaper/faster models, escalating hard calls to stronger models.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "task execution",
+        "output": "lower cost, kept quality"
+      },
+      "technologies": [
+        "chatgpt",
+        "claude",
+        "claude code",
+        "elevenlabs",
+        "remotion"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "5f6LW1V72Do",
+        "6_MrVEXM06E",
+        "coR_heX82LI",
+        "i9fcB987iH0"
+      ],
+      "aliases": [
+        "model routing",
+        "advisor",
+        "opus as",
+        "sonnet as the main",
+        "haiku for"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "5f6LW1V72Do",
+          "matched": [
+            "advisor"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "opus as"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "coR_heX82LI",
+          "matched": [
+            "advisor"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "i9fcB987iH0",
+          "matched": [
+            "model routing",
+            "advisor",
+            "opus as",
+            "sonnet as the main",
+            "haiku for"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-006",
+      "name": "Maker/Checker Agent Patterns",
+      "description": "Separate generation from adversarial review (council/personas) to counter sycophancy/errors.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "decision point",
+        "output": "checked output"
+      },
+      "technologies": [
+        "claude",
+        "claude code"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "5f6LW1V72Do",
+        "uIiUlZZdinM"
+      ],
+      "aliases": [
+        "maker/checker",
+        "blind review",
+        "council",
+        "chairman",
+        "adversarial"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "5f6LW1V72Do",
+          "matched": [
+            "blind review",
+            "council",
+            "chairman",
+            "adversarial"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "uIiUlZZdinM",
+          "matched": [
+            "maker/checker"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-007",
+      "name": "Agent Observability & Permission Gates",
+      "description": "Live pane showing model, cost, context, subagents and permission checks during agent runs.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "agent run",
+        "output": "visible, controllable agents"
+      },
+      "technologies": [
+        "claude",
+        "claude code"
+      ],
+      "complexity": "high",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "8JsFi_ZOvio",
+        "coR_heX82LI"
+      ],
+      "aliases": [
+        "observability",
+        "permission gate",
+        "flightdeck",
+        "swimlane"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "8JsFi_ZOvio",
+          "matched": [
+            "observability"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "coR_heX82LI",
+          "matched": [
+            "observability",
+            "permission gate",
+            "flightdeck"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-008",
+      "name": "MCP Tool Integration",
+      "description": "Connect agents to external tools/data via MCP servers/connectors instead of bespoke code.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "setup",
+        "output": "agent access to tools/data"
+      },
+      "technologies": [
+        "apify",
+        "blender",
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "composio",
+        "css",
+        "elevenlabs",
+        "figma",
+        "firecrawl",
+        "higgsfield"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "4IYe3bZytgs",
+        "6yzYmd2aMVM",
+        "DfFGLzcon-T",
+        "DfybnbITXu0",
+        "Dfym_jPRnH7",
+        "DhQU2FijVt1",
+        "DhZwbMQxax0",
+        "DhcSMF-xDhd",
+        "Meun2jweYZo",
+        "ZFMkX0WAiC4",
+        "cDb-wPq0Iyk",
+        "gaWJ7JPYFk4",
+        "t0-chnMIDQM"
+      ],
+      "aliases": [
+        "mcp",
+        "connector",
+        "connectors"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "4IYe3bZytgs",
+          "matched": [
+            "mcp"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "6yzYmd2aMVM",
+          "matched": [
+            "mcp"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfFGLzcon-T",
+          "matched": [
+            "mcp"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfybnbITXu0",
+          "matched": [
+            "connector"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dfym_jPRnH7",
+          "matched": [
+            "connector"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhQU2FijVt1",
+          "matched": [
+            "connector"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhZwbMQxax0",
+          "matched": [
+            "connector"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "connector"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Meun2jweYZo",
+          "matched": [
+            "mcp",
+            "connector",
+            "connectors"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ZFMkX0WAiC4",
+          "matched": [
+            "mcp",
+            "connector",
+            "connectors"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "cDb-wPq0Iyk",
+          "matched": [
+            "connector",
+            "connectors"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gaWJ7JPYFk4",
+          "matched": [
+            "connector",
+            "connectors"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "t0-chnMIDQM",
+          "matched": [
+            "mcp",
+            "connector"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-009",
+      "name": "Web Performance Optimisation Checklist",
+      "description": "Systematic speed fixes: caching, image formats, pagination, indexes, streaming, monitoring.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "slow app",
+        "output": "faster product"
+      },
+      "technologies": [
+        "claude"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "8JsFi_ZOvio"
+      ],
+      "aliases": [
+        "performance fixes",
+        "skeleton screens",
+        "webp",
+        "redis",
+        "n+1",
+        "virtualisation",
+        "cdn"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "8JsFi_ZOvio",
+          "matched": [
+            "performance fixes",
+            "skeleton screens",
+            "webp",
+            "redis",
+            "n+1",
+            "virtualisation",
+            "cdn"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-AI-010",
+      "name": "Pre-Launch Legal/Compliance Checklist",
+      "description": "Prompt-driven check of policies, consent, tracking, accessibility, claims before launch.",
+      "domain": "ai-coding",
+      "mechanism": {
+        "input": [],
+        "trigger": "pre-launch",
+        "output": "reduced legal exposure"
+      },
+      "technologies": [
+        "chatgpt",
+        "claude"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhGoJJCqIb_",
+        "gaWJ7JPYFk4"
+      ],
+      "aliases": [
+        "legal checklist",
+        "compliance",
+        "policies, consent",
+        "get sued"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhGoJJCqIb_",
+          "matched": [
+            "compliance",
+            "policies, consent",
+            "get sued"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gaWJ7JPYFk4",
+          "matched": [
+            "compliance"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-ANIM-001",
+      "name": "Code-Rendered Animation (No Video Model)",
+      "description": "Animation generated as code (Canvas/SVG/three.js/Remotion) and rendered, instead of a video model.",
+      "domain": "animation-motion",
+      "mechanism": {
+        "input": [],
+        "trigger": "prompt/script",
+        "output": "deterministic animated video"
+      },
+      "technologies": [
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "elevenlabs",
+        "ffmpeg",
+        "lottie",
+        "remotion",
+        "three.js"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "6_MrVEXM06E",
+        "DhDRcVjN9AM",
+        "DhR-3qwxFGy",
+        "DhXnZ0qgwlm",
+        "DhcFn48gVcJ"
+      ],
+      "aliases": [
+        "code-drawn",
+        "code animation",
+        "code-animated",
+        "rendered frame-by-frame",
+        "no video model",
+        "animation styles, all code"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "code animation",
+            "code-animated"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhDRcVjN9AM",
+          "matched": [
+            "code animation",
+            "no video model"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhR-3qwxFGy",
+          "matched": [
+            "code-drawn"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhXnZ0qgwlm",
+          "matched": [
+            "no video model",
+            "animation styles, all code"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcFn48gVcJ",
+          "matched": [
+            "code-drawn"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-ANIM-002",
+      "name": "Style-Menu Specimen Grids",
+      "description": "Present N named variants of one thing in a numbered grid so style becomes a selectable menu.",
+      "domain": "animation-motion",
+      "mechanism": {
+        "input": [],
+        "trigger": "comparison",
+        "output": "named, reusable style options"
+      },
+      "technologies": [
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "elevenlabs",
+        "expo",
+        "ffmpeg",
+        "figma",
+        "gemini",
+        "higgsfield",
+        "lottie"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "1x38WvVdvO8",
+        "5f6LW1V72Do",
+        "Df3BsGshhwq",
+        "DfC09EUBJwJ",
+        "Dfym_jPRnH7",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "DhXnZ0qgwlm",
+        "DhZwbMQxax0",
+        "DhcFn48gVcJ",
+        "DhcSMF-xDhd",
+        "UUVVz6AmLn4",
+        "eQEkqBqFF6s",
+        "kEXtgrjOxlM",
+        "t0-chnMIDQM",
+        "vOZ93oivUVQ"
+      ],
+      "aliases": [
+        "specimen grid",
+        "style menu",
+        "named styles",
+        "ways to"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "1x38WvVdvO8",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "5f6LW1V72Do",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "Df3BsGshhwq",
+          "matched": [
+            "named styles"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfC09EUBJwJ",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dfym_jPRnH7",
+          "matched": [
+            "style menu"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhR-3qwxFGy",
+          "matched": [
+            "specimen grid",
+            "named styles",
+            "ways to"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhUj0QZx38l",
+          "matched": [
+            "specimen grid",
+            "ways to"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhXnZ0qgwlm",
+          "matched": [
+            "style menu"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhZwbMQxax0",
+          "matched": [
+            "specimen grid",
+            "ways to"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcFn48gVcJ",
+          "matched": [
+            "specimen grid",
+            "ways to"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "specimen grid",
+            "ways to"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "UUVVz6AmLn4",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "eQEkqBqFF6s",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "kEXtgrjOxlM",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "t0-chnMIDQM",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "vOZ93oivUVQ",
+          "matched": [
+            "ways to"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-ANIM-003",
+      "name": "Frame-Rate as Style Identity",
+      "description": "Deliberate frame rate (8/12/16/24fps) as part of an animation style's identity.",
+      "domain": "animation-motion",
+      "mechanism": {
+        "input": [],
+        "trigger": "style selection",
+        "output": "recognisable motion character"
+      },
+      "technologies": [
+        "blender",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "elevenlabs",
+        "higgsfield",
+        "remotion",
+        "three.js"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "6_MrVEXM06E",
+        "DfFGLzcon-T",
+        "DhDRcVjN9AM",
+        "DhH2XMYCUnW",
+        "DhQU2FijVt1",
+        "OtbLL6OBNE4"
+      ],
+      "aliases": [
+        "frame rate",
+        "fps",
+        "12fps",
+        "8fps",
+        "24fps"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "frame rate"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfFGLzcon-T",
+          "matched": [
+            "fps"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhDRcVjN9AM",
+          "matched": [
+            "frame rate"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhH2XMYCUnW",
+          "matched": [
+            "fps"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhQU2FijVt1",
+          "matched": [
+            "frame rate",
+            "fps",
+            "12fps",
+            "8fps",
+            "24fps"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "OtbLL6OBNE4",
+          "matched": [
+            "fps"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-ANIM-004",
+      "name": "Voiceover-Synced Animation",
+      "description": "Animation timed to narration via transcript/SRT timestamps.",
+      "domain": "animation-motion",
+      "mechanism": {
+        "input": [],
+        "trigger": "narration track",
+        "output": "synced explainer video"
+      },
+      "technologies": [
+        "blender",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "elevenlabs",
+        "figma",
+        "gemini",
+        "remotion",
+        "three.js"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "6_MrVEXM06E",
+        "ZxaMmG71g8c",
+        "g9xoKm5DEeU"
+      ],
+      "aliases": [
+        "voiceover sync",
+        "voiceover-synced",
+        "srt",
+        "word-level transcript"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "voiceover sync",
+            "voiceover-synced",
+            "srt"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ZxaMmG71g8c",
+          "matched": [
+            "voiceover sync",
+            "voiceover-synced",
+            "srt"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "g9xoKm5DEeU",
+          "matched": [
+            "word-level transcript"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-ANIM-005",
+      "name": "Storyboard-First Video Production",
+      "description": "Approve a numbered storyboard/scene plan before building, then add sound last.",
+      "domain": "animation-motion",
+      "mechanism": {
+        "input": [],
+        "trigger": "production start",
+        "output": "controlled video build"
+      },
+      "technologies": [
+        "blender",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "elevenlabs",
+        "figma",
+        "remotion",
+        "suno"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "6_MrVEXM06E",
+        "cDb-wPq0Iyk",
+        "g9xoKm5DEeU",
+        "wRQjaZg6RKk"
+      ],
+      "aliases": [
+        "storyboard",
+        "scene plan",
+        "numbered storyboard"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "storyboard"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "cDb-wPq0Iyk",
+          "matched": [
+            "storyboard",
+            "numbered storyboard"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "g9xoKm5DEeU",
+          "matched": [
+            "scene plan"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "wRQjaZg6RKk",
+          "matched": [
+            "storyboard"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-ANIM-006",
+      "name": "Reference-Frame Style Extraction",
+      "description": "Measure reference videos frame-by-frame to extract a reusable style bible/skill.",
+      "domain": "animation-motion",
+      "mechanism": {
+        "input": [],
+        "trigger": "reference set",
+        "output": "reproducible style system"
+      },
+      "technologies": [
+        "blender",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "elevenlabs",
+        "figma",
+        "gemini",
+        "remotion",
+        "three.js",
+        "webgl",
+        "yt-dlp"
+      ],
+      "complexity": "high",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "OtbLL6OBNE4",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "g9xoKm5DEeU",
+        "kEXtgrjOxlM",
+        "ol51oxOzOi4",
+        "wRQjaZg6RKk"
+      ],
+      "aliases": [
+        "frame-by-frame",
+        "reference videos",
+        "style bible",
+        "measure 20",
+        "analyse 14",
+        "analyzing 14",
+        "32,000 frames"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "OtbLL6OBNE4",
+          "matched": [
+            "frame-by-frame",
+            "style bible",
+            "measure 20",
+            "32,000 frames"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "frame-by-frame"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RsUVvO-knGo",
+          "matched": [
+            "frame-by-frame"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "g9xoKm5DEeU",
+          "matched": [
+            "frame-by-frame",
+            "reference videos"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "kEXtgrjOxlM",
+          "matched": [
+            "frame-by-frame",
+            "reference videos"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ol51oxOzOi4",
+          "matched": [
+            "reference videos",
+            "32,000 frames"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "wRQjaZg6RKk",
+          "matched": [
+            "frame-by-frame"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-ANIM-007",
+      "name": "Sound Design for Motion Graphics",
+      "description": "Add designed SFX/music so motion graphics feel finished; tooling to source licensed sounds.",
+      "domain": "animation-motion",
+      "mechanism": {
+        "input": [],
+        "trigger": "edit stage",
+        "output": "audible motion feedback"
+      },
+      "technologies": [
+        "blender",
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "elevenlabs",
+        "expo",
+        "figma",
+        "gemini",
+        "react",
+        "remotion",
+        "suno"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "1x38WvVdvO8",
+        "6_MrVEXM06E",
+        "DfFGLzcon-T",
+        "DhH2XMYCUnW",
+        "DhX6N4coHyk",
+        "Duv4RQZVtSo",
+        "ZxaMmG71g8c",
+        "aq-qxoXvpes",
+        "cDb-wPq0Iyk",
+        "g9xoKm5DEeU",
+        "kEXtgrjOxlM",
+        "wRQjaZg6RKk"
+      ],
+      "aliases": [
+        "sound effects",
+        "sfx",
+        "sound design",
+        "earshot"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "1x38WvVdvO8",
+          "matched": [
+            "sound effects"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "sound effects"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "DfFGLzcon-T",
+          "matched": [
+            "sfx"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhH2XMYCUnW",
+          "matched": [
+            "sound effects",
+            "sfx",
+            "earshot"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhX6N4coHyk",
+          "matched": [
+            "sound design"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Duv4RQZVtSo",
+          "matched": [
+            "sound effects"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "ZxaMmG71g8c",
+          "matched": [
+            "sound effects",
+            "sfx",
+            "sound design"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "aq-qxoXvpes",
+          "matched": [
+            "sound effects",
+            "sfx"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "cDb-wPq0Iyk",
+          "matched": [
+            "sound effects",
+            "sfx",
+            "sound design"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "g9xoKm5DEeU",
+          "matched": [
+            "sound design"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "kEXtgrjOxlM",
+          "matched": [
+            "sfx"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "wRQjaZg6RKk",
+          "matched": [
+            "sound effects",
+            "sfx"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-MK-001",
+      "name": "Comment-Gated Lead Magnets",
+      "description": "Gate prompts/resources behind a keyword comment to drive engagement and capture leads.",
+      "domain": "marketing-content",
+      "mechanism": {
+        "input": [],
+        "trigger": "post publish",
+        "output": "comments + lead capture"
+      },
+      "technologies": [
+        "blender",
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "ffmpeg",
+        "figma",
+        "framer motion",
+        "gemini",
+        "higgsfield",
+        "react"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "8JsFi_ZOvio",
+        "DfybnbITXu0",
+        "Dfym_jPRnH7",
+        "Dg2GAkOh_MM",
+        "DgiB6tJs5LE",
+        "Dgtu1cRyLXi",
+        "DhGoJJCqIb_",
+        "DhQU2FijVt1",
+        "DhSZ8pizkZl",
+        "DhUfLNXBP1G",
+        "DhVGcDlgVon",
+        "DhXnvnPBoR1",
+        "PQucl9LBAQ8",
+        "ZxaMmG71g8c",
+        "gaWJ7JPYFk4",
+        "oDaixpTfUHk",
+        "ol51oxOzOi4"
+      ],
+      "aliases": [
+        "comment-gated",
+        "lead magnet",
+        "commenting",
+        "comment '",
+        "comment \""
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "8JsFi_ZOvio",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfybnbITXu0",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dfym_jPRnH7",
+          "matched": [
+            "comment-gated",
+            "commenting"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dg2GAkOh_MM",
+          "matched": [
+            "lead magnet"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgiB6tJs5LE",
+          "matched": [
+            "comment-gated"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dgtu1cRyLXi",
+          "matched": [
+            "lead magnet",
+            "commenting"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhGoJJCqIb_",
+          "matched": [
+            "lead magnet"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhQU2FijVt1",
+          "matched": [
+            "comment-gated"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhSZ8pizkZl",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "DhUfLNXBP1G",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "DhVGcDlgVon",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "DhXnvnPBoR1",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "PQucl9LBAQ8",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ZxaMmG71g8c",
+          "matched": [
+            "lead magnet"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gaWJ7JPYFk4",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "oDaixpTfUHk",
+          "matched": [
+            "commenting"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ol51oxOzOi4",
+          "matched": [
+            "lead magnet"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-MK-002",
+      "name": "Human-Voice / Anti-AI-Writing Editing",
+      "description": "Remove AI-writing tells using documented style signals so text reads human.",
+      "domain": "marketing-content",
+      "mechanism": {
+        "input": [],
+        "trigger": "draft text",
+        "output": "natural-sounding copy"
+      },
+      "technologies": [
+        "claude"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Dg_mSjVsBZR",
+        "DgsY_L_yGjK",
+        "UUVVz6AmLn4",
+        "oDaixpTfUHk"
+      ],
+      "aliases": [
+        "humanizer",
+        "human-voice",
+        "ai writing",
+        "writing tells",
+        "watermark"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dg_mSjVsBZR",
+          "matched": [
+            "humanizer",
+            "human-voice",
+            "ai writing",
+            "writing tells"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgsY_L_yGjK",
+          "matched": [
+            "humanizer",
+            "watermark"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "UUVVz6AmLn4",
+          "matched": [
+            "ai writing"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "oDaixpTfUHk",
+          "matched": [
+            "humanizer"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-MK-003",
+      "name": "Hook-First Short-Form Structure",
+      "description": "Open with a sharp hook/problem, demonstrate named levers, close with CTA.",
+      "domain": "marketing-content",
+      "mechanism": {
+        "input": [],
+        "trigger": "video start",
+        "output": "retained attention"
+      },
+      "technologies": [
+        "blender",
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "composio",
+        "css",
+        "elevenlabs",
+        "ffmpeg",
+        "figma",
+        "firecrawl",
+        "lottie"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "CX-8UwttDUc",
+        "Dge0Yz6g7PZ",
+        "DhXnZ0qgwlm",
+        "Dha4nHfovpc",
+        "DhbFapateJF",
+        "DhcFn48gVcJ",
+        "DhcSMF-xDhd",
+        "Meun2jweYZo",
+        "OtbLL6OBNE4",
+        "QrL8yWt7HMM",
+        "ZFMkX0WAiC4",
+        "ag5ziGt4NR8",
+        "vOZ93oivUVQ",
+        "vbNXhtxBNUc"
+      ],
+      "aliases": [
+        "opening hook",
+        "hook-first",
+        "hook →"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "CX-8UwttDUc",
+          "matched": [
+            "hook →"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dge0Yz6g7PZ",
+          "matched": [
+            "opening hook"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhXnZ0qgwlm",
+          "matched": [
+            "opening hook"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dha4nHfovpc",
+          "matched": [
+            "opening hook"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhbFapateJF",
+          "matched": [
+            "opening hook",
+            "hook →"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcFn48gVcJ",
+          "matched": [
+            "opening hook"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "opening hook"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Meun2jweYZo",
+          "matched": [
+            "hook →"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "OtbLL6OBNE4",
+          "matched": [
+            "hook-first"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "QrL8yWt7HMM",
+          "matched": [
+            "opening hook"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ZFMkX0WAiC4",
+          "matched": [
+            "hook →"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ag5ziGt4NR8",
+          "matched": [
+            "hook →"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vOZ93oivUVQ",
+          "matched": [
+            "hook →"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vbNXhtxBNUc",
+          "matched": [
+            "hook →"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-MK-004",
+      "name": "Interactive Proposal Flipbooks",
+      "description": "Turn PDF proposals into trackable interactive flipbooks with embedded media/forms.",
+      "domain": "marketing-content",
+      "mechanism": {
+        "input": [],
+        "trigger": "send proposal",
+        "output": "measured client engagement"
+      },
+      "technologies": [
+        "anime.js",
+        "babylon.js",
+        "claude",
+        "claude code",
+        "gsap",
+        "lenis",
+        "lottie",
+        "p5.js",
+        "pixijs",
+        "react",
+        "react three fiber",
+        "rive"
+      ],
+      "complexity": "low",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DgaprhGxfsr",
+        "gN6wl-OX8-Q",
+        "lI1MSx8LlLM"
+      ],
+      "aliases": [
+        "flipbook",
+        "flipsnack",
+        "proposal"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DgaprhGxfsr",
+          "matched": [
+            "proposal"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "gN6wl-OX8-Q",
+          "matched": [
+            "proposal"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "lI1MSx8LlLM",
+          "matched": [
+            "flipbook",
+            "flipsnack",
+            "proposal"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-MK-005",
+      "name": "Prompt Libraries With Previews",
+      "description": "Curated prompt galleries organised by use case with result previews before spending tokens.",
+      "domain": "marketing-content",
+      "mechanism": {
+        "input": [],
+        "trigger": "browsing",
+        "output": "faster style selection"
+      },
+      "technologies": [
+        "blender",
+        "canvas",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "three.js",
+        "webgl"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "0phrAAtpfiY",
+        "DfLKZF7usQe",
+        "RaGn-CAHCPo",
+        "ZxaMmG71g8c",
+        "iUY_UQDmDqA"
+      ],
+      "aliases": [
+        "prompt library",
+        "prompt motion",
+        "gallery of",
+        "previews first"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "0phrAAtpfiY",
+          "matched": [
+            "prompt motion",
+            "gallery of",
+            "previews first"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DfLKZF7usQe",
+          "matched": [
+            "prompt library"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "RaGn-CAHCPo",
+          "matched": [
+            "prompt motion",
+            "gallery of"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ZxaMmG71g8c",
+          "matched": [
+            "prompt library"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "iUY_UQDmDqA",
+          "matched": [
+            "prompt library"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-MK-006",
+      "name": "Faceless Documentary/Explainer Pipelines",
+      "description": "End-to-end pipeline: research, script, voiceover, code visuals, assembly for faceless channels.",
+      "domain": "marketing-content",
+      "mechanism": {
+        "input": [],
+        "trigger": "topic input",
+        "output": "finished explainer video"
+      },
+      "technologies": [
+        "chatgpt",
+        "claude",
+        "claude code",
+        "elevenlabs",
+        "gemini"
+      ],
+      "complexity": "high",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DfFGLzcon-T",
+        "kEXtgrjOxlM",
+        "vbNXhtxBNUc",
+        "wRQjaZg6RKk"
+      ],
+      "aliases": [
+        "documentary",
+        "faceless",
+        "explainer video",
+        "master prompt"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DfFGLzcon-T",
+          "matched": [
+            "documentary"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "kEXtgrjOxlM",
+          "matched": [
+            "faceless",
+            "master prompt"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vbNXhtxBNUc",
+          "matched": [
+            "documentary"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "wRQjaZg6RKk",
+          "matched": [
+            "documentary"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-OT-001",
+      "name": "Gesture & Edge Controls",
+      "description": "Device edges/gestures/shake as controls beyond the standard pointer/tap surface.",
+      "domain": "other",
+      "mechanism": {
+        "input": [],
+        "trigger": "gesture",
+        "output": "novel input channel"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "6cSkyeH_jl4",
+        "DgiB6tJs5LE",
+        "DgsJZzqsIVx",
+        "Dgtu1cRyLXi",
+        "DhSZ8pizkZl",
+        "DhX6N4coHyk",
+        "Duv4RQZVtSo"
+      ],
+      "aliases": [
+        "trackpad",
+        "gesture",
+        "hold a key",
+        "accelerometer",
+        "shake"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6cSkyeH_jl4",
+          "matched": [
+            "trackpad",
+            "gesture",
+            "hold a key"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgiB6tJs5LE",
+          "matched": [
+            "shake"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgsJZzqsIVx",
+          "matched": [
+            "gesture",
+            "accelerometer",
+            "shake"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dgtu1cRyLXi",
+          "matched": [
+            "gesture"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhSZ8pizkZl",
+          "matched": [
+            "gesture"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhX6N4coHyk",
+          "matched": [
+            "gesture"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Duv4RQZVtSo",
+          "matched": [
+            "gesture"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-OT-002",
+      "name": "Desktop Companion Characters",
+      "description": "Animated character living on the desktop prompting breaks/focus.",
+      "domain": "other",
+      "mechanism": {
+        "input": [],
+        "trigger": "idle time",
+        "output": "ambient wellness nudges"
+      },
+      "technologies": [],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "DfoKAmLO2Oj",
+        "Dfvask1IEgM"
+      ],
+      "aliases": [
+        "desk buddy",
+        "desktop companion",
+        "desk-setup"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DfoKAmLO2Oj",
+          "matched": [
+            "desk-setup"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dfvask1IEgM",
+          "matched": [
+            "desk buddy"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-OT-003",
+      "name": "One-Platform Bundled Deployment",
+      "description": "Hosting, database, auth and API bundled with GitHub deploy and rollback.",
+      "domain": "other",
+      "mechanism": {
+        "input": [],
+        "trigger": "deploy",
+        "output": "shipped app with less glue"
+      },
+      "technologies": [
+        "aws amplify",
+        "canvas",
+        "claude",
+        "claude code",
+        "lovart",
+        "next.js",
+        "postgresql",
+        "supabase",
+        "vercel"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhSy0fKzI93",
+        "eQEkqBqFF6s"
+      ],
+      "aliases": [
+        "amplify",
+        "hosting +",
+        "one-click rollback",
+        "framework auto-detection"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhSy0fKzI93",
+          "matched": [
+            "amplify",
+            "hosting +",
+            "one-click rollback",
+            "framework auto-detection"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "eQEkqBqFF6s",
+          "matched": [
+            "amplify"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-001",
+      "name": "Magnetic Cursor Interaction",
+      "description": "Interactive element is attracted toward the pointer, signalling clickability through proximity.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "pointer proximity",
+        "output": "element leans to cursor"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "gsap",
+        "webgl"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "Dgq1SwyiTUR",
+        "DhQghd8CJpE",
+        "DhUj0QZx38l"
+      ],
+      "aliases": [
+        "magnetic cursor",
+        "magnetic snap",
+        "magnetic type",
+        "magnetic button"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dgq1SwyiTUR",
+          "matched": [
+            "magnetic type"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhQghd8CJpE",
+          "matched": [
+            "magnetic button"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhUj0QZx38l",
+          "matched": [
+            "magnetic snap"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-002",
+      "name": "Cursor Trail & Pointer Effects",
+      "description": "The pointer leaves trails/rings/ripples or reveals content, making pointing itself a designed surface.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "pointer move/click",
+        "output": "visible pointer feedback"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "gsap",
+        "webgl"
+      ],
+      "complexity": "low",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Dgq1SwyiTUR",
+        "DhUj0QZx38l"
+      ],
+      "aliases": [
+        "cursor effect",
+        "dot trail",
+        "lag ring",
+        "gooey follow",
+        "click ripple",
+        "spotlight reveal"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dgq1SwyiTUR",
+          "matched": [
+            "spotlight reveal"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhUj0QZx38l",
+          "matched": [
+            "cursor effect",
+            "dot trail",
+            "lag ring",
+            "gooey follow",
+            "click ripple"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-003",
+      "name": "Animated Loading States",
+      "description": "Designed waiting feedback (rings, skeletons, morphs) instead of a generic spinner.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "async wait",
+        "output": "perceived progress"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "css",
+        "lottie",
+        "next.js",
+        "react"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "DghPd8WTK7o",
+        "DhR-3qwxFGy",
+        "DhSZ8pizkZl",
+        "DhcFn48gVcJ",
+        "DhcSMF-xDhd"
+      ],
+      "aliases": [
+        "loading animation",
+        "loading state",
+        "loader",
+        "skeleton sweep",
+        "skeleton screen"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DghPd8WTK7o",
+          "matched": [
+            "loader"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhR-3qwxFGy",
+          "matched": [
+            "loader"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhSZ8pizkZl",
+          "matched": [
+            "loader"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcFn48gVcJ",
+          "matched": [
+            "loading state",
+            "loader",
+            "skeleton sweep"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "loader"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-004",
+      "name": "AI Thinking Indicators",
+      "description": "Wait-state animation specific to model processing, communicating that the AI is working.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "model processing",
+        "output": "legible AI wait"
+      },
+      "technologies": [
+        "canvas",
+        "css"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhR-3qwxFGy"
+      ],
+      "aliases": [
+        "ai thinking",
+        "thinking indicator",
+        "token stream",
+        "pulse core"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhR-3qwxFGy",
+          "matched": [
+            "ai thinking",
+            "token stream",
+            "pulse core"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-005",
+      "name": "Pull-to-Refresh Microinteraction",
+      "description": "Refresh gesture modelled on a real pulling action (seatbelt, guitar string) for tactile delight.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "pull gesture",
+        "output": "refresh with physical metaphor"
+      },
+      "technologies": [
+        "claude"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "DhSZ8pizkZl"
+      ],
+      "aliases": [
+        "pull-to-refresh"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhSZ8pizkZl",
+          "matched": [
+            "pull-to-refresh"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-006",
+      "name": "Animated Number Counters",
+      "description": "Metrics animate between values (odometer, flip, scramble) so change is felt, not just read.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "value change",
+        "output": "legible data transition"
+      },
+      "technologies": [
+        "canvas",
+        "css",
+        "lottie"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Df3BsGshhwq",
+        "DhB18uut7Kn",
+        "DhcFn48gVcJ",
+        "DhcSMF-xDhd"
+      ],
+      "aliases": [
+        "number animation",
+        "odometer",
+        "count up",
+        "animated number",
+        "delta badge"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Df3BsGshhwq",
+          "matched": [
+            "odometer"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhB18uut7Kn",
+          "matched": [
+            "odometer"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcFn48gVcJ",
+          "matched": [
+            "odometer"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "odometer",
+            "count up",
+            "delta badge"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-007",
+      "name": "Themed Toggle Switches",
+      "description": "Binary control rendered as a tiny themed world with a state-change story.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "tap toggle",
+        "output": "expressive on/off feedback"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "css"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "source_reels": [
+        "DfybnbITXu0",
+        "DhQghd8CJpE"
+      ],
+      "aliases": [
+        "toggle switch",
+        "toggle squash",
+        "themed toggle"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DfybnbITXu0",
+          "matched": [
+            "themed toggle"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhQghd8CJpE",
+          "matched": [
+            "toggle squash"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-008",
+      "name": "Physics-Based UI Motion",
+      "description": "Elements move with spring/gravity/fluid simulation so interfaces feel physical.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "interaction",
+        "output": "tactile, weighty motion"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "css",
+        "gsap",
+        "react",
+        "shadcn",
+        "webgl"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "DfybnbITXu0",
+        "Dge0Yz6g7PZ",
+        "DgiB6tJs5LE",
+        "Dgq1SwyiTUR",
+        "DhB18uut7Kn",
+        "DhSZ8pizkZl",
+        "DhUj0QZx38l",
+        "iUY_UQDmDqA"
+      ],
+      "aliases": [
+        "spring physics",
+        "physics-based",
+        "spring",
+        "gravity",
+        "liquid distortion",
+        "gooey"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DfybnbITXu0",
+          "matched": [
+            "spring"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dge0Yz6g7PZ",
+          "matched": [
+            "physics-based",
+            "spring",
+            "gravity"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgiB6tJs5LE",
+          "matched": [
+            "gravity"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dgq1SwyiTUR",
+          "matched": [
+            "spring",
+            "gravity",
+            "liquid distortion"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhB18uut7Kn",
+          "matched": [
+            "spring"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhSZ8pizkZl",
+          "matched": [
+            "spring"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhUj0QZx38l",
+          "matched": [
+            "spring",
+            "gooey"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "iUY_UQDmDqA",
+          "matched": [
+            "liquid distortion"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-009",
+      "name": "Scroll-Triggered Animation",
+      "description": "Content animates as the user scrolls, pacing narrative reveal.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "scroll position",
+        "output": "progressive reveal"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "claude code",
+        "webgl"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "9EV68rINQ48",
+        "Dg2GAkOh_MM",
+        "mImbbszCjCI"
+      ],
+      "aliases": [
+        "scroll-triggered",
+        "scroll effect",
+        "pour scroll",
+        "scroll animation",
+        "scrollcraft"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "9EV68rINQ48",
+          "matched": [
+            "scroll-triggered"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dg2GAkOh_MM",
+          "matched": [
+            "pour scroll"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "mImbbszCjCI",
+          "matched": [
+            "scroll animation",
+            "scrollcraft"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-010",
+      "name": "Dynamic Typography Transitions",
+      "description": "Headline text enters/changes through named motion treatments (typewriter, scramble, stagger).",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "content change",
+        "output": "expressive text transition"
+      },
+      "technologies": [
+        "blender",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "elevenlabs",
+        "figma",
+        "remotion",
+        "suno"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Df3BsGshhwq",
+        "cDb-wPq0Iyk",
+        "g9xoKm5DEeU"
+      ],
+      "aliases": [
+        "text animation",
+        "typography transition",
+        "typewriter",
+        "scramble decode",
+        "mask rise",
+        "word stagger"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Df3BsGshhwq",
+          "matched": [
+            "typewriter",
+            "scramble decode",
+            "mask rise",
+            "word stagger"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "cDb-wPq0Iyk",
+          "matched": [
+            "text animation"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "g9xoKm5DEeU",
+          "matched": [
+            "text animation"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-011",
+      "name": "Typographic Treatment Menus",
+      "description": "Same word rendered in many named type treatments; typography as a selectable style layer.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "style selection",
+        "output": "distinct type identity"
+      },
+      "technologies": [
+        "canvas",
+        "css",
+        "lottie"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhZwbMQxax0",
+        "DhcFn48gVcJ"
+      ],
+      "aliases": [
+        "type style",
+        "typographic treatment",
+        "halftone",
+        "blackletter",
+        "reeded glass"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhZwbMQxax0",
+          "matched": [
+            "type style",
+            "typographic treatment",
+            "halftone",
+            "blackletter",
+            "reeded glass"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcFn48gVcJ",
+          "matched": [
+            "halftone"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-012",
+      "name": "Glassmorphism Navigation",
+      "description": "Translucent blurred panels for navigation/chrome, expanding from icons to full workspace.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "hover/click",
+        "output": "layered translucent navigation"
+      },
+      "technologies": [
+        "canvas",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "elevenlabs",
+        "react",
+        "remotion",
+        "webgl"
+      ],
+      "complexity": "low",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "6_MrVEXM06E",
+        "Dg2GAkOh_MM",
+        "DgC6ruhT2NZ",
+        "DgiB6tJs5LE"
+      ],
+      "aliases": [
+        "glassmorphism",
+        "glass sidebar",
+        "liquid glass"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "6_MrVEXM06E",
+          "matched": [
+            "liquid glass"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Dg2GAkOh_MM",
+          "matched": [
+            "liquid glass"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgC6ruhT2NZ",
+          "matched": [
+            "glassmorphism",
+            "glass sidebar"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgiB6tJs5LE",
+          "matched": [
+            "liquid glass"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-013",
+      "name": "Drag-and-Drop Planning",
+      "description": "Direct manipulation of calendar/planner items with immediate outcome feedback.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "drag item",
+        "output": "visible plan outcome"
+      },
+      "technologies": [],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhW3sgxBaEz"
+      ],
+      "aliases": [
+        "drag-and-drop",
+        "drag 4 leave",
+        "drag-and-drop leave"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhW3sgxBaEz",
+          "matched": [
+            "drag-and-drop",
+            "drag 4 leave",
+            "drag-and-drop leave"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-014",
+      "name": "Visual Product Builder With Live Price",
+      "description": "Configure a product visually layer-by-layer while price updates in real time.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "option selection",
+        "output": "configured product + price"
+      },
+      "technologies": [],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhUgonLgdmj"
+      ],
+      "aliases": [
+        "visual builder",
+        "live price",
+        "build your ice cream",
+        "live pricing"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhUgonLgdmj",
+          "matched": [
+            "visual builder",
+            "live price",
+            "build your ice cream"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-015",
+      "name": "State-Morphing Authentication Flow",
+      "description": "Auth states (locked/checking/unlocked) shown as one morphing object rather than separate screens.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "code entry",
+        "output": "legible auth state"
+      },
+      "technologies": [
+        "framer motion",
+        "react"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DhUfLNXBP1G"
+      ],
+      "aliases": [
+        "otp",
+        "padlock",
+        "locked → checking",
+        "unlocked"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhUfLNXBP1G",
+          "matched": [
+            "otp",
+            "padlock",
+            "locked → checking",
+            "unlocked"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-016",
+      "name": "Skeuomorphic Delight Microinteractions",
+      "description": "Real-world object metaphors (receipt tear, light switch) as shareable interface moments.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "user action",
+        "output": "delightful physical feedback"
+      },
+      "technologies": [
+        "claude",
+        "figma",
+        "higgsfield"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DgdYBSSPhPP",
+        "DhX6N4coHyk",
+        "Duv4RQZVtSo",
+        "t0-chnMIDQM"
+      ],
+      "aliases": [
+        "skeuomorphic",
+        "receipt print",
+        "tear receipt",
+        "micro-animation"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DgdYBSSPhPP",
+          "matched": [
+            "skeuomorphic",
+            "receipt print"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhX6N4coHyk",
+          "matched": [
+            "receipt print",
+            "tear receipt"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Duv4RQZVtSo",
+          "matched": [
+            "skeuomorphic"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "t0-chnMIDQM",
+          "matched": [
+            "micro-animation"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-017",
+      "name": "Progressive Disclosure & One-Action Screens",
+      "description": "Reveal complexity gradually; one primary action per screen to reduce cognitive load.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "screen flow",
+        "output": "lower decision friction"
+      },
+      "technologies": [
+        "claude",
+        "claude code",
+        "expo",
+        "gemini"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "qzQT1K8Z0yM",
+        "vOZ93oivUVQ"
+      ],
+      "aliases": [
+        "progressive disclosure",
+        "one action per page",
+        "don't make people think"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "qzQT1K8Z0yM",
+          "matched": [
+            "progressive disclosure"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vOZ93oivUVQ",
+          "matched": [
+            "progressive disclosure",
+            "one action per page",
+            "don't make people think"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-018",
+      "name": "Accent Discipline (60-30-10)",
+      "description": "Reserve a single accent colour for interactive elements within a 60-30-10 palette.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "design system",
+        "output": "scannable click targets"
+      },
+      "technologies": [
+        "claude",
+        "claude code"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "mImbbszCjCI"
+      ],
+      "aliases": [
+        "60-30-10",
+        "highlighter rule",
+        "one accent"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "mImbbszCjCI",
+          "matched": [
+            "60-30-10",
+            "highlighter rule",
+            "one accent"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-019",
+      "name": "Before/After Comparison Divider",
+      "description": "Draggable divider comparing two states of an image/hero in place.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "drag divider",
+        "output": "direct visual comparison"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "css",
+        "gsap",
+        "webgl"
+      ],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "Dgq1SwyiTUR",
+        "DhB18uut7Kn",
+        "iUY_UQDmDqA"
+      ],
+      "aliases": [
+        "before/after divider",
+        "before/after hero",
+        "before/after comparison",
+        "comparison divider"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "Dgq1SwyiTUR",
+          "matched": [
+            "before/after hero"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhB18uut7Kn",
+          "matched": [
+            "before/after comparison"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "iUY_UQDmDqA",
+          "matched": [
+            "before/after divider",
+            "before/after hero"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-020",
+      "name": "Interactive 404 / Living Error Pages",
+      "description": "Error page as a playful simulated environment (water, fish, shake) instead of a dead end.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "error state",
+        "output": "memorable recovery moment"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "claude code",
+        "three.js",
+        "webgl"
+      ],
+      "complexity": "high",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "DgiB6tJs5LE",
+        "DgsJZzqsIVx"
+      ],
+      "aliases": [
+        "404 page",
+        "living ui",
+        "water physics",
+        "sank"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DgiB6tJs5LE",
+          "matched": [
+            "404 page",
+            "living ui",
+            "water physics",
+            "sank"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DgsJZzqsIVx",
+          "matched": [
+            "living ui",
+            "sank"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-021",
+      "name": "Dashboard Data Visualisation Patterns",
+      "description": "KPI cards, charts and tables composed for at-a-glance operational reading.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "data load",
+        "output": "scannable metrics"
+      },
+      "technologies": [
+        "anime.js",
+        "canvas",
+        "claude",
+        "css",
+        "next.js",
+        "react",
+        "shadcn"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "DfC09EUBJwJ",
+        "DghPd8WTK7o",
+        "DhB18uut7Kn",
+        "DhcSMF-xDhd",
+        "H98apzTjz9U"
+      ],
+      "aliases": [
+        "dashboard ui",
+        "dashboard design",
+        "dashboard animation",
+        "data visualisation",
+        "data visualization",
+        "kpi",
+        "chart selection"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DfC09EUBJwJ",
+          "matched": [
+            "dashboard design",
+            "chart selection"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DghPd8WTK7o",
+          "matched": [
+            "dashboard animation",
+            "kpi"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhB18uut7Kn",
+          "matched": [
+            "kpi"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhcSMF-xDhd",
+          "matched": [
+            "kpi"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "H98apzTjz9U",
+          "matched": [
+            "data visualisation"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-022",
+      "name": "Themed Ambient Dashboards",
+      "description": "Planner/dashboard whose theme/world changes with time of day or season to sustain habit use.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "time/context change",
+        "output": "ambient personal dashboard"
+      },
+      "technologies": [
+        "chatgpt",
+        "claude",
+        "claude code",
+        "css",
+        "figma",
+        "higgsfield"
+      ],
+      "complexity": "medium",
+      "reusability": "context-dependent",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "DhB18uut7Kn",
+        "DhGoJJCqIb_",
+        "DhLxAIrhddp",
+        "DhNUfQFxLMq",
+        "DhTZ5Gayl9F",
+        "DhVayFsq9ly",
+        "DhXnvnPBoR1",
+        "t0-chnMIDQM"
+      ],
+      "aliases": [
+        "theme shifts",
+        "cozy planner",
+        "life planner",
+        "habit"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "DhB18uut7Kn",
+          "matched": [
+            "habit"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhGoJJCqIb_",
+          "matched": [
+            "habit"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhLxAIrhddp",
+          "matched": [
+            "habit"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhNUfQFxLMq",
+          "matched": [
+            "habit"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "DhTZ5Gayl9F",
+          "matched": [
+            "theme shifts",
+            "cozy planner",
+            "life planner",
+            "habit"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhVayFsq9ly",
+          "matched": [
+            "habit"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "DhXnvnPBoR1",
+          "matched": [
+            "cozy planner",
+            "life planner",
+            "habit"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "t0-chnMIDQM",
+          "matched": [
+            "habit"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-023",
+      "name": "Mascot-Led Onboarding",
+      "description": "Animated character with poses/speech bubbles guiding first-run experience.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "first run",
+        "output": "friendly guided onboarding"
+      },
+      "technologies": [
+        "canvas",
+        "claude",
+        "claude code",
+        "composio",
+        "expo",
+        "ffmpeg",
+        "figma",
+        "firecrawl",
+        "higgsfield",
+        "perplexity",
+        "playwright",
+        "posthog"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 93,
+      "source_reels": [
+        "1x38WvVdvO8",
+        "Dg4pTUNTSR7",
+        "DhXnZ0qgwlm",
+        "Meun2jweYZo",
+        "ag5ziGt4NR8",
+        "t0-chnMIDQM",
+        "vOZ93oivUVQ"
+      ],
+      "aliases": [
+        "mascot",
+        "onboarding"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "1x38WvVdvO8",
+          "matched": [
+            "onboarding"
+          ],
+          "evidence_type": "inferred"
+        },
+        {
+          "reel_id": "Dg4pTUNTSR7",
+          "matched": [
+            "onboarding"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "DhXnZ0qgwlm",
+          "matched": [
+            "onboarding"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "Meun2jweYZo",
+          "matched": [
+            "onboarding"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ag5ziGt4NR8",
+          "matched": [
+            "onboarding"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "t0-chnMIDQM",
+          "matched": [
+            "mascot",
+            "onboarding"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "vOZ93oivUVQ",
+          "matched": [
+            "onboarding"
+          ],
+          "evidence_type": "demonstrated"
+        }
+      ]
+    },
+    {
+      "id": "TECH-UX-024",
+      "name": "Reference-Driven Design Generation",
+      "description": "Ground AI design generation in shipped-app reference screens to avoid generic output.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "design prompt",
+        "output": "non-generic UI output"
+      },
+      "technologies": [
+        "chatgpt",
+        "claude",
+        "figma",
+        "higgsfield"
+      ],
+      "complexity": "medium",
+      "reusability": "high",
+      "evidence_type": "demonstrated",
+      "confidence": 88,
+      "source_reels": [
+        "ZFMkX0WAiC4",
+        "ag5ziGt4NR8",
+        "t0-chnMIDQM"
+      ],
+      "aliases": [
+        "mobbin",
+        "design references",
+        "reference screens",
+        "screen design"
+      ],
+      "status": "discovered",
+      "evidence": [
+        {
+          "reel_id": "ZFMkX0WAiC4",
+          "matched": [
+            "mobbin",
+            "design references",
+            "reference screens"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "ag5ziGt4NR8",
+          "matched": [
+            "mobbin",
+            "screen design"
+          ],
+          "evidence_type": "demonstrated"
+        },
+        {
+          "reel_id": "t0-chnMIDQM",
+          "matched": [
+            "design references"
+          ],
+          "evidence_type": "inferred"
+        }
+      ]
+    }
+  ]
+}

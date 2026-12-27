@@ -2,8 +2,14 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+13 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg_mSjVsBZR](../reels/Dg_mSjVsBZR/)** — Stop Asking Claude to Humanize: Build a Human-Voice Skill From Wikipedia's AI-Writing Tells · @julianames.ai · 2026-12-15
+  - Creator shows 'humanize this text' still reads as AI, then has Claude list Wikipedia's 'Signs of AI writing', turns the tells into a reusable human-voice skill, and applies it to captions, posts and email.
+  - Tags: claude, claude-skills, ai-writing, humanizer, writing-tells, skill-creator, content-marketing
+- **[DgsY_L_yGjK](../reels/DgsY_L_yGjK/)** — Avoid AI Detection in Blogs: Watermark-Remover plus Humanizer Claude Skills · @build_andlift · 2026-12-08
+  - Two-skill Claude workflow for blog writing: guillaumemeyer/watermarks-remover strips invisible characters and AI-style signals, blader/humanizer (or a skill built from the StoryScope paper) removes writing-pattern tells.
+  - Tags: claude-skills, humanizer, ai-detection, blogging, seo-writing, github-skills, storyscope
 - **[ol51oxOzOi4](../reels/ol51oxOzOi4/)** — Claude Can Create Disney-Style Animations! 🤯 · @AmanAryaAI · 2026-12-12
   - 49-second Short by Aman Arya AI promoting Zelwa Style Kit, described as a Claude skill built by analysing 14 viral animation videos / over 32,000 frames to recreate animation styles. Setup shown in narration: paste a viral-kit link into a website, Claude extracts it and creates output from a pasted story; comment 'DISNEY' for setup prompt and 'viral book'.
   - Tags: claude-skill, ai-animation, zelwa-style-kit, viral-video, style-transfer, content-creation, shorts

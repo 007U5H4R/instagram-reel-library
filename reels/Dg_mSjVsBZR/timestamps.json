@@ -1,0 +1,183 @@
+{
+  "reel_id": "Dg_mSjVsBZR",
+  "duration_seconds": 44.0,
+  "transcript_segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "speaker": "Speaker 1",
+      "text": "S1: Stop asking Claude to humanize your writing."
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "speaker": "Speaker 1",
+      "text": "It's still going to sound like AI."
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "speaker": "Speaker 1",
+      "text": "S1: Do this instead."
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "speaker": "Speaker 1",
+      "text": "Open Claude, type..."
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "speaker": "Speaker 1",
+      "text": "S1: Go to Wikipedia and find the page on signs of AI writing."
+    },
+    {
+      "start": 10,
+      "end": 12,
+      "speaker": "Speaker 1",
+      "text": "List every pattern you find."
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "speaker": "Speaker 1",
+      "text": "S1: Claude reads the page and finds every tell."
+    },
+    {
+      "start": 14,
+      "end": 17.12,
+      "speaker": "Speaker 1",
+      "text": "Em dashes used everywhere, AI vocabulary like crucial, delve, tapestry, even the way an AI text is structured."
+    },
+    {
+      "start": 17.12,
+      "end": 19.12,
+      "speaker": "Speaker 1",
+      "text": "S1: Like that famous one, it's not about X, it's about Y."
+    },
+    {
+      "start": 19.12,
+      "end": 22.27,
+      "speaker": "Speaker 1",
+      "text": "S1: Then in the same chat, type slash skill creator and write create a skill based on everything we just found."
+    },
+    {
+      "start": 22.27,
+      "end": 24.27,
+      "speaker": "Speaker 1",
+      "text": "Claude turns that list into a skill."
+    },
+    {
+      "start": 24.27,
+      "end": 27.16,
+      "speaker": "Speaker 1",
+      "text": "S1: From now on, whatever you ask it for, a caption, a post, an email, comes out without that AI look."
+    },
+    {
+      "start": 27.16,
+      "end": 29.68,
+      "speaker": "Speaker 1",
+      "text": "S1: Send this to a friend who needs it, follow me, and comment skill to get both prompts."
+    },
+    {
+      "start": 29.68,
+      "end": 31.68,
+      "speaker": "Speaker 1",
+      "text": "S2: Stop asking Claude to humanize your writing."
+    },
+    {
+      "start": 31.68,
+      "end": 33.68,
+      "speaker": "Speaker 1",
+      "text": "It's still going to sound like AI."
+    },
+    {
+      "start": 33.68,
+      "end": 35.68,
+      "speaker": "Speaker 1",
+      "text": "Do this instead."
+    },
+    {
+      "start": 35.68,
+      "end": 37.84,
+      "speaker": "Speaker 1",
+      "text": "Open Claude, type, go to Wikipedia and find the page on signs of AI writing."
+    },
+    {
+      "start": 37.84,
+      "end": 39.84,
+      "speaker": "Speaker 1",
+      "text": "List every pattern you find."
+    },
+    {
+      "start": 39.84,
+      "end": 41.84,
+      "speaker": "Speaker 1",
+      "text": "Claude reads the page and tells you every tell."
+    },
+    {
+      "start": 41.84,
+      "end": 43.84,
+      "speaker": "Speaker 1",
+      "text": "Em dashes used everywhere."
+    },
+    {
+      "start": 43.84,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "Overused words like crucial, delve, tapestry, even the way an AI text is structured."
+    },
+    {
+      "start": 46.22,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "Like that famous one, it's not about X, it's about Y."
+    },
+    {
+      "start": 48.22,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "Then in the same chat, type slash skill creator create a skill based on everything we just found."
+    },
+    {
+      "start": 50.97,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "Claude turns that list into a skill it can load whenever you ask it for a caption, a post, an email comes out without that AI look."
+    },
+    {
+      "start": 54.68,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "Like you sat down and wrote it yourself."
+    },
+    {
+      "start": 56.68,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "Send this to a friend who needs it."
+    },
+    {
+      "start": 58.68,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "Follow me and comment skill to get both prompts."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:04",
+      "observation": "Robotic sample text on screen; naive humanize attempt still flagged 96% AI-like (approximate, from narrative/transcript)"
+    },
+    {
+      "timestamp": "00:15",
+      "observation": "Prompt asking Claude to list every pattern from Wikipedia's 'Signs of AI writing'; tells highlighted in a draft: em dashes, delve/tapestry/crucial, 'not X but Y', rule of three (approximate)"
+    },
+    {
+      "timestamp": "00:30",
+      "observation": "/skill-creator builds SKILL.md 'human-voice' with rules; caption/post/email examples rewrite cleanly and an animation drops 'AI look' toward 0% (approximate)"
+    }
+  ]
+}

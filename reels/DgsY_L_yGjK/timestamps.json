@@ -1,0 +1,135 @@
+{
+  "reel_id": "DgsY_L_yGjK",
+  "duration_seconds": 54.1,
+  "transcript_segments": [
+    {
+      "start": 0,
+      "end": 2.6,
+      "speaker": "Speaker 1",
+      "text": "S1: This is how I avoid AI detection in my blogs."
+    },
+    {
+      "start": 2.6,
+      "end": 6.16,
+      "speaker": "Speaker 1",
+      "text": "S1: First, you want the Claude watermark remover skill from GitHub."
+    },
+    {
+      "start": 6.16,
+      "end": 8.49,
+      "speaker": "Speaker 1",
+      "text": "The highest rated one is by Guillaume Meyer."
+    },
+    {
+      "start": 8.49,
+      "end": 12.48,
+      "speaker": "Speaker 1",
+      "text": "Tell Claude to download that skill and use it whenever it does any writing."
+    },
+    {
+      "start": 12.48,
+      "end": 15.02,
+      "speaker": "Speaker 1",
+      "text": "S1: Second, you wanna use an AI humanizer skill."
+    },
+    {
+      "start": 15.02,
+      "end": 22.35,
+      "speaker": "Speaker 1",
+      "text": "You can either use the highest rated one on GitHub, which is the Blader skill,\nS1: or create your own skill based on this paper by Google."
+    },
+    {
+      "start": 22.35,
+      "end": 24.35,
+      "speaker": "Speaker 1",
+      "text": "It discusses all the AI patterns."
+    },
+    {
+      "start": 24.35,
+      "end": 27.17,
+      "speaker": "Speaker 1",
+      "text": "It was able to identify from 61,000 writing examples."
+    },
+    {
+      "start": 27.17,
+      "end": 35.5,
+      "speaker": "Speaker 1",
+      "text": "S1: Tell your AI to analyze all the patterns discussed in this paper and then have it create a skill to remove all those AI patterns from all future writing."
+    },
+    {
+      "start": 35.5,
+      "end": 38.42,
+      "speaker": "Speaker 1",
+      "text": "And then have it use that skill for any writing you do."
+    },
+    {
+      "start": 38.42,
+      "end": 40.42,
+      "speaker": "Speaker 1",
+      "text": "S1: Here's what that looks like."
+    },
+    {
+      "start": 40.42,
+      "end": 42.42,
+      "speaker": "Speaker 1",
+      "text": "Claude wrote this blog post."
+    },
+    {
+      "start": 42.42,
+      "end": 44.42,
+      "speaker": "Speaker 1",
+      "text": "See all the AI patterns?"
+    },
+    {
+      "start": 44.42,
+      "end": 46.42,
+      "speaker": "Speaker 1",
+      "text": "Now run both skills on the same post."
+    },
+    {
+      "start": 46.42,
+      "end": 48.42,
+      "speaker": "Speaker 1",
+      "text": "Every one of those patterns is gone."
+    },
+    {
+      "start": 48.42,
+      "end": 50.42,
+      "speaker": "Speaker 1",
+      "text": "That's it."
+    },
+    {
+      "start": 50.42,
+      "end": 52.42,
+      "speaker": "Speaker 1",
+      "text": "Super easy."
+    },
+    {
+      "start": 52.42,
+      "end": 54.1,
+      "speaker": "Speaker 1",
+      "text": "S1: Don't get caught by misguided AI detection people."
+    },
+    {
+      "start": 55.29,
+      "end": 54.1,
+      "speaker": "Speaker 1",
+      "text": "Comment 'HUMAN' and I'll send you all three links."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:05",
+      "observation": "Presenter in sunglasses introduces 'Avoid AI detection method'; on-screen text names the Guillaume Meyer watermark-remover skill as highest rated (approximate)"
+    },
+    {
+      "timestamp": "00:18",
+      "observation": "Second step: blader humanizer skill or build your own from the Google/DeepMind paper's patterns from 61,000 examples (approximate)"
+    },
+    {
+      "timestamp": "00:35",
+      "observation": "Sample Claude blog post with AI patterns highlighted, then same post after both skills with patterns removed; end card lists three links and comment HUMAN CTA (approximate)"
+    }
+  ]
+}

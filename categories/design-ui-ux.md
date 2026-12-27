@@ -2,8 +2,29 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-28 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+35 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg4pTUNTSR7](../reels/Dg4pTUNTSR7/)** — Liquid Login Form Animation: Wave Reveal Between Login and Register · @_code_and_chill_ · 2026-12-13
+  - Silent demo by @_code_and_chill_ of a liquid wave animation that reveals a Christmas-themed Pinevale University illustration and slides between login and register forms, with code shown below.
+  - Tags: login-form, ui-animation, microinteractions, frontend, web-design, wave-transition, component-demo
+- **[DgC6ruhT2NZ](../reels/DgC6ruhT2NZ/)** — Glassy Sidebar V10: Glassmorphism Navigation That Expands From Icons · @code.xr · 2026-11-22
+  - Screen demo of a collapsed icon-only glass sidebar expanding into a full workspace navigation with search, projects, upgrade card and profile, React code visible below.
+  - Tags: glassmorphism, sidebar, react, dashboard-ui, navigation, css, component-demo
+- **[DgdYBSSPhPP](../reels/DgdYBSSPhPP/)** — 10 App Animations Users Will Post: From Light-Switch Dark Mode to Globe Zoom · @ryannaghib · 2026-12-02
+  - Rapid-fire list of ten skeuomorphic, shareable app micro-animations, each shown on an overlaid phone, ending with an offer of a Claude prompt to build all ten.
+  - Tags: app-animation, microinteractions, mobile-ux, claude-prompt, dynamic-island, motion-design, growth
+- **[DghPd8WTK7o](../reels/DghPd8WTK7o/)** — Dashboard Animation UI: Animated Property-Management Screens in React · @code.xr · 2026-12-04
+  - Silent screen capture cycling through an animated property dashboard: KPI overview, listings cards, properties table and analytics, with React/Next.js code overlaid.
+  - Tags: dashboard-ui, react, framer-motion, property-management, data-visualisation, ui-animation, frontend
+- **[DgiB6tJs5LE](../reels/DgiB6tJs5LE/)** — Living UI 'This Page Sank': A 404 Page With Real Water Physics · @sou.design · 2026-12-04
+  - Demo of a 404 page where the digits sit submerged in simulated water with fish and a crab; shaking the browser window sloshes the water and digits can be fished out and tossed back.
+  - Tags: 404-page, webgl-physics, liquid-glass, creative-coding, interactive-ui, claude-prompts, living-ui
+- **[Dgq1SwyiTUR](../reels/Dgq1SwyiTUR/)** — 10 Niche Website Effects Claude Can Set Up: Exploded View to Split-Flap Headline · @theecommguy · 2026-12-07
+  - Presenter demos nine cursor/scroll website effects (exploded view, before/after hero, liquid distortion, particle portrait, dither explosion, magnetic type, spotlight reveal, gravity headline, split-flap) and crowdsources the tenth.
+  - Tags: web-design, claude, scroll-effects, typography, cursor-interactions, ecommerce, creative-coding
+- **[DgsJZzqsIVx](../reels/DgsJZzqsIVx/)** — TideLab 'Lost at Sea': Shakeable 404 Aquarium, Winter Edition and Phone Shake · @sou.design · 2026-12-08
+  - Follow-up to a viral water-404: TideLab's submerged 404 sloshes when the browser window is shaken, freezes in a Winter Edition that cracks on shake, and responds to physically shaking a real iPhone.
+  - Tags: 404-page, threejs, claude-code, interactive-ui, accelerometer, creative-coding, tidelab
 - **[DfC09EUBJwJ](../reels/DfC09EUBJwJ/)** — 5 Websites to Check Before Building a Dashboard · @bhawna.io · 2026-10-28
   - Bhawna Sikriwal lists five reference sites for chart choice, colour, layout, decluttering and inspiration before building a dashboard.
   - Tags: dashboard-design, data-visualisation, chart-selection, colorbrewer, dataviz-inspiration, accessibility

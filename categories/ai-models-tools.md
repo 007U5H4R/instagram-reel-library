@@ -2,8 +2,11 @@
 
 New models, AI products/tools, prompting techniques, model comparisons.
 
-4 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg5ep0Sxod9](../reels/Dg5ep0Sxod9/)** — 10 Animation Styles, One Character: Claude and ChatGPT Prompt Set · @cameratricks_ · 2026-12-13
+  - One walking character holding a clapperboard morphs through 10 labelled animation styles, from claymation and anime to pixel art and toy bricks, ending with a comment-for-prompts CTA.
+  - Tags: claude, chatgpt, animation-styles, prompt-library, character-consistency, claymation, anime, storybook
 - **[DfFGLzcon-T](../reels/DfFGLzcon-T/)** — 36 Claude Video Effects From Slash Commands on One Clip · @vibha.in.progress · 2026-10-29
   - Vibha demonstrates typing /effects commands into Claude to apply 36 distinct video-editing effects to a single clip.
   - Tags: claude, ai-video-editing, slash-commands, visual-effects, creator-tools, prompt-workflow

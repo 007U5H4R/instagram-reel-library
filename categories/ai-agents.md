@@ -2,8 +2,11 @@
 
 Agents, MCP, multi-agent systems, automation workflows, agent tooling.
 
-10 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhVayFsq9ly](../reels/DhVayFsq9ly/)** — Anthropic 'Unhobbling' Skill Audits Your Claude Code Harness — Claim Check · @hamza.sghir.ai · 2026-12-24
+  - hamza.sghir.ai claims Anthropic released a free official claude-api skill (prompt-audit/harness-audit) that scans CLAUDE.md/skills/hooks and auto-removes bloated prompts, redundant tool checks and outdated ritual rules, citing large cost/bloat percentages and 25.8K bookmarks.
+  - Tags: claude-code, anthropic, agent-harness, prompt-audit, skills, claude-md, anti-patterns, cost-optimisation
 - **[qzQT1K8Z0yM](../reels/qzQT1K8Z0yM/)** — Someone Built Claude Code, but for Hacking · @betterstack · 2026-12-13
   - Better Stack (6m12s) examines Decepticon, an open-source AI hacking/pentesting agent by Bitter Security, likened to Claude Code for breaking into systems. It walks through a published captcha padding-oracle run (~18 min), orchestrator + specialist sub-agents, persistent tmux for interactive tools like Metasploit, 300+ markdown skills, a claimed 98% (102/104) XBOW score with major caveats, and weak/default-off guardrails.
   - Tags: decepticon, ai-pentesting, autonomous-agents, claude-code, xbow-benchmark, guardrails, tmux, security

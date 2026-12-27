@@ -1,0 +1,24 @@
+{
+  "reel_id": "DhX6N4coHyk",
+  "duration_seconds": 9.0,
+  "transcript_segments": [],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Printer slot UI, 'Payment Successful', Print receipt button (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    },
+    {
+      "timestamp": "00:03",
+      "observation": "Cursor clicks, 'Printing...', receipt feeds out with items/total/barcode (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    },
+    {
+      "timestamp": "00:07",
+      "observation": "Re-print receipt and Tear receipt buttons appear (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    },
+    {
+      "timestamp": "00:10",
+      "observation": "Tear clicked, receipt rips/falls, 'Receipt Torn — Ready to print a fresh copy anytime', loop (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    }
+  ]
+}

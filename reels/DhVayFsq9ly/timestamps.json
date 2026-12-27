@@ -1,0 +1,83 @@
+{
+  "reel_id": "DhVayFsq9ly",
+  "duration_seconds": 31.6,
+  "transcript_segments": [
+    {
+      "start": 0,
+      "end": 4.23,
+      "speaker": "Speaker 1",
+      "text": "S1: Anthropic just admitted most people's Claude setups are actually making it dumber."
+    },
+    {
+      "start": 4.23,
+      "end": 8.55,
+      "speaker": "Speaker 1",
+      "text": "S1: And 21 hours ago, they dropped a free official skill that audits yours and fixes it."
+    },
+    {
+      "start": 8.55,
+      "end": 12.34,
+      "speaker": "Speaker 1",
+      "text": "S1: Most people stacked up bloated prompts, broken tools, and outdated rules."
+    },
+    {
+      "start": 12.34,
+      "end": 15.19,
+      "speaker": "Speaker 1",
+      "text": "S1: That literally fight the model rather than helping it."
+    },
+    {
+      "start": 15.19,
+      "end": 17.79,
+      "speaker": "Speaker 1",
+      "text": "S1: You run Anthropic's new skill inside Claude Code."
+    },
+    {
+      "start": 17.79,
+      "end": 21.23,
+      "speaker": "Speaker 1",
+      "text": "It checks your whole setup, flags every bad habit slowing Claude down."
+    },
+    {
+      "start": 21.23,
+      "end": 23.84,
+      "speaker": "Speaker 1",
+      "text": "S1: And clears out all the dead weight automatically."
+    },
+    {
+      "start": 23.84,
+      "end": 26.49,
+      "speaker": "Speaker 1",
+      "text": "S1: Over 25,000 developers saved this in just one day."
+    },
+    {
+      "start": 26.49,
+      "end": 31.21,
+      "speaker": "Speaker 1",
+      "text": "S1: Follow me and comment 'audit' and I'll send you the official skill and the free setup guide."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Presenter, 'Anthropic's free skill audits your Claude setup', blog card 'Unhobbling agent harnesses', Lance Martin, Dec 08 2026 (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    },
+    {
+      "timestamp": "00:08",
+      "observation": "Flames/over-constrained graphics: bloated prompts, redundant tool checks, outdated ritual rules (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    },
+    {
+      "timestamp": "00:15",
+      "observation": "Benchmark cards: -80% bloat, +89% cost, +23% to +55%; setup status HOBBLED → FIXED (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    },
+    {
+      "timestamp": "00:22",
+      "observation": "Terminal '/claude-api:prompt-audit' scanning CLAUDE.md, .claude/skills/, hooks/review.sh, agents/router.json, 4 flags; auto-clean diff -85% (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    },
+    {
+      "timestamp": "00:30",
+      "observation": "ClaudeDevs post screenshot 2.8M views / 25.8K bookmarks; comment audit CTA (approximate, inferred from narrative/on-screen text; no frame inspection)"
+    }
+  ]
+}

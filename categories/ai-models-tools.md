@@ -2,8 +2,11 @@
 
 New models, AI products/tools, prompting techniques, model comparisons.
 
-8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+9 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhVGcDlgVon](../reels/DhVGcDlgVon/)** — Claude 'Can't Watch Reels' — yt-dlp + FFmpeg + Whisper Workaround Guide · @maryiaaboutai · 2026-12-24
+  - maryiaaboutai claims Claude can analyse an Instagram Reel from a link despite saying it can't, using three free tools installed once (yt-dlp downloads, FFmpeg extracts frames, Whisper transcribes), with a free guide for commenting REELS; needs Mac + paid Claude plan, two prompts, no coding claimed.
+  - Tags: claude, claude-code, yt-dlp, ffmpeg, whisper, instagram-reels, content-analysis, creator-tools
 - **[DhH2XMYCUnW](../reels/DhH2XMYCUnW/)** — Give Claude Ears: 3 Free Tools for Motion-Graphics Sound Effects · @pengjoon · 2026-12-19
   - Peng Joon argues Claude motion graphics lack good SFX because Claude can't hear, and offers Earshot, sfxwright and the Openverse API (Freesound/CC0 only) via comment SOUND.
   - Tags: claude, sound-effects, motion-graphics, earshot, sfxwright, openverse, freesound

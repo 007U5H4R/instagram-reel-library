@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-10 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhSy0fKzI93](../reels/DhSy0fKzI93/)** — AWS Amplify Pitch: Vercel + Supabase in One $0 Basic Plan (Hindi Explainer) · @aaditya.co · 2026-12-23
+  - Hindi/English animated explainer by aaditya.co presenting AWS Amplify as hosting + PostgreSQL + auth + data API in one plan, GitHub deploy with framework auto-detection and one-click rollback, Basic plan claimed $0/month within limits.
+  - Tags: aws-amplify, vercel, supabase, hosting, postgresql, auth, deployment, rollback
 - **[DhDRcVjN9AM](../reels/DhDRcVjN9AM/)** — One Glass of Chai, Eight Animation Styles — Claude Code, No Video Model · @usarora.ai · 2026-12-17
   - The same 4-second chai-stall scene rendered by Claude-written code in eight styles — pixel grunge to whiteboard — in a claimed 44 minutes across eight runs, with prompts/renderer offered free.
   - Tags: claude-code, code-animation, animation-styles, prompting, motion-graphics, experiment

@@ -2,8 +2,29 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-40 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+47 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhSZ8pizkZl](../reels/DhSZ8pizkZl/)** — 8 Pull-to-Refresh Loaders Made From Things You Actually Pull · @ali.builds.things · 2026-12-23
+  - Screen-recorded demo by ali.builds.things of eight AI-built pull-to-refresh loaders modelled on real pulling actions, from a seatbelt buckle to a guitar string, with prompts/code offered for commenting BUCKLE.
+  - Tags: pull-to-refresh, microinteractions, ui-design, tactile-ui, claude-ai, mobile-ui, motion-design
+- **[DhTZ5Gayl9F](../reels/DhTZ5Gayl9F/)** — Cozy Life Planner That Changes Theme With Your Day · @codewithimrannn · 2026-12-23
+  - Screen-recorded showcase by codewithimrannn of a cozy planner for 'Maya' whose theme shifts through the day (Meadow, Koi pond, underwater, Christmas village, Night sky) across habits, water, sleep, books, goals and money, with 5 themes claimed.
+  - Tags: life-planner, habit-tracking, theming, gamification, mobile-ui, cozy-design, product-demo
+- **[DhUfLNXBP1G](../reels/DhUfLNXBP1G/)** — Animated OTP Verification V2: React + Framer Motion Lock Flow · @uixalamin75 · 2026-12-23
+  - Short UI animation by uixalamin75: 4-digit OTP entry (7-5-2-4) with 3D padlock moving Locked → Checking → Unlocked/green check, built claimed as React + Framer Motion, source code offered for commenting CODE.
+  - Tags: otp, authentication, microinteractions, react, framer-motion, login-ui, motion-design
+- **[DhUgonLgdmj](../reels/DhUgonLgdmj/)** — Build Your Ice Cream: Visual Sundae Builder With Live Price (Carte/CRUST) · @brainyron · 2026-12-23
+  - Close-up phone demo (~14s per narrative) of CRUST 'Build your ice cream': cup, four flavours, two sauces, toppings and finish layered visually in real time while price climbs $6.00 to $15.25 on-screen, then added to cart. Caption pitches Carte ordering app for shops.
+  - Tags: ordering-app, visual-builder, food-tech, customisation, live-pricing, mobile-ui, restaurant-saas
+- **[DhW3sgxBaEz](../reels/DhW3sgxBaEz/)** — 4 Leave Days, 10 Days Away: Drag-and-Drop Leave Planner Calendar · @uxmurad · 2026-12-24
+  - uxmurad concept: drag 4 leave days onto Sep 24–Oct 3 2027 calendar bridging team/studio days off and weekends to get 10 days away, amber-glow thermostat-inspired UI, Book it → Booked with gold confetti.
+  - Tags: calendar-ui, leave-planner, microinteractions, motion-design, hr-tech, mobile-ui, thermostat-inspired
+- **[DhX6N4coHyk](../reels/DhX6N4coHyk/)** — Receipt Print-and-Tear Micro-Interaction Animation · @weblix_jo · 2026-12-25
+  - weblix_jo screen-recorded animation: payment success → Print receipt → thermal receipt feeds out (WEBLIX STUDIO order #0482, $18.50) → Tear receipt rips it off → ready to print fresh copy, looping.
+  - Tags: microinteractions, receipt-ui, motion-design, payment-ui, web-design, animation, delight
+- **[DhXnvnPBoR1](../reels/DhXnvnPBoR1/)** — Cozy 2027 Life Planner: Habits, Water, Sleep, Books, Goals, Money (Caption Only) · @codewithimrannn · 2026-12-25
+  - Zeitgeist-only record (no media understanding/transcript): codewithimrannn caption promotes tracking habits, water, sleep, books, goals and money in 2027 on 'one cozy screen' with 5 themes, link via commenting PLANNER.
+  - Tags: life-planner, habit-tracking, cozy-design, theming, product-demo, 2027-planning
 - **[DhLxAIrhddp](../reels/DhLxAIrhddp/)** — Softhour Planner: One Calm Dashboard for Habits, Sleep, Budget and 2027 Goals · @codewithimrannn · 2026-12-20
   - Screen-recorded demo of Softhour Planner consolidating habits, sleep, mood check-in, breathing, life-balance, a growing forest, goals and vision board, in light or plum-night themes.
   - Tags: life-planner, habit-tracker, dashboard-design, gamification, wellness-app, product-demo

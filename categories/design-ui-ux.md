@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+9 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dfym_jPRnH7](../reels/Dfym_jPRnH7/)** — 10 Indian Art Styles made with Claude: folk-art style specimen · @bytepilot.ai · 2026-11-15
+  - Ten traditional Indian art styles (Lipan, Gond, Kalighat, Mandana, Kalamkari, Phad, Rangoli, Pattachitra, Pichwai, Tanjore) rendering one identical elephant-and-lotus-pond scene, presented as Claude-made — a named cultural style menu.
+  - Tags: design, illustration, indian-art, folk-art, ai-art, claude, prompting, style-menu
 - **[DfybnbITXu0](../reels/DfybnbITXu0/)** — 11 Beautiful Toggles: themed toggle specimen · @ali.builds.things · 2026-11-15
   - Eleven themed animated toggle switches (Symbiote, Snow Globe, Mercury, Origami, Eclipse, Sleepy Blob) presented as Claude-created — a binary control as a tiny world with a state-change story.
   - Tags: ui-design, ux-design, microinteractions, toggle-switch, motion-design, creative-coding, claude, design-system

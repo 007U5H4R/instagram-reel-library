@@ -2,8 +2,17 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-25 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+28 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DfC09EUBJwJ](../reels/DfC09EUBJwJ/)** — 5 Websites to Check Before Building a Dashboard · @bhawna.io · 2026-10-28
+  - Bhawna Sikriwal lists five reference sites for chart choice, colour, layout, decluttering and inspiration before building a dashboard.
+  - Tags: dashboard-design, data-visualisation, chart-selection, colorbrewer, dataviz-inspiration, accessibility
+- **[DfZfHtXs31r](../reels/DfZfHtXs31r/)** — Animos.app: Browser Motion Templates for Website Animation · @tx.frames · 2026-11-06
+  - A Berlin product designer demos Animos.app, a browser tool with 30+ customisable motion templates exportable in 4K for websites.
+  - Tags: animos, motion-design, website-animation, no-code, design-templates, ui-ux
+- **[Dg26UzwBxGW](../reels/Dg26UzwBxGW/)** — Pinvale: Illustrated Next.js Planner Template With Pinboard and Focus Dial · @buildindex.dev · 2026-12-12
+  - BuildIndex.dev sells Pinvale, a Next.js planner whose pinned tasks follow across calendar, diary, pinboard and focus views, stored in-browser.
+  - Tags: nextjs, react, planner-template, ui-design, creative-coding, dashboard-template
 - **[t0-chnMIDQM](../reels/t0-chnMIDQM/)** — This INSANE Claude connection will make your app feel alive · @wyattfeaster · 2026-12-14
   - 41m22s sponsored Wyatt Feaster tutorial: add a living mascot to a lifeless workout-app onboarding prototype ('Dr. Fit') using Claude + Higgsfield MCP. Claude builds the prototype from Figma screens, proposes mascot placements/expressions, generates a green bear base character and pose set, animates loops, drops them into the prototype/Figma, then adds typed speech bubbles. Creator manually repositions in Figma for intent.
   - Tags: claude, higgsfield-mcp, app-mascot, ux-design, figma, micro-animation, onboarding, sponsored

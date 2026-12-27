@@ -2,8 +2,14 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-7 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+9 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DfYJGHxKsL2](../reels/DfYJGHxKsL2/)** — AI Design Skills: A landing-page-design.md Skill for Premium AI Websites · @abhijayarora_ · 2026-11-05
+  - An open-source design skill file is loaded into Claude or Codex so it interviews the user before building a non-generic landing page.
+  - Tags: claude, codex, ai-design-skills, landing-pages, github, vibe-coding
+- **[Dg2GAkOh_MM](../reels/Dg2GAkOh_MM/)** — 10 Website Effects Your AI Won't Build Unless You Ask · @buildwithbyron · 2026-12-12
+  - Byron demos ten cursor/scroll website effects — silk page, flashlight, pour scroll, liquid glass and more — gated behind a prompt offer.
+  - Tags: claude-code, vibe-coding, web-design, interactive-effects, cursor-effects, prompt-library
 - **[uIiUlZZdinM](../reels/uIiUlZZdinM/)** — 3 GitHub repos with 150,000 stars that put you ahead of most people using AI. · @VarunMayya · 2026-10-30
   - 89-second Varun Mayya Short on three GitHub skill repos totalling a claimed 150,000+ stars: Hallmark (~40k, anti-AI-slop design skill), a Cloudflare security-audit skill (~51k), and AI Job Search (~67k, Claude Code job-application assistant). Each is one-line install per narration, with maker/checker agent patterns.
   - Tags: github, claude-code-skills, hallmark, cloudflare-security-audit, ai-job-search, coding-agents, design-skill

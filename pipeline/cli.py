@@ -20,6 +20,7 @@ from pathlib import Path
 from .core import ReelError, ReelPackage, Status, parse_reel_url, canonical_url, is_duplicate, validate_package
 from .package import write_package
 from .frames import extract_frames
+from .categories import classify, valid_category, regenerate_category_pages, CATEGORIES
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="reel-pipeline")
@@ -31,6 +32,8 @@ def main(argv=None) -> int:
     p.add_argument("--payload", required=True); p.add_argument("--title", default="")
     p.add_argument("--tags", default=""); p.add_argument("--notes", default="")
     p.add_argument("--analysis"); p.add_argument("--video"); p.add_argument("--force", action="store_true")
+    p.add_argument("--category", default=""); p.add_argument("--summary", default="")
+    p = sub.add_parser("recategorise"); p.add_argument("--root", default=".")
     a = ap.parse_args(argv)
     try:
         if a.cmd == "validate-url":
@@ -42,6 +45,18 @@ def main(argv=None) -> int:
             problems = validate_package(Path(a.root), a.reel_id)
             print(json.dumps({"reel_id": a.reel_id, "valid": not problems, "problems": problems}))
             return 0 if not problems else 1
+        elif a.cmd == "recategorise":
+            root = Path(a.root)
+            from .core import load_index
+            idx = load_index(root)
+            for r in idx["reels"]:
+                analysis = root / r.get("path", f"reels/{r['reel_id']}/") / "analysis.md"
+                text = analysis.read_text(encoding="utf-8") if analysis.exists() else ""
+                if not r.get("category") or r["category"] not in CATEGORIES:
+                    r["category"] = classify(r.get("title", ""), r.get("tags"), text)
+                r.setdefault("summary", "")
+            (root / "index.json").write_text(json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            print(json.dumps({"category_counts": regenerate_category_pages(root)}))
         elif a.cmd == "ingest":
             rid = parse_reel_url(a.url); root = Path(a.root)
             if is_duplicate(root, rid) and not a.force:
@@ -50,9 +65,13 @@ def main(argv=None) -> int:
             frames = []
             if a.video:  # authorized media bytes only
                 frames = extract_frames(a.video, root / "reels" / rid / "frames")
+            analysis_text = Path(a.analysis).read_text(encoding="utf-8") if a.analysis else ""
+            tags = [t.strip() for t in a.tags.split(",") if t.strip()]
+            category = valid_category(a.category) if a.category else classify(
+                a.title, tags, analysis_text + " " + str(payload.get("caption") or ""))
             pkg = ReelPackage(
                 reel_id=rid, source_url=canonical_url(rid), title=a.title,
-                tags=[t.strip() for t in a.tags.split(",") if t.strip()], notes=a.notes,
+                category=category, summary=a.summary, tags=tags, notes=a.notes,
                 creator_username=payload.get("creator_username"), caption=payload.get("caption"),
                 published_at=payload.get("published_at"), duration_seconds=payload.get("duration_seconds"),
                 audio_info=payload.get("audio_info"), metrics=payload.get("metrics") or {},
@@ -64,9 +83,10 @@ def main(argv=None) -> int:
                               on_screen_text=payload.get("on_screen_text"),
                               visual_observations=payload.get("visual_observations"),
                               frames=frames or payload.get("frames") or [],
-                              analysis_md=Path(a.analysis).read_text(encoding="utf-8") if a.analysis else None,
+                              analysis_md=analysis_text or None,
                               force=a.force)
-            print(json.dumps({"status": Status.COMPLETED.value, "reel_id": rid, "path": str(d)}))
+            counts = regenerate_category_pages(root)
+            print(json.dumps({"status": Status.COMPLETED.value, "reel_id": rid, "path": str(d), "category": category, "category_counts": counts}))
         return 0
     except ReelError as e:
         print(json.dumps({"status": Status.FAILED.value, "error": str(e)}), file=sys.stderr)

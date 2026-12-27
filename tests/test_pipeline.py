@@ -57,3 +57,21 @@ class TestPipeline(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class TestCategories(unittest.TestCase):
+    def test_classify_and_pages(self):
+        from pipeline.categories import classify, regenerate_category_pages
+        self.assertEqual(classify("Make it realistic with three.js", ["rendering"], ""), "3d-rendering")
+        self.assertEqual(classify("Claude Code animation styles", ["claudecode"], ""), "ai-coding")
+        self.assertEqual(classify("Random thing", [], "nothing relevant"), "other")
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td) / "lib"; root.mkdir()
+            args = ["ingest", "https://www.instagram.com/reel/DhbFapateJF/", "--root", str(root),
+                    "--payload", str(make_payload(td)), "--title", "Agents", "--tags", "ai-agents,mcp",
+                    "--summary", "Agent with MCP demo."]
+            self.assertEqual(main(args), 0)
+            entry = load_index(root)["reels"][0]
+            self.assertEqual(entry["category"], "ai-agents")
+            self.assertEqual(entry["summary"], "Agent with MCP demo.")
+            self.assertIn("ai-agents", (root / "categories/README.md").read_text())
+            self.assertIn("DhbFapateJF", (root / "categories/ai-agents.md").read_text())

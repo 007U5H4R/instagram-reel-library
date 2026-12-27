@@ -8,6 +8,8 @@ GitHub without relying on the Instagram URL.
 
 ```
 index.json                 # catalogue, newest first — start here
+categories/README.md       # category index with counts — start here for topics
+categories/{category}.md   # one page per used category, newest first
 reels/{reel_id}/
   source.md                # URL, creator, caption verbatim, provenance
   metadata.json            # machine-readable metadata + status
@@ -35,18 +37,36 @@ tests/                     # unit tests (python3 -m unittest discover -s tests)
    for detail. Cite the Reel ID and timestamps for claims.
 4. To compare Reels, read each `analysis.md` (Executive Summary, Key
    Takeaways, Technical Breakdown) and compare on those headings.
-5. Across the library (e.g. "all tools mentioned", "Reels about AI agents
-   and MCP"), aggregate `tags`/titles in `index.json` first, then open the
-   matching `analysis.md` files to verify. State how many Reels you counted.
-6. Ignore entries whose status is not `COMPLETED` unless asked. Never invent
+5. By category/topic: read `categories/README.md` for counts, then
+   `categories/{category}.md` (e.g. `categories/3d-rendering.md`) for that
+   category's Reels newest first with one-line summaries, then open the
+   listed Reel folders. Every Reel has exactly one primary `category` in
+   `index.json` plus free-form `tags` for finer filtering.
+6. Across the library (e.g. "all tools mentioned"), aggregate
+   `category`/`tags`/titles in `index.json` first, then open the matching
+   `analysis.md` files to verify. State how many Reels you counted.
+7. Ignore entries whose status is not `COMPLETED` unless asked. Never invent
    a Reel, tool, quote or claim that is not in these files. Claims flagged
    unverified in `analysis.md` §E must stay flagged.
 
 Example prompts that work against this structure: "Read the latest Instagram
-Reel I uploaded." · "Summarize Reel DhbFapateJF." · "Compare the technical
-concepts in my last five Reels." · "Extract all tools mentioned across my
-Reel library." · "Find Reels discussing AI agents and MCP." · "Explain the
-implementation demonstrated in this Reel."
+Reel I uploaded." · "Summarize Reel DhbFapateJF." · "Read
+categories/3d-rendering.md, then compare the rendering techniques across those
+Reels." · "Extract all tools mentioned in the ai-coding category." · "Find
+Reels discussing AI agents and MCP." · "Explain the implementation
+demonstrated in this Reel."
+
+## Categories (fixed taxonomy, 10)
+
+One primary category per Reel, assigned at ingest (auto-classified from
+title/tags/analysis, overridable); finer topics live in `tags`. Category
+pages are generated from `index.json` — never edit them by hand.
+
+`3d-rendering` · `ai-coding` · `ai-agents` · `ai-models-tools` ·
+`product-management` · `design-ui-ux` · `marketing-content` ·
+`business-startups` · `parenting-childcare` · `other`
+
+See `categories/README.md` for counts and what belongs in each.
 
 ## Adding a Reel
 
@@ -58,6 +78,6 @@ videos are not committed (Git LFS / external storage if retention is needed).
 
 ## Privacy
 
-This repository is private. It contains extracted captions/transcripts of
+This repository is public (owner's choice). It contains extracted captions/transcripts of
 third-party Reels for personal research; respect creators' copyright and do
 not redistribute.

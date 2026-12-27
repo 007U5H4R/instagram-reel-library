@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+12 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhaBjAkBo-L](../reels/DhaBjAkBo-L/)** — 6 sounds in 1 hit: procedural bell audio, no recordings · @radthtechnology · 2026-12-26
+  - One coded temple-bell strike decomposed into six synthesised sound layers (chain, swing, bell, boom, stone, leaves), prompts gated behind comment BELL.
+  - Tags: procedural-audio, sound-design, audio-synthesis, comment-gate, claude, 3d-animation, game-audio
 - **[DhSy0fKzI93](../reels/DhSy0fKzI93/)** — AWS Amplify Pitch: Vercel + Supabase in One $0 Basic Plan (Hindi Explainer) · @aaditya.co · 2026-12-23
   - Hindi/English animated explainer by aaditya.co presenting AWS Amplify as hosting + PostgreSQL + auth + data API in one plan, GitHub deploy with framework auto-detection and one-click rollback, Basic plan claimed $0/month within limits.
   - Tags: aws-amplify, vercel, supabase, hosting, postgresql, auth, deployment, rollback

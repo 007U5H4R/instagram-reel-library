@@ -1,0 +1,47 @@
+{
+  "reel_id": "DhaBjAkBo-L",
+  "source_url": "https://www.instagram.com/reel/DhaBjAkBo-L/",
+  "title": "6 sounds in 1 hit: procedural bell audio, no recordings",
+  "category": "ai-coding",
+  "summary": "One coded temple-bell strike decomposed into six synthesised sound layers (chain, swing, bell, boom, stone, leaves), prompts gated behind comment BELL.",
+  "tags": [
+    "procedural-audio",
+    "sound-design",
+    "audio-synthesis",
+    "comment-gate",
+    "claude",
+    "3d-animation",
+    "game-audio"
+  ],
+  "notes": "",
+  "creator_username": "radthtechnology",
+  "caption": "Summary (not verbatim): creator offers the prompts behind the coded bell sound design in exchange for commenting Bell, tagged for gaming/Roblox/Claude audiences.",
+  "published_at": "2026-12-26 01:24:50 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 17.3,
+  "audio_info": {
+    "artist": "radthtechnology",
+    "note": "original-audio duration 17300ms used to infer reel duration; narration plus procedurally synthesised bell-strike layers per stored understanding",
+    "title": "Original audio",
+    "type": "original_sounds"
+  },
+  "metrics": {
+    "comments": 99,
+    "creator_followers_at_extraction": 171,
+    "likes": 358,
+    "views_play_count": 18003
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (instagram-cli post + media-understanding)",
+  "transcription_provider": "instagram-stored-transcript (no timestamps; segment times approximate, distributed across inferred duration)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T11:55:03+00:00",
+  "provenance": {
+    "caption": "summarized, not stored verbatim",
+    "duration": "inferred from original-audio duration 17300ms",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative",
+    "frames": "none — no authorized video bytes or thumbnail retrieved; visual observations from stored narrative/on-screen text, timestamps unavailable",
+    "metrics": "point-in-time at extraction 2026-12-27",
+    "transcript": "stored transcript, no timing; segment times approximate"
+  },
+  "schema_version": 1
+}

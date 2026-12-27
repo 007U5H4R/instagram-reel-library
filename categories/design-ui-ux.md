@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-52 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+53 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg1V4wevdvG](../reels/Dg1V4wevdvG/)** — 10 Claude animation styles: one ship, ten print treatments · @aisenseii · 2026-12-11
+  - One sailing-ship image cycled through ten named print styles (halftone to banknote engraving), prompts gated behind comment ANIMATION.
+  - Tags: animation-styles, style-menu, specimen-grid, print-styles, risograph, woodblock, comment-gate, claude
 - **[DhESFFfhT0P](../reels/DhESFFfhT0P/)** — 20 animated hero sections · @crownzdesigns · 2026-12-17
   - Twenty numbered animated SaaS hero sections for fictional product Nova in browser mockups, links gated behind comment Hero.
   - Tags: hero-section, animation, web-design, landing-page, specimen-menu, comment-gate, ui-motion, saas

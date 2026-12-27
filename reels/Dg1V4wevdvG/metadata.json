@@ -1,0 +1,48 @@
+{
+  "reel_id": "Dg1V4wevdvG",
+  "source_url": "https://www.instagram.com/reel/Dg1V4wevdvG/",
+  "title": "10 Claude animation styles: one ship, ten print treatments",
+  "category": "design-ui-ux",
+  "summary": "One sailing-ship image cycled through ten named print styles (halftone to banknote engraving), prompts gated behind comment ANIMATION.",
+  "tags": [
+    "animation-styles",
+    "style-menu",
+    "specimen-grid",
+    "print-styles",
+    "risograph",
+    "woodblock",
+    "comment-gate",
+    "claude"
+  ],
+  "notes": "",
+  "creator_username": "aisenseii",
+  "caption": "Summary (not verbatim): creator says viewers no longer need to be animators because AI can produce these animation styles, and that they collected 50+ styles currently getting strong views.",
+  "published_at": "2026-12-11 19:30:06 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": {
+    "artist": "UdieNnx",
+    "note": "licensed-track duration 54266ms deliberately not used as reel duration; stored transcript lists a narrator naming each style",
+    "title": "STRUCT (Tiktok Version)",
+    "type": "licensed_music"
+  },
+  "metrics": {
+    "comments": 137,
+    "creator_followers_at_extraction": 14376,
+    "likes": 953,
+    "views_play_count": 46948
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (instagram-cli post + media-understanding)",
+  "transcription_provider": "instagram-stored-transcript (no timestamps; 00:00 placeholders, two near-identical passes as returned)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T14:06:27+00:00",
+  "provenance": {
+    "caption": "summarized, not stored verbatim",
+    "duration": "not returned; licensed-track length 54266ms not used as reel duration",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative",
+    "frames": "none — no authorized video bytes or thumbnail retrieved; visual observations from stored narrative/on_screen_text, timestamps unavailable",
+    "metrics": "point-in-time at extraction 2026-12-27",
+    "transcript": "stored transcript, no timing; two near-identical passes preserved as returned"
+  },
+  "schema_version": 1
+}

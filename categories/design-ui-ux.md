@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-7 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DfybnbITXu0](../reels/DfybnbITXu0/)** — 11 Beautiful Toggles: themed toggle specimen · @ali.builds.things · 2026-11-15
+  - Eleven themed animated toggle switches (Symbiote, Snow Globe, Mercury, Origami, Eclipse, Sleepy Blob) presented as Claude-created — a binary control as a tiny world with a state-change story.
+  - Tags: ui-design, ux-design, microinteractions, toggle-switch, motion-design, creative-coding, claude, design-system
 - **[Dge0Yz6g7PZ](../reels/Dge0Yz6g7PZ/)** — UI Peak: Interfaces You Can Feel — physics component library demo · @harshil_designer · 2026-12-03
   - Screen-recorded launch demo of uipeak.io: live shader/spring/physics components (switches, stepper, segmented, hold-to-confirm) building to a button that catches fire — interfaces you can feel.
   - Tags: ui-design, ux-design, microinteractions, component-library, shaders, spring-physics, web-design, design-system

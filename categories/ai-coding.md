@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-6 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+7 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[uIiUlZZdinM](../reels/uIiUlZZdinM/)** — 3 GitHub repos with 150,000 stars that put you ahead of most people using AI. · @VarunMayya · 2026-10-30
+  - 89-second Varun Mayya Short on three GitHub skill repos totalling a claimed 150,000+ stars: Hallmark (~40k, anti-AI-slop design skill), a Cloudflare security-audit skill (~51k), and AI Job Search (~67k, Claude Code job-application assistant). Each is one-line install per narration, with maker/checker agent patterns.
+  - Tags: github, claude-code-skills, hallmark, cloudflare-security-audit, ai-job-search, coding-agents, design-skill
 - **[gN6wl-OX8-Q](../reels/gN6wl-OX8-Q/)** — This Free Repo Lets Claude Code Build Any Mac App · @daveebbelaar · 2026-10-26
   - Dave Ebbelaar presents BAMA (Build Any Mac App), a free GitHub set of Claude Code skills for building native Swift/SwiftUI macOS apps, motivated by apps he says he built: Onyx (a menu-bar tool replacing ~10 apps), a private to-do clone, and his own video record/edit/export app. Skills are grouped as start, planning, coding, design and shipping; he shows install, starting from example specs, adding a home screen to Onyx, and tips on design-system extraction from screenshots, performance optimisation, architecture/refactoring, and building an agent-usable CLI under each app.
   - Tags: Claude Code, BAMA, macOS, Swift, SwiftUI, agent skills, native apps, agent CLI

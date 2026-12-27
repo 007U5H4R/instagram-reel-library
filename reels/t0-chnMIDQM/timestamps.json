@@ -1,0 +1,1461 @@
+{
+  "reel_id": "t0-chnMIDQM",
+  "duration_seconds": 2482,
+  "transcript_segments": [
+    {
+      "start": 0.28,
+      "end": 10.16,
+      "speaker": "Speaker 1",
+      "text": "Does your app's design seem to check every single box and your onboarding looks like on the surface everything seems right, but it still feels a little"
+    },
+    {
+      "start": 8.0,
+      "end": 19.4,
+      "speaker": "Speaker 1",
+      "text": "bit lifeless and boring, like there's no soul to it? Well, one of the simplest ways to breathe some life into your app is to [music] bring in a character and a"
+    },
+    {
+      "start": 16.96,
+      "end": 26.92,
+      "speaker": "Speaker 1",
+      "text": "mascot. And in today's video, we're going to dive into the full process behind how you can bring your app to life [music] using Claude and the"
+    },
+    {
+      "start": 25.48,
+      "end": 35.04,
+      "speaker": "Speaker 1",
+      "text": "Higgsfield MCP. So by the end of this video, you'll have a living and [music] breathing mascot that can follow your users all across"
+    },
+    {
+      "start": 33.24,
+      "end": 44.0,
+      "speaker": "Speaker 1",
+      "text": "your app. So without further ado, hit that like and subscribe button and let's jump in. All right. So to start things off, we"
+    },
+    {
+      "start": 41.24,
+      "end": 53.88,
+      "speaker": "Speaker 1",
+      "text": "have created we have this starting point of a onboarding experience. For this, I had Claude generate these UI screens as"
+    },
+    {
+      "start": 51.28,
+      "end": 61.08,
+      "speaker": "Speaker 1",
+      "text": "if we were creating it from scratch and dumping it into Figma so it's easy for us to kind of look at and take a look. So for a lot of people in the video,"
+    },
+    {
+      "start": 59.12,
+      "end": 65.84,
+      "speaker": "Speaker 1",
+      "text": "we're probably going to see like it's you're probably going to have an onboarding experience something like this where it's just real basic. There's"
+    },
+    {
+      "start": 64.48,
+      "end": 74.8,
+      "speaker": "Speaker 1",
+      "text": "not a lot of fluff to it. There's not a lot of personality and we want to breathe some life into this thing so it doesn't just feel like everything else"
+    },
+    {
+      "start": 73.52,
+      "end": 85.54,
+      "speaker": "Speaker 1",
+      "text": "out there. And so there's just some personality to it. And we're going to do that through adding a mascot into here. And we're going to do this with Claude"
+    },
+    {
+      "start": 81.44,
+      "end": 99.02,
+      "speaker": "Speaker 1",
+      "text": "and the MCP of Higgsfield. And so here we just have it's the app for I told it let's create an app for something that tracks my workouts and"
+    },
+    {
+      "start": 95.34,
+      "end": 108.1,
+      "speaker": "Speaker 1",
+      "text": "that allows me to tell how hard that workout was for me so I can see kind of what my effort level was across an entire month."
+    },
+    {
+      "start": 105.4,
+      "end": 117.06,
+      "speaker": "Speaker 1",
+      "text": "Um so that's what we had it create. And now in order to breathe some life into it, we want to go connect the Higgsfield MCP. And so real simple to go do that."
+    },
+    {
+      "start": 115.06,
+      "end": 124.59,
+      "speaker": "Speaker 1",
+      "text": "We're going to go over to Higgsfield.com. We would sign up for an account. We go through that process. I don't need to walk you through the whole process of"
+    },
+    {
+      "start": 123.15,
+      "end": 134.27,
+      "speaker": "Speaker 1",
+      "text": "how to sign up, but you go create an account. You can just do the base level. Uh link in the description. Thank you to Higgsfield for sponsoring this video."
+    },
+    {
+      "start": 131.99,
+      "end": 141.99,
+      "speaker": "Speaker 1",
+      "text": "Uh they gave you guys a discount if you click on the link in the description, go create an account, and let's get rocking"
+    },
+    {
+      "start": 138.87,
+      "end": 153.59,
+      "speaker": "Speaker 1",
+      "text": "and rolling. So, if we go in here, we're going to add Claude Higgsfield. You go to higgsfield.ai/mcp. We'll click add Higgsfield and then"
+    },
+    {
+      "start": 151.39,
+      "end": 162.37,
+      "speaker": "Speaker 1",
+      "text": "you'll be prompted up with this little modal here where you hit continue to [music] connect. You'll hit confirm and add."
+    },
+    {
+      "start": 160.69,
+      "end": 165.73,
+      "speaker": "Speaker 1",
+      "text": "And then we're going to hit connect again here."
+    },
+    {
+      "start": 167.73,
+      "end": 175.97,
+      "speaker": "Speaker 1",
+      "text": "And then it's going to have us sign in if you haven't been signed in. We're going to go ahead and allow that connection."
+    },
+    {
+      "start": 176.25,
+      "end": 188.85,
+      "speaker": "Speaker 1",
+      "text": "And then boom, that is connected. And then we'll probably have to go double connect this on here. And so if we go to Higgsfield in the"
+    },
+    {
+      "start": 185.49,
+      "end": 199.65,
+      "speaker": "Speaker 1",
+      "text": "actual area for in the desktop app on Claude, under plugins, under your settings, then we can see this little top line item here that is"
+    },
+    {
+      "start": 195.33,
+      "end": 211.09,
+      "speaker": "Speaker 1",
+      "text": "custom connector mcp.higgsfield.ai. We'll click on that one and then we're going to go ahead and click add. So the two talk to each other. It's going to do"
+    },
+    {
+      "start": 207.81,
+      "end": 223.99,
+      "speaker": "Speaker 1",
+      "text": "the same thing. We're going to continue. We're going to hit boom. And then now we're connected for the MCP connection, right? So that's how we got this thing"
+    },
+    {
+      "start": 218.65,
+      "end": 232.37,
+      "speaker": "Speaker 1",
+      "text": "set up. And now we want to go back into Figma and into Claude, and we're going to kind of work between the two of them to get this to a point that we like."
+    },
+    {
+      "start": 230.65,
+      "end": 240.77,
+      "speaker": "Speaker 1",
+      "text": "Okay, so here's what we're going to do. We are going to make sure we go to create a new project. And we're going to want to go in and"
+    },
+    {
+      "start": 238.17,
+      "end": 252.13,
+      "speaker": "Speaker 1",
+      "text": "make sure we have a folder selected local and we want this to go into a projects folder, and then we can select some more things from there. So, what"
+    },
+    {
+      "start": 248.61,
+      "end": 259.45,
+      "speaker": "Speaker 1",
+      "text": "we're going to do is we are going to tell Claude that we are planning on building out this app. We have the screens that they can reference in"
+    },
+    {
+      "start": 257.65,
+      "end": 267.61,
+      "speaker": "Speaker 1",
+      "text": "Figma, but basically I want it to go ahead and create a prototype in there so that we can go ahead and start getting this thing working."
+    },
+    {
+      "start": 266.37,
+      "end": 287.29,
+      "speaker": "Speaker 1",
+      "text": "Okay, so I'm [clears throat] just going to tell Claude, let's uh let's let's create a project for our mobile app we will be building."
+    },
+    {
+      "start": 284.37,
+      "end": 322.01,
+      "speaker": "Speaker 1",
+      "text": "I want to [music] call it uh Dr. Fit. Uh and I will give you the link to the Figma file to create the prototype. Pro uh so you have the design references."
+    },
+    {
+      "start": 320.01,
+      "end": 327.85,
+      "speaker": "Speaker 1",
+      "text": "Now, we could just have it created raw in here, but because we already have kind of that onboarding piece ready to go, like a lot of people might have, or"
+    },
+    {
+      "start": 326.69,
+      "end": 336.59,
+      "speaker": "Speaker 1",
+      "text": "if you already have it in another kind of thing, you can just drop the link in here for it. But instead, we're just going to go ahead and share this. And"
+    },
+    {
+      "start": 334.79,
+      "end": 341.68,
+      "speaker": "Speaker 1",
+      "text": "we'll maybe we'll just call this so it's easy for us Dr. Fit. And then we're going to share this with it. So, we'll share that again, copy the"
+    },
+    {
+      "start": 341.65,
+      "end": 343.69,
+      "speaker": "Speaker 1",
+      "text": "link, and then uh here's the reference for it to go do."
+    },
+    {
+      "start": 345.84,
+      "end": 347.86,
+      "speaker": "Speaker 1",
+      "text": ">> [music]"
+    },
+    {
+      "start": 351.51,
+      "end": 364.83,
+      "speaker": "Speaker 1",
+      "text": ">> And so we'll have it go ahead and create a prototype for this. And so we will check back in when this is complete and we're ready to rock."
+    },
+    {
+      "start": 365.11,
+      "end": 376.45,
+      "speaker": "Speaker 1",
+      "text": "Okay, and so we're also to have it so it's bringing it in and it's doing the simulator on the right hand side so we can get as real of an outcome as we"
+    },
+    {
+      "start": 373.54,
+      "end": 384.09,
+      "speaker": "Speaker 1",
+      "text": "possibly can here. So it's been going for about 2 minutes. We're going to kind of see it live working, creating some things in the"
+    },
+    {
+      "start": 381.62,
+      "end": 392.73,
+      "speaker": "Speaker 1",
+      "text": "simulator. Uh and we'll just keep on going and we'll check back in when that is complete once again. Okay, it has finished creating"
+    },
+    {
+      "start": 390.89,
+      "end": 405.33,
+      "speaker": "Speaker 1",
+      "text": "everything that we wanted to do. And so we hit about 8 minutes for to do end to end the entire process, which isn't bad. This is takes longer because"
+    },
+    {
+      "start": 401.77,
+      "end": 414.36,
+      "speaker": "Speaker 1",
+      "text": "it is Fable and a lot of the times Fable just takes longer on stuff, but it does give a good foundation for how things are. So you can see we have the get"
+    },
+    {
+      "start": 410.83,
+      "end": 421.1,
+      "speaker": "Speaker 1",
+      "text": "started. We choose what we're training for. We choose how many days a week. [clears throat] What's our body weight, pounds or"
+    },
+    {
+      "start": 419.36,
+      "end": 436.19,
+      "speaker": "Speaker 1",
+      "text": "kilograms? We choose that. We continue. We choose whatever. They give an example of logging sets. How hard was the workout?"
+    },
+    {
+      "start": 432.19,
+      "end": 445.55,
+      "speaker": "Speaker 1",
+      "text": "And then we choose those days. So very basic onboarding, but that's where we have started on our prototype. So now we want to bring some"
+    },
+    {
+      "start": 442.75,
+      "end": 455.55,
+      "speaker": "Speaker 1",
+      "text": "life in this. Now let's go get this thing rocking and roll with the MCP. So what we're going to do is we're going to have it go into the Higgs field MCP and"
+    },
+    {
+      "start": 454.15,
+      "end": 466.34,
+      "speaker": "Speaker 1",
+      "text": "we're going to have it create a base character. We wanted to create an app mascot so that we can have this thing follow us throughout the whole thing."
+    },
+    {
+      "start": 462.57,
+      "end": 476.01,
+      "speaker": "Speaker 1",
+      "text": "But first we want to identify where in our app we are actually able to, well, like where should we put these things and what should those different"
+    },
+    {
+      "start": 473.98,
+      "end": 487.66,
+      "speaker": "Speaker 1",
+      "text": "character states be? There's two ways we can do this. Uh way number one would be to just ask Claude to identify where they think uh"
+    },
+    {
+      "start": 485.01,
+      "end": 499.22,
+      "speaker": "Speaker 1",
+      "text": "characters could appear in this flow and what facial expressions, what emotion, what states kind of thing they should be. Um and allow AI to decide that for"
+    },
+    {
+      "start": 495.38,
+      "end": 508.58,
+      "speaker": "Speaker 1",
+      "text": "us or we could have ourselves go into the app and just say like, okay, at this screen, I want this uh [music] kind of animation or style."
+    },
+    {
+      "start": 506.8,
+      "end": 518.54,
+      "speaker": "Speaker 1",
+      "text": "And this one, I want this one. And we can choose what we want the character to do. I think for this one, I want to just kind of myself um create what I want"
+    },
+    {
+      "start": 516.62,
+      "end": 527.78,
+      "speaker": "Speaker 1",
+      "text": "those states to be. But for the purpose of this video, maybe we'll try both, right? So, I'll start and just we'll switch this cuz I don't"
+    },
+    {
+      "start": 525.9,
+      "end": 537.11,
+      "speaker": "Speaker 1",
+      "text": "think to identify this, we need to do a fable. But we'll switch models here and we'll say, okay, amazing. Uh can you go into"
+    },
+    {
+      "start": 535.26,
+      "end": 558.2,
+      "speaker": "Speaker 1",
+      "text": "the >> [music] >> can you or can you identify uh five different spots in the experience where we could surface an app mascot?"
+    },
+    {
+      "start": 560.28,
+      "end": 573.88,
+      "speaker": "Speaker 1",
+      "text": "And and identify what uh let's see, what we call that like expression"
+    },
+    {
+      "start": 575.88,
+      "end": 598.88,
+      "speaker": "Speaker 1",
+      "text": "and stance that would best fit the situation. Uh let's keep this to five and report back. So, we'll let this we'll let this do"
+    },
+    {
+      "start": 597.12,
+      "end": 612.42,
+      "speaker": "Speaker 1",
+      "text": "this. Let it go kind of identify what those are and then we will check back. Okay, so it said the welcome screen is a hello, a warm happy smile."
+    },
+    {
+      "start": 610.74,
+      "end": 626.38,
+      "speaker": "Speaker 1",
+      "text": "Log a set screen where they have the stance of a bicep curl. Uh let's see. We have rate intensity. Expressions could be relaxed,"
+    },
+    {
+      "start": 622.26,
+      "end": 635.14,
+      "speaker": "Speaker 1",
+      "text": "casual, calendar view, hard workout, kind of like arms raised, flexing, something to that effect. And then it all set celebration kind of"
+    },
+    {
+      "start": 632.94,
+      "end": 644.38,
+      "speaker": "Speaker 1",
+      "text": "confidence smile. So those are the five it did. Uh over here and say like, okay, if I were to do this, my own perspective without Claude,"
+    },
+    {
+      "start": 642.62,
+      "end": 658.4,
+      "speaker": "Speaker 1",
+      "text": "I think what would we do, right? We'd probably be like a hello, welcome and waiting. Like that would be one for me here."
+    },
+    {
+      "start": 656.08,
+      "end": 678.44,
+      "speaker": "Speaker 1",
+      "text": "If I'm thinking what are we training for? Uh thinking expression. Right. Uh and looking up. And then how often do we link? I think"
+    },
+    {
+      "start": 676.88,
+      "end": 694.68,
+      "speaker": "Speaker 1",
+      "text": "we would do the same thing, right? Thinking expression, similar kind of deal. Body weight. We'll say looking down at a scale or something, right? That"
+    },
+    {
+      "start": 691.8,
+      "end": 707.9,
+      "speaker": "Speaker 1",
+      "text": "could see. Then we would say logging a set. I like the bicep curl. Or actually, you know, let's do like a yeah, no bicep curl."
+    },
+    {
+      "start": 712.02,
+      "end": 725.02,
+      "speaker": "Speaker 1",
+      "text": "And you could do an overhead press, whatever. How hard was that workout? Uh exhausted, sweating, etc. Those are the kinds of"
+    },
+    {
+      "start": 723.06,
+      "end": 737.2,
+      "speaker": "Speaker 1",
+      "text": "things that I think I would do for some of these things and then jumping with excitedness, right? [music] Or complete. Excited, jumping."
+    },
+    {
+      "start": 734.04,
+      "end": 745.04,
+      "speaker": "Speaker 1",
+      "text": "Right. So, those are the ones we have for those. So, my own. But for the video, we'll go ahead and say because this is really intensely"
+    },
+    {
+      "start": 743.72,
+      "end": 750.36,
+      "speaker": "Speaker 1",
+      "text": "done out and probably a lot of people will just want to be able to have Claude help them through this if they're not like, you know, they don't really know"
+    },
+    {
+      "start": 748.84,
+      "end": 756.96,
+      "speaker": "Speaker 1",
+      "text": "what they want or what the expression should be or things like that. I think that's where Claude comes in really handy for helping you think through that"
+    },
+    {
+      "start": 754.0,
+      "end": 770.14,
+      "speaker": "Speaker 1",
+      "text": "stuff. So, now what we're going to do is we're going to tell Claude to use the uh Hixfield MCP server to create our first character base model."
+    },
+    {
+      "start": 768.32,
+      "end": 782.86,
+      "speaker": "Speaker 1",
+      "text": ">> [snorts] >> Now, we could paste in this prompt that I'll include in the description and for you guys to be able to use, which is"
+    },
+    {
+      "start": 779.26,
+      "end": 792.1,
+      "speaker": "Speaker 1",
+      "text": "basically having use Hixfield MCP, right? Make a picture of the app mascot using GPT 2.6 high quality one by one transparent background. Then we'll"
+    },
+    {
+      "start": 790.46,
+      "end": 801.62,
+      "speaker": "Speaker 1",
+      "text": "describe our character here for you guys, right? And then neutral standing pose, full body centered, facing the viewer, no text, no shadows, no other"
+    },
+    {
+      "start": 799.7,
+      "end": 812.42,
+      "speaker": "Speaker 1",
+      "text": "objects. Show me the price so we know how many tokens or anything before we actually go in and generate it. So, we could do that, but I'm lazy. I don't"
+    },
+    {
+      "start": 810.34,
+      "end": 821.5,
+      "speaker": "Speaker 1",
+      "text": "really know how to describe what kind of character I want, but maybe I have a style that I just found online and I'm like, oh, that's kind of an interesting"
+    },
+    {
+      "start": 819.5,
+      "end": 834.98,
+      "speaker": "Speaker 1",
+      "text": "concept or cool. Like maybe let's make something lightly like that inspiration. So, I'm actually going to tell and adjust this just a little bit and say um"
+    },
+    {
+      "start": 832.5,
+      "end": 834.98,
+      "speaker": "Speaker 1",
+      "text": "use the"
+    },
+    {
+      "start": 837.3,
+      "end": 850.78,
+      "speaker": "Speaker 1",
+      "text": "reference image um or the style of character and illustration style"
+    },
+    {
+      "start": 854.28,
+      "end": 872.9,
+      "speaker": "Speaker 1",
+      "text": "so that we can it reference that. Um but let's say I want a What kind of character? Should we do [music] a bear? A bear instead."
+    },
+    {
+      "start": 871.5,
+      "end": 882.38,
+      "speaker": "Speaker 1",
+      "text": "But let's do I want a bear instead. Okay. And so [music] now I'm going to attach some reference files for the image that I'm going for."
+    },
+    {
+      "start": 882.7,
+      "end": 892.06,
+      "speaker": "Speaker 1",
+      "text": "So I have this on my desktop cuz I screenshot a while. I'm going to do beaver. I found this cool one that I thought was interesting. I was like, oh, that's a"
+    },
+    {
+      "start": 890.26,
+      "end": 900.08,
+      "speaker": "Speaker 1",
+      "text": "cute [music] kind of character type of thing. Uh let's see what we got. We want this to be a bear, right? And see how it"
+    },
+    {
+      "start": 897.56,
+      "end": 910.2,
+      "speaker": "Speaker 1",
+      "text": "goes. [music] So one other thing maybe that I want to do with this, I also Do I want it to be a different color? Um I don't know. I think [music] I'm"
+    },
+    {
+      "start": 907.8,
+      "end": 924.08,
+      "speaker": "Speaker 1",
+      "text": "Maybe we try green cuz our other things in our app are green, right? [music] Uh want a bear instead in green. Okay. Let's see what we got. So we'll generate"
+    },
+    {
+      "start": 919.68,
+      "end": 929.28,
+      "speaker": "Speaker 1",
+      "text": "this and then we will check back. Or actually, [music] we're going to generate We're going to send this prompt. It's going to check and then"
+    },
+    {
+      "start": 927.96,
+      "end": 938.64,
+      "speaker": "Speaker 1",
+      "text": "we'll show you the price and then we'll go [music] back to generating. All right. So it tells us that it's going to cost 1.25 Pixel credits. So"
+    },
+    {
+      "start": 936.72,
+      "end": 946.16,
+      "speaker": "Speaker 1",
+      "text": "yes, let's go ahead and generate that. And then when this is all complete and generated, I will [music] check back in and we'll see the results."
+    },
+    {
+      "start": 944.08,
+      "end": 955.52,
+      "speaker": "Speaker 1",
+      "text": "All right. And so this came in at about a minute and 21 seconds for us to generate this. And it's I mean, it's looking How cute"
+    },
+    {
+      "start": 953.48,
+      "end": 961.68,
+      "speaker": "Speaker 1",
+      "text": "is this thing, right? Like really good. I love it, right? A really cool idea. We could mess around with this a bunch. We"
+    },
+    {
+      "start": 960.36,
+      "end": 968.2,
+      "speaker": "Speaker 1",
+      "text": "could tweak it so it feels our own style. We could kind of do anything like that. But I think that like for the purpose of this, like this is really"
+    },
+    {
+      "start": 966.72,
+      "end": 977.64,
+      "speaker": "Speaker 1",
+      "text": "awesome. You find some inspiration, you like it, spin it a little bit. Um and it feels pretty good, right? So Now we're going to go ahead and it's"
+    },
+    {
+      "start": 975.6,
+      "end": 984.74,
+      "speaker": "Speaker 1",
+      "text": "look like it's already suggesting to see the prices if we generate all the other ones, which is really cool. So you can kind of see just like we progressively"
+    },
+    {
+      "start": 983.26,
+      "end": 993.9,
+      "speaker": "Speaker 1",
+      "text": "are going through and generating these things and working with Claude and the MCP of Pixfield to get this interesting looking character."
+    },
+    {
+      "start": 994.6,
+      "end": 1005.98,
+      "speaker": "Speaker 1",
+      "text": "So that's what we're going to go ahead and do. We're going to have it generate all the other poses to make sure uh that it is correct. So we'll go ahead and"
+    },
+    {
+      "start": 1003.18,
+      "end": 1005.98,
+      "speaker": "Speaker 1",
+      "text": "we'll see what the prices are."
+    },
+    {
+      "start": 1008.38,
+      "end": 1017.3,
+      "speaker": "Speaker 1",
+      "text": "Okay. We're just generating to see how much that's going to cost us to be able to do all the other poses that Claude suggested."
+    },
+    {
+      "start": 1018.94,
+      "end": 1028.96,
+      "speaker": "Speaker 1",
+      "text": "Okay. So yes, let's go ahead and generate all of those. It's doing about 12 credits, so let's go ahead and generate those and see what it produces."
+    },
+    {
+      "start": 1026.76,
+      "end": 1038.19,
+      "speaker": "Speaker 1",
+      "text": "We'll see if we have to get way more specific with the actual um way that we're describing how the poses are happening. But so far, I think"
+    },
+    {
+      "start": 1036.28,
+      "end": 1044.04,
+      "speaker": "Speaker 1",
+      "text": "because the way it's understanding [music] what we're telling it, it created the descriptions very specifically. This should just be able"
+    },
+    {
+      "start": 1042.64,
+      "end": 1052.0,
+      "speaker": "Speaker 1",
+      "text": "to guide it through. And because we're using Fable, it should be able to [music] do a great job of executing on these. So we're going to let this"
+    },
+    {
+      "start": 1050.2,
+      "end": 1062.12,
+      "speaker": "Speaker 1",
+      "text": "generate all time how long this takes and then [music] we'll check back in. Okay, so it's finished. It has taken 3 minutes for it to go through, generate"
+    },
+    {
+      "start": 1059.44,
+      "end": 1070.32,
+      "speaker": "Speaker 1",
+      "text": "all those poses and stuff. And now it's already suggesting for us to go in and add [music] these screens in there. So look at how I"
+    },
+    {
+      "start": 1068.32,
+      "end": 1078.52,
+      "speaker": "Speaker 1",
+      "text": "mean, these are so good. Like this MCP and Claude together are like these are amazing. These are so cute. Like [music] so good, right? Like you can just"
+    },
+    {
+      "start": 1075.64,
+      "end": 1085.84,
+      "speaker": "Speaker 1",
+      "text": "envision how these things fit. And this has some like personality and some character to it. Like this is amazing, right? So we have the base state, we"
+    },
+    {
+      "start": 1084.08,
+      "end": 1092.3,
+      "speaker": "Speaker 1",
+      "text": "have the waving, we got a curl, we got excited, we got drinking water, sweating just a little bit, sweating some more, [music]"
+    },
+    {
+      "start": 1090.8,
+      "end": 1102.1,
+      "speaker": "Speaker 1",
+      "text": "very sweaty. You're dead. I'm tired. Boom. Amazing. Like like I can't even I couldn't even thought of these good ones myself, to be"
+    },
+    {
+      "start": 1099.44,
+      "end": 1113.78,
+      "speaker": "Speaker 1",
+      "text": "honest. Like I think we had it generate doing details, talk about the emotion, all this stuff, it's [music] so good, right? So now we do want to go ahead and"
+    },
+    {
+      "start": 1110.54,
+      "end": 1120.66,
+      "speaker": "Speaker 1",
+      "text": "place these directly into our prototype in the app. And this is the part that'll be interesting cuz I'm not sure how Claude"
+    },
+    {
+      "start": 1119.1,
+      "end": 1126.82,
+      "speaker": "Speaker 1",
+      "text": "is going to directly [music] drop them in, but that's part of this, right? Like I want to show the real how you use this"
+    },
+    {
+      "start": 1124.34,
+      "end": 1133.44,
+      "speaker": "Speaker 1",
+      "text": "in practicality on the fly and how this can actually help breathe some life into stuff. So we're going to have it go ahead and drop in this app mascot into"
+    },
+    {
+      "start": 1132.16,
+      "end": 1143.28,
+      "speaker": "Speaker 1",
+      "text": "where they [music] think the specific screens are. And depending on how this inputs and puts this in, this is going to probably depend on how much I have to"
+    },
+    {
+      "start": 1139.92,
+      "end": 1153.32,
+      "speaker": "Speaker 1",
+      "text": "go back into Figma and actually kind of orchestrate maybe, or maybe we just stay in here and orchestrate like where we want these to be placed to make [music]"
+    },
+    {
+      "start": 1150.2,
+      "end": 1161.52,
+      "speaker": "Speaker 1",
+      "text": "sense in the process. But so far, Claude has done a really good job of kind of predicting where it can do and where it can drop things in. So I'm going to have"
+    },
+    {
+      "start": 1159.6,
+      "end": 1171.28,
+      "speaker": "Speaker 1",
+      "text": "it add that in and then we will check back in. >> [music] >> And for every step along the way, I will have prompts where just in case as"
+    },
+    {
+      "start": 1169.72,
+      "end": 1180.16,
+      "speaker": "Speaker 1",
+      "text": "you're going through with Claude, it's not giving you the outcomes quite as much as you'd hoped. I do have a full broke down thing of every prompt you can"
+    },
+    {
+      "start": 1177.76,
+      "end": 1189.24,
+      "speaker": "Speaker 1",
+      "text": "drop in at every stage from start to finish. So it makes your life super easy. You just tweak a couple things, add some descriptions and you should get"
+    },
+    {
+      "start": 1186.2,
+      "end": 1198.4,
+      "speaker": "Speaker 1",
+      "text": "exceptional outcomes. So just in case, again, they'll be in the description. Okay, so it dropped in stuff into it. Let's see what we got. This is cool,"
+    },
+    {
+      "start": 1196.84,
+      "end": 1208.84,
+      "speaker": "Speaker 1",
+      "text": "right? Like it already feels a little bit better. We got a character here. We got a character here on the home screen. We're hitting get started. This stays"
+    },
+    {
+      "start": 1205.32,
+      "end": 1223.5,
+      "speaker": "Speaker 1",
+      "text": "the same. How often do you lift? Your body weight, right? Continue. Continue. How hard was your effort? Love that that switches. So cool, right? Like"
+    },
+    {
+      "start": 1220.1,
+      "end": 1234.74,
+      "speaker": "Speaker 1",
+      "text": "such a cool little thing. Uh and it's great, right? Like so far, and huh, cute. See? Great spot to put it. And then at the end. So, I think these are"
+    },
+    {
+      "start": 1231.11,
+      "end": 1246.74,
+      "speaker": "Speaker 1",
+      "text": "good. Um but I want to do a little bit more, a little bit more creative of a placement in these, right? So, I think these are a good foundational piece and"
+    },
+    {
+      "start": 1243.14,
+      "end": 1259.12,
+      "speaker": "Speaker 1",
+      "text": "it did a good job with this. But now I want it to take this stuff and I want it to go put this into Figma so that I can quickly change and mess around with the"
+    },
+    {
+      "start": 1258.07,
+      "end": 1264.44,
+      "speaker": "Speaker 1",
+      "text": "layout of this. Sure, you could do this in Clad design, but I already like kind of like doing it in Figma. It's a little"
+    },
+    {
+      "start": 1262.57,
+      "end": 1273.81,
+      "speaker": "Speaker 1",
+      "text": "bit freer for me. And so, I'm going to have it go drop this into Figma and we're going to make a couple tweaks to the position of where we want these"
+    },
+    {
+      "start": 1270.88,
+      "end": 1282.88,
+      "speaker": "Speaker 1",
+      "text": "things to be uh just so it gets a good reference idea. And then we'll check back uh once it's dropped there in there and you'll kind"
+    },
+    {
+      "start": 1280.57,
+      "end": 1290.4,
+      "speaker": "Speaker 1",
+      "text": "of see me live working in Figma and we'll kind of talk through why I'm making those decisions. And then we'll move to the next step."
+    },
+    {
+      "start": 1288.81,
+      "end": 1299.64,
+      "speaker": "Speaker 1",
+      "text": "Okay, a real quick thing. It also went in and started drop right, so it's now in here. But it also recognized that I put in some general notes and so it's"
+    },
+    {
+      "start": 1297.57,
+      "end": 1309.14,
+      "speaker": "Speaker 1",
+      "text": "kind of just blending some of the missing things that it thought that I had and it noticed and identified those things. So, what we're going to do is we're"
+    },
+    {
+      "start": 1307.79,
+      "end": 1316.59,
+      "speaker": "Speaker 1",
+      "text": "going to go ahead and try to price those again and see, okay, if it noticed there was a few things like looking down at the scale as we were doing things and we"
+    },
+    {
+      "start": 1314.55,
+      "end": 1324.98,
+      "speaker": "Speaker 1",
+      "text": "want to drop those poses in. I want to see what the pricing is. We'll have it generate those and then we're going to just go have it drop those into the"
+    },
+    {
+      "start": 1322.62,
+      "end": 1335.11,
+      "speaker": "Speaker 1",
+      "text": "thing and then we're going to get into some of the even more fun stuff. Okay, so it looks like we're basically this whole thing is about a credit per"
+    },
+    {
+      "start": 1331.87,
+      "end": 1351.49,
+      "speaker": "Speaker 1",
+      "text": "thing. So, we're just going to say yes, generate those, then drop those into the prototype and the Figma file. We'll do that then we'll check back."
+    },
+    {
+      "start": 1349.73,
+      "end": 1362.37,
+      "speaker": "Speaker 1",
+      "text": "Okay, it's finished up. Let's see what we got here. [music] So, next one up. It's dropped in the thinking face like we wanted."
+    },
+    {
+      "start": 1359.41,
+      "end": 1370.21,
+      "speaker": "Speaker 1",
+      "text": "Amazing, right? Amazing. Looks so good. Got some personality to it, some color. Next up. How often do you lift? Great. Awesome."
+    },
+    {
+      "start": 1368.33,
+      "end": 1380.29,
+      "speaker": "Speaker 1",
+      "text": "It's thinking about it. It's cute. It's adorable. I love it. This is even better than I was expecting. Look at that. How cool is that?"
+    },
+    {
+      "start": 1377.25,
+      "end": 1390.03,
+      "speaker": "Speaker 1",
+      "text": "A little guy on the scale, right? Like And this just immediately gives me some ideas on some of this stuff. So, we're going through. Log some sets, things"
+    },
+    {
+      "start": 1388.13,
+      "end": 1406.83,
+      "speaker": "Speaker 1",
+      "text": "like that. Log set. Oh, the guy pops in after a set. Amazing, right? This changes. It found the states that we missed. Excited."
+    },
+    {
+      "start": 1404.23,
+      "end": 1415.43,
+      "speaker": "Speaker 1",
+      "text": "Boom. All right. Really awesome. Like this is even past the expectations that I could have thought of. So, now let's bring this to life. Like this is good,"
+    },
+    {
+      "start": 1413.11,
+      "end": 1427.39,
+      "speaker": "Speaker 1",
+      "text": "but let's like take this to the next level. Let's go animate some of this stuff. Okay, before we do the animation with the with the connector, what I want to"
+    },
+    {
+      "start": 1424.19,
+      "end": 1437.55,
+      "speaker": "Speaker 1",
+      "text": "do is I want to actually see if it can help me identify like what kind of motion we should add into something like this, right? So, let's start with like"
+    },
+    {
+      "start": 1435.83,
+      "end": 1449.75,
+      "speaker": "Speaker 1",
+      "text": "some maybe something Yeah, let's just see what it says. Like on this first one, this is like somebody thinking. So, like I want basically to have Claude"
+    },
+    {
+      "start": 1447.47,
+      "end": 1459.55,
+      "speaker": "Speaker 1",
+      "text": "identify all of the different best case animations that they think based on everything that they know for each pose, and then I want it to just"
+    },
+    {
+      "start": 1457.67,
+      "end": 1468.87,
+      "speaker": "Speaker 1",
+      "text": "generate this first one so I can get an idea if it feels right. So, let's just talk to Claude this time and see if that works."
+    },
+    {
+      "start": 1469.35,
+      "end": 1487.67,
+      "speaker": "Speaker 1",
+      "text": "Hey, Claude. Um I want to make you generate uh look through all of our app. You know the illustrations, you know everything."
+    },
+    {
+      "start": 1482.99,
+      "end": 1498.63,
+      "speaker": "Speaker 1",
+      "text": "Can you identify what the ideal like animation and motion and like movement of each illustration should be based on like what the user is uh doing in each"
+    },
+    {
+      "start": 1496.07,
+      "end": 1507.67,
+      "speaker": "Speaker 1",
+      "text": "state? I want to add some like motion and actual animation to each one of these illustrations and poses that we have. So go ahead and identify that for"
+    },
+    {
+      "start": 1505.31,
+      "end": 1514.47,
+      "speaker": "Speaker 1",
+      "text": "every single illustration that we have and then give me the list here so that I can review it."
+    },
+    {
+      "start": 1518.65,
+      "end": 1528.53,
+      "speaker": "Speaker 1",
+      "text": "So we'll generate that and then we will check back in. Okay, so we have our list where it has created all of the things that we needed"
+    },
+    {
+      "start": 1526.21,
+      "end": 1535.61,
+      "speaker": "Speaker 1",
+      "text": "to do. We have the wave, the welcome, the neutral, all these things arrived, what the loop is and how basically what happens when the user does it. These are"
+    },
+    {
+      "start": 1533.97,
+      "end": 1549.53,
+      "speaker": "Speaker 1",
+      "text": "pretty [snorts] good and identified. It found a few things. So I want to say, okay, great. I want to say, okay, amazing. Let's uh"
+    },
+    {
+      "start": 1544.25,
+      "end": 1563.17,
+      "speaker": "Speaker 1",
+      "text": "generate the thinking one first. Uh thinking one first so I can review it. And then I'm going to drop in this prompt that I'm saying"
+    },
+    {
+      "start": 1563.25,
+      "end": 1574.65,
+      "speaker": "Speaker 1",
+      "text": "basically [music] this, right? So we're going to say make one of the base character unchanged or make one of the thinking character"
+    },
+    {
+      "start": 1577.71,
+      "end": 1591.73,
+      "speaker": "Speaker 1",
+      "text": "unchanged, centered on the background, screen color, no shadow, make a 3-second loop using happy one, which is the MCP like the video model within Higgs Field,"
+    },
+    {
+      "start": 1589.01,
+      "end": 1599.03,
+      "speaker": "Speaker 1",
+      "text": "one to one first frame as last locked in the camera stays flat, the character performs the suggested animation that we identified and it"
+    },
+    {
+      "start": 1597.67,
+      "end": 1609.55,
+      "speaker": "Speaker 1",
+      "text": "makes sure it reads the last corner of everything so that the backgrounds and things stay proper. This will be in the description again,"
+    },
+    {
+      "start": 1604.47,
+      "end": 1621.51,
+      "speaker": "Speaker 1",
+      "text": "um but we're going to say that. And then we're going to see how we get the results [music] and we're going to have that review it. And then one last thing"
+    },
+    {
+      "start": 1615.91,
+      "end": 1634.95,
+      "speaker": "Speaker 1",
+      "text": "I want to see, uh uh price this out for me first. And we'll check back in. Okay, let's go ahead and say yes. Uh do it. We'll have it generate and then"
+    },
+    {
+      "start": 1632.15,
+      "end": 1641.51,
+      "speaker": "Speaker 1",
+      "text": "we'll check back in again. So you can see it's sitting here generating. It's showing you the previews, [music] generating a 2K."
+    },
+    {
+      "start": 1639.55,
+      "end": 1648.43,
+      "speaker": "Speaker 1",
+      "text": "We're doing everything for this, like just writing this thing. I barely had to leave. It's just like if I want to make some tweaks, I go back into Figma and"
+    },
+    {
+      "start": 1645.55,
+      "end": 1655.23,
+      "speaker": "Speaker 1",
+      "text": "adjust some of the placements um [music] and things like that. But let's just have it keep going and generate kind of those pieces for that so we can get an"
+    },
+    {
+      "start": 1654.23,
+      "end": 1664.71,
+      "speaker": "Speaker 1",
+      "text": "idea and then we'll keep [music] bouncing back and forth. But we'll check in when this is ready. Okay, here's what it gave us. It gave us this little"
+    },
+    {
+      "start": 1662.07,
+      "end": 1671.85,
+      "speaker": "Speaker 1",
+      "text": "looping animation here. Bear's moving, the fingers are going, you know, [music] it's it's moving around a little bit. So overall, it's"
+    },
+    {
+      "start": 1670.43,
+      "end": 1680.41,
+      "speaker": "Speaker 1",
+      "text": "pretty good. Like we could spend a bunch of time and we could refine this a little bit and uh [music] get this even more, but I think like this is pretty"
+    },
+    {
+      "start": 1678.89,
+      "end": 1689.73,
+      "speaker": "Speaker 1",
+      "text": "damn good for where we're out with it, right? So now what I want to do is I want it to [music] now take and go generate the"
+    },
+    {
+      "start": 1689.92,
+      "end": 1702.37,
+      "speaker": "Speaker 1",
+      "text": ">> [snorts and sighs] >> the character animations for each one of the other ones. [music] And then I want to then have it go and"
+    },
+    {
+      "start": 1699.41,
+      "end": 1709.37,
+      "speaker": "Speaker 1",
+      "text": "drop in each one of those [music] into our prototype and then we're going to take a chance and review it. This will probably take a little bit longer. I'm"
+    },
+    {
+      "start": 1707.33,
+      "end": 1717.65,
+      "speaker": "Speaker 1",
+      "text": "going to guess this probably takes about 10 ish minutes would be my bet, but I will time it and we'll check back cuz this is generating a bunch of stuff and"
+    },
+    {
+      "start": 1715.69,
+      "end": 1725.13,
+      "speaker": "Speaker 1",
+      "text": "uh we'll go drop these in and once the kind of those things are in place, then I'm going to we're going to fine tune it even a little bit more to really bring"
+    },
+    {
+      "start": 1723.37,
+      "end": 1732.77,
+      "speaker": "Speaker 1",
+      "text": "in the designer side of me. Just something as we were going through, I thought of this on the fly. So, um let's get into it. Let's let's I'm going"
+    },
+    {
+      "start": 1731.01,
+      "end": 1740.57,
+      "speaker": "Speaker 1",
+      "text": "to, you know, check back in, but let's go. All right, we're back and this took uh a little longer than I expected, but I'm"
+    },
+    {
+      "start": 1738.85,
+      "end": 1754.83,
+      "speaker": "Speaker 1",
+      "text": "hoping the outcomes are really good. So, it took exactly almost exactly 30 minutes. So, now it's generated all the clips. It's dropped them into our"
+    },
+    {
+      "start": 1749.57,
+      "end": 1763.07,
+      "speaker": "Speaker 1",
+      "text": "prototype and we're ready to rock. So, adore like this is so good, right? Like it's doing little animations. It dropped these into here to add them into some"
+    },
+    {
+      "start": 1761.51,
+      "end": 1773.39,
+      "speaker": "Speaker 1",
+      "text": "you know, add some personality into the home screen. Then we click get started and look, the animation's playing. Fantastic."
+    },
+    {
+      "start": 1771.07,
+      "end": 1781.35,
+      "speaker": "Speaker 1",
+      "text": "Right? Like we immediately have some personality into it. Like I love this. This is like so much better than where we started. We go into here, another"
+    },
+    {
+      "start": 1778.51,
+      "end": 1798.05,
+      "speaker": "Speaker 1",
+      "text": "animation. Like so cool. A little wiggle, a little waddle. We got some things going. We continue here. Little scale. I love it. It's I mean so"
+    },
+    {
+      "start": 1795.89,
+      "end": 1807.25,
+      "speaker": "Speaker 1",
+      "text": "cool, right? Like and we could fine tune this so much more if we wanted to and just play with it, but like this is amazing. Like this does this breathes"
+    },
+    {
+      "start": 1803.89,
+      "end": 1817.01,
+      "speaker": "Speaker 1",
+      "text": "personality into an app by adding a character, a mascot. This MCB has done a great job, right? You we pretend to track some things. We"
+    },
+    {
+      "start": 1814.73,
+      "end": 1828.93,
+      "speaker": "Speaker 1",
+      "text": "log a set and then a curl comes in and he does a little bicep curl and disappears. Fantastic. This is cool. And it, you know, we could even some we"
+    },
+    {
+      "start": 1827.49,
+      "end": 1835.73,
+      "speaker": "Speaker 1",
+      "text": "could even get as deep as we wanted to like just like this one has where it's like easy. Moderate triggers it. This one triggers"
+    },
+    {
+      "start": 1833.53,
+      "end": 1849.11,
+      "speaker": "Speaker 1",
+      "text": "it. Great. All right. And the last one here, we got this little piece here. What if we click here? Okay, so it even knows to like add in"
+    },
+    {
+      "start": 1845.71,
+      "end": 1854.31,
+      "speaker": "Speaker 1",
+      "text": "some personality in between these, like Awesome. It brings in different states. Like this is so cool. It's like starting"
+    },
+    {
+      "start": 1852.71,
+      "end": 1862.79,
+      "speaker": "Speaker 1",
+      "text": "to think about it and we like you can see how this just like adds stuff. Like it's great. Great. Fantastic. Like we could ship it"
+    },
+    {
+      "start": 1861.11,
+      "end": 1872.15,
+      "speaker": "Speaker 1",
+      "text": "just like this. And this is fantastic. This is like we could do static. We can do the animations added in. And now like if you want to ship it like this,"
+    },
+    {
+      "start": 1869.79,
+      "end": 1884.99,
+      "speaker": "Speaker 1",
+      "text": "fantastic. But I want to just like I'm curious. So let's see if we can use now the stuff that the MCP created and add a little bit of extra"
+    },
+    {
+      "start": 1881.91,
+      "end": 1892.87,
+      "speaker": "Speaker 1",
+      "text": "something to it that makes it feel like stuff is happening and this character's talking. So now I'm going to have this drop"
+    },
+    {
+      "start": 1889.27,
+      "end": 1897.31,
+      "speaker": "Speaker 1",
+      "text": "everything uh or we had to drop it into Figma. Now I'm going to just go make a couple screen tweaks. I'm not going to do the whole thing, but I'm going to"
+    },
+    {
+      "start": 1896.15,
+      "end": 1905.39,
+      "speaker": "Speaker 1",
+      "text": "kind of just move the position of a couple things and then we are going to see if we can just get Claude itself to animate it uh to be able to make a"
+    },
+    {
+      "start": 1904.15,
+      "end": 1917.57,
+      "speaker": "Speaker 1",
+      "text": "couple more tweaks to where this feels really, really good. So let's go over to here. So as we were going through this, I had this idea"
+    },
+    {
+      "start": 1913.57,
+      "end": 1927.13,
+      "speaker": "Speaker 1",
+      "text": "where if we have a little character, maybe we can have him do these like little fun bubbles that say something snarky or"
+    },
+    {
+      "start": 1923.45,
+      "end": 1934.97,
+      "speaker": "Speaker 1",
+      "text": "quirky as the user selects stuff. And you know, we don't have to think of every use case. We could think of that, but like we'll also let Claude do some"
+    },
+    {
+      "start": 1931.65,
+      "end": 1944.61,
+      "speaker": "Speaker 1",
+      "text": "of that. But I'm thinking we just have like we'll just reposition some of these things real fast to give Claude reference of where we want these cuz we"
+    },
+    {
+      "start": 1942.81,
+      "end": 1958.05,
+      "speaker": "Speaker 1",
+      "text": "kind of want him to be standing on top of the button is my thought. So it looks like he's just hanging out on the on the thing, right? And we'll have him"
+    },
+    {
+      "start": 1956.69,
+      "end": 1968.11,
+      "speaker": "Speaker 1",
+      "text": "be in the same location of every single one and can fix that up and do that if it's not perfect. This one, I don't want it to appear up"
+    },
+    {
+      "start": 1966.15,
+      "end": 1978.59,
+      "speaker": "Speaker 1",
+      "text": "here. We just want it to be also just like everything else, so 78 pixels and things like that. So this is where like you could let Claude do everything, but"
+    },
+    {
+      "start": 1977.07,
+      "end": 1988.19,
+      "speaker": "Speaker 1",
+      "text": "I think there's a certain level of like nice uh intention behind some of the stuff that you want. This is what takes it from like just letting everything be"
+    },
+    {
+      "start": 1985.11,
+      "end": 1996.99,
+      "speaker": "Speaker 1",
+      "text": "generated by AI to having it be like thought through even more. And so we'll just make sure you can have it be all the same size and stuff like"
+    },
+    {
+      "start": 1995.91,
+      "end": 2004.83,
+      "speaker": "Speaker 1",
+      "text": "that, but like we just want the character to live on the bottom like it's just progressively going through this stuff. This is fine because I think that's"
+    },
+    {
+      "start": 2003.07,
+      "end": 2015.71,
+      "speaker": "Speaker 1",
+      "text": "really cool how it jumps and selects as that kind of stuff happens. But let's have this little piece go here. We'll say this goes like this."
+    },
+    {
+      "start": 2012.03,
+      "end": 2025.47,
+      "speaker": "Speaker 1",
+      "text": "And uh we just want it to like talk, right? Like talk out a little piece, something like that. Uh then we want it to be like, hm"
+    },
+    {
+      "start": 2022.83,
+      "end": 2040.07,
+      "speaker": "Speaker 1",
+      "text": "good choice. Uh maybe we want this one to say uh I love this. I love this for you or something. Like we'll just have we'll even like Claude"
+    },
+    {
+      "start": 2037.59,
+      "end": 2051.03,
+      "speaker": "Speaker 1",
+      "text": "decide what it types out. Um for some we'll just say we want some cool little snarky things, some cute little things. Maybe we want it to be like oops."
+    },
+    {
+      "start": 2051.39,
+      "end": 2065.43,
+      "speaker": "Speaker 1",
+      "text": "Little more. Or we'll just say like oop. Heavier [music] than I thought."
+    },
+    {
+      "start": 2069.19,
+      "end": 2073.63,
+      "speaker": "Speaker 1",
+      "text": "And we'll just kind of have it in the same position, maybe go woof."
+    },
+    {
+      "start": 2078.47,
+      "end": 2090.95,
+      "speaker": "Speaker 1",
+      "text": "Woof, too much food. Right? Like something with some personality. And we'll just have then Claude go in and do that and uh"
+    },
+    {
+      "start": 2089.43,
+      "end": 2100.07,
+      "speaker": "Speaker 1",
+      "text": "you get the idea, right? We want to do that for each state for the at least [music] those ones. Lightweight."
+    },
+    {
+      "start": 2103.15,
+      "end": 2110.67,
+      "speaker": "Speaker 1",
+      "text": "And then this one, something random like"
+    },
+    {
+      "start": 2116.85,
+      "end": 2127.49,
+      "speaker": "Speaker 1",
+      "text": "whatever it is. I don't know. We'll think of what Claude can do for that one. But you get the idea. So everything except for"
+    },
+    {
+      "start": 2125.93,
+      "end": 2138.25,
+      "speaker": "Speaker 1",
+      "text": "this, except for the month calendar view, we want to add something. So so now what I want to do is we have our characters pose we have here. So now I'm"
+    },
+    {
+      "start": 2135.41,
+      "end": 2153.97,
+      "speaker": "Speaker 1",
+      "text": "going to say let's go into Claude and let's share this. Let's copy this link. And now I just want to like tell it what I'm thinking, right? So let's go okay,"
+    },
+    {
+      "start": 2147.21,
+      "end": 2174.89,
+      "speaker": "Speaker 1",
+      "text": "amazing. Uh now I just want to add in some additional personality to the um app. Uh look at Figma and see where I moved the"
+    },
+    {
+      "start": 2171.29,
+      "end": 2184.57,
+      "speaker": "Speaker 1",
+      "text": "video locations to. Um they should all be sitting on the"
+    },
+    {
+      "start": 2186.81,
+      "end": 2200.77,
+      "speaker": "Speaker 1",
+      "text": "top of the button except for like the couple last screens. Uh on the top of the button except for the couple last screens."
+    },
+    {
+      "start": 2202.69,
+      "end": 2231.14,
+      "speaker": "Speaker 1",
+      "text": "But see how it is in Figma. Um You'll also notice that I dropped in a little chat bubble that I want to appear and start typing"
+    },
+    {
+      "start": 2229.1,
+      "end": 2258.2,
+      "speaker": "Speaker 1",
+      "text": "when the user lands on the page or changes their selection do something cute and relative to the selection they make. So we basically just wanted to tell like"
+    },
+    {
+      "start": 2256.6,
+      "end": 2266.6,
+      "speaker": "Speaker 1",
+      "text": "use good judgment on that stuff. We wanted to type something in. This should be the case for everything, all the pages except for watch your month heat"
+    },
+    {
+      "start": 2263.76,
+      "end": 2282.98,
+      "speaker": "Speaker 1",
+      "text": "up and basically except for watch your month heat up one. Do this for each page except for the watch your month heat up. Uh"
+    },
+    {
+      "start": 2281.72,
+      "end": 2295.42,
+      "speaker": "Speaker 1",
+      "text": "Let's do it. Like I think this is going to be a really cool outcome. So I'm going to generate this. Let's see. You likely don't need the MCP for this."
+    },
+    {
+      "start": 2293.54,
+      "end": 2308.22,
+      "speaker": "Speaker 1",
+      "text": "Just do it in code. Okay. Let's generate it and then we'll check back. All right, it's finished. Let's go take a look. I"
+    },
+    {
+      "start": 2307.1,
+      "end": 2319.38,
+      "speaker": "Speaker 1",
+      "text": "mean, amazing. This is exactly what I was thinking of, right? But immediately I notice something that I want to change. Uh remove all the emojis. It looks"
+    },
+    {
+      "start": 2315.7,
+      "end": 2330.98,
+      "speaker": "Speaker 1",
+      "text": "terrible in there. I also think uh also the outline around the chat bubble. So cuz I don't really want that outline. It's I think it's [music] kind of"
+    },
+    {
+      "start": 2329.62,
+      "end": 2342.14,
+      "speaker": "Speaker 1",
+      "text": "annoying and everything is white, so I don't think that it is needed. So, let's do that and then we'll check back. All right, fantastic. We're good. Looks"
+    },
+    {
+      "start": 2340.06,
+      "end": 2348.02,
+      "speaker": "Speaker 1",
+      "text": "so much better. No thing. Let's go through this process. Love it."
+    },
+    {
+      "start": 2351.42,
+      "end": 2362.5,
+      "speaker": "Speaker 1",
+      "text": "That's so cool. Like look at how like amazing. Like what are we what are we doing, guys? This is awesome. Right? We continue on through. It does some cool"
+    },
+    {
+      "start": 2360.26,
+      "end": 2375.7,
+      "speaker": "Speaker 1",
+      "text": "stuff. It's got some personality. Not only is the character moving, we got some motion in the typing. We move on like Look at that. Boom. It It counts up."
+    },
+    {
+      "start": 2373.14,
+      "end": 2384.7,
+      "speaker": "Speaker 1",
+      "text": "Boom. I mean, we can refine this. Let's see. We switch to kilograms. Like this personality, I love it. Like I kind of want to go implement this to my"
+    },
+    {
+      "start": 2382.14,
+      "end": 2392.78,
+      "speaker": "Speaker 1",
+      "text": "own thing like, you know, immediately. Like the ideas and the concepts are just like perfect logger. And you can see like we're getting the"
+    },
+    {
+      "start": 2391.06,
+      "end": 2404.14,
+      "speaker": "Speaker 1",
+      "text": "user through the thing. It's got some personality. You remember this. And it takes something from basic to just like intention, designed, has some"
+    },
+    {
+      "start": 2401.14,
+      "end": 2417.34,
+      "speaker": "Speaker 1",
+      "text": "personality, and it feels alive and like it has a soul. Right? Like so good. We love it. Let's go. So, that wraps up our video, guys."
+    },
+    {
+      "start": 2414.22,
+      "end": 2425.0,
+      "speaker": "Speaker 1",
+      "text": "Um a long one, but I really appreciate everybody being here. So, I really appreciate everybody being here like I just said. But [music] just"
+    },
+    {
+      "start": 2423.48,
+      "end": 2437.04,
+      "speaker": "Speaker 1",
+      "text": "to reiterate, like look where we started, right? We had this basic, boring, nothing wrong, did its job, but it's not winning any design awards and"
+    },
+    {
+      "start": 2433.32,
+      "end": 2447.28,
+      "speaker": "Speaker 1",
+      "text": "it's not got a lot of personality versus our little our updates and things like that and then into the working and breathing prototype"
+    },
+    {
+      "start": 2443.4,
+      "end": 2457.04,
+      "speaker": "Speaker 1",
+      "text": "and functioning app, right? Like so much better. So, [music] if you made it to the end of the video, thank you so much for watching."
+    },
+    {
+      "start": 2453.8,
+      "end": 2465.92,
+      "speaker": "Speaker 1",
+      "text": "Uh again, thank you to Higgsfield for sponsoring this video. Link in the description [music] if you want to go ahead and grab your discount and be able"
+    },
+    {
+      "start": 2464.04,
+      "end": 2472.88,
+      "speaker": "Speaker 1",
+      "text": "to sign up and go do this for yourself. Also, all the prompts [music] and things listed in there for you to go check out"
+    },
+    {
+      "start": 2471.0,
+      "end": 2482.2,
+      "speaker": "Speaker 1",
+      "text": "yourself. Smash the like and subscribe button [music] so we can keep on making more and more videos. And we'll see you next time. Peace."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Approximate, from caption cues only (no frames inspected): lifeless onboarding vs mascot premise."
+    },
+    {
+      "timestamp": "00:38",
+      "observation": "Approximate, from caption cues only: Figma onboarding screens for workout app."
+    },
+    {
+      "timestamp": "01:49",
+      "observation": "Approximate, from caption cues only: Higgsfield MCP connection screens."
+    },
+    {
+      "timestamp": "06:29",
+      "observation": "Approximate, from caption cues only: Claude-built prototype in simulator."
+    },
+    {
+      "timestamp": "15:44",
+      "observation": "Approximate, from caption cues only: generated green bear base character revealed."
+    },
+    {
+      "timestamp": "17:35",
+      "observation": "Approximate, from caption cues only: pose set (wave/curl/excited/sweating/tired)."
+    },
+    {
+      "timestamp": "27:39",
+      "observation": "Approximate, from caption cues only: first looping thinking animation."
+    },
+    {
+      "timestamp": "28:54",
+      "observation": "Approximate, from caption cues only: animated mascot integrated across prototype screens."
+    },
+    {
+      "timestamp": "38:58",
+      "observation": "Approximate, from caption cues only: final walkthrough with typed speech bubbles, emojis removed."
+    }
+  ]
+}

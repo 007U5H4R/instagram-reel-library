@@ -1,0 +1,46 @@
+{
+  "reel_id": "wJmfPQi9IwE",
+  "source_url": "https://www.youtube.com/watch?v=wJmfPQi9IwE",
+  "title": "He Built This Playable 3D Game With AI in 24 Hours",
+  "category": "3d-rendering",
+  "summary": "74-second Being Invested Short breaking down Shikhar's creator-reported 24-hour build of Sumiro, a playable 3D puzzle/parkour game, in six steps: AI reference video, screenshots to Blender/Three.js assets, GPT-image character views to Tripo 3D model with animation/cloth physics, movement prototype test, GPT-image level concepts turned into playable scenes by Claude Code agents, and agent bug-fix iteration. Demo footage reportedly recorded by Claude playing the game.",
+  "tags": [
+    "ai-game-dev",
+    "sumiro",
+    "three-js",
+    "blender",
+    "tripo",
+    "claude-code-agents",
+    "3d-game",
+    "parkour"
+  ],
+  "notes": "",
+  "creator_username": "beinginvested",
+  "caption": "Summary (not verbatim): Auto-captions (en-orig) available. Creator Shikhar, game Sumiro, built in 24 hours using AI 'according to its creator', tools named as Claude 'Opus 5.5' (as captioned) and others. Step 1: generated reference video for look/world/character, Flux '3 Max' on 'Fall' (as captioned, likely fal). Step 2: screenshots from video, rebuilt assets in Blender, brought into Three.js. Step 3: GPT image views of main character → 3D model via Tripo; Opus helped add animations and cloth physics. Step 4: played prototype to check gameplay (cliff, steps, ledge movement). Step 5: GPT image level designs → Claude Code agents turned concepts into playable 3D scenes. Step 6: tested, found bugs, agents fixed repeatedly. Payoff: cross suspended platforms, strike bell, bridge comes down; puzzles and parkour. Claim: demo footage recorded by Claude playing; playable link in description (xikhar.github.io/sumiro), original X thread credited; build time/workflow creator-reported per description.",
+  "published_at": "2026-11-08",
+  "duration_seconds": 74,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 233046,
+    "like_count": 4155,
+    "comment_count": 195
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:51:06+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "shorts",
+    "channel": "Being Invested | Biz, Tech & Investing",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "wJmfPQi9IwE",
+  "format": "shorts",
+  "creator_name": "Being Invested | Biz, Tech & Investing"
+}

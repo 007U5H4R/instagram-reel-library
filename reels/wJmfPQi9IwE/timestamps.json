@@ -1,0 +1,83 @@
+{
+  "reel_id": "wJmfPQi9IwE",
+  "duration_seconds": 74,
+  "transcript_segments": [
+    {
+      "start": 0.0,
+      "end": 10.8,
+      "speaker": "Speaker 1",
+      "text": "This entire 3D game was built in just 24 hours using AI according to its creator. And the crazy part, you can actually play it. It's called Sumiro, built by a"
+    },
+    {
+      "start": 9.1,
+      "end": 19.8,
+      "speaker": "Speaker 1",
+      "text": "developer named Shikhar using Claude Opus 5.5 and a few other AI tools. Here's exactly how he did it. Step one, he generated a reference video for the"
+    },
+    {
+      "start": 17.7,
+      "end": 27.1,
+      "speaker": "Speaker 1",
+      "text": "game's look, world, and character. He says he used Flux 3 Max on Fall. Step two, he took screenshots from that video, rebuilt [clears throat] assets in"
+    },
+    {
+      "start": 25.5,
+      "end": 36.3,
+      "speaker": "Speaker 1",
+      "text": "Blender, and brought everything into 3.js. Step three, he used GPT image to create views of the main character, then turned them into a 3D model using Tripo."
+    },
+    {
+      "start": 34.4,
+      "end": 43.9,
+      "speaker": "Speaker 1",
+      "text": "He says Opus helped add animations and cloth physics. Step four, he played the prototype to check the gameplay before building more. The clip he shared shows"
+    },
+    {
+      "start": 42.1,
+      "end": 52.7,
+      "speaker": "Speaker 1",
+      "text": "movement along the cliff, up the steps, and onto the ledge. Step five, he used GPT image to design more levels. Then Claude code agents helped turn those"
+    },
+    {
+      "start": 50.1,
+      "end": 60.9,
+      "speaker": "Speaker 1",
+      "text": "concepts into playable 3D scenes. Step six, he says he tested the game, found bugs, and let the agents fix them again and again. That's how he built a"
+    },
+    {
+      "start": 58.7,
+      "end": 68.2,
+      "speaker": "Speaker 1",
+      "text": "playable game with puzzles and parkour. Watch the payoff. Cross the suspended platforms, strike the bell, and the bridge comes down. Here's another crazy"
+    },
+    {
+      "start": 66.3,
+      "end": 75.5,
+      "speaker": "Speaker 1",
+      "text": "detail. He says the demo footage was recorded by Claude playing the game, and you can try Sumiro yourself. Comment game and I'll send you the link."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Approximate, from caption cues only (no frames inspected): playable 3D game / 24-hour hook."
+    },
+    {
+      "timestamp": "00:13",
+      "observation": "Approximate, from caption cues only: step 1 reference video generation."
+    },
+    {
+      "timestamp": "00:27",
+      "observation": "Approximate, from caption cues only: character views to 3D model."
+    },
+    {
+      "timestamp": "00:40",
+      "observation": "Approximate, from caption cues only: movement prototype along cliff/steps/ledge."
+    },
+    {
+      "timestamp": "01:00",
+      "observation": "Approximate, from caption cues only: payoff — suspended platforms, bell, bridge."
+    }
+  ]
+}

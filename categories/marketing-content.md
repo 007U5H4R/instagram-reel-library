@@ -2,8 +2,17 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[ol51oxOzOi4](../reels/ol51oxOzOi4/)** — Claude Can Create Disney-Style Animations! 🤯 · @AmanAryaAI · 2026-12-12
+  - 49-second Short by Aman Arya AI promoting Zelwa Style Kit, described as a Claude skill built by analysing 14 viral animation videos / over 32,000 frames to recreate animation styles. Setup shown in narration: paste a viral-kit link into a website, Claude extracts it and creates output from a pasted story; comment 'DISNEY' for setup prompt and 'viral book'.
+  - Tags: claude-skill, ai-animation, zelwa-style-kit, viral-video, style-transfer, content-creation, shorts
+- **[vbNXhtxBNUc](../reels/vbNXhtxBNUc/)** — This Claude Skill Turns Any Topic Into a Full Documentary Video! 🎬🤯 · @AmanAryaAI · 2026-11-24
+  - 38-second Aman Arya AI Short promoting a Claude Skill that turns a topic into a documentary production workflow: research, fact-checking, scene-by-scene scripting, code-based visuals, and own/AI voiceover. No captions were available (HTTP 429); summary is title/description only. CTA: comment 'DOCUMENTARY' for the complete guide.
+  - Tags: claude-skill, documentary-video, content-creation, fact-checking, scripting, elevenlabs, nocaps, shorts
+- **[wRQjaZg6RKk](../reels/wRQjaZg6RKk/)** — How to Create Viral Animated Videos with Claude Code in 66 Different Styles · @nickautomates · 2026-11-01
+  - 32-second Nick Automates Short: install the Lemo Opuscar skill (as named in description) so Claude Code can make animated explainer videos in 66 art styles (whiteboard, cartoon, watercolor, documentary) in under 10 minutes, free per narration. Pick style, describe idea in plain English; it writes story, generates voiceover/storyboards, adds music/SFX, renders frame-by-frame in code. Custom brand style from reference images/videos plus brand colours/logo.
+  - Tags: claude-code, lemo-opuscar, animated-explainer, ai-video, brand-style, voiceover, shorts
 - **[g9xoKm5DEeU](../reels/g9xoKm5DEeU/)** — How to Edit VIRAL Talking Head Videos Using ONLY Claude! (New Minimal Style) · @josephvideoediting · 2026-10-31
   - A ~21-minute tutorial deconstructs the premium minimal 'Arthur Brooks' talking-head style into 10 principles, shows how to train Claude on it using 20 reference videos plus a Figma breakdown board (~130 screenshots, 225 extracted animations), then plans and builds an edit of an Arthur Brooks podcast clip in Remotion: word-level transcript, silence cuts, human-approved scene plan, asset fetching, captions/animations, six revisions, and sound design. Creator reports ~2 hours total and a $100/month Claude plan, amid repeated promotion of Ultimate Editors 2.0.
   - Tags: Claude, Remotion, talking-head editing, Arthur Brooks style, video editing skill, captions, sound design, short-form video

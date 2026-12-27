@@ -2,8 +2,14 @@
 
 Agents, MCP, multi-agent systems, automation workflows, agent tooling.
 
-8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+10 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[qzQT1K8Z0yM](../reels/qzQT1K8Z0yM/)** — Someone Built Claude Code, but for Hacking · @betterstack · 2026-12-13
+  - Better Stack (6m12s) examines Decepticon, an open-source AI hacking/pentesting agent by Bitter Security, likened to Claude Code for breaking into systems. It walks through a published captcha padding-oracle run (~18 min), orchestrator + specialist sub-agents, persistent tmux for interactive tools like Metasploit, 300+ markdown skills, a claimed 98% (102/104) XBOW score with major caveats, and weak/default-off guardrails.
+  - Tags: decepticon, ai-pentesting, autonomous-agents, claude-code, xbow-benchmark, guardrails, tmux, security
+- **[vIJBKMYRRxM](../reels/vIJBKMYRRxM/)** — Claude Hired ChatGPT as Its Employee!  (AI Agent Experiment) · @ca_nandini19 · 2026-11-14
+  - 61-second Short by Nandini Agrawal titled 'Claude Hired ChatGPT as Its Employee! (AI Agent Experiment)'. No captions were available (caption fetch error: HTTP 429), and the description is a channel/creator bio with no experiment details, so content beyond the title framing cannot be summarised without fabrication.
+  - Tags: claude, chatgpt, ai-agents, multi-agent, experiment, nocaps, shorts
 - **[gaWJ7JPYFk4](../reels/gaWJ7JPYFk4/)** — Comment “Erase” and I’ll send you the prompts👇 #ai #claude #claudeprompts #privacy #digitalidentity · @maverickgpt · 2026-10-11
   - A 55-second short gives a four-prompt workflow asking Claude to erase the creator's digital identity: (1) search the web and list data-broker/people-search sites exposing personal info with exact opt-out links; (2) draft a custom removal request per site; (3) connect Google Chrome via Customize > Connectors and have Claude submit requests in its own browser; (4) recheck weekly and resubmit ignored ones via a routine. Creator claims it removed him from hundreds of websites; prompts are gated behind commenting 'Erase'.
   - Tags: Claude, privacy, data brokers, opt-out, Chrome connector, browser agent, digital identity

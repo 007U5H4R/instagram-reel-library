@@ -1,0 +1,46 @@
+{
+  "reel_id": "qzQT1K8Z0yM",
+  "source_url": "https://www.youtube.com/watch?v=qzQT1K8Z0yM",
+  "title": "Someone Built Claude Code, but for Hacking",
+  "category": "ai-agents",
+  "summary": "Better Stack (6m12s) examines Decepticon, an open-source AI hacking/pentesting agent by Bitter Security, likened to Claude Code for breaking into systems. It walks through a published captcha padding-oracle run (~18 min), orchestrator + specialist sub-agents, persistent tmux for interactive tools like Metasploit, 300+ markdown skills, a claimed 98% (102/104) XBOW score with major caveats, and weak/default-off guardrails.",
+  "tags": [
+    "decepticon",
+    "ai-pentesting",
+    "autonomous-agents",
+    "claude-code",
+    "xbow-benchmark",
+    "guardrails",
+    "tmux",
+    "security"
+  ],
+  "notes": "",
+  "creator_username": "betterstack",
+  "caption": "Summary (not verbatim): Auto-captions (en-orig) available; note errors e.g. 'Expo' for XBOW, 'capture' for captcha. Decepticon scouts, breaks in, gets admin, moves laterally and plants persistence. Install spins up Kali Linux + database/graph; orchestrator writes an objective checklist and delegates to recon/exploit/post-exploit and other specialists, each with fresh context, brief, rules and prior notes. Captcha example: only 8 of 14 chars shown, full answer encrypted in cookie; differing 'invalid padding' error enables a padding-oracle attack to recover it. Interactive tools are driven via persistent tmux sessions. 300+ skill markdown files are loaded on demand (short descriptions first), model-agnostic across Anthropic/OpenAI/Gemini/local. Benchmark caveats: vulnerability hints given, prompts/skills tuned over rounds on failures, XBOW now calls its set outdated/saturated (~100% industry standard). Guardrails: scope is user-typed targets, command checker removed, sandbox network rules remain, ask-before-passwords/destruction off by default; Shadowserver reportedly spots it in the wild and founder warned of misuse in Dec. Stealable ideas: fresh-context sub-agents with one job, keep interactive tools on an open line, treat external input as untrusted.",
+  "published_at": "2026-12-13",
+  "duration_seconds": 372,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 730826,
+    "like_count": 8052,
+    "comment_count": 287
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:51:06+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "video",
+    "channel": "Better Stack",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "qzQT1K8Z0yM",
+  "format": "video",
+  "creator_name": "Better Stack"
+}

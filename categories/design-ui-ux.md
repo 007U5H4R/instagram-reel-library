@@ -2,8 +2,14 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-23 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+25 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[t0-chnMIDQM](../reels/t0-chnMIDQM/)** — This INSANE Claude connection will make your app feel alive · @wyattfeaster · 2026-12-14
+  - 41m22s sponsored Wyatt Feaster tutorial: add a living mascot to a lifeless workout-app onboarding prototype ('Dr. Fit') using Claude + Higgsfield MCP. Claude builds the prototype from Figma screens, proposes mascot placements/expressions, generates a green bear base character and pose set, animates loops, drops them into the prototype/Figma, then adds typed speech bubbles. Creator manually repositions in Figma for intent.
+  - Tags: claude, higgsfield-mcp, app-mascot, ux-design, figma, micro-animation, onboarding, sponsored
+- **[vOZ93oivUVQ](../reels/vOZ93oivUVQ/)** — the 15 rules of app design in under 15 minutes · @wyattfeaster · 2026-11-30
+  - Wyatt Feaster (9m40s) lists 15 app-design rules: value before money, progressive disclosure, design for convenience, don't make people think, one action per page, easy touch targets, white space, chunk lists, people are emotional, contrast over beauty, consistency, speed as a feature, design the unhappy path, clear concise labels, delight users. Framed as an audit checklist.
+  - Tags: app-design, ux-rules, mobile-ui, onboarding, progressive-disclosure, delight, design-checklist
 - **[iUY_UQDmDqA](../reels/iUY_UQDmDqA/)** — 10 more website effects AI won't add unless you ask · @charles.unemployed · 2026-12-06
   - A 49-second 'Part 2' short names website effects to request explicitly from AI: exploded view, before/after hero divider, liquid distortion, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax via depth map (caption: 'death map'), and dither explosion. Premise from description: once you know what they are called, AI can build them. Demos credited to motionsites.ai and Basit A. Khan, with photo credits in description.
   - Tags: website effects, scroll effects, 3D website, AI web design, interaction design, ASCII art, parallax

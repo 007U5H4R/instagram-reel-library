@@ -2,8 +2,11 @@
 
 three.js/WebGL/Blender, shaders, lighting, materials, visual realism techniques.
 
-8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+9 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[wJmfPQi9IwE](../reels/wJmfPQi9IwE/)** — He Built This Playable 3D Game With AI in 24 Hours · @beinginvested · 2026-11-08
+  - 74-second Being Invested Short breaking down Shikhar's creator-reported 24-hour build of Sumiro, a playable 3D puzzle/parkour game, in six steps: AI reference video, screenshots to Blender/Three.js assets, GPT-image character views to Tripo 3D model with animation/cloth physics, movement prototype test, GPT-image level concepts turned into playable scenes by Claude Code agents, and agent bug-fix iteration. Demo footage reportedly recorded by Claude playing the game.
+  - Tags: ai-game-dev, sumiro, three-js, blender, tripo, claude-code-agents, 3d-game, parkour
 - **[eLbVFXri2JM](../reels/eLbVFXri2JM/)** — Blender Skills launches AI pack to build 3D models and animations automatically #AI #3DModeling · @ai.with.andreew · 2026-11-13
   - A 35-second short claims Claude Code can run Blender via a free, open-source 'Blender Skills' pack of 94 skills. With Blender open and a connecting add-on, the user describes a scene (example: a cyberpunk world for Unreal Engine) and a 'Blender director' skill plans the job, builds characters/props/environment, then adds lighting and textures, optimizes and exports.
   - Tags: Blender, Claude Code, Blender Skills, AI 3D modeling, agent skills, Unreal Engine, animation

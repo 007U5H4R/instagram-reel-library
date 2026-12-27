@@ -1,5 +1,5 @@
 {
-  "count": 285,
+  "count": 289,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1479,6 +1479,108 @@
           "section": "other",
           "evidence_type": "inferred",
           "context": "A short product demo of a glassmorphism sidebar: icon rail expands smoothly into labelled navigation with workspace header, Cmd+K search, project counts (Solar rollout, Fleet electrification, Supplier audit), usage/upgrade card and user profile.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgGaMp_DCp4",
+      "technique_id": "TECH-3D-014",
+      "technique_name": "Exploded Teardown View",
+      "matched_aliases": [
+        "teardown"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "teardown",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgGaMp_DCp4",
+      "technique_id": "TECH-ANIM-001",
+      "technique_name": "Code-Rendered Animation (No Video Model)",
+      "matched_aliases": [
+        "code animation"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "code animation",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "inferred",
+          "context": "Numbered menu of ten Claude Code animation styles (globe arcs to iceberg dive) in phone mockups, prompts gated behind comment ANIMATE..",
+          "technologies": [
+            "claude code"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude code"
+      ]
+    },
+    {
+      "reel_id": "DgGaMp_DCp4",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- A named-style menu turns animation capability into a reusable catalogue: each style is a labelled, swappable treatment for a story beat (shipping reach, product specs, logistics, sales dip, route, promo, boredom, AI core, product internals, hidden effort).",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgGaMp_DCp4",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is comment-gated: the reusable asset (the prompts) is exchanged for a keyword comment, which dominates the comment section.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The voiceover simply lists the ten style names and repeats the comment CTA (the stored transcript contains two near-identical passes).",
           "technologies": []
         }
       ],

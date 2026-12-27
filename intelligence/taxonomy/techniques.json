@@ -1655,16 +1655,17 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 5,
+        "inferred": 6,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DfLKZF7usQe",
+        "DgGaMp_DCp4",
         "DgKneS2s-pc",
         "Dgq1SwyiTUR",
         "MTeMFkdNVNE",
@@ -1672,17 +1673,17 @@
         "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 6,
+        "unique_reels": 7,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 6,
+        "unique_content_families": 7,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.14,
         "independence_states": {
           "likely-related": 3,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -1715,6 +1716,24 @@
               "technologies": [
                 "canvas"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DgGaMp_DCp4",
+          "matched": [
+            "teardown"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "teardown",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
+              "technologies": []
             }
           ]
         },
@@ -4724,21 +4743,23 @@
       },
       "technologies": [
         "canvas",
-        "claude"
+        "claude",
+        "claude code"
       ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 79,
-      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 3 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 5})",
+      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 3 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 6})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 2,
+        "inferred": 3,
         "mentioned": 3,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
+        "DgGaMp_DCp4",
         "DhDRcVjN9AM",
         "DhR-3qwxFGy",
         "DhXg4LbQBCe",
@@ -4746,17 +4767,17 @@
         "DhcFn48gVcJ"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 6,
+        "unique_reels": 7,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 6,
+        "unique_content_families": 7,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.14,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 5
+          "not-detected-as-related": 6
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -4791,6 +4812,28 @@
               "context": "Explainer Videos With Claude Artifacts: Code-Animated Motion Graphics, Styles and Voiceover Sync.",
               "technologies": [
                 "claude"
+              ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DgGaMp_DCp4",
+          "matched": [
+            "code animation"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude code"
+          ],
+          "provenance": [
+            {
+              "alias": "code animation",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "inferred",
+              "context": "Numbered menu of ten Claude Code animation styles (globe arcs to iceberg dive) in phone mockups, prompts gated behind comment ANIMATE..",
+              "technologies": [
+                "claude code"
               ]
             }
           ]
@@ -4938,10 +4981,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 3/12 sources demonstrated, 0 mentioned-only; 9 source clusters (capped per source cluster); independence: 12 reels / 9 creators / 12 content families / 9 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 7})",
+      "confidence_reason": "best evidence demonstrated; 3/13 sources demonstrated, 0 mentioned-only; 10 source clusters (capped per source cluster); independence: 13 reels / 10 creators / 13 content families / 10 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 8})",
       "evidence_quality": {
         "demonstrated": 3,
-        "inferred": 9,
+        "inferred": 10,
         "mentioned": 0,
         "unknown": 0
       },
@@ -4949,6 +4992,7 @@
         "Df3BsGshhwq",
         "Dfym_jPRnH7",
         "Dg5ep0Sxod9",
+        "DgGaMp_DCp4",
         "DhDRcVjN9AM",
         "DhQU2FijVt1",
         "DhR-3qwxFGy",
@@ -4960,22 +5004,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 12,
-        "unique_creators": 9,
+        "unique_reels": 13,
+        "unique_creators": 10,
         "unknown_creator_reels": 0,
-        "unique_content_families": 12,
-        "source_clusters": 9,
+        "unique_content_families": 13,
+        "source_clusters": 10,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.25,
-        "creator_concentration": 0.33,
+        "repeated_content_share": 0.23,
+        "creator_concentration": 0.31,
         "independence_states": {
           "likely-related": 5,
-          "not-detected-as-related": 7
+          "not-detected-as-related": 8
         },
         "uncertainty_flags": [
           "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 12 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 13 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5059,6 +5103,33 @@
                 "chatgpt",
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DgGaMp_DCp4",
+          "matched": [
+            "animation styles",
+            "style menu"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- A named-style menu turns animation capability into a reusable catalogue: each style is a labelled, swappable treatment for a story beat (shipping reach, product specs, logistics, sales dip, route, promo, boredom, AI core, product internals, hidden effort).",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
+              "technologies": []
             }
           ]
         },
@@ -6270,10 +6341,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/46 sources demonstrated, 21 mentioned-only; 38 source clusters (capped per source cluster); independence: 46 reels / 38 creators / 46 content families / 38 source clusters (capped per source cluster; states {'likely-related': 17, 'not-detected-as-related': 29})",
+      "confidence_reason": "best evidence demonstrated; 5/47 sources demonstrated, 21 mentioned-only; 39 source clusters (capped per source cluster); independence: 47 reels / 39 creators / 47 content families / 39 source clusters (capped per source cluster; states {'likely-related': 17, 'not-detected-as-related': 30})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 20,
+        "inferred": 21,
         "mentioned": 21,
         "unknown": 0
       },
@@ -6290,6 +6361,7 @@
         "Dg-OFQPIRVm",
         "Dg2GAkOh_MM",
         "Dg5ep0Sxod9",
+        "DgGaMp_DCp4",
         "DgKneS2s-pc",
         "Dg_mSjVsBZR",
         "DgdYBSSPhPP",
@@ -6326,22 +6398,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 46,
-        "unique_creators": 38,
+        "unique_reels": 47,
+        "unique_creators": 39,
         "unknown_creator_reels": 0,
-        "unique_content_families": 46,
-        "source_clusters": 38,
+        "unique_content_families": 47,
+        "source_clusters": 39,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.17,
-        "creator_concentration": 0.07,
+        "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 17,
-          "not-detected-as-related": 29
+          "not-detected-as-related": 30
         },
         "uncertainty_flags": [
           "17 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 46 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 47 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6584,6 +6656,33 @@
               "section": "C",
               "evidence_type": "inferred",
               "context": "Title card, ten sequential style vignettes in numbered order, closing grid of six styles, comment-keyword CTA.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DgGaMp_DCp4",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is comment-gated: the reusable asset (the prompts) is exchanged for a keyword comment, which dominates the comment section.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The voiceover simply lists the ten style names and repeats the comment CTA (the stored transcript contains two near-identical passes).",
               "technologies": []
             }
           ]

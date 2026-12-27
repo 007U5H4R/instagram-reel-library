@@ -2,9 +2,9 @@
 
 Presenting N named variants in a grid turns taste into a selectable, promptable menu.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 47 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 16 reels / 12 creators / 12 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.88
-- **Discovery:** existing-pattern-matching: 3 techniques, 16 reels / 12 creators / 12 source clusters, 2 core reels, dominant share 0.88.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 52 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 17 reels / 13 creators / 13 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.88
+- **Discovery:** existing-pattern-matching: 3 techniques, 17 reels / 13 creators / 13 source clusters, 3 core reels, dominant share 0.88.
 
 ## Proof — shared mechanism
 
@@ -12,13 +12,13 @@ Presenting N named variants in a grid turns taste into a selectable, promptable 
 - **Typographic Treatment Menus** (TECH-UX-011): Same word rendered in many named type treatments; typography as a selectable style layer. (trigger: style selection → distinct type identity)
 - **Dynamic Typography Transitions** (TECH-UX-010): Headline text enters/changes through named motion treatments (typewriter, scramble, stagger). (trigger: content change → expressive text transition)
 
-Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Df3BsGshhwq, DhZwbMQxax0
+Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Df3BsGshhwq, Dg1V4wevdvG, DhZwbMQxax0
 
 ## Differences
 
 - Menus of motion vs type vs loading variants
 
-## Evidence grouped by core reel (complete in JSON: 11 excerpts across 2 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 13 excerpts across 3 core reels; Markdown may sample per reel)
 
 ### Core reel Df3BsGshhwq
 
@@ -28,6 +28,11 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Df3B
 - TECH-UX-010 · analysis.md · B-takeaways · inferred · matched `scramble decode`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
 - TECH-UX-010 · analysis.md · B-takeaways · inferred · matched `typewriter`: - The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik
 - TECH-UX-010 · analysis.md · C · inferred · matched `text animation`: - Hook: title card '20 Text Animations' with empty numbered list (open loop).
+
+### Core reel Dg1V4wevdvG
+
+- TECH-ANIM-002 · analysis.md · A · mentioned · matched `animation styles`: Animation styles".
+- TECH-UX-011 · visual_analysis.md · visual · demonstrated · matched `halftone`: ['10 Claude Animation styles', '1) Comic Halftone 2) Risograph 3) Blueprint 4) Linocut 5) Woodblock Print 6) Screen Print 7) Cyanotype 8) Letterpress 9) Postage Stamp 10) Banknote Engraving', 'Comment "ANIMATION" for the Prompts', 'ANIMATION']
 
 ### Core reel DhZwbMQxax0
 
@@ -41,6 +46,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Df3B
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [Dfym_jPRnH7](../../../reels/Dfym_jPRnH7/analysis.md)
+- [Dg1V4wevdvG](../../../reels/Dg1V4wevdvG/analysis.md)
 - [Dg5ep0Sxod9](../../../reels/Dg5ep0Sxod9/analysis.md)
 - [DgGaMp_DCp4](../../../reels/DgGaMp_DCp4/analysis.md)
 - [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)

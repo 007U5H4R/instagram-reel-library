@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 112,
-  "processed": 112,
+  "indexed_reels": 113,
+  "processed": 113,
   "incomplete_source": 6,
   "needs_review_reels": [
     "DhXnvnPBoR1",
@@ -20,7 +20,7 @@
     "MxwJXt3sjwM",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 293,
+  "raw_extractions": 296,
   "consolidated_techniques": 70,
   "techniques_with_evidence": 70,
   "patterns": 14,
@@ -28,15 +28,15 @@
     "emerging": 4,
     "recurring": 10
   },
-  "pending_review_patterns": 33,
+  "pending_review_patterns": 34,
   "zero_core_published": 0,
-  "candidates": 54,
+  "candidates": 56,
   "candidates_by_state": {
     "accepted": 2,
-    "needs-review": 27,
-    "rejected": 25
+    "needs-review": 28,
+    "rejected": 26
   },
-  "rejected_candidates": 25,
+  "rejected_candidates": 26,
   "hard_failures": [],
   "warnings": [
     "TECH-AG-005 mentioned-only evidence",
@@ -53,7 +53,7 @@
     "PATTERN-AG-001 Agents With Real Tools: dominant share 0.89",
     "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96",
     "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92",
-    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.82",
+    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.83",
     "PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.86",
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.96",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.78",
@@ -98,6 +98,7 @@
     "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: GPU Particle Systems + Exploded Teardown View + Physics-Based UI Motion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Themed Toggle Switches + Physics-Based UI Motion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",

@@ -1,5 +1,5 @@
 {
-  "count": 293,
+  "count": 296,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1339,6 +1339,88 @@
         }
       ],
       "technologies": []
+    },
+    {
+      "reel_id": "Dg1V4wevdvG",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Animation styles\".",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dg1V4wevdvG",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "grid of six styles with comment-gated lead magnets distribution: comment",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "grid of six styles with comment-gated lead magnets distribution: comment",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "grid of six styles with comment-gated lead magnets distribution: comment",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dg1V4wevdvG",
+      "technique_id": "TECH-UX-011",
+      "technique_name": "Typographic Treatment Menus",
+      "matched_aliases": [
+        "halftone"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "halftone",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "['10 Claude Animation styles', '1) Comic Halftone 2) Risograph 3) Blueprint 4) Linocut 5) Woodblock Print 6) Screen Print 7) Cyanotype 8) Letterpress 9) Postage Stamp 10) Banknote Engraving', 'Comment \"ANIMATION\" for the Prompts', 'ANIMATION']",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
     },
     {
       "reel_id": "Dg2GAkOh_MM",

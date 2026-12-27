@@ -4980,17 +4980,18 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 3/14 sources demonstrated, 0 mentioned-only; 10 source clusters (capped per source cluster); independence: 14 reels / 10 creators / 14 content families / 10 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 7})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 3/15 sources demonstrated, 1 mentioned-only; 11 source clusters (capped per source cluster); independence: 15 reels / 11 creators / 15 content families / 11 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 8})",
       "evidence_quality": {
         "demonstrated": 3,
         "inferred": 11,
-        "mentioned": 0,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "Df3BsGshhwq",
         "Dfym_jPRnH7",
+        "Dg1V4wevdvG",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
         "DhDRcVjN9AM",
@@ -5005,22 +5006,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 14,
-        "unique_creators": 10,
+        "unique_reels": 15,
+        "unique_creators": 11,
         "unknown_creator_reels": 0,
-        "unique_content_families": 14,
-        "source_clusters": 10,
+        "unique_content_families": 15,
+        "source_clusters": 11,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.29,
-        "creator_concentration": 0.29,
+        "repeated_content_share": 0.27,
+        "creator_concentration": 0.27,
         "independence_states": {
           "likely-related": 7,
-          "not-detected-as-related": 7
+          "not-detected-as-related": 8
         },
         "uncertainty_flags": [
           "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 14 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 15 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5080,6 +5081,24 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg1V4wevdvG",
+          "matched": [
+            "animation styles"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Animation styles\".",
+              "technologies": []
             }
           ]
         },
@@ -6379,10 +6398,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/49 sources demonstrated, 23 mentioned-only; 40 source clusters (capped per source cluster); independence: 49 reels / 40 creators / 49 content families / 40 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 30})",
+      "confidence_reason": "best evidence demonstrated; 5/50 sources demonstrated, 23 mentioned-only; 41 source clusters (capped per source cluster); independence: 50 reels / 41 creators / 50 content families / 41 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 31})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 21,
+        "inferred": 22,
         "mentioned": 23,
         "unknown": 0
       },
@@ -6397,6 +6416,7 @@
         "DfybnbITXu0",
         "Dfym_jPRnH7",
         "Dg-OFQPIRVm",
+        "Dg1V4wevdvG",
         "Dg2GAkOh_MM",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
@@ -6438,22 +6458,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 49,
-        "unique_creators": 40,
+        "unique_reels": 50,
+        "unique_creators": 41,
         "unknown_creator_reels": 0,
-        "unique_content_families": 49,
-        "source_clusters": 40,
+        "unique_content_families": 50,
+        "source_clusters": 41,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.18,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 19,
-          "not-detected-as-related": 30
+          "not-detected-as-related": 31
         },
         "uncertainty_flags": [
           "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 49 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 50 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6651,6 +6671,42 @@
               "section": "other",
               "evidence_type": "inferred",
               "context": "All that is known is that Ayushi Malviya, whose bio positions her around AI and tech content, posted a reel whose caption gates GitHub links behind a comment keyword.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg1V4wevdvG",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "grid of six styles with comment-gated lead magnets distribution: comment",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "grid of six styles with comment-gated lead magnets distribution: comment",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "grid of six styles with comment-gated lead magnets distribution: comment",
               "technologies": []
             }
           ]
@@ -10031,35 +10087,40 @@
         "trigger": "style selection",
         "output": "distinct type identity"
       },
-      "technologies": [],
+      "technologies": [
+        "claude"
+      ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 88,
-      "confidence_reason": "best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1})",
+      "confidence": 89,
+      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 1,
+        "demonstrated": 2,
         "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
+        "Dg1V4wevdvG",
         "DhZwbMQxax0"
       ],
       "independence": {
-        "unique_reels": 1,
-        "unique_creators": 1,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 1,
-        "source_clusters": 1,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 1.0,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 1
+          "likely-related": 1,
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution"
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
       "aliases": [
@@ -10071,6 +10132,28 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "Dg1V4wevdvG",
+          "matched": [
+            "halftone"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "halftone",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "['10 Claude Animation styles', '1) Comic Halftone 2) Risograph 3) Blueprint 4) Linocut 5) Woodblock Print 6) Screen Print 7) Cyanotype 8) Letterpress 9) Postage Stamp 10) Banknote Engraving', 'Comment \"ANIMATION\" for the Prompts', 'ANIMATION']",
+              "technologies": [
+                "claude"
+              ]
+            }
+          ]
+        },
         {
           "reel_id": "DhZwbMQxax0",
           "matched": [

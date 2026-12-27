@@ -1,0 +1,65 @@
+{
+  "reel_id": "8JsFi_ZOvio",
+  "duration_seconds": 82,
+  "transcript_segments": [
+    {
+      "start": 0.0,
+      "end": 13.56,
+      "speaker": "Speaker 1",
+      "text": "Claude, I don't want my Vibe Coded app to feel slow and lose users. So, please add skeleton loading screens. Serve images in WebP or AVIF. Prevent"
+    },
+    {
+      "start": 10.72,
+      "end": 25.24,
+      "speaker": "Speaker 1",
+      "text": "duplicate API calls. Debounce search and autocomplete inputs. Paginate API results. Serve static files through a CDN. Move slow tasks to a background job"
+    },
+    {
+      "start": 21.44,
+      "end": 36.0,
+      "speaker": "Speaker 1",
+      "text": "queue. Fix N+1 queries. Enable Brotli or Gzip compression. Cache frequently accessed data with Redis. Remove unused dependencies. Set timeouts for external"
+    },
+    {
+      "start": 32.84,
+      "end": 45.84,
+      "speaker": "Speaker 1",
+      "text": "API calls. Stream AI responses token by token. Update the UI before the server responds. Lazy load images below the screen. Run independent requests in"
+    },
+    {
+      "start": 43.56,
+      "end": 55.2,
+      "speaker": "Speaker 1",
+      "text": "parallel. Add database indexes for common queries. Trace slow backend requests with OpenTelemetry. Place servers close to the database. Render"
+    },
+    {
+      "start": 52.56,
+      "end": 65.92,
+      "speaker": "Speaker 1",
+      "text": "pages on the server or at build time. Load third-party scripts after the page. Split JavaScript by page. Virtualize long lists. Select only the columns you"
+    },
+    {
+      "start": 63.28,
+      "end": 75.6,
+      "speaker": "Speaker 1",
+      "text": "need. Use database connection pooling. Prevent unnecessary re-renders. Enable browser caching for static files. Load balance traffic across multiple app"
+    },
+    {
+      "start": 73.0,
+      "end": 83.92,
+      "speaker": "Speaker 1",
+      "text": "instances. Self-host fonts and limit font weights. Track real user speed with a performance monitoring tool. Test on slow phones and networks."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Rapid list delivery, likely with each fix appearing as on-screen text or code/UI snippets (not inspected) (approximate, inferred from title/description/captions; no frame inspection)"
+    },
+    {
+      "timestamp": "01:15",
+      "observation": "Monitoring/testing items close the list (approximate, inferred from title/description/captions; no frame inspection)"
+    }
+  ]
+}

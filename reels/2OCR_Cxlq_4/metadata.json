@@ -1,0 +1,44 @@
+{
+  "reel_id": "2OCR_Cxlq_4",
+  "source_url": "https://www.youtube.com/watch?v=2OCR_Cxlq_4",
+  "title": "Teach Claude Code From YouTube: Turn Lessons Into Repeatable Agent Skills",
+  "category": "ai-agents",
+  "summary": "A 70s workflow: give Claude Code a YouTube-to-agent skill, a 'last 30 days' discovery skill, and an extraction prompt to convert creator lessons into a step-by-step, self-checking skill.",
+  "tags": [
+    "claude-code",
+    "agent-skills",
+    "youtube",
+    "knowledge-extraction",
+    "workflow-automation",
+    "skill-building"
+  ],
+  "notes": "",
+  "creator_username": "evantalks_tech",
+  "caption": "Summary (not verbatim): The creator claims Claude Code can learn business skills from YouTube using three pieces: a skill that lets it watch/listen to videos, a discovery skill to find popular niche creators from the last 30 days, and a prompt that extracts tools, systems and techniques with steps, settings and rules cited to video and timestamp. The output becomes one skill the agent follows and checks its work against, ideally customised to your business and tested on a real task before installing.",
+  "published_at": "2026-12-15",
+  "duration_seconds": 70,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 682,
+    "like_count": 20,
+    "comment_count": 1
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:29:28+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "shorts",
+    "channel": "Evan",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "2OCR_Cxlq_4",
+  "format": "shorts",
+  "creator_name": "Evan"
+}

@@ -1,0 +1,44 @@
+{
+  "reel_id": "6yzYmd2aMVM",
+  "source_url": "https://www.youtube.com/watch?v=6yzYmd2aMVM",
+  "title": "Apify MCP for Claude: One Connection to a Marketplace of Website Scrapers",
+  "category": "ai-agents",
+  "summary": "A 39s clip demoing Apify as a single MCP connection giving Claude access to thousands of ready-made scrapers (Instagram, YouTube transcripts, Reddit, LinkedIn, Google Maps, Craigslist).",
+  "tags": [
+    "apify",
+    "mcp",
+    "web-scraping",
+    "claude",
+    "ai-agents",
+    "data-extraction"
+  ],
+  "notes": "",
+  "creator_username": "HyperbolicAI",
+  "caption": "Summary (not verbatim): Remy Gaskell demos Apify, a marketplace of prebuilt scrapers, connected to Claude via one MCP rather than individual MCPs per site. Pricing per description: $5/month free credit, no card, paid from $19, credit does not roll over and access stops when free credit runs out. The description notes public-data scraping legality under US federal law is separate from site terms.",
+  "published_at": "2026-12-08",
+  "duration_seconds": 39,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 15598,
+    "like_count": 536,
+    "comment_count": 6
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:29:28+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "shorts",
+    "channel": "Hyperbolic AI",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "6yzYmd2aMVM",
+  "format": "shorts",
+  "creator_name": "Hyperbolic AI"
+}

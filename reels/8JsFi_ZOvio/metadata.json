@@ -1,0 +1,45 @@
+{
+  "reel_id": "8JsFi_ZOvio",
+  "source_url": "https://www.youtube.com/watch?v=8JsFi_ZOvio",
+  "title": "31 Performance Fixes for a Slow Vibe-Coded App, Framed as One Claude Prompt",
+  "category": "ai-coding",
+  "summary": "An 82s rapid-fire list of 31 app-speed fixes - skeleton screens, WebP/AVIF, dedupe/debounce/paginate APIs, CDN, queues, N+1, compression, Redis, indexes, streaming, virtualisation, pooling, monitoring - gated toolkit via Instagram comment.",
+  "tags": [
+    "web-performance",
+    "vibe-coding",
+    "claude",
+    "optimization",
+    "caching",
+    "database",
+    "frontend"
+  ],
+  "notes": "",
+  "creator_username": "BreakingBreach",
+  "caption": "Summary (not verbatim): The video reads 31 performance fixes as a single request to Claude: perceived-speed (skeletons, optimistic UI, streaming tokens), media (WebP/AVIF, lazy load), network (CDN, compression, browser cache, parallel requests, timeouts, deferred third-party scripts, code splitting, self-hosted fonts), backend/data (background queues, N+1 fixes, Redis cache, indexes, select-only-columns, connection pooling, load balancing, server proximity, SSR/SSG), frontend (dedupe API calls, debounce, pagination, virtualised lists, fewer re-renders, remove unused dependencies), and measurement (OpenTelemetry tracing, real-user monitoring, slow phone/network testing). Description adds: measure first, apply relevant fixes, test before deploying.",
+  "published_at": "2026-11-01",
+  "duration_seconds": 82,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 69627,
+    "like_count": 1494,
+    "comment_count": 44
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:29:28+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "shorts",
+    "channel": "BreakingBreach",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "8JsFi_ZOvio",
+  "format": "shorts",
+  "creator_name": "BreakingBreach"
+}

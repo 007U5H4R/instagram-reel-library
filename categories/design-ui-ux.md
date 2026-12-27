@@ -2,8 +2,14 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+13 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[3Bqda-M-9mc](../reels/3Bqda-M-9mc/)** — Make Claude Design in Your Style With a design.md Style File · @alex_tsoi · 2026-10-29
+  - A 29s tip: have Claude Code extract a reference site's colours, fonts, spacing and animations into design.md, then instruct it to follow that file on every build.
+  - Tags: claude-code, design-md, web-design, style-guide, vibe-coding, design-system
+- **[4IYe3bZytgs](../reels/4IYe3bZytgs/)** — 5 Free Claude Design Plugins: Astryx, Hallmark, 21st.dev MCP, Hairline, Unslop · @nickautomates · 2026-12-02
+  - A 41s rundown of five free design add-ons for Claude Code: Meta's Astryx system, Hallmark themes, 21st.dev component MCP, Hairline animation rules, and Unslop's AI-tell cleanup.
+  - Tags: claude-code, design-plugins, design-system, mcp, ui-components, anti-ai-slop
 - **[DgaprhGxfsr](../reels/DgaprhGxfsr/)** — 20 tools to make your website s-tier not slop: web animation library menu · @adam_ha_yes · 2026-12-01
   - Face-to-camera list of 20 web animation/3D/UI libraries (Three.js, GSAP, Spline, Rive, Motion, R3F, Lenis, Lottie, shadcn/ui...) framed as anti-slop toolkit; menu not stack, no demos shown.
   - Tags: web-design, animation-libraries, threejs, gsap, motion-design, creative-coding, ui-design, design-system

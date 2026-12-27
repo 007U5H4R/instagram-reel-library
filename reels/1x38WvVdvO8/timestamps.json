@@ -1,0 +1,1353 @@
+{
+  "reel_id": "1x38WvVdvO8",
+  "duration_seconds": 2008,
+  "transcript_segments": [
+    {
+      "start": 0.32,
+      "end": 11.04,
+      "speaker": "Speaker 1",
+      "text": "In this video, you'll learn how to make an animated app like this just using Claude Opus 5.5. A lot of creators are using Hexfield to make animations like"
+    },
+    {
+      "start": 9.04,
+      "end": 18.4,
+      "speaker": "Speaker 1",
+      "text": "these, but I wanted to show you what you can do just with Claude code and your Claude subscription. The app we are rebuilding is called Finch, which is a"
+    },
+    {
+      "start": 16.48,
+      "end": 29.28,
+      "speaker": "Speaker 1",
+      "text": "self-care app where you look after a little pet by looking after yourself. It has got 4.9 stars from 769k ratings, and it's an editor's choice. And when I"
+    },
+    {
+      "start": 27.24,
+      "end": 37.76,
+      "speaker": "Speaker 1",
+      "text": "recorded this, it was number 15 in health and fitness. So, I rebuilt it with my own pet and my own design. Claude actually came up with a name,"
+    },
+    {
+      "start": 35.56,
+      "end": 45.12,
+      "speaker": "Speaker 1",
+      "text": "too, and it's running right on my phone. Claude did the research, it designed the pet, the logo, every screen, and then it"
+    },
+    {
+      "start": 42.88,
+      "end": 52.6,
+      "speaker": "Speaker 1",
+      "text": "built it, and even tested the real app that you're looking at. Then, I'll show you how Claude makes your launch pack, which is a promo video for social media,"
+    },
+    {
+      "start": 50.8,
+      "end": 60.64,
+      "speaker": "Speaker 1",
+      "text": "plus screenshots, and everything else the App Store asks for. I'll show you two ways to make money from it by building custom versions for small"
+    },
+    {
+      "start": 58.68,
+      "end": 68.8,
+      "speaker": "Speaker 1",
+      "text": "businesses or putting it on App Store with a subscription. Every prompt that I use in this video is in my free newsletter, so you can just copy and"
+    },
+    {
+      "start": 66.92,
+      "end": 75.8,
+      "speaker": "Speaker 1",
+      "text": "paste them straight into your own Claude code chat, and the link is in the description. Hey there, I'm Rahul. On this channel, I will show you how you"
+    },
+    {
+      "start": 74.04,
+      "end": 84.08,
+      "speaker": "Speaker 1",
+      "text": "can build real things with AI step-by-step with the exact prompts that you can use. If that's useful to you, hit that subscribe button. Now, let's"
+    },
+    {
+      "start": 82.12,
+      "end": 92.76,
+      "speaker": "Speaker 1",
+      "text": "get straight into it. Before we start, I wanted to show you how this actually works because it's much simpler than it looks. An app like this has two kinds of"
+    },
+    {
+      "start": 90.56,
+      "end": 100.12,
+      "speaker": "Speaker 1",
+      "text": "animation. There's the interface, which is the screens, buttons, and the way things slide in. And there's the character, which is the pet that"
+    },
+    {
+      "start": 97.96,
+      "end": 108.4,
+      "speaker": "Speaker 1",
+      "text": "breathes, blinks, and reacts when you tap it. The interface is very easy to build in code. The character is the hard part because if it is drawn the wrong"
+    },
+    {
+      "start": 105.72,
+      "end": 116.52,
+      "speaker": "Speaker 1",
+      "text": "way, it moves like a stiff puppet. We don't want that. The trick is to design the character for the code from the start with round, chunky shapes and"
+    },
+    {
+      "start": 114.4,
+      "end": 125.77,
+      "speaker": "Speaker 1",
+      "text": "separate parts that can move on their own. And Opus can actually animate them both. It starts with two things, the App Store link of the app and the screen"
+    },
+    {
+      "start": 123.57,
+      "end": 134.25,
+      "speaker": "Speaker 1",
+      "text": "recording of it on the phone. In step one, Claude Code does the research. It reads the App Store page and watches your screen recording, then goes through"
+    },
+    {
+      "start": 131.81,
+      "end": 143.09,
+      "speaker": "Speaker 1",
+      "text": "what real people say in the reviews. It all saves that in one file called research.md along with a folder of stills which are just screenshot it"
+    },
+    {
+      "start": 140.93,
+      "end": 151.93,
+      "speaker": "Speaker 1",
+      "text": "pulls out of your video. In step two, Claude Design takes that research and draws an original pet a logo for your app. Claude Design is Anthropic's design"
+    },
+    {
+      "start": 149.53,
+      "end": 159.41,
+      "speaker": "Speaker 1",
+      "text": "tool. I find it easy to use right inside Claude Code by typing in {slash} design. Then it gives you three design directions and I pick the one that I"
+    },
+    {
+      "start": 157.37,
+      "end": 168.05,
+      "speaker": "Speaker 1",
+      "text": "like. In step three, it will show you three styles for the app built around that pet with different colors, fonts, and buttons. I pick one again and this"
+    },
+    {
+      "start": 166.01,
+      "end": 176.41,
+      "speaker": "Speaker 1",
+      "text": "is the step that makes the app look like mine and not like the original one. In step four, it designs every screen in that style and links them together into"
+    },
+    {
+      "start": 174.85,
+      "end": 185.57,
+      "speaker": "Speaker 1",
+      "text": "a prototype which is basically a clickable version of the app that I can tap through in the browser. Then step five, Claude Code turns that design into"
+    },
+    {
+      "start": 182.97,
+      "end": 195.09,
+      "speaker": "Speaker 1",
+      "text": "real phone app with a tool called Expo and it opens on the phone in a free app called Expo Go. In step six, Claude Code will test the app at every iPhone size."
+    },
+    {
+      "start": 192.65,
+      "end": 203.61,
+      "speaker": "Speaker 1",
+      "text": "It writes down every problem, fixes them one by one, and keeps testing from scratch until a full round comes back clean. Then you check few things only a"
+    },
+    {
+      "start": 201.41,
+      "end": 211.49,
+      "speaker": "Speaker 1",
+      "text": "real phone can show like the tilt. And in step seven, Claude Code makes your launch pack. That's a promo video for social media plus screenshots,"
+    },
+    {
+      "start": 209.41,
+      "end": 219.97,
+      "speaker": "Speaker 1",
+      "text": "description, the privacy policy, and everything else that App Store will ask for ready for you to upload. It even records your app by itself for this and"
+    },
+    {
+      "start": 217.85,
+      "end": 228.53,
+      "speaker": "Speaker 1",
+      "text": "it uses royalty free music instead of making its own. So it's seven prompts in total all inside one Claude Code chat and one folder. And the only thing you"
+    },
+    {
+      "start": 226.77,
+      "end": 239.13,
+      "speaker": "Speaker 1",
+      "text": "pay for this build is your Claude Code subscription. If you don't have Claude Desktop yet, you can just go to claude.com/download"
+    },
+    {
+      "start": 236.73,
+      "end": 247.61,
+      "speaker": "Speaker 1",
+      "text": "and then click on download for macOS or Windows. So once downloaded, you just need to sign in and you would need a pro or a max plan because Claude design and"
+    },
+    {
+      "start": 245.57,
+      "end": 254.97,
+      "speaker": "Speaker 1",
+      "text": "Claude code is not available in the free plan. So, once you have signed in, you just need to go into the code tab and then click on new and then you need to"
+    },
+    {
+      "start": 253.01,
+      "end": 261.13,
+      "speaker": "Speaker 1",
+      "text": "select the project folder. So, for this project, I've selected the build folder. Once you're done, you need to select the"
+    },
+    {
+      "start": 258.73,
+      "end": 270.17,
+      "speaker": "Speaker 1",
+      "text": "model that we will be building it on. So, I've selected Opus 5.5 on high effort. The next thing that we will be doing is to select the app that you"
+    },
+    {
+      "start": 267.41,
+      "end": 276.53,
+      "speaker": "Speaker 1",
+      "text": "would like to rebuild. So, in this case, I've got an app called Finch which is a self-care pet app. So, I've got the URL"
+    },
+    {
+      "start": 274.77,
+      "end": 284.33,
+      "speaker": "Speaker 1",
+      "text": "here. You just need to go into your phone and then open App Store and then search for this app that you would like to rebuild and then download it. Once"
+    },
+    {
+      "start": 282.81,
+      "end": 291.97,
+      "speaker": "Speaker 1",
+      "text": "you have downloaded it, you would just need to screen record the whole app just like how you would use the app basically. So, once you have screen"
+    },
+    {
+      "start": 290.09,
+      "end": 300.57,
+      "speaker": "Speaker 1",
+      "text": "recorded the whole app, you would just need to save the MP4 file of the screen recording in your project folder. So, this is the one that I've recorded. So,"
+    },
+    {
+      "start": 298.69,
+      "end": 311.01,
+      "speaker": "Speaker 1",
+      "text": "I would just quickly go through the recording. So, I have used the app just like how a normal user would clicking through all the screens, going through"
+    },
+    {
+      "start": 308.73,
+      "end": 318.93,
+      "speaker": "Speaker 1",
+      "text": "all the menus while recording them. So, you would just need to spend a few minutes to go through all the screen and then save this as an MP4. So, this will"
+    },
+    {
+      "start": 316.61,
+      "end": 329.21,
+      "speaker": "Speaker 1",
+      "text": "be accessed by Claude code to rebuild the app. The next thing that you would need to do is basically to download the app called Expo Go in your phone. So, we"
+    },
+    {
+      "start": 326.65,
+      "end": 337.37,
+      "speaker": "Speaker 1",
+      "text": "will be using this app to basically test the app that we build. So, you just need to go into your App Store and then search for Expo Go and then install it."
+    },
+    {
+      "start": 335.81,
+      "end": 344.81,
+      "speaker": "Speaker 1",
+      "text": "And then once you have installed, you will need to sign up and then sign in with your account. So, once you have done that, that is all that you"
+    },
+    {
+      "start": 342.21,
+      "end": 353.89,
+      "speaker": "Speaker 1",
+      "text": "required. Now, back to Claude code session. So, again, I've selected the build folder which is my project folder and I've got"
+    },
+    {
+      "start": 351.61,
+      "end": 362.37,
+      "speaker": "Speaker 1",
+      "text": "the screen recording of the app that we are going to rebuild and then I would just paste this prompt. I will get the URL of the app that we will be"
+    },
+    {
+      "start": 360.01,
+      "end": 371.89,
+      "speaker": "Speaker 1",
+      "text": "rebuilding. So, you can have your own app link. So, in this video, we'll be rebuilding the app called Finch. So, I will just paste the link here. So, in"
+    },
+    {
+      "start": 369.89,
+      "end": 380.74,
+      "speaker": "Speaker 1",
+      "text": "this prompt, I've said that I wanted to build my own version of the app, and I've given the link of the app. Then, firstly, I've asked it to read the App"
+    },
+    {
+      "start": 378.18,
+      "end": 390.18,
+      "speaker": "Speaker 1",
+      "text": "Store page and work out what the app does, who is it for, and how it makes money, and what actually keeps people coming back every day. Second, I asked"
+    },
+    {
+      "start": 387.74,
+      "end": 398.45,
+      "speaker": "Speaker 1",
+      "text": "it to watch the screen recording of the app, which is in the project folder. And I've asked it to go through every moment, save a still image of every"
+    },
+    {
+      "start": 395.98,
+      "end": 406.3,
+      "speaker": "Speaker 1",
+      "text": "screen, and a short run of stills for every animation. And I've also said that if you need a tool to watch the video, and it is not installed, and I've asked"
+    },
+    {
+      "start": 404.25,
+      "end": 415.17,
+      "speaker": "Speaker 1",
+      "text": "it to install it. Third, and this is the important part, so I've said actually people say about the app. So, I've asked it to go through the App Store reviews"
+    },
+    {
+      "start": 412.74,
+      "end": 424.54,
+      "speaker": "Speaker 1",
+      "text": "and other public places where people actually talk about this app, and also to note the date on each one. And I've also asked it to tell me what people"
+    },
+    {
+      "start": 422.21,
+      "end": 435.25,
+      "speaker": "Speaker 1",
+      "text": "love and what they actually complain about. So, our version keeps good parts and fixes the bad ones. And I've asked it to pull everything in one file called"
+    },
+    {
+      "start": 432.5,
+      "end": 443.81,
+      "speaker": "Speaker 1",
+      "text": "research.md in this folder. And finally, I've said, \"Don't design or build anything yet.\" And I've just asked it to do the research first. So, once you're"
+    },
+    {
+      "start": 441.38,
+      "end": 450.53,
+      "speaker": "Speaker 1",
+      "text": "ready, just hit on enter. So, Claude now actually started to look through the app link and then also the recording. So, it"
+    },
+    {
+      "start": 448.42,
+      "end": 460.78,
+      "speaker": "Speaker 1",
+      "text": "basically went through the whole video and then save each screen as a screenshot in one image. So, here it goes. So, we have got like all the"
+    },
+    {
+      "start": 457.18,
+      "end": 470.77,
+      "speaker": "Speaker 1",
+      "text": "screens in about 20 images, which Claude can use as a reference to rebuild the app. Then finally, it wrote me a research.md and the stills are also in"
+    },
+    {
+      "start": 467.77,
+      "end": 478.25,
+      "speaker": "Speaker 1",
+      "text": "this folder. So, here's the research.md file. So, firstly, it got the information about the app itself, who it is developed by, and then the category."
+    },
+    {
+      "start": 476.65,
+      "end": 488.98,
+      "speaker": "Speaker 1",
+      "text": "It also got to know the award that it got, and then what the description says, all the listed features, and the in-app purchases, privacy label, and the short"
+    },
+    {
+      "start": 486.25,
+      "end": 497.54,
+      "speaker": "Speaker 1",
+      "text": "answer on what it does, and who is it for and how it actually makes money and all the other details. And here's the important part. What is the thing that"
+    },
+    {
+      "start": 495.42,
+      "end": 506.78,
+      "speaker": "Speaker 1",
+      "text": "brings people every day, everything. And then it also compare the recording as well. So it has got a tabular column. So it listed the timestamp and the screen"
+    },
+    {
+      "start": 504.7,
+      "end": 515.54,
+      "speaker": "Speaker 1",
+      "text": "and what is it actually on it. And it also has got an onboarding quiz, which is also noted here. So what is in the home screen, what are the different"
+    },
+    {
+      "start": 513.1,
+      "end": 526.38,
+      "speaker": "Speaker 1",
+      "text": "menus, everything. And also it has got a description of the motion, shapes, colors, everything else. And also deep analysis on the UI motion and what's the"
+    },
+    {
+      "start": 523.62,
+      "end": 538.3,
+      "speaker": "Speaker 1",
+      "text": "triggers, what moves and the timing, how is the feel, frames, everything. And finally it has got a section for what real users say. It's got like 948"
+    },
+    {
+      "start": 534.22,
+      "end": 548.34,
+      "speaker": "Speaker 1",
+      "text": "reviews between 2021 and 2026. And it also found the reviews on Google Play Store and also Trustpilot. And here's a section of what people actually love"
+    },
+    {
+      "start": 545.66,
+      "end": 557.38,
+      "speaker": "Speaker 1",
+      "text": "about the app and what people actually complain about. So we need to basically look for the goods and bads when we build the app and how the mood changed"
+    },
+    {
+      "start": 554.9,
+      "end": 564.74,
+      "speaker": "Speaker 1",
+      "text": "over time and what are the upgrades that has been done. And out of all this data, it has given the five things that matter"
+    },
+    {
+      "start": 562.26,
+      "end": 574.82,
+      "speaker": "Speaker 1",
+      "text": "most for our version. And we have got all the points here, which is great. So everything is in the research.md file. Next, it also stored those stills in the"
+    },
+    {
+      "start": 572.22,
+      "end": 582.66,
+      "speaker": "Speaker 1",
+      "text": "stills folder. It has got the animations and all the screens, everything in JPG format. For example, this one, which is pretty cool."
+    },
+    {
+      "start": 583.1,
+      "end": 594.98,
+      "speaker": "Speaker 1",
+      "text": "So the next thing we would be doing is to basically ask Lord Coda to read research.md file and look at the images in the stills folder. Now we would be"
+    },
+    {
+      "start": 592.78,
+      "end": 604.18,
+      "speaker": "Speaker 1",
+      "text": "asking it to design a character and the logo for our own version of this app. And I've asked it to make a original pet of our own. Don't copy the character,"
+    },
+    {
+      "start": 601.9,
+      "end": 613.62,
+      "speaker": "Speaker 1",
+      "text": "their name or the logo. And the pet will be drawn and animated in code. Remember we don't want to use video generation tools like Xfield. So I've asked it to"
+    },
+    {
+      "start": 611.22,
+      "end": 622.14,
+      "speaker": "Speaker 1",
+      "text": "make it simple, round, and chunky shapes. And I've also asked it to show the pet in every mood so that we can come up with our own taste at our best"
+    },
+    {
+      "start": 620.3,
+      "end": 631.22,
+      "speaker": "Speaker 1",
+      "text": "interest, which is based on our research. So, at least I wanted resting, happy, sleepy, and reacting when I actually tap"
+    },
+    {
+      "start": 628.78,
+      "end": 640.82,
+      "speaker": "Speaker 1",
+      "text": "on it. For each mood, I wanted it to show how it actually moves like a soft breathing loop, blinking, squash, and stretch bounce, and so on. Then I've"
+    },
+    {
+      "start": 638.34,
+      "end": 651.1,
+      "speaker": "Speaker 1",
+      "text": "asked it to design the app logo as well. A pet's face, an app icon, plus the app's name. And I've asked it to give me like three different directions and"
+    },
+    {
+      "start": 647.94,
+      "end": 660.82,
+      "speaker": "Speaker 1",
+      "text": "label it as 1 2 3, and each one gets its own pet, its own name, and the logo side by side so I can actually see it and pick one. And I've also mentioned that"
+    },
+    {
+      "start": 658.38,
+      "end": 671.22,
+      "speaker": "Speaker 1",
+      "text": "don't start designing the app yet. So, what Cloud Code actually gave me are three artifacts. So, one is called Tint, and it has got the animated character,"
+    },
+    {
+      "start": 668.94,
+      "end": 680.26,
+      "speaker": "Speaker 1",
+      "text": "and then how the mood is set, and how the logo looks, and also the separate parts of the character, and the mood board, and so on. And I've got another"
+    },
+    {
+      "start": 678.54,
+      "end": 689.82,
+      "speaker": "Speaker 1",
+      "text": "one called Hearth, which is like a fireball kind of a animation. So, it has got a mood board as well, and the character is basically resting, curious,"
+    },
+    {
+      "start": 687.26,
+      "end": 699.02,
+      "speaker": "Speaker 1",
+      "text": "happy, energized, and so on. And then I've got another animated character called Snug, and this is also pretty cool. It's purple style, and this how"
+    },
+    {
+      "start": 696.22,
+      "end": 705.86,
+      "speaker": "Speaker 1",
+      "text": "the app logo looks, all the other mood board as well, which is pretty cool. So, you'll get something like this, and you would need to pick one of these,"
+    },
+    {
+      "start": 704.3,
+      "end": 712.78,
+      "speaker": "Speaker 1",
+      "text": "whichever you like. So, I'll go with direction one because I think it's pretty cool, but you can go with your own thing."
+    },
+    {
+      "start": 713.26,
+      "end": 724.34,
+      "speaker": "Speaker 1",
+      "text": "So, I actually picked direction one, and in the same prompt, I had asked it to build me a visual style for direction one. So, once I've told my taste, which"
+    },
+    {
+      "start": 722.26,
+      "end": 733.94,
+      "speaker": "Speaker 1",
+      "text": "is direction one, it actually built three visual styles for the home screen. So, I've got three options here. So, one is like a sunlit Bento style, and then"
+    },
+    {
+      "start": 731.74,
+      "end": 742.62,
+      "speaker": "Speaker 1",
+      "text": "the other one is night and greenhouse and then the other one is sticker club. So, I can just have a look at it and then pick one style that I really like."
+    },
+    {
+      "start": 740.58,
+      "end": 751.78,
+      "speaker": "Speaker 1",
+      "text": "So, if you don't like any of these three styles, you can just give some reference images that you find on Dribbble and ask"
+    },
+    {
+      "start": 747.78,
+      "end": 760.34,
+      "speaker": "Speaker 1",
+      "text": "you to build in that same thing. So, the next thing that you would need to do is to basically ask lot code to design based on the style that you pick."
+    },
+    {
+      "start": 758.62,
+      "end": 769.34,
+      "speaker": "Speaker 1",
+      "text": "So, I've just pasted this prompt and then I would just edit the style I like. So, I would like the style A. So, I've asked it to use the style for every"
+    },
+    {
+      "start": 767.62,
+      "end": 778.94,
+      "speaker": "Speaker 1",
+      "text": "screen from here and then read the canvas first including the changes that I've made and keep working on the same canvas. Now, I've asked it to design"
+    },
+    {
+      "start": 776.38,
+      "end": 789.14,
+      "speaker": "Speaker 1",
+      "text": "every screen of our app using the research.md and the stills. Follow the same flow as the original from the first time someone opens an app to the main"
+    },
+    {
+      "start": 786.66,
+      "end": 798.38,
+      "speaker": "Speaker 1",
+      "text": "screens they use every day but in our own style. And I've specifically mentioned that it shouldn't look like this screen and I've asked it to use our"
+    },
+    {
+      "start": 795.7,
+      "end": 807.3,
+      "speaker": "Speaker 1",
+      "text": "own pet name and words. I've also asked it to put the pet on every screen wherever the research says that the character shows up in the right mood for"
+    },
+    {
+      "start": 805.06,
+      "end": 816.38,
+      "speaker": "Speaker 1",
+      "text": "that moment. Then I've asked it to fix the problems people complained about in reviews wherever design can fix them. And I've asked it to start with the main"
+    },
+    {
+      "start": 814.22,
+      "end": 825.82,
+      "speaker": "Speaker 1",
+      "text": "flow and tell me the screens that you left and I've said put every screen on the canvas and then link them into clickable prototypes on the same canvas"
+    },
+    {
+      "start": 824.06,
+      "end": 835.62,
+      "speaker": "Speaker 1",
+      "text": "so I can actually tap through it in my browser or phone size screen. I've also asked it to recreate every animation from the recording in our own style with"
+    },
+    {
+      "start": 832.94,
+      "end": 846.06,
+      "speaker": "Speaker 1",
+      "text": "smooth easing and not nothing that snaps or jumps and make the pet move in each mood the way we designed it. I've said don't build the actual app yet. And then"
+    },
+    {
+      "start": 844.06,
+      "end": 853.22,
+      "speaker": "Speaker 1",
+      "text": "I would just hit this prompt. Then after a while I've got this beautiful canvas with all the screens of the app straight"
+    },
+    {
+      "start": 851.02,
+      "end": 861.06,
+      "speaker": "Speaker 1",
+      "text": "in here for me to review. So, I'll just click on maximize and there you go. I'll just zoom in. So, here's the onboarding"
+    },
+    {
+      "start": 858.1,
+      "end": 870.82,
+      "speaker": "Speaker 1",
+      "text": "section. So, starting with signing up and then up the seed and then naming the pet and then giving it the name and the all the other questions. And once you"
+    },
+    {
+      "start": 868.94,
+      "end": 881.06,
+      "speaker": "Speaker 1",
+      "text": "are signed in, these are the screens that users would use every day and all the screens that we researched and planned is in here. And I've also got"
+    },
+    {
+      "start": 878.46,
+      "end": 889.9,
+      "speaker": "Speaker 1",
+      "text": "another page where it has got what reviewers complained about and how actually tend, which is our app that fixes it, which is pretty cool, which is"
+    },
+    {
+      "start": 887.98,
+      "end": 898.14,
+      "speaker": "Speaker 1",
+      "text": "really an important part because we are not just building their own app. We are actually finding the problems with they have and then making sure that the app"
+    },
+    {
+      "start": 896.42,
+      "end": 907.06,
+      "speaker": "Speaker 1",
+      "text": "that we rebuild doesn't have those problems. And this is the animation and this is the name and this is the menu bar. So, I'm pretty happy with it. But"
+    },
+    {
+      "start": 904.9,
+      "end": 917.86,
+      "speaker": "Speaker 1",
+      "text": "if you want any changes, you can just ask Cloud Code to basically change whatever you want. So, I will just go ahead and give this"
+    },
+    {
+      "start": 915.58,
+      "end": 927.94,
+      "speaker": "Speaker 1",
+      "text": "prompt. So, the prompt is basically to build the actual app based on the finalized design. Here's a summary of the prompt. So, I've set it to build our"
+    },
+    {
+      "start": 924.7,
+      "end": 933.74,
+      "speaker": "Speaker 1",
+      "text": "own design as a real iPhone app that can open in my phone. So, if you're building it for Android, you can just say it is"
+    },
+    {
+      "start": 931.82,
+      "end": 943.46,
+      "speaker": "Speaker 1",
+      "text": "an Android app. That's the whole difference. And also the language that is built also needs to be changed. But for this example, I'm just showing you"
+    },
+    {
+      "start": 940.5,
+      "end": 953.3,
+      "speaker": "Speaker 1",
+      "text": "the iPhone app. So, firstly, I've asked you to read the latest version of the design canvas, which is the one that we just saw. And then also the research on"
+    },
+    {
+      "start": 951.18,
+      "end": 962.02,
+      "speaker": "Speaker 1",
+      "text": "MD and the stills. And I've asked you to make an app in the new folder inside this one named after our app. And I've also asked it to use the Expo, which is"
+    },
+    {
+      "start": 959.78,
+      "end": 972.62,
+      "speaker": "Speaker 1",
+      "text": "React Native with TypeScript. So, we just need to ensure that it opens in Expo Go because only then we can test it in our real phone. And I've asked it to"
+    },
+    {
+      "start": 969.62,
+      "end": 982.34,
+      "speaker": "Speaker 1",
+      "text": "match the design as closely as you can, every screen and also the flow between them. And in the home screen, make a pet react when I actually tap on it, and"
+    },
+    {
+      "start": 979.5,
+      "end": 990.82,
+      "speaker": "Speaker 1",
+      "text": "lean and a slight little when I tilt my phone. Also, ask it to save everything on the phone, so my progress can still be there. And if something needs"
+    },
+    {
+      "start": 988.58,
+      "end": 999.3,
+      "speaker": "Speaker 1",
+      "text": "installing, I've asked it to install it just to make sure that it has got everything it needs to build the app. And I've also said that to open the app"
+    },
+    {
+      "start": 996.62,
+      "end": 1008.26,
+      "speaker": "Speaker 1",
+      "text": "on my iPhone, Expo needs me to sign in with my free Expo account on this Mac. And when you're done, start Expo dev server for the Expo Go in the terminal"
+    },
+    {
+      "start": 1005.74,
+      "end": 1017.26,
+      "speaker": "Speaker 1",
+      "text": "panel beside our chat. So, I've asked it to provide me a QR code, which I can basically scan in my phone, and then it will automatically open the app that we"
+    },
+    {
+      "start": 1014.5,
+      "end": 1026.7,
+      "speaker": "Speaker 1",
+      "text": "built. So, now it's starting to build one by one, and we've got that working. So, we just need to wait for a few minutes. So, before it start the server,"
+    },
+    {
+      "start": 1024.06,
+      "end": 1035.46,
+      "speaker": "Speaker 1",
+      "text": "it needs to me to sign in to Expo. So, I would just need to run this in my terminal, just click on play, and then it will ask me to sign in to Expo Go,"
+    },
+    {
+      "start": 1033.06,
+      "end": 1046.82,
+      "speaker": "Speaker 1",
+      "text": "which I did. So, it's finally built. So, the next thing that we would need to do is basically to open the Expo app Expo in our phone, and then open camera, and"
+    },
+    {
+      "start": 1044.06,
+      "end": 1059.06,
+      "speaker": "Speaker 1",
+      "text": "then I would just scan this QR code, and then boom. So, I've got the app in my phone now, which is pretty cool. So, I would just use the app myself, but"
+    },
+    {
+      "start": 1055.86,
+      "end": 1066.38,
+      "speaker": "Speaker 1",
+      "text": "I don't want to find bugs myself. So, I would outsource that to Cloud Code as well. So, I've asked Cloud Code to do the end-to-end functionality testing."
+    },
+    {
+      "start": 1064.82,
+      "end": 1075.7,
+      "speaker": "Speaker 1",
+      "text": "So, here's the prompt for that. Now, test our app properly like a tough tester would, whose job is to find everything that's wrong with it. So,"
+    },
+    {
+      "start": 1073.38,
+      "end": 1085.1,
+      "speaker": "Speaker 1",
+      "text": "firstly, I've asked it to fit out to every size of an iPhone, right from smallest to the biggest, and then run the app in web preview on this Mac, open"
+    },
+    {
+      "start": 1082.58,
+      "end": 1093.74,
+      "speaker": "Speaker 1",
+      "text": "the browser, and then set it to each phone size. And if you have Xcode installed in your Mac, you can also run it in the iPhone simulator. I've asked"
+    },
+    {
+      "start": 1091.86,
+      "end": 1103.82,
+      "speaker": "Speaker 1",
+      "text": "it to go through every screen, every button, every functionality that we have from first time someone opens the app to the see the screens they use every day."
+    },
+    {
+      "start": 1101.5,
+      "end": 1113.54,
+      "speaker": "Speaker 1",
+      "text": "Tap on everything. Look for bugs, crashes, dead ends, where it gets stuck, and everything. Then test it hard. Tap fast, and tap the same thing twice. All"
+    },
+    {
+      "start": 1111.66,
+      "end": 1122.5,
+      "speaker": "Speaker 1",
+      "text": "the cases, basically. I've asked you to do a thorough testing, and then I've asked you to save as a screenshot for every size in a folder called test"
+    },
+    {
+      "start": 1120.58,
+      "end": 1131.66,
+      "speaker": "Speaker 1",
+      "text": "shots. Then I've asked you to write every problem you find in a file called test report.md. This is what actual tester would do. Then I've asked you to"
+    },
+    {
+      "start": 1129.38,
+      "end": 1140.42,
+      "speaker": "Speaker 1",
+      "text": "fix one at a time, starting with the worst, and then check each fix before you move on. And importantly, I don't want to mess up with the design, so I've"
+    },
+    {
+      "start": 1138.06,
+      "end": 1148.18,
+      "speaker": "Speaker 1",
+      "text": "just set it to keep the design as it is. And when it's done, I wanted it to test everything again by not assuming [clears throat] that everything is"
+    },
+    {
+      "start": 1146.3,
+      "end": 1157.66,
+      "speaker": "Speaker 1",
+      "text": "right, because Claude code sometimes, you know, it would not look into each and every functionality. It would just assume that it previously worked fine,"
+    },
+    {
+      "start": 1155.22,
+      "end": 1167.66,
+      "speaker": "Speaker 1",
+      "text": "so it will work this time as well. So, I don't want to do that. I wanted to test it again from scratch as if everything is not right. So, that's all. It's a"
+    },
+    {
+      "start": 1165.1,
+      "end": 1176.14,
+      "speaker": "Speaker 1",
+      "text": "huge prompt, but you know, it will save you a lot of time in the future, because I don't want to spend a lot of time browsing my phone, and then finding"
+    },
+    {
+      "start": 1174.18,
+      "end": 1187.54,
+      "speaker": "Speaker 1",
+      "text": "bugs. Yeah, so I wanted Claude to do that. And then you just press on enter. Now, so it's actually started running it from iPhone SE, iPhone 11, and up to"
+    },
+    {
+      "start": 1184.62,
+      "end": 1194.86,
+      "speaker": "Speaker 1",
+      "text": "iPhone 18 Pro Max, plus a foldable UI as well, which is the latest one. So, it's checking all the models that we have. So, we've got screenshots of the"
+    },
+    {
+      "start": 1193.02,
+      "end": 1203.78,
+      "speaker": "Speaker 1",
+      "text": "testing, which I've asked you to put it in the test folder. You can review as well. So, then round one is done. So, next it's running the motion test and"
+    },
+    {
+      "start": 1201.5,
+      "end": 1214.1,
+      "speaker": "Speaker 1",
+      "text": "stress test as well. And there it has got some failures, like 14 of 25 stress tests failed, and then it started to fix those bugs as well. And just scrolling"
+    },
+    {
+      "start": 1211.98,
+      "end": 1223.74,
+      "speaker": "Speaker 1",
+      "text": "through, so if it finds a bug, it's marking it into the MD file, and then it'll fix [snorts] itself. And then once it is fixed, it'll check again to see if"
+    },
+    {
+      "start": 1220.74,
+      "end": 1234.7,
+      "speaker": "Speaker 1",
+      "text": "it worked. So, finally, it does the same thing until all of it is passed. So, finally, it told me that all of it now passes. 25 of 25 behavior test passed,"
+    },
+    {
+      "start": 1232.03,
+      "end": 1244.27,
+      "speaker": "Speaker 1",
+      "text": "and 12 of 12 smooth mood changes, and no layout problems at any size, which is what I want. So, here are some of the topics that we might cover later. For"
+    },
+    {
+      "start": 1242.38,
+      "end": 1253.38,
+      "speaker": "Speaker 1",
+      "text": "example, the dark theme, and built features, and iPhone duo as well. iPhone duo is just an estimate because it's still developing. It It was just"
+    },
+    {
+      "start": 1250.74,
+      "end": 1264.38,
+      "speaker": "Speaker 1",
+      "text": "recently launched, so I don't want to worry about it much. Now, it is asking me to open my phone, and then test the tilt feature. So, now, Claude actually"
+    },
+    {
+      "start": 1261.51,
+      "end": 1272.62,
+      "speaker": "Speaker 1",
+      "text": "has completed its testing, and then it has done its part and fixed all the bugs. Now, it's actually my turn. So, I've got"
+    },
+    {
+      "start": 1269.55,
+      "end": 1282.87,
+      "speaker": "Speaker 1",
+      "text": "the app in my phone in Xpogo. So, I would now basically use the app myself, and then see if I like it. So, this is a sign-up page. So, I'll click on plant my"
+    },
+    {
+      "start": 1280.27,
+      "end": 1293.55,
+      "speaker": "Speaker 1",
+      "text": "seed, and it has got some sign-up options here. I'll say skip for now. I'll hit on Go, got it. Now, it is asking me to break the egg. I'll just"
+    },
+    {
+      "start": 1291.59,
+      "end": 1303.7,
+      "speaker": "Speaker 1",
+      "text": "double-tap or triple-tap, and there you go. So, I've got the pet. It's got a cool animation here, and then I can give it a name for my pet. I'll leave it as"
+    },
+    {
+      "start": 1300.9,
+      "end": 1313.06,
+      "speaker": "Speaker 1",
+      "text": "Pip. I'll call him he or him. Click on next. I'll pick the Pip's character. I would want it to be more curious, so I'll click on that. Next. And it's"
+    },
+    {
+      "start": 1310.7,
+      "end": 1323.5,
+      "speaker": "Speaker 1",
+      "text": "asking for my name, so I'll click on Rakul. Next. So, it is asking me what does looking after yourself mean? So, I'll click on looking after my body, my"
+    },
+    {
+      "start": 1320.59,
+      "end": 1335.35,
+      "speaker": "Speaker 1",
+      "text": "mind, and the people I love. Let's go together. And how many nudges do I need? So, I would say like two. And it is also got a quiet hours well,"
+    },
+    {
+      "start": 1332.42,
+      "end": 1345.39,
+      "speaker": "Speaker 1",
+      "text": "which is good. And I would say moving more, sleeping better, eating well as well, and then being kinder to myself. So, I can only pick three. I'll click on"
+    },
+    {
+      "start": 1342.38,
+      "end": 1355.15,
+      "speaker": "Speaker 1",
+      "text": "next. So, So asking how my energy is most days. I'll say up and down. Then when do I actually have a spare minute? So I would say mid days and evenings and"
+    },
+    {
+      "start": 1353.07,
+      "end": 1363.43,
+      "speaker": "Speaker 1",
+      "text": "click on make my plan. Now it's actually making my plan and click on save. There you go. So it has got a plan for me. Got"
+    },
+    {
+      "start": 1361.31,
+      "end": 1375.75,
+      "speaker": "Speaker 1",
+      "text": "morning task to do, drink a glass of water, eat something green. And then say one kind thing to yourself. And then I would say add a goal and I"
+    },
+    {
+      "start": 1372.39,
+      "end": 1385.19,
+      "speaker": "Speaker 1",
+      "text": "would say to to gym. There you go. Looks good. And it has got a sign up page. I so I've not given my pricing yet, which is something that you would need to"
+    },
+    {
+      "start": 1382.87,
+      "end": 1393.87,
+      "speaker": "Speaker 1",
+      "text": "decide later when you actually wanted your app to be published. So for now I'll just click on start my free 7 days. And here's a beautiful note for today."
+    },
+    {
+      "start": 1392.11,
+      "end": 1403.91,
+      "speaker": "Speaker 1",
+      "text": "It says you don't have to do everything today. Only one small thing counts. That's cool and I'll click on start my day. There you go. I really really like"
+    },
+    {
+      "start": 1400.99,
+      "end": 1414.91,
+      "speaker": "Speaker 1",
+      "text": "this animation. It's pretty cool, smooth as well. Go on next. There you go. So it's Friday, 30th October and so it has got the tasks for today. So morning, the"
+    },
+    {
+      "start": 1412.27,
+      "end": 1425.35,
+      "speaker": "Speaker 1",
+      "text": "first task is to drink water. So I'll drink the water. Go on tap. There you go. And then I just did one task so the Pip's energy has climbed to five points"
+    },
+    {
+      "start": 1423.03,
+      "end": 1435.35,
+      "speaker": "Speaker 1",
+      "text": "and then I'll click on next. It's done to 10 and then just need one more task to complete. Go on next. There you go. So it's completed and Pip is full of"
+    },
+    {
+      "start": 1432.95,
+      "end": 1445.79,
+      "speaker": "Speaker 1",
+      "text": "energy and I'll click on yeah and it says Pip grew a new leaf. That's great. And there you go. So I'm done for the day and I'm just scrolling through the"
+    },
+    {
+      "start": 1442.83,
+      "end": 1456.79,
+      "speaker": "Speaker 1",
+      "text": "other screen. Need to calm. So I've got everyday goals is breathe. So it has got breathe in, breathe out, steady and quicker. It's pretty cool and got"
+    },
+    {
+      "start": 1454.19,
+      "end": 1464.87,
+      "speaker": "Speaker 1",
+      "text": "reflect. So this is not yet built. Have I got the move version? No. So I'll have to build reflect move, focus and timer."
+    },
+    {
+      "start": 1462.23,
+      "end": 1474.27,
+      "speaker": "Speaker 1",
+      "text": "I'm going on to the next section which is Pip's garden. So I [clears throat] can basically select things that I can add to Pip's garden. Oh, that's that's"
+    },
+    {
+      "start": 1471.39,
+      "end": 1485.47,
+      "speaker": "Speaker 1",
+      "text": "cool. So, I would need to own more drops for me to add more things to Pip's garden. So, for now, I can just add two. All good with that, and I've got"
+    },
+    {
+      "start": 1482.95,
+      "end": 1492.79,
+      "speaker": "Speaker 1",
+      "text": "friends. I have an option to add friend. So, the feature is not built yet, but I can go ahead and build it. So, I think I"
+    },
+    {
+      "start": 1490.79,
+      "end": 1502.95,
+      "speaker": "Speaker 1",
+      "text": "can basically add my friend and see their progress as well. And I can send kindness to them. It's great. I've got the you section, and it has got the days"
+    },
+    {
+      "start": 1500.79,
+      "end": 1511.87,
+      "speaker": "Speaker 1",
+      "text": "that I showed up here. And then, it's got an option to back up, take a break, and nudges. So, I can basically set up nudges. And then, looks. So, look, it"
+    },
+    {
+      "start": 1509.63,
+      "end": 1520.51,
+      "speaker": "Speaker 1",
+      "text": "only has um lighter version for now, which is fine. If you want calmer motion, I can select calmer motion, 10 plus, and help. That's great. So, this"
+    },
+    {
+      "start": 1518.39,
+      "end": 1530.51,
+      "speaker": "Speaker 1",
+      "text": "is the app. It's pretty good. I didn't find any much of the bugs. It's just that few of the things that needs to be built. So, it just made me easy to sign"
+    },
+    {
+      "start": 1527.71,
+      "end": 1541.51,
+      "speaker": "Speaker 1",
+      "text": "in by providing me a QR code. So, the app is built. Uh it's tested by Claude code as well as myself. Now, the next part is to build a launch"
+    },
+    {
+      "start": 1539.03,
+      "end": 1550.35,
+      "speaker": "Speaker 1",
+      "text": "pack. Because you have the app, now you need to get the app assets if you want it to be published to App Store, yeah. So, the first thing that you would need"
+    },
+    {
+      "start": 1547.47,
+      "end": 1560.79,
+      "speaker": "Speaker 1",
+      "text": "to do is basically find any videos that you like online. So, I found this in x.com, which is posted by someone. So, this is the video. So, I like this"
+    },
+    {
+      "start": 1557.63,
+      "end": 1569.11,
+      "speaker": "Speaker 1",
+      "text": "video. So, what I did is basically just copy this, pasted the link in this prompt. You just need to provide some inspiration for Claude code on how it"
+    },
+    {
+      "start": 1567.03,
+      "end": 1578.71,
+      "speaker": "Speaker 1",
+      "text": "needs to design it. So, I've asked it to make a launch pack for our app, a promo video for social media, and everything the App Store asks for. So, firstly, it"
+    },
+    {
+      "start": 1577.03,
+      "end": 1586.71,
+      "speaker": "Speaker 1",
+      "text": "I've asked it to download the video and watch it moment by moment for it to understand the transitions, the motion graphics, and everything. So, while"
+    },
+    {
+      "start": 1584.95,
+      "end": 1595.23,
+      "speaker": "Speaker 1",
+      "text": "you're testing, you can basically record the video yourself, or you can And ask Claude to do. So, if you've already got the recording, so you can just say that"
+    },
+    {
+      "start": 1593.87,
+      "end": 1604.19,
+      "speaker": "Speaker 1",
+      "text": "you have the recording and it's in the folder. You just need to save it in your project folder. And I've asked it to go through all of them, and then I've"
+    },
+    {
+      "start": 1601.75,
+      "end": 1613.43,
+      "speaker": "Speaker 1",
+      "text": "specifically said don't use AI image or any video generator. Use the same pet logo and name and colors and fonts as our design canvas in our app. For social"
+    },
+    {
+      "start": 1611.55,
+      "end": 1622.11,
+      "speaker": "Speaker 1",
+      "text": "media, I've asked it to make promo video in two shapes. One is tall for Tik Tok, Reels, and Shorts, and then a wide one for Instagram and YouTube. I've asked it"
+    },
+    {
+      "start": 1620.11,
+      "end": 1630.91,
+      "speaker": "Speaker 1",
+      "text": "to use real footage of our app. So, basically it needs to get a recording of the app, and then make any sound effects, basically. And before you"
+    },
+    {
+      "start": 1628.63,
+      "end": 1639.91,
+      "speaker": "Speaker 1",
+      "text": "render the full video, save stills of the key moments and open them and check it yourself. So, I really wanted this to be done. And for App Store, check apps"
+    },
+    {
+      "start": 1638.15,
+      "end": 1649.59,
+      "speaker": "Speaker 1",
+      "text": "current requirements yourself. So, I wanted the dimensions to be right. So, I've asked it to check by itself, make screenshots, and so on. And I've also"
+    },
+    {
+      "start": 1646.59,
+      "end": 1658.23,
+      "speaker": "Speaker 1",
+      "text": "asked it to review Apple's app review guidelines, and make sure that nothing uses our original app's name or look for words. And if something needs"
+    },
+    {
+      "start": 1656.19,
+      "end": 1666.91,
+      "speaker": "Speaker 1",
+      "text": "installing, just install it. Save everything in the folder called promo pack, this folder, with one folder for each social media, and one for App"
+    },
+    {
+      "start": 1664.83,
+      "end": 1675.71,
+      "speaker": "Speaker 1",
+      "text": "Store. And once you're done, open the folder and then give a list of every file and what it is for. And I've asked it to don't post anything because I"
+    },
+    {
+      "start": 1673.83,
+      "end": 1683.99,
+      "speaker": "Speaker 1",
+      "text": "wanted to review it myself and then upload it. That's it. While I was building this, I didn't record the app recording, so I've asked it to do the"
+    },
+    {
+      "start": 1681.43,
+      "end": 1693.87,
+      "speaker": "Speaker 1",
+      "text": "recording by itself. And also, I've asked it to use royalty-free sounds and music because the sounds that Claude generates is not that good, so I just"
+    },
+    {
+      "start": 1691.19,
+      "end": 1702.67,
+      "speaker": "Speaker 1",
+      "text": "wanted it use real sounds. That's it. And then started to build. Just need to wait for a few minutes, and there you go. So, we now have two videos. One is"
+    },
+    {
+      "start": 1700.95,
+      "end": 1710.28,
+      "speaker": "Speaker 1",
+      "text": "the horizontal version, and then the other one is the portrait version. So, I'll now click on play. [music]"
+    },
+    {
+      "start": 1716.12,
+      "end": 1718.14,
+      "speaker": "Speaker 1",
+      "text": "[music]"
+    },
+    {
+      "start": 1727.25,
+      "end": 1729.27,
+      "speaker": "Speaker 1",
+      "text": "[music]"
+    },
+    {
+      "start": 1733.15,
+      "end": 1749.03,
+      "speaker": "Speaker 1",
+      "text": "[music] >> And there you go. We got a vertical promo. Now, I would open the white promo as well. There you go. I'll just fast forward it and there you"
+    },
+    {
+      "start": 1746.71,
+      "end": 1758.83,
+      "speaker": "Speaker 1",
+      "text": "go. So, it's pretty cool. Let me know what you think about this in comments below. And we have got the promo pack folder and we have got videos. This is a"
+    },
+    {
+      "start": 1756.51,
+      "end": 1769.03,
+      "speaker": "Speaker 1",
+      "text": "video without any sound. This is with the sound. So, we've got like two videos that we can use. And then we have got a folder called App Store and it has got"
+    },
+    {
+      "start": 1766.39,
+      "end": 1779.27,
+      "speaker": "Speaker 1",
+      "text": "the app icon, just this one, which we can basically upload it in the App Store. So, we have the preview that we can use, which will also go in our App"
+    },
+    {
+      "start": 1776.31,
+      "end": 1788.75,
+      "speaker": "Speaker 1",
+      "text": "Store. It is actually designed to suit the App Store requirements. So, just fast forwarding it. So, it will give the user an idea of how the app would look"
+    },
+    {
+      "start": 1786.95,
+      "end": 1797.71,
+      "speaker": "Speaker 1",
+      "text": "like before they install. It's pretty cool. And we have got the key moments here, which are basically the screenshots that you can add to the App"
+    },
+    {
+      "start": 1794.39,
+      "end": 1806.51,
+      "speaker": "Speaker 1",
+      "text": "Store and App Store text as well. So, which is basically the text that you would paste inside the App Store when you are publishing the app. And it's got"
+    },
+    {
+      "start": 1804.31,
+      "end": 1815.23,
+      "speaker": "Speaker 1",
+      "text": "a review check as well, which it did. Got the screenshots of how it would look like. It's pretty cool. So, these are the things that you can post in social"
+    },
+    {
+      "start": 1812.87,
+      "end": 1822.87,
+      "speaker": "Speaker 1",
+      "text": "media as well as in the App Store, which is really great. It's like professional render. So, you don't need to really make any changes in here. So, it's"
+    },
+    {
+      "start": 1820.83,
+      "end": 1832.87,
+      "speaker": "Speaker 1",
+      "text": "already ready to post kind of a thing. So, we have got like eight images, which is all you need for publishing your app in App Store. And that's it. So, we have"
+    },
+    {
+      "start": 1830.31,
+      "end": 1842.99,
+      "speaker": "Speaker 1",
+      "text": "got the promo pack, which is built and it has given the requirements as well. And it has built the promos based on those requirements. And we have also got"
+    },
+    {
+      "start": 1840.47,
+      "end": 1852.63,
+      "speaker": "Speaker 1",
+      "text": "the privacy page as well. So, this is the privacy policy. This is also one of the App Store requirements. So, it clearly states what then actually"
+    },
+    {
+      "start": 1849.71,
+      "end": 1861.39,
+      "speaker": "Speaker 1",
+      "text": "stores, what then doesn't store, and all the motion graphics, and then the payments. So, it says this version doesn't take any payments, but if you"
+    },
+    {
+      "start": 1858.99,
+      "end": 1870.39,
+      "speaker": "Speaker 1",
+      "text": "integrate Stripe or other payment gateways, you can ask CloudCode to basically change it. This is pretty cool. And this is the FAQs as well. So,"
+    },
+    {
+      "start": 1867.79,
+      "end": 1879.27,
+      "speaker": "Speaker 1",
+      "text": "we have some common questions. How does it add or remove the goal? Everything. It's so cool. And we can update our support email here. So, that's it. So,"
+    },
+    {
+      "start": 1877.39,
+      "end": 1888.39,
+      "speaker": "Speaker 1",
+      "text": "you have got the app, you have got all the promotion packs, all the privacy documents, FAQs, everything. So, let me know what you think of this build in the"
+    },
+    {
+      "start": 1886.35,
+      "end": 1896.03,
+      "speaker": "Speaker 1",
+      "text": "comments below. Now, let's go into the next section. So, the app is built, tested, and ready to launch. Now, there are two things you can do with it. The"
+    },
+    {
+      "start": 1894.27,
+      "end": 1904.79,
+      "speaker": "Speaker 1",
+      "text": "first one is building apps for small businesses. I would message local businesses like gyms, salons, clinics with a 30-second clip of your app. And"
+    },
+    {
+      "start": 1902.51,
+      "end": 1913.31,
+      "speaker": "Speaker 1",
+      "text": "one of them is interested, get on a call with them, and then find out what eats up their time. Then build their version the same way. You just write the first"
+    },
+    {
+      "start": 1911.11,
+      "end": 1922.15,
+      "speaker": "Speaker 1",
+      "text": "prompt around your notes from the call, and then give it a similar apps link if it's already there. The second one is putting your own app on App Store. Now,"
+    },
+    {
+      "start": 1920.03,
+      "end": 1931.07,
+      "speaker": "Speaker 1",
+      "text": "that's your own, and you have your launch pack. For that, you need to join Apple's developer program, which is like 99 bucks a year. When it's ready, I like"
+    },
+    {
+      "start": 1928.95,
+      "end": 1937.95,
+      "speaker": "Speaker 1",
+      "text": "to ask CloudCode to send it to App Store with export tools. To get downloads and reach, I would post promo video and the"
+    },
+    {
+      "start": 1935.79,
+      "end": 1946.59,
+      "speaker": "Speaker 1",
+      "text": "pet animations as shorts on a social media account for the app. And you can even run Apple ads on the App Store. And to get paid, you can basically add a"
+    },
+    {
+      "start": 1944.59,
+      "end": 1955.07,
+      "speaker": "Speaker 1",
+      "text": "subscription through Apple's in-app purchases. And a service called RevenueCat makes that a lot easier to set up. Payments don't work in Expo Go,"
+    },
+    {
+      "start": 1952.95,
+      "end": 1964.35,
+      "speaker": "Speaker 1",
+      "text": "so ask CloudCode to to make a proper test build when you get there. Then you can also join Apple's small businesses program. So Apple takes like 15%instead"
+    },
+    {
+      "start": 1962.23,
+      "end": 1973.47,
+      "speaker": "Speaker 1",
+      "text": "of a standard rate when you're making under $1 million a year. Either way, the hard part is done because you already have the app. So that's how you build an"
+    },
+    {
+      "start": 1971.23,
+      "end": 1981.55,
+      "speaker": "Speaker 1",
+      "text": "animated app like Fringe with just Claude. You research it, you pick the pet, you pick the style, and then Claude actually builds the rest. Every prompt"
+    },
+    {
+      "start": 1980.11,
+      "end": 1989.91,
+      "speaker": "Speaker 1",
+      "text": "from this video is in my free AI newsletter, so you can just go to that link, copy and paste them to your own Claude or chat today, and then build"
+    },
+    {
+      "start": 1988.23,
+      "end": 1998.67,
+      "speaker": "Speaker 1",
+      "text": "amazing apps like this. If you think this is useful, hit that subscribe button. This is a new channel, and I really make content like these every"
+    },
+    {
+      "start": 1996.23,
+      "end": 2005.67,
+      "speaker": "Speaker 1",
+      "text": "week which you can actually apply in your daily life. So let me know what you think in the comments below. I'll read all the comments and respond to those."
+    },
+    {
+      "start": 2004.15,
+      "end": 2009.31,
+      "speaker": "Speaker 1",
+      "text": "Until then, I'll see you on the next one. Happy building. Cheers."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Finished animated pet app on a phone is likely shown as the hook (approximate, inferred from title/description/captions; no frame inspection)"
+    },
+    {
+      "timestamp": "05:42",
+      "observation": "App Store page, screen-recording stills and review research files are likely shown (approximate, inferred from title/description/captions; no frame inspection)"
+    },
+    {
+      "timestamp": "12:29",
+      "observation": "Three visual style options for the home screen are likely compared (approximate, inferred from title/description/captions; no frame inspection)"
+    },
+    {
+      "timestamp": "15:10",
+      "observation": "Design canvas being converted into an Expo app, opened in Expo Go, is likely shown (approximate, inferred from title/description/captions; no frame inspection)"
+    },
+    {
+      "timestamp": "17:31",
+      "observation": "Screenshots at multiple iPhone sizes and a test report are likely shown (approximate, inferred from title/description/captions; no frame inspection)"
+    },
+    {
+      "timestamp": "25:34",
+      "observation": "Promo pack folders, App Store screenshots and privacy policy are likely shown (approximate, inferred from title/description/captions; no frame inspection)"
+    }
+  ]
+}

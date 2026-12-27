@@ -2,8 +2,14 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-1 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+3 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[1x38WvVdvO8](../reels/1x38WvVdvO8/)** — Build an Animated iPhone App With Claude Code in 7 Prompts: Research to Launch Pack · @RakhulKarthick · 2026-11-01
+  - A 33m28s course rebuilding a Finch-like self-care pet app with Claude Code: research, pet/logo/style design, clickable screens, Expo build, multi-size QA loop, and an App Store launch pack, in 7 prompts.
+  - Tags: claude-code, expo, mobile-app, app-store, product-research, ai-design, qa-automation, launch-pack
+- **[8JsFi_ZOvio](../reels/8JsFi_ZOvio/)** — 31 Performance Fixes for a Slow Vibe-Coded App, Framed as One Claude Prompt · @BreakingBreach · 2026-11-01
+  - An 82s rapid-fire list of 31 app-speed fixes - skeleton screens, WebP/AVIF, dedupe/debounce/paginate APIs, CDN, queues, N+1, compression, Redis, indexes, streaming, virtualisation, pooling, monitoring - gated toolkit via Instagram comment.
+  - Tags: web-performance, vibe-coding, claude, optimization, caching, database, frontend
 - **[DhXnZ0qgwlm](../reels/DhXnZ0qgwlm/)** — 9 Claude animation styles, all code, no video model · @karam.mahaan · 2026-12-25
   - Nine animation styles generated as code (three.js/Canvas/SVG) and rendered to video — style as a swappable, promptable layer, no video model.
   - Tags: claude, claudecode, animation, threejs, webanimation

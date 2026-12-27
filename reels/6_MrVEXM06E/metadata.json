@@ -1,0 +1,45 @@
+{
+  "reel_id": "6_MrVEXM06E",
+  "source_url": "https://www.youtube.com/watch?v=6_MrVEXM06E",
+  "title": "Explainer Videos With Claude Artifacts: Code-Animated Motion Graphics, Styles and Voiceover Sync",
+  "category": "marketing-content",
+  "summary": "An 8m08s tutorial: Claude writes JavaScript animation/sound in an artifact instead of generating video; a free 8-style library, storyboard option, Opus vs Sonnet comparison, and ElevenLabs voiceover synced via SRT.",
+  "tags": [
+    "claude",
+    "motion-graphics",
+    "explainer-video",
+    "artifacts",
+    "elevenlabs",
+    "voiceover",
+    "animation"
+  ],
+  "notes": "",
+  "creator_username": "michxlai",
+  "caption": "Summary (not verbatim): Claude has no video model, but it can write JavaScript that an artifact plays back as timed motion graphics, including code-generated music and sound effects landing on movement. A free library offers eight styles (e.g. paper cutout, kinetic typography, isometric line art, liquid glass, flat vector, generative particles) with previews, topic customisation, optional scene-by-scene storyboard, duration and music/SFX toggles, and a copyable prompt. Examples cover AI agents, idea-to-app, a vertical flat-vector clip, and a Claude Code vs Codex piece where an ElevenLabs MP3 is supplied so Claude extracts word-timed SRT and syncs visuals to narration. Edits swap code parts rather than regenerating everything.",
+  "published_at": "2026-10-29",
+  "duration_seconds": 488,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 114888,
+    "like_count": 2346,
+    "comment_count": 93
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:29:28+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "video",
+    "channel": "Michael Szach",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "6_MrVEXM06E",
+  "format": "video",
+  "creator_name": "Michael Szach"
+}

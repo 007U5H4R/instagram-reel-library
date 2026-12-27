@@ -1,0 +1,47 @@
+{
+  "reel_id": "3Bqda-M-9mc",
+  "duration_seconds": 29,
+  "transcript_segments": [
+    {
+      "start": 0.0,
+      "end": 7.28,
+      "speaker": "Speaker 1",
+      "text": "Claude's website look all the same because it doesn't know what style you actually like. Without reference, it falls back on the same design style"
+    },
+    {
+      "start": 5.88,
+      "end": 13.24,
+      "speaker": "Speaker 1",
+      "text": "every time. So, here's how to give it a style to follow. First, find a website you love the look of, then paste the link into Claude Code, and ask it to"
+    },
+    {
+      "start": 11.52,
+      "end": 19.8,
+      "speaker": "Speaker 1",
+      "text": "write the site's colors, fonts, spacings, and animations in a file called design.md. Think of it as a style design that Claude can read every time"
+    },
+    {
+      "start": 18.64,
+      "end": 26.64,
+      "speaker": "Speaker 1",
+      "text": "when it's building something. Now, whenever you ask Claude to build a page, tell it to follow design.md. Here's the exact prompt without it, and here's the"
+    },
+    {
+      "start": 24.84,
+      "end": 31.32,
+      "speaker": "Speaker 1",
+      "text": "exact prompt with it. Come style, and I'll send you the link to the exact prompt I used to make the style file."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:07",
+      "observation": "A reference website and Claude Code are likely shown (approximate, inferred from title/description/captions; no frame inspection)"
+    },
+    {
+      "timestamp": "00:22",
+      "observation": "Before/after pages with and without design.md are likely compared (approximate, inferred from title/description/captions; no frame inspection)"
+    }
+  ]
+}

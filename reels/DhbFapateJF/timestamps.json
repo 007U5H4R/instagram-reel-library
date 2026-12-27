@@ -1,0 +1,79 @@
+{
+  "reel_id": "DhbFapateJF",
+  "duration_seconds": 48,
+  "transcript_segments": [
+    {
+      "end": 6,
+      "speaker": "Speaker 1",
+      "start": 0,
+      "text": "You asked AI for a snow rally. It gave you this. \"Make it look real\" won't help.",
+      "uncertain": false
+    },
+    {
+      "end": 9,
+      "speaker": "Speaker 1",
+      "start": 6,
+      "text": "Say these twelve words.",
+      "uncertain": false
+    },
+    {
+      "end": 19,
+      "speaker": "Speaker 1",
+      "start": 9,
+      "text": "Procedural noise turns white paper into snow. Normal maps press tire tracks in. Roughness map makes ice shine, rubber doesn't. Ambient occlusion puts shade under the trees.",
+      "uncertain": false
+    },
+    {
+      "end": 26,
+      "speaker": "Speaker 1",
+      "start": 19,
+      "text": "But the light is still wrong. An HDRI sky brings in the evening. Soft shadows lay the forest on the road.",
+      "uncertain": false
+    },
+    {
+      "end": 34,
+      "speaker": "Speaker 1",
+      "start": 26,
+      "text": "Now the lake. Planar reflection makes the lake a mirror. Subsurface scattering makes the snow glow. Particles throw snow off every wheel.",
+      "uncertain": false
+    },
+    {
+      "end": 41,
+      "speaker": "Speaker 1",
+      "start": 34,
+      "text": "Volumetric light gives the headlights a beam. One car left, but it doesn't feel fast. Motion blur. Now it does.",
+      "uncertain": false
+    },
+    {
+      "end": 48,
+      "speaker": "Speaker 1",
+      "start": 41,
+      "text": "A color grade turns the game into a film. Same road, twelve words later. Send this to someone building a game. Comment RALLY for the 12 prompts and the game.",
+      "uncertain": false
+    }
+  ],
+  "frames": [
+    {
+      "file": "frames/frame-001.jpg",
+      "timestamp_seconds": 0
+    }
+  ],
+  "visual_observations": [
+    {
+      "observation": "Third-person rear view of an orange rally car numbered 56 on a snow track, pine forest and mountains, rival cars ahead; HUD shows P4 and 108 mph; title text claims Claude Opus 5.6 made this snow rally. Motion blur and snow spray already visible in thumbnail.",
+      "timestamp": "00:00 (thumbnail, inspected)"
+    },
+    {
+      "observation": "Screen-recorded gameplay starts highly stylized/low-poly — described as white paper with green cones — before effects are added.",
+      "timestamp": "opening (stored narrative)"
+    },
+    {
+      "observation": "Twelve rendering techniques are toggled on one by one during a single race; each is labelled on screen with a plain-English effect. Car position improves P4 to P1 as effects accumulate.",
+      "timestamp": "progressive (stored narrative)"
+    },
+    {
+      "observation": "Before/after contrast ('Same road. Twelve words later.') followed by share prompt and comment-RALLY call to action.",
+      "timestamp": "closing (stored narrative)"
+    }
+  ]
+}

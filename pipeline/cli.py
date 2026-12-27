@@ -1,0 +1,76 @@
+"""CLI: python -m pipeline.cli <command>
+
+  validate-url <url>
+  ingest <url> --root <library> --payload extraction.json [--title T] [--tags a,b]
+               [--notes N] [--analysis analysis.md] [--video authorized.mp4] [--force]
+  validate <reel_id> --root <library>
+  check-duplicate <url> --root <library>
+
+Extraction payload JSON (from Muse instagram-cli/media-understanding/
+hatch-zeitgeist, or Apify adapter): {creator_username, caption, published_at,
+duration_seconds, audio_info, metrics, transcript_segments:[{start,end,speaker,
+text,uncertain}], transcript_language, on_screen_text, visual_observations:
+[{timestamp, observation}], provider}
+GitHub commit is done by the Muse layer (github push-files) per SKILL.md;
+this CLI never handles credentials.
+"""
+from __future__ import annotations
+import argparse, json, sys
+from pathlib import Path
+from .core import ReelError, ReelPackage, Status, parse_reel_url, canonical_url, is_duplicate, validate_package
+from .package import write_package
+from .frames import extract_frames
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(prog="reel-pipeline")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("validate-url"); p.add_argument("url")
+    p = sub.add_parser("check-duplicate"); p.add_argument("url"); p.add_argument("--root", default=".")
+    p = sub.add_parser("validate"); p.add_argument("reel_id"); p.add_argument("--root", default=".")
+    p = sub.add_parser("ingest"); p.add_argument("url"); p.add_argument("--root", default=".")
+    p.add_argument("--payload", required=True); p.add_argument("--title", default="")
+    p.add_argument("--tags", default=""); p.add_argument("--notes", default="")
+    p.add_argument("--analysis"); p.add_argument("--video"); p.add_argument("--force", action="store_true")
+    a = ap.parse_args(argv)
+    try:
+        if a.cmd == "validate-url":
+            rid = parse_reel_url(a.url); print(json.dumps({"reel_id": rid, "canonical_url": canonical_url(rid)}))
+        elif a.cmd == "check-duplicate":
+            rid = parse_reel_url(a.url)
+            print(json.dumps({"reel_id": rid, "duplicate": is_duplicate(Path(a.root), rid)}))
+        elif a.cmd == "validate":
+            problems = validate_package(Path(a.root), a.reel_id)
+            print(json.dumps({"reel_id": a.reel_id, "valid": not problems, "problems": problems}))
+            return 0 if not problems else 1
+        elif a.cmd == "ingest":
+            rid = parse_reel_url(a.url); root = Path(a.root)
+            if is_duplicate(root, rid) and not a.force:
+                raise ReelError(f"Duplicate Reel {rid}: already in library. Use --force only with explicit authorization.")
+            payload = json.loads(Path(a.payload).read_text(encoding="utf-8"))
+            frames = []
+            if a.video:  # authorized media bytes only
+                frames = extract_frames(a.video, root / "reels" / rid / "frames")
+            pkg = ReelPackage(
+                reel_id=rid, source_url=canonical_url(rid), title=a.title,
+                tags=[t.strip() for t in a.tags.split(",") if t.strip()], notes=a.notes,
+                creator_username=payload.get("creator_username"), caption=payload.get("caption"),
+                published_at=payload.get("published_at"), duration_seconds=payload.get("duration_seconds"),
+                audio_info=payload.get("audio_info"), metrics=payload.get("metrics") or {},
+                extraction_provider=payload.get("provider", "muse-instagram-connector"),
+                transcription_provider=payload.get("transcription_provider", "instagram-stored-transcript"),
+                status=Status.ANALYZING.value, provenance=payload.get("provenance") or {})
+            d = write_package(root, pkg, transcript_segments=payload.get("transcript_segments"),
+                              transcript_language=payload.get("transcript_language"),
+                              on_screen_text=payload.get("on_screen_text"),
+                              visual_observations=payload.get("visual_observations"),
+                              frames=frames or payload.get("frames") or [],
+                              analysis_md=Path(a.analysis).read_text(encoding="utf-8") if a.analysis else None,
+                              force=a.force)
+            print(json.dumps({"status": Status.COMPLETED.value, "reel_id": rid, "path": str(d)}))
+        return 0
+    except ReelError as e:
+        print(json.dumps({"status": Status.FAILED.value, "error": str(e)}), file=sys.stderr)
+        return 2
+
+if __name__ == "__main__":
+    raise SystemExit(main())

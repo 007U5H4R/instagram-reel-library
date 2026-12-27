@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-2 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+3 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhZwbMQxax0](../reels/DhZwbMQxax0/)** — 36 Ways to Style a Word: type style specimen · @builtbyzeroth · 2026-12-25
+  - Thirty-six named typographic treatments of the same word (halftone, chrome, reeded glass, overprint, blackletter) in a 6x6 specimen grid — typography as a treatment menu, not just font choice.
+  - Tags: ui-design, ux-design, typography, type-styles, web-design, creative-coding, design-system
 - **[DhcSMF-xDhd](../reels/DhcSMF-xDhd/)** — 36 Ways to Change a Number: number motion specimen · @builtbyzeroth · 2026-12-26
   - Thirty-six named ways to animate a changing number (odometer, flip card, scramble, delta badge, sparkline, abacus, particles) in a 6x6 specimen grid — metrics as microinteractions.
   - Tags: ui-design, ux-design, microinteractions, number-animation, motion-design, creative-coding, design-system

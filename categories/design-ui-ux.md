@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-51 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+52 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhESFFfhT0P](../reels/DhESFFfhT0P/)** — 20 animated hero sections · @crownzdesigns · 2026-12-17
+  - Twenty numbered animated SaaS hero sections for fictional product Nova in browser mockups, links gated behind comment Hero.
+  - Tags: hero-section, animation, web-design, landing-page, specimen-menu, comment-gate, ui-motion, saas
 - **[DgGaMp_DCp4](../reels/DgGaMp_DCp4/)** — 10 Claude animation styles that went viral · @viashaan · 2026-11-23
   - Numbered menu of ten Claude Code animation styles (globe arcs to iceberg dive) in phone mockups, prompts gated behind comment ANIMATE.
   - Tags: claude-code, animation, motion-design, specimen-menu, comment-gate, prompts, 3d-teardown, globe-arcs, data-storytelling

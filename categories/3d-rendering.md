@@ -2,8 +2,11 @@
 
 three.js/WebGL/Blender, shaders, lighting, materials, visual realism techniques.
 
-9 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+10 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dha7VQXqbCS](../reels/Dha7VQXqbCS/)** — Six named prompts that make an AI game look real (horse in the rain) · @mift.creativos · 2026-12-26
+  - Six named rendering techniques layered onto a low-poly horse scene for photorealistic rain-soaked forest; comment RIDE for prompts.
+  - Tags: gamedev, blender, claude, prompting, rendering, comment-gate
 - **[wJmfPQi9IwE](../reels/wJmfPQi9IwE/)** — He Built This Playable 3D Game With AI in 24 Hours · @beinginvested · 2026-11-08
   - 74-second Being Invested Short breaking down Shikhar's creator-reported 24-hour build of Sumiro, a playable 3D puzzle/parkour game, in six steps: AI reference video, screenshots to Blender/Three.js assets, GPT-image character views to Tripo 3D model with animation/cloth physics, movement prototype test, GPT-image level concepts turned into playable scenes by Claude Code agents, and agent bug-fix iteration. Demo footage reportedly recorded by Claude playing the game.
   - Tags: ai-game-dev, sumiro, three-js, blender, tripo, claude-code-agents, 3d-game, parkour

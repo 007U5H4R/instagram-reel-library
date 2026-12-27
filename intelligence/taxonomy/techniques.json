@@ -4980,12 +4980,12 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 3/15 sources demonstrated, 1 mentioned-only; 11 source clusters (capped per source cluster); independence: 15 reels / 11 creators / 15 content families / 11 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 8})",
+      "confidence": 83,
+      "confidence_reason": "best evidence demonstrated; 3/16 sources demonstrated, 2 mentioned-only; 12 source clusters (capped per source cluster); independence: 16 reels / 12 creators / 16 content families / 12 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 9})",
       "evidence_quality": {
         "demonstrated": 3,
         "inferred": 11,
-        "mentioned": 1,
+        "mentioned": 2,
         "unknown": 0
       },
       "source_reels": [
@@ -4996,6 +4996,7 @@
         "DgGaMp_DCp4",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
+        "DhKxel4ylwi",
         "DhQU2FijVt1",
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
@@ -5006,22 +5007,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 15,
-        "unique_creators": 11,
+        "unique_reels": 16,
+        "unique_creators": 12,
         "unknown_creator_reels": 0,
-        "unique_content_families": 15,
-        "source_clusters": 11,
+        "unique_content_families": 16,
+        "source_clusters": 12,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.27,
-        "creator_concentration": 0.27,
+        "repeated_content_share": 0.25,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 7,
-          "not-detected-as-related": 8
+          "not-detected-as-related": 9
         },
         "uncertainty_flags": [
           "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 15 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 16 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5186,6 +5187,28 @@
               "evidence_type": "inferred",
               "context": "- Style-menu specimen grids: twenty numbered, named hero treatments make",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhKxel4ylwi",
+          "matched": [
+            "animation styles"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "\"10 Claude Animation styles (Raincoat Edition)\".",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },
@@ -6398,10 +6421,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/50 sources demonstrated, 23 mentioned-only; 41 source clusters (capped per source cluster); independence: 50 reels / 41 creators / 50 content families / 41 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 31})",
+      "confidence_reason": "best evidence demonstrated; 5/51 sources demonstrated, 23 mentioned-only; 42 source clusters (capped per source cluster); independence: 51 reels / 42 creators / 51 content families / 42 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 32})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 22,
+        "inferred": 23,
         "mentioned": 23,
         "unknown": 0
       },
@@ -6429,6 +6452,7 @@
         "DhESFFfhT0P",
         "DhGoJJCqIb_",
         "DhH2XMYCUnW",
+        "DhKxel4ylwi",
         "DhQU2FijVt1",
         "DhSZ8pizkZl",
         "DhSy0fKzI93",
@@ -6458,22 +6482,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 50,
-        "unique_creators": 41,
+        "unique_reels": 51,
+        "unique_creators": 42,
         "unknown_creator_reels": 0,
-        "unique_content_families": 50,
-        "source_clusters": 41,
+        "unique_content_families": 51,
+        "source_clusters": 42,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.18,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 19,
-          "not-detected-as-related": 31
+          "not-detected-as-related": 32
         },
         "uncertainty_flags": [
           "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 50 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 51 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6981,6 +7005,42 @@
               "section": "transcript",
               "evidence_type": "mentioned",
               "context": "S1: Comment sound and I'll send you all three tools plus the setup guide.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhKxel4ylwi",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
               "technologies": []
             }
           ]

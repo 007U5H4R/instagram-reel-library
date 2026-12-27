@@ -1,5 +1,5 @@
 {
-  "count": 296,
+  "count": 298,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2752,6 +2752,68 @@
           "section": "transcript",
           "evidence_type": "mentioned",
           "context": "S1: Comment sound and I'll send you all three tools plus the setup guide.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhKxel4ylwi",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "\"10 Claude Animation styles (Raincoat Edition)\".",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "DhKxel4ylwi",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
           "technologies": []
         }
       ],

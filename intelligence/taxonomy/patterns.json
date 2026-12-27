@@ -15,35 +15,37 @@
       ],
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "dominant_share": 1.0,
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
-          "not-detected-as-related": 4
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
-      "core_source_clusters": 4,
-      "core_content_families": 4,
+      "core_source_clusters": 5,
+      "core_content_families": 5,
       "common_principle": "Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.",
       "differences": [
         "Different renderers (three.js vs Blender)",
@@ -110,6 +112,78 @@
               "evidence_type": "inferred",
               "matched_alias": "volumetric",
               "context": "atmospheric scattering, volumetric clouds, GPU particles, and motion"
+            }
+          ]
+        },
+        {
+          "reel_id": "Dha7VQXqbCS",
+          "techniques_evidenced": [
+            "TECH-3D-001",
+            "TECH-3D-004",
+            "TECH-3D-008"
+          ],
+          "excerpt_count": 6,
+          "complete": true,
+          "excerpts": [
+            {
+              "technique_id": "TECH-3D-001",
+              "technique_name": "Physically Based Rendering",
+              "reel_id": "Dha7VQXqbCS",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "pbr",
+              "context": "- Specificity beats adjectives: name the technique (geometry instancing, PBR"
+            },
+            {
+              "technique_id": "TECH-3D-001",
+              "technique_name": "Physically Based Rendering",
+              "reel_id": "Dha7VQXqbCS",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "matched_alias": "physically based",
+              "context": "- PBR textures: physically based bark/mud/worn-leather surface response."
+            },
+            {
+              "technique_id": "TECH-3D-004",
+              "technique_name": "HDRI Environment Lighting",
+              "reel_id": "Dha7VQXqbCS",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "hdri",
+              "context": "textures, HDRI sky, wet shaders + rain particles, volumetric fog, color"
+            },
+            {
+              "technique_id": "TECH-3D-008",
+              "technique_name": "Volumetric Lighting & Atmosphere",
+              "reel_id": "Dha7VQXqbCS",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "atmosphere",
+              "context": "sky/light, then weather/wetness, then atmosphere, then final grade."
+            },
+            {
+              "technique_id": "TECH-3D-008",
+              "technique_name": "Volumetric Lighting & Atmosphere",
+              "reel_id": "Dha7VQXqbCS",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "fog",
+              "context": "textures, HDRI sky, wet shaders + rain particles, volumetric fog, color"
+            },
+            {
+              "technique_id": "TECH-3D-008",
+              "technique_name": "Volumetric Lighting & Atmosphere",
+              "reel_id": "Dha7VQXqbCS",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "volumetric",
+              "context": "textures, HDRI sky, wet shaders + rain particles, volumetric fog, color"
             }
           ]
         },
@@ -367,9 +441,9 @@
         }
       ],
       "evidence_coverage": {
-        "core_reels_total": 4,
-        "core_reels_with_evidence": 4,
-        "excerpts_total": 26,
+        "core_reels_total": 5,
+        "core_reels_with_evidence": 5,
+        "excerpts_total": 32,
         "complete": true,
         "sampled": false,
         "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
@@ -408,27 +482,27 @@
             "contribution": "Glow on highlights plus filmic tone mapping/grade as a final image pass. (trigger: final render pass → cinematic finished image)"
           }
         ],
-        "co_occurrence": "4 core reel(s) evidence ≥2 supporting techniques together: Dha4nHfovpc, DhbFapateJF, QrL8yWt7HMM, RsUVvO-knGo",
+        "co_occurrence": "5 core reel(s) evidence ≥2 supporting techniques together: Dha4nHfovpc, Dha7VQXqbCS, DhbFapateJF, QrL8yWt7HMM, RsUVvO-knGo",
         "meaningful_differences": [
           "Different renderers (three.js vs Blender)",
           "Different layer subsets per scene"
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 47,
+      "confidence": 50,
       "status": "emerging",
       "evidence_maturity": "emerging",
       "recurrence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "core_content_families": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "core_content_families": 5,
         "independence_states": {
-          "not-detected-as-related": 4
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -438,7 +512,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 6 techniques, 4 reels / 4 creators / 4 source clusters, 4 core reels, dominant share 1.0."
+      "discovery_rationale": "existing-pattern-matching: 6 techniques, 5 reels / 5 creators / 5 source clusters, 5 core reels, dominant share 1.0."
     },
     {
       "id": "PATTERN-AG-001",
@@ -2378,6 +2452,7 @@
         "DhXnvnPBoR1",
         "DhZwbMQxax0",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
@@ -2398,22 +2473,22 @@
       ],
       "dominant_share": 0.96,
       "independence": {
-        "unique_reels": 46,
-        "unique_creators": 38,
+        "unique_reels": 47,
+        "unique_creators": 39,
         "unknown_creator_reels": 0,
-        "unique_content_families": 46,
-        "source_clusters": 38,
+        "unique_content_families": 47,
+        "source_clusters": 39,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.17,
-        "creator_concentration": 0.07,
+        "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 18,
-          "not-detected-as-related": 28
+          "not-detected-as-related": 29
         },
         "uncertainty_flags": [
           "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 46 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 47 reels, counted once per source cluster"
         ]
       },
       "core_source_clusters": 1,
@@ -2488,22 +2563,22 @@
       "status": "emerging",
       "evidence_maturity": "emerging",
       "recurrence": {
-        "unique_reels": 46,
-        "unique_creators": 38,
+        "unique_reels": 47,
+        "unique_creators": 39,
         "unknown_creator_reels": 0,
-        "unique_content_families": 46,
-        "source_clusters": 38,
+        "unique_content_families": 47,
+        "source_clusters": 39,
         "core_reels": 1,
         "core_source_clusters": 1,
         "core_content_families": 1,
         "independence_states": {
           "likely-related": 18,
-          "not-detected-as-related": 28
+          "not-detected-as-related": 29
         },
         "uncertainty_flags": [
           "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 46 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 47 reels, counted once per source cluster"
         ],
         "maturity_caps": [
           "capped at emerging: core evidence spans <2 source clusters"
@@ -2512,7 +2587,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 38 source clusters, 1 core reels, dominant share 0.96."
+      "discovery_rationale": "existing-pattern-matching: 2 techniques, 47 reels / 39 creators / 39 source clusters, 1 core reels, dominant share 0.96."
     },
     {
       "id": "PATTERN-UX-001",
@@ -3522,6 +3597,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "DhcSMF-xDhd",
         "H98apzTjz9U",
@@ -3534,24 +3610,24 @@
         "Dha4nHfovpc",
         "iUY_UQDmDqA"
       ],
-      "dominant_share": 0.54,
+      "dominant_share": 0.5,
       "independence": {
-        "unique_reels": 13,
-        "unique_creators": 11,
+        "unique_reels": 14,
+        "unique_creators": 12,
         "unknown_creator_reels": 0,
-        "unique_content_families": 13,
-        "source_clusters": 11,
+        "unique_content_families": 14,
+        "source_clusters": 12,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.15,
-        "creator_concentration": 0.23,
+        "repeated_content_share": 0.14,
+        "creator_concentration": 0.21,
         "independence_states": {
           "likely-related": 8,
-          "not-detected-as-related": 5
+          "not-detected-as-related": 6
         },
         "uncertainty_flags": [
           "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 13 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 14 reels, counted once per source cluster"
         ]
       },
       "core_source_clusters": 4,
@@ -3750,33 +3826,33 @@
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 79,
+      "confidence": 80,
       "status": "recurring",
       "evidence_maturity": "recurring",
       "recurrence": {
-        "unique_reels": 13,
-        "unique_creators": 11,
+        "unique_reels": 14,
+        "unique_creators": 12,
         "unknown_creator_reels": 0,
-        "unique_content_families": 13,
-        "source_clusters": 11,
+        "unique_content_families": 14,
+        "source_clusters": 12,
         "core_reels": 4,
         "core_source_clusters": 4,
         "core_content_families": 4,
         "independence_states": {
           "likely-related": 8,
-          "not-detected-as-related": 5
+          "not-detected-as-related": 6
         },
         "uncertainty_flags": [
           "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 13 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 14 reels, counted once per source cluster"
         ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "co-occurrence-discovery-reviewed",
-      "discovery_rationale": "co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 11 source clusters, 4 core reels, dominant share 0.54.",
+      "discovery_rationale": "co-occurrence-discovery-reviewed: 3 techniques, 14 reels / 12 creators / 12 source clusters, 4 core reels, dominant share 0.5.",
       "review_decision": {
         "candidate_id": "CAND-B6AAE157",
         "decision": "accepted",
@@ -3817,7 +3893,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -3871,11 +3947,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.088,
         "pair_metrics": [
@@ -3885,8 +3961,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -3895,6 +3971,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -3938,7 +4015,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -3950,7 +4027,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 0.5,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -3962,7 +4039,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -4021,7 +4098,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.091,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -4087,7 +4164,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -4136,7 +4213,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -4149,6 +4226,84 @@
         "RsUVvO-knGo"
       ],
       "core_reels": [
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ]
+    },
+    {
+      "candidate_id": "CAND-203F9E0E",
+      "supporting_techniques": [
+        "TECH-3D-001",
+        "TECH-3D-004",
+        "TECH-3D-008"
+      ],
+      "technique_names": [
+        "Physically Based Rendering",
+        "HDRI Environment Lighting",
+        "Volumetric Lighting & Atmosphere"
+      ],
+      "state": "rejected",
+      "reasons": [
+        "dominant share >0.90: single-technique dominance"
+      ],
+      "metrics": {
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
+        "dominant_share": 1.0,
+        "semantic_similarity": 0.174,
+        "pair_metrics": [
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-004"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.143,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-008"
+            ],
+            "co_occurrence": 5,
+            "jaccard": 1.0,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.148,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-004",
+              "TECH-3D-008"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.174,
+            "same_domain": true
+          }
+        ]
+      },
+      "source_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "core_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -4169,11 +4324,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.13,
         "pair_metrics": [
@@ -4183,8 +4338,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -4193,6 +4348,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -4233,7 +4389,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -4283,7 +4439,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -4351,7 +4507,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -4409,7 +4565,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 1.0,
             "semantic_similarity": 0.062,
             "same_domain": false
@@ -4461,7 +4617,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -4504,11 +4660,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -4518,8 +4674,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -4530,8 +4686,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -4542,8 +4698,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -4553,9 +4709,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -4566,8 +4722,8 @@
               "TECH-3D-010"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -4579,7 +4735,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -4591,7 +4747,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -4602,8 +4758,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -4615,7 +4771,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -4627,7 +4783,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -4638,8 +4794,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -4651,7 +4807,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -4662,8 +4818,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -4675,7 +4831,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.074,
             "same_domain": true
@@ -4686,8 +4842,8 @@
               "TECH-3D-010"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -4696,12 +4852,14 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -4722,11 +4880,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 6,
+        "source_reels": 7,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
+        "source_clusters": 6,
+        "unique_creators": 6,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
         "pair_metrics": [
@@ -4736,8 +4894,8 @@
               "TECH-UX-019"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.5,
-            "lift": 17.67,
+            "jaccard": 0.429,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -4750,6 +4908,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "iUY_UQDmDqA"
       ],
       "core_reels": [
@@ -4788,7 +4947,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -4844,7 +5003,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 7.07,
+            "lift": 7.13,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -4888,11 +5047,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.136,
         "pair_metrics": [
@@ -4902,8 +5061,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -4912,6 +5071,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -4956,7 +5116,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -4968,7 +5128,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -4980,7 +5140,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -4992,7 +5152,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -5004,7 +5164,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -5016,7 +5176,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -5069,11 +5229,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -5083,8 +5243,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -5095,8 +5255,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -5107,8 +5267,8 @@
               "TECH-3D-006"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -5119,8 +5279,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5130,9 +5290,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5144,7 +5304,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -5156,7 +5316,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -5168,7 +5328,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -5179,8 +5339,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -5192,7 +5352,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -5204,7 +5364,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -5215,8 +5375,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -5228,7 +5388,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -5239,8 +5399,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -5251,8 +5411,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -5261,12 +5421,14 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -5287,11 +5449,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.032,
         "pair_metrics": [
@@ -5301,8 +5463,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -5311,6 +5473,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -5337,11 +5500,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -5350,9 +5513,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5361,12 +5524,14 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -5402,7 +5567,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -5470,7 +5635,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -5516,12 +5681,12 @@
         "duplicate/semantically equivalent to an existing pattern technique set"
       ],
       "metrics": {
-        "source_reels": 12,
+        "source_reels": 13,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 11,
-        "unique_creators": 11,
-        "dominant_share": 0.58,
+        "source_clusters": 12,
+        "unique_creators": 12,
+        "dominant_share": 0.54,
         "semantic_similarity": 0.067,
         "pair_metrics": [
           {
@@ -5530,8 +5695,8 @@
               "TECH-UX-001"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.25,
-            "lift": 8.83,
+            "jaccard": 0.222,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -5542,8 +5707,8 @@
               "TECH-UX-002"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.333,
-            "lift": 17.67,
+            "jaccard": 0.286,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -5554,9 +5719,9 @@
               "TECH-UX-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
+            "jaccard": 0.273,
+            "lift": 6.55,
+            "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
           },
@@ -5567,7 +5732,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -5579,7 +5744,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -5591,7 +5756,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 15.14,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -5608,6 +5773,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "H98apzTjz9U",
         "PQucl9LBAQ8",
         "iUY_UQDmDqA"
@@ -5633,11 +5799,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.071,
         "pair_metrics": [
@@ -5647,8 +5813,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -5657,6 +5823,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -5682,11 +5849,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -5696,8 +5863,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5706,6 +5873,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -5746,7 +5914,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -5804,7 +5972,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6031,7 +6199,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 19.88,
+            "lift": 20.06,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -6057,6 +6225,7 @@
       ],
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo",
@@ -6064,17 +6233,18 @@
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "metrics": {
-        "source_reels": 5,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_reels": 6,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.148,
         "pair_metrics": [
           {
@@ -6083,8 +6253,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -6095,8 +6265,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -6107,8 +6277,8 @@
               "TECH-3D-005"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.4,
-            "lift": 17.67,
+            "jaccard": 0.333,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -6119,8 +6289,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -6130,9 +6300,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -6144,7 +6314,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -6156,7 +6326,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -6168,7 +6338,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -6179,8 +6349,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -6192,7 +6362,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -6204,7 +6374,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -6215,8 +6385,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -6228,7 +6398,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -6239,8 +6409,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.4,
-            "lift": 17.67,
+            "jaccard": 0.333,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -6251,8 +6421,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -6328,7 +6498,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -6340,7 +6510,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -6363,6 +6533,7 @@
       "source_reels": [
         "DhOjdVPDbxu",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -6373,12 +6544,12 @@
         "RsUVvO-knGo"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -6387,8 +6558,8 @@
               "TECH-AI-001"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6426,6 +6597,7 @@
         "DhXnZ0qgwlm",
         "DhZwbMQxax0",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "iUY_UQDmDqA",
@@ -6442,12 +6614,12 @@
         "DhcSMF-xDhd"
       ],
       "metrics": {
-        "source_reels": 20,
+        "source_reels": 21,
         "core_reels": 7,
         "core_source_clusters": 5,
-        "source_clusters": 17,
-        "unique_creators": 17,
-        "dominant_share": 0.6,
+        "source_clusters": 18,
+        "unique_creators": 18,
+        "dominant_share": 0.57,
         "semantic_similarity": 0.069,
         "pair_metrics": [
           {
@@ -6456,8 +6628,8 @@
               "TECH-ANIM-001"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
+            "jaccard": 0.2,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -6469,7 +6641,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 7.07,
+            "lift": 7.13,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -6481,7 +6653,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -6493,10 +6665,173 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.188,
-            "lift": 3.79,
+            "lift": 3.82,
             "containment": 0.43,
             "semantic_similarity": 0.0,
             "same_domain": false
+          }
+        ]
+      }
+    },
+    {
+      "id": null,
+      "candidate_id": "CAND-4E13AE0A",
+      "name": "Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion",
+      "status": "pending-review",
+      "review_state": "pending-review",
+      "evidence_status": "core-evidenced",
+      "reason": "algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+      "supporting_techniques": [
+        "TECH-3D-001",
+        "TECH-3D-002",
+        "TECH-3D-003",
+        "TECH-3D-004",
+        "TECH-3D-005",
+        "TECH-3D-006"
+      ],
+      "source_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "mImbbszCjCI"
+      ],
+      "core_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "metrics": {
+        "source_reels": 6,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
+        "semantic_similarity": 0.143,
+        "pair_metrics": [
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-002"
+            ],
+            "co_occurrence": 4,
+            "jaccard": 0.8,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.088,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-003"
+            ],
+            "co_occurrence": 3,
+            "jaccard": 0.6,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.071,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-004"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.143,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-005"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.333,
+            "lift": 14.27,
+            "containment": 0.67,
+            "semantic_similarity": 0.111,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-006"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.103,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-002",
+              "TECH-3D-003"
+            ],
+            "co_occurrence": 3,
+            "jaccard": 0.75,
+            "lift": 26.75,
+            "containment": 1.0,
+            "semantic_similarity": 0.033,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-002",
+              "TECH-3D-005"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 17.83,
+            "containment": 0.67,
+            "semantic_similarity": 0.033,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-002",
+              "TECH-3D-006"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.5,
+            "lift": 26.75,
+            "containment": 1.0,
+            "semantic_similarity": 0.065,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-003",
+              "TECH-3D-005"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.5,
+            "lift": 23.78,
+            "containment": 0.67,
+            "semantic_similarity": 0.091,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-003",
+              "TECH-3D-006"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.667,
+            "lift": 35.67,
+            "containment": 1.0,
+            "semantic_similarity": 0.083,
+            "same_domain": true
           }
         ]
       }
@@ -6575,7 +6910,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -6587,7 +6922,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6599,7 +6934,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -6611,7 +6946,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6623,7 +6958,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6635,7 +6970,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 3.21,
+            "lift": 3.24,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6647,7 +6982,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -6659,7 +6994,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -6671,7 +7006,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -6683,7 +7018,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6695,7 +7030,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 6.42,
+            "lift": 6.48,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -6775,7 +7110,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -6787,7 +7122,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -6799,7 +7134,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6811,7 +7146,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6823,7 +7158,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 3.21,
+            "lift": 3.24,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6835,7 +7170,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -6847,7 +7182,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6859,7 +7194,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 6.42,
+            "lift": 6.48,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -6924,7 +7259,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6936,7 +7271,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -6948,7 +7283,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6960,7 +7295,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6972,7 +7307,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -6984,7 +7319,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -6996,7 +7331,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -7008,7 +7343,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 0.5,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -7020,7 +7355,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7032,7 +7367,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -7044,173 +7379,10 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 6.42,
+            "lift": 6.48,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
-          }
-        ]
-      }
-    },
-    {
-      "id": null,
-      "candidate_id": "CAND-7850CFDB",
-      "name": "GPU Particle Systems + Exploded Teardown View + Code-Rendered Animation (No Video Model)",
-      "status": "pending-review",
-      "review_state": "pending-review",
-      "evidence_status": "core-evidenced",
-      "reason": "algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-      "supporting_techniques": [
-        "TECH-3D-009",
-        "TECH-3D-014",
-        "TECH-ANIM-001",
-        "TECH-UX-001",
-        "TECH-UX-002",
-        "TECH-UX-008"
-      ],
-      "source_reels": [
-        "6_MrVEXM06E",
-        "DfLKZF7usQe",
-        "DfybnbITXu0",
-        "Dge0Yz6g7PZ",
-        "DgiB6tJs5LE",
-        "Dgq1SwyiTUR",
-        "DhDRcVjN9AM",
-        "DhQghd8CJpE",
-        "DhR-3qwxFGy",
-        "DhUj0QZx38l",
-        "DhXnZ0qgwlm",
-        "Dha4nHfovpc",
-        "DhcFn48gVcJ",
-        "H98apzTjz9U",
-        "MTeMFkdNVNE",
-        "PQucl9LBAQ8",
-        "aq-qxoXvpes",
-        "iUY_UQDmDqA"
-      ],
-      "core_reels": [
-        "6_MrVEXM06E",
-        "Dgq1SwyiTUR",
-        "DhR-3qwxFGy",
-        "DhUj0QZx38l",
-        "iUY_UQDmDqA"
-      ],
-      "metrics": {
-        "source_reels": 18,
-        "core_reels": 5,
-        "core_source_clusters": 4,
-        "source_clusters": 16,
-        "unique_creators": 16,
-        "dominant_share": 0.39,
-        "semantic_similarity": 0.067,
-        "pair_metrics": [
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-3D-014"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
-            "containment": 0.4,
-            "semantic_similarity": 0.029,
-            "same_domain": true
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-ANIM-001"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
-            "containment": 0.4,
-            "semantic_similarity": 0.032,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-UX-001"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.25,
-            "lift": 8.83,
-            "containment": 0.5,
-            "semantic_similarity": 0.0,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-UX-002"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.333,
-            "lift": 17.67,
-            "containment": 1.0,
-            "semantic_similarity": 0.0,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
-            "semantic_similarity": 0.032,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-014",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.2,
-            "lift": 6.06,
-            "containment": 0.4,
-            "semantic_similarity": 0.0,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-UX-001",
-              "TECH-UX-002"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
-            "containment": 1.0,
-            "semantic_similarity": 0.067,
-            "same_domain": true
-          },
-          {
-            "techniques": [
-              "TECH-UX-001",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.57,
-            "containment": 0.5,
-            "semantic_similarity": 0.037,
-            "same_domain": true
-          },
-          {
-            "techniques": [
-              "TECH-UX-002",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.286,
-            "lift": 15.14,
-            "containment": 1.0,
-            "semantic_similarity": 0.03,
-            "same_domain": true
           }
         ]
       }
@@ -7230,6 +7402,7 @@
       "source_reels": [
         "DhOjdVPDbxu",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -7240,12 +7413,12 @@
         "RsUVvO-knGo"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -7254,8 +7427,8 @@
               "TECH-AI-001"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7277,6 +7450,7 @@
       ],
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "DhcSMF-xDhd",
         "QrL8yWt7HMM",
@@ -7288,12 +7462,12 @@
         "RsUVvO-knGo"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -7302,8 +7476,8 @@
               "TECH-3D-011"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7369,7 +7543,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7381,7 +7555,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -7393,7 +7567,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7405,7 +7579,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -7417,7 +7591,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7429,7 +7603,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -7441,7 +7615,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 0.5,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -7453,7 +7627,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7465,7 +7639,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -7513,7 +7687,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 19.88,
+            "lift": 20.06,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7578,7 +7752,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 7.07,
+            "lift": 7.13,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7590,7 +7764,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -7602,7 +7776,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.188,
-            "lift": 3.79,
+            "lift": 3.82,
             "containment": 0.43,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7614,7 +7788,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 5.89,
+            "lift": 5.94,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7626,7 +7800,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.1,
+            "lift": 10.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -7648,6 +7822,7 @@
       ],
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "DhcSMF-xDhd",
         "QrL8yWt7HMM",
@@ -7659,12 +7834,12 @@
         "RsUVvO-knGo"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -7673,8 +7848,8 @@
               "TECH-3D-011"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7706,6 +7881,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "H98apzTjz9U",
         "MTeMFkdNVNE",
         "aq-qxoXvpes",
@@ -7718,12 +7894,12 @@
         "iUY_UQDmDqA"
       ],
       "metrics": {
-        "source_reels": 13,
+        "source_reels": 14,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 11,
-        "unique_creators": 11,
-        "dominant_share": 0.54,
+        "source_clusters": 12,
+        "unique_creators": 12,
+        "dominant_share": 0.5,
         "semantic_similarity": 0.032,
         "pair_metrics": [
           {
@@ -7732,8 +7908,8 @@
               "TECH-3D-014"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
+            "jaccard": 0.2,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -7744,9 +7920,9 @@
               "TECH-UX-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
+            "jaccard": 0.273,
+            "lift": 6.55,
+            "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
           },
@@ -7756,8 +7932,8 @@
               "TECH-UX-019"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.5,
-            "lift": 17.67,
+            "jaccard": 0.429,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7769,7 +7945,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7781,7 +7957,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7793,7 +7969,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.1,
+            "lift": 10.19,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7819,6 +7995,7 @@
       ],
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo",
@@ -7831,12 +8008,12 @@
         "RsUVvO-knGo"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.148,
         "pair_metrics": [
           {
@@ -7845,8 +8022,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -7857,8 +8034,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -7869,8 +8046,8 @@
               "TECH-3D-005"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.4,
-            "lift": 17.67,
+            "jaccard": 0.333,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -7881,8 +8058,8 @@
               "TECH-3D-006"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -7893,8 +8070,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -7906,7 +8083,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -7918,7 +8095,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -7930,7 +8107,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -7942,7 +8119,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -7954,7 +8131,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -7966,7 +8143,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -7978,7 +8155,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -7990,7 +8167,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -8002,7 +8179,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -8053,7 +8230,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8114,7 +8291,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.188,
-            "lift": 3.79,
+            "lift": 3.82,
             "containment": 0.43,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8126,7 +8303,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 5.89,
+            "lift": 5.94,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8138,7 +8315,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.1,
+            "lift": 10.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -8174,6 +8351,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "H98apzTjz9U",
         "MTeMFkdNVNE",
         "PQucl9LBAQ8",
@@ -8189,12 +8367,12 @@
         "iUY_UQDmDqA"
       ],
       "metrics": {
-        "source_reels": 16,
+        "source_reels": 17,
         "core_reels": 6,
         "core_source_clusters": 6,
-        "source_clusters": 14,
-        "unique_creators": 14,
-        "dominant_share": 0.44,
+        "source_clusters": 15,
+        "unique_creators": 15,
+        "dominant_share": 0.41,
         "semantic_similarity": 0.067,
         "pair_metrics": [
           {
@@ -8203,8 +8381,8 @@
               "TECH-3D-014"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
+            "jaccard": 0.2,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -8215,8 +8393,8 @@
               "TECH-UX-001"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.25,
-            "lift": 8.83,
+            "jaccard": 0.222,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8227,8 +8405,8 @@
               "TECH-UX-002"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.333,
-            "lift": 17.67,
+            "jaccard": 0.286,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8239,9 +8417,9 @@
               "TECH-UX-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
+            "jaccard": 0.273,
+            "lift": 6.55,
+            "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
           },
@@ -8252,7 +8430,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8264,7 +8442,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -8276,7 +8454,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -8288,7 +8466,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 15.14,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -8300,7 +8478,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8380,7 +8558,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -8392,7 +8570,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8404,7 +8582,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.091,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -8416,7 +8594,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -8428,7 +8606,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -8440,8 +8618,140 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 3.21,
+            "lift": 3.24,
             "containment": 0.67,
+            "semantic_similarity": 0.0,
+            "same_domain": false
+          }
+        ]
+      }
+    },
+    {
+      "id": null,
+      "candidate_id": "CAND-FD19EBFC",
+      "name": "Physically Based Rendering + Volumetric Lighting & Atmosphere + GPU Particle Systems",
+      "status": "pending-review",
+      "review_state": "pending-review",
+      "evidence_status": "core-evidenced",
+      "reason": "algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+      "supporting_techniques": [
+        "TECH-3D-001",
+        "TECH-3D-008",
+        "TECH-3D-009",
+        "TECH-3D-014",
+        "TECH-ANIM-001",
+        "TECH-UX-001"
+      ],
+      "source_reels": [
+        "6_MrVEXM06E",
+        "DfLKZF7usQe",
+        "Dgq1SwyiTUR",
+        "DhDRcVjN9AM",
+        "DhQghd8CJpE",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "DhXnZ0qgwlm",
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "DhcFn48gVcJ",
+        "MTeMFkdNVNE",
+        "PQucl9LBAQ8",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "aq-qxoXvpes",
+        "iUY_UQDmDqA"
+      ],
+      "core_reels": [
+        "6_MrVEXM06E",
+        "Dgq1SwyiTUR",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "iUY_UQDmDqA"
+      ],
+      "metrics": {
+        "source_reels": 18,
+        "core_reels": 10,
+        "core_source_clusters": 9,
+        "source_clusters": 17,
+        "unique_creators": 17,
+        "dominant_share": 0.39,
+        "semantic_similarity": 0.148,
+        "pair_metrics": [
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-008"
+            ],
+            "co_occurrence": 5,
+            "jaccard": 1.0,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.148,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-009"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.029,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-008",
+              "TECH-3D-009"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.034,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-009",
+              "TECH-3D-014"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.029,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-009",
+              "TECH-ANIM-001"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.032,
+            "same_domain": false
+          },
+          {
+            "techniques": [
+              "TECH-3D-009",
+              "TECH-UX-001"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.222,
+            "lift": 7.64,
+            "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
           }
@@ -8489,7 +8799,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -8529,7 +8839,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 19.88,
+            "lift": 20.06,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8579,7 +8889,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -8633,11 +8943,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.088,
         "pair_metrics": [
@@ -8647,8 +8957,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -8657,6 +8967,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -8700,7 +9011,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -8712,7 +9023,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 0.5,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -8724,7 +9035,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -8783,7 +9094,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.091,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -8849,7 +9160,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8898,7 +9209,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -8911,6 +9222,84 @@
         "RsUVvO-knGo"
       ],
       "core_reels": [
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ]
+    },
+    {
+      "candidate_id": "CAND-203F9E0E",
+      "supporting_techniques": [
+        "TECH-3D-001",
+        "TECH-3D-004",
+        "TECH-3D-008"
+      ],
+      "technique_names": [
+        "Physically Based Rendering",
+        "HDRI Environment Lighting",
+        "Volumetric Lighting & Atmosphere"
+      ],
+      "state": "rejected",
+      "reasons": [
+        "dominant share >0.90: single-technique dominance"
+      ],
+      "metrics": {
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
+        "dominant_share": 1.0,
+        "semantic_similarity": 0.174,
+        "pair_metrics": [
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-004"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.143,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-008"
+            ],
+            "co_occurrence": 5,
+            "jaccard": 1.0,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.148,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-004",
+              "TECH-3D-008"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.174,
+            "same_domain": true
+          }
+        ]
+      },
+      "source_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
+      ],
+      "core_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -8939,12 +9328,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 5,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_reels": 6,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.148,
         "pair_metrics": [
           {
@@ -8953,8 +9342,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -8965,8 +9354,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -8977,8 +9366,8 @@
               "TECH-3D-005"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.4,
-            "lift": 17.67,
+            "jaccard": 0.333,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -8989,8 +9378,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -9000,9 +9389,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -9014,7 +9403,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -9026,7 +9415,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -9038,7 +9427,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -9049,8 +9438,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -9062,7 +9451,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -9074,7 +9463,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -9085,8 +9474,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -9098,7 +9487,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -9109,8 +9498,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.4,
-            "lift": 17.67,
+            "jaccard": 0.333,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -9121,8 +9510,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -9131,6 +9520,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo",
@@ -9138,6 +9528,7 @@
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -9175,7 +9566,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -9187,7 +9578,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -9249,11 +9640,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.13,
         "pair_metrics": [
@@ -9263,8 +9654,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -9273,6 +9664,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -9298,12 +9690,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -9312,8 +9704,8 @@
               "TECH-AI-001"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9323,6 +9715,7 @@
       "source_reels": [
         "DhOjdVPDbxu",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -9348,12 +9741,12 @@
         "matched persistent review decision"
       ],
       "metrics": {
-        "source_reels": 10,
+        "source_reels": 11,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 9,
-        "unique_creators": 9,
-        "dominant_share": 0.7,
+        "source_clusters": 10,
+        "unique_creators": 10,
+        "dominant_share": 0.64,
         "semantic_similarity": 0.032,
         "pair_metrics": [
           {
@@ -9362,9 +9755,9 @@
               "TECH-UX-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
+            "jaccard": 0.273,
+            "lift": 6.55,
+            "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
           }
@@ -9379,6 +9772,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "H98apzTjz9U",
         "iUY_UQDmDqA"
       ],
@@ -9407,12 +9801,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 20,
+        "source_reels": 21,
         "core_reels": 7,
         "core_source_clusters": 5,
-        "source_clusters": 17,
-        "unique_creators": 17,
-        "dominant_share": 0.6,
+        "source_clusters": 18,
+        "unique_creators": 18,
+        "dominant_share": 0.57,
         "semantic_similarity": 0.069,
         "pair_metrics": [
           {
@@ -9421,8 +9815,8 @@
               "TECH-ANIM-001"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
+            "jaccard": 0.2,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -9434,7 +9828,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 7.07,
+            "lift": 7.13,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -9446,7 +9840,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -9458,7 +9852,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.188,
-            "lift": 3.79,
+            "lift": 3.82,
             "containment": 0.43,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9481,6 +9875,7 @@
         "DhXnZ0qgwlm",
         "DhZwbMQxax0",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "iUY_UQDmDqA",
@@ -9527,7 +9922,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -9577,7 +9972,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -9613,6 +10008,175 @@
         "g9xoKm5DEeU",
         "kEXtgrjOxlM",
         "ol51oxOzOi4"
+      ]
+    },
+    {
+      "candidate_id": "CAND-4E13AE0A",
+      "supporting_techniques": [
+        "TECH-3D-001",
+        "TECH-3D-002",
+        "TECH-3D-003",
+        "TECH-3D-004",
+        "TECH-3D-005",
+        "TECH-3D-006"
+      ],
+      "technique_names": [
+        "Physically Based Rendering",
+        "Procedural Texture & Geometry Generation",
+        "Ambient Occlusion",
+        "HDRI Environment Lighting",
+        "Soft Shadows",
+        "Planar Reflections"
+      ],
+      "state": "needs-review",
+      "reasons": [
+        "passes evidence gates; awaiting human review or strict auto-acceptance"
+      ],
+      "metrics": {
+        "source_reels": 6,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
+        "semantic_similarity": 0.143,
+        "pair_metrics": [
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-002"
+            ],
+            "co_occurrence": 4,
+            "jaccard": 0.8,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.088,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-003"
+            ],
+            "co_occurrence": 3,
+            "jaccard": 0.6,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.071,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-004"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.143,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-005"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.333,
+            "lift": 14.27,
+            "containment": 0.67,
+            "semantic_similarity": 0.111,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-006"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.103,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-002",
+              "TECH-3D-003"
+            ],
+            "co_occurrence": 3,
+            "jaccard": 0.75,
+            "lift": 26.75,
+            "containment": 1.0,
+            "semantic_similarity": 0.033,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-002",
+              "TECH-3D-005"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.4,
+            "lift": 17.83,
+            "containment": 0.67,
+            "semantic_similarity": 0.033,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-002",
+              "TECH-3D-006"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.5,
+            "lift": 26.75,
+            "containment": 1.0,
+            "semantic_similarity": 0.065,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-003",
+              "TECH-3D-005"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.5,
+            "lift": 23.78,
+            "containment": 0.67,
+            "semantic_similarity": 0.091,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-003",
+              "TECH-3D-006"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.667,
+            "lift": 35.67,
+            "containment": 1.0,
+            "semantic_similarity": 0.083,
+            "same_domain": true
+          }
+        ]
+      },
+      "source_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "mImbbszCjCI"
+      ],
+      "core_reels": [
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo"
       ]
     },
     {
@@ -9653,7 +10217,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -9665,7 +10229,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9677,7 +10241,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -9689,7 +10253,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9701,7 +10265,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9713,7 +10277,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 3.21,
+            "lift": 3.24,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9725,7 +10289,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -9737,7 +10301,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -9749,7 +10313,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -9761,7 +10325,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9773,7 +10337,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 6.42,
+            "lift": 6.48,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -9853,7 +10417,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -9916,7 +10480,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -9928,7 +10492,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -9940,7 +10504,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9952,7 +10516,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9964,7 +10528,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 3.21,
+            "lift": 3.24,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9976,7 +10540,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -9988,7 +10552,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10000,7 +10564,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 6.42,
+            "lift": 6.48,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -10080,7 +10644,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 1.0,
             "semantic_similarity": 0.062,
             "same_domain": false
@@ -10140,7 +10704,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10152,7 +10716,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -10164,7 +10728,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10176,7 +10740,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10188,7 +10752,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -10200,7 +10764,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -10212,7 +10776,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -10224,7 +10788,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 0.5,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -10236,7 +10800,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10248,7 +10812,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -10260,7 +10824,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 6.42,
+            "lift": 6.48,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -10323,7 +10887,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -10340,175 +10904,6 @@
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
-      ]
-    },
-    {
-      "candidate_id": "CAND-7850CFDB",
-      "supporting_techniques": [
-        "TECH-3D-009",
-        "TECH-3D-014",
-        "TECH-ANIM-001",
-        "TECH-UX-001",
-        "TECH-UX-002",
-        "TECH-UX-008"
-      ],
-      "technique_names": [
-        "GPU Particle Systems",
-        "Exploded Teardown View",
-        "Code-Rendered Animation (No Video Model)",
-        "Magnetic Cursor Interaction",
-        "Cursor Trail & Pointer Effects",
-        "Physics-Based UI Motion"
-      ],
-      "state": "needs-review",
-      "reasons": [
-        "passes evidence gates; awaiting human review or strict auto-acceptance"
-      ],
-      "metrics": {
-        "source_reels": 18,
-        "core_reels": 5,
-        "core_source_clusters": 4,
-        "source_clusters": 16,
-        "unique_creators": 16,
-        "dominant_share": 0.39,
-        "semantic_similarity": 0.067,
-        "pair_metrics": [
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-3D-014"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
-            "containment": 0.4,
-            "semantic_similarity": 0.029,
-            "same_domain": true
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-ANIM-001"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
-            "containment": 0.4,
-            "semantic_similarity": 0.032,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-UX-001"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.25,
-            "lift": 8.83,
-            "containment": 0.5,
-            "semantic_similarity": 0.0,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-UX-002"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.333,
-            "lift": 17.67,
-            "containment": 1.0,
-            "semantic_similarity": 0.0,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-009",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
-            "semantic_similarity": 0.032,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-3D-014",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.2,
-            "lift": 6.06,
-            "containment": 0.4,
-            "semantic_similarity": 0.0,
-            "same_domain": false
-          },
-          {
-            "techniques": [
-              "TECH-UX-001",
-              "TECH-UX-002"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
-            "containment": 1.0,
-            "semantic_similarity": 0.067,
-            "same_domain": true
-          },
-          {
-            "techniques": [
-              "TECH-UX-001",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.57,
-            "containment": 0.5,
-            "semantic_similarity": 0.037,
-            "same_domain": true
-          },
-          {
-            "techniques": [
-              "TECH-UX-002",
-              "TECH-UX-008"
-            ],
-            "co_occurrence": 2,
-            "jaccard": 0.286,
-            "lift": 15.14,
-            "containment": 1.0,
-            "semantic_similarity": 0.03,
-            "same_domain": true
-          }
-        ]
-      },
-      "source_reels": [
-        "6_MrVEXM06E",
-        "DfLKZF7usQe",
-        "DfybnbITXu0",
-        "Dge0Yz6g7PZ",
-        "DgiB6tJs5LE",
-        "Dgq1SwyiTUR",
-        "DhDRcVjN9AM",
-        "DhQghd8CJpE",
-        "DhR-3qwxFGy",
-        "DhUj0QZx38l",
-        "DhXnZ0qgwlm",
-        "Dha4nHfovpc",
-        "DhcFn48gVcJ",
-        "H98apzTjz9U",
-        "MTeMFkdNVNE",
-        "PQucl9LBAQ8",
-        "aq-qxoXvpes",
-        "iUY_UQDmDqA"
-      ],
-      "core_reels": [
-        "6_MrVEXM06E",
-        "Dgq1SwyiTUR",
-        "DhR-3qwxFGy",
-        "DhUj0QZx38l",
-        "iUY_UQDmDqA"
       ]
     },
     {
@@ -10526,12 +10921,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -10540,8 +10935,8 @@
               "TECH-AI-001"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10551,6 +10946,7 @@
       "source_reels": [
         "DhOjdVPDbxu",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -10576,12 +10972,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -10590,8 +10986,8 @@
               "TECH-3D-011"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -10600,6 +10996,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "DhcSMF-xDhd",
         "QrL8yWt7HMM",
@@ -10635,11 +11032,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -10649,8 +11046,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -10661,8 +11058,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -10673,8 +11070,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -10684,9 +11081,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -10697,8 +11094,8 @@
               "TECH-3D-010"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -10710,7 +11107,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -10722,7 +11119,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -10733,8 +11130,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -10746,7 +11143,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -10758,7 +11155,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -10769,8 +11166,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -10782,7 +11179,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -10793,8 +11190,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -10806,7 +11203,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.074,
             "same_domain": true
@@ -10817,8 +11214,8 @@
               "TECH-3D-010"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -10827,12 +11224,14 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -10853,11 +11252,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 6,
+        "source_reels": 7,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
+        "source_clusters": 6,
+        "unique_creators": 6,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
         "pair_metrics": [
@@ -10867,8 +11266,8 @@
               "TECH-UX-019"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.5,
-            "lift": 17.67,
+            "jaccard": 0.429,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10881,6 +11280,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "iUY_UQDmDqA"
       ],
       "core_reels": [
@@ -10919,7 +11319,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -10983,7 +11383,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10995,7 +11395,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -11007,7 +11407,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11019,7 +11419,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -11031,7 +11431,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11043,7 +11443,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -11055,7 +11455,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 13.25,
+            "lift": 13.38,
             "containment": 0.5,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -11067,7 +11467,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11079,7 +11479,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 7.23,
+            "lift": 7.3,
             "containment": 0.75,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -11143,7 +11543,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 7.07,
+            "lift": 7.13,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11202,7 +11602,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 19.88,
+            "lift": 20.06,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11237,11 +11637,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.136,
         "pair_metrics": [
@@ -11251,8 +11651,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -11261,6 +11661,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -11305,7 +11706,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11317,7 +11718,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -11329,7 +11730,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11341,7 +11742,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -11353,7 +11754,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.273,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11365,7 +11766,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -11418,11 +11819,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -11432,8 +11833,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -11444,8 +11845,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -11456,8 +11857,8 @@
               "TECH-3D-006"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -11468,8 +11869,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -11479,9 +11880,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -11493,7 +11894,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -11505,7 +11906,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -11517,7 +11918,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -11528,8 +11929,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -11541,7 +11942,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -11553,7 +11954,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -11564,8 +11965,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -11577,7 +11978,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -11588,8 +11989,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -11600,8 +12001,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -11610,12 +12011,14 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -11636,11 +12039,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.032,
         "pair_metrics": [
@@ -11650,8 +12053,8 @@
               "TECH-3D-008"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -11660,6 +12063,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -11686,11 +12090,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
-        "core_reels": 4,
-        "core_source_clusters": 4,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_reels": 5,
+        "core_reels": 5,
+        "core_source_clusters": 5,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -11699,9 +12103,9 @@
               "TECH-3D-001",
               "TECH-3D-008"
             ],
-            "co_occurrence": 4,
+            "co_occurrence": 5,
             "jaccard": 1.0,
-            "lift": 26.5,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -11710,12 +12114,14 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "core_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -11751,7 +12157,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -11823,7 +12229,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 7.07,
+            "lift": 7.13,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11835,7 +12241,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -11847,7 +12253,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.188,
-            "lift": 3.79,
+            "lift": 3.82,
             "containment": 0.43,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11859,7 +12265,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 5.89,
+            "lift": 5.94,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11871,7 +12277,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.1,
+            "lift": 10.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -11921,12 +12327,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.0,
         "pair_metrics": [
           {
@@ -11935,8 +12341,8 @@
               "TECH-3D-011"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.6,
-            "lift": 19.88,
+            "jaccard": 0.5,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11945,6 +12351,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "DhcSMF-xDhd",
         "QrL8yWt7HMM",
@@ -11986,7 +12393,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.364,
-            "lift": 9.64,
+            "lift": 9.73,
             "containment": 1.0,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -12032,12 +12439,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 13,
+        "source_reels": 14,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 11,
-        "unique_creators": 11,
-        "dominant_share": 0.54,
+        "source_clusters": 12,
+        "unique_creators": 12,
+        "dominant_share": 0.5,
         "semantic_similarity": 0.032,
         "pair_metrics": [
           {
@@ -12046,8 +12453,8 @@
               "TECH-3D-014"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
+            "jaccard": 0.2,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -12058,9 +12465,9 @@
               "TECH-UX-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
+            "jaccard": 0.273,
+            "lift": 6.55,
+            "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
           },
@@ -12070,8 +12477,8 @@
               "TECH-UX-019"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.5,
-            "lift": 17.67,
+            "jaccard": 0.429,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12083,7 +12490,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12095,7 +12502,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12107,7 +12514,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.1,
+            "lift": 10.19,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12124,6 +12531,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "H98apzTjz9U",
         "MTeMFkdNVNE",
         "aq-qxoXvpes",
@@ -12155,12 +12563,12 @@
         "duplicate/semantically equivalent to an existing pattern technique set"
       ],
       "metrics": {
-        "source_reels": 12,
+        "source_reels": 13,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 11,
-        "unique_creators": 11,
-        "dominant_share": 0.58,
+        "source_clusters": 12,
+        "unique_creators": 12,
+        "dominant_share": 0.54,
         "semantic_similarity": 0.067,
         "pair_metrics": [
           {
@@ -12169,8 +12577,8 @@
               "TECH-UX-001"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.25,
-            "lift": 8.83,
+            "jaccard": 0.222,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12181,8 +12589,8 @@
               "TECH-UX-002"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.333,
-            "lift": 17.67,
+            "jaccard": 0.286,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12193,9 +12601,9 @@
               "TECH-UX-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
+            "jaccard": 0.273,
+            "lift": 6.55,
+            "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
           },
@@ -12206,7 +12614,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -12218,7 +12626,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -12230,7 +12638,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 15.14,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -12247,6 +12655,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "H98apzTjz9U",
         "PQucl9LBAQ8",
         "iUY_UQDmDqA"
@@ -12272,11 +12681,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.071,
         "pair_metrics": [
@@ -12286,8 +12695,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -12296,6 +12705,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -12329,12 +12739,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 5,
+        "source_reels": 6,
         "core_reels": 4,
         "core_source_clusters": 4,
-        "source_clusters": 5,
-        "unique_creators": 5,
-        "dominant_share": 0.8,
+        "source_clusters": 6,
+        "unique_creators": 6,
+        "dominant_share": 0.83,
         "semantic_similarity": 0.148,
         "pair_metrics": [
           {
@@ -12343,8 +12753,8 @@
               "TECH-3D-002"
             ],
             "co_occurrence": 4,
-            "jaccard": 1.0,
-            "lift": 26.5,
+            "jaccard": 0.8,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -12355,8 +12765,8 @@
               "TECH-3D-003"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -12367,8 +12777,8 @@
               "TECH-3D-005"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.4,
-            "lift": 17.67,
+            "jaccard": 0.333,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -12379,8 +12789,8 @@
               "TECH-3D-006"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.5,
-            "lift": 26.5,
+            "jaccard": 0.4,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -12391,8 +12801,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -12404,7 +12814,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -12416,7 +12826,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 17.67,
+            "lift": 17.83,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -12428,7 +12838,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -12440,7 +12850,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -12452,7 +12862,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -12464,7 +12874,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -12476,7 +12886,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -12488,7 +12898,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 23.56,
+            "lift": 23.78,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -12500,7 +12910,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 35.33,
+            "lift": 35.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -12509,6 +12919,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo",
@@ -12536,11 +12947,11 @@
         "dominant share >0.90: single-technique dominance"
       ],
       "metrics": {
-        "source_reels": 4,
+        "source_reels": 5,
         "core_reels": 3,
         "core_source_clusters": 3,
-        "source_clusters": 4,
-        "unique_creators": 4,
+        "source_clusters": 5,
+        "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.148,
         "pair_metrics": [
@@ -12550,8 +12961,8 @@
               "TECH-3D-007"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.75,
-            "lift": 26.5,
+            "jaccard": 0.6,
+            "lift": 21.4,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -12560,6 +12971,7 @@
       },
       "source_reels": [
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
@@ -12600,7 +13012,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.333,
-            "lift": 7.71,
+            "lift": 7.78,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12658,7 +13070,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12713,7 +13125,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.188,
-            "lift": 3.79,
+            "lift": 3.82,
             "containment": 0.43,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12725,7 +13137,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 5.89,
+            "lift": 5.94,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12737,7 +13149,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.1,
+            "lift": 10.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -12792,12 +13204,12 @@
         "passes evidence gates; awaiting human review or strict auto-acceptance"
       ],
       "metrics": {
-        "source_reels": 16,
+        "source_reels": 17,
         "core_reels": 6,
         "core_source_clusters": 6,
-        "source_clusters": 14,
-        "unique_creators": 14,
-        "dominant_share": 0.44,
+        "source_clusters": 15,
+        "unique_creators": 15,
+        "dominant_share": 0.41,
         "semantic_similarity": 0.067,
         "pair_metrics": [
           {
@@ -12806,8 +13218,8 @@
               "TECH-3D-014"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.222,
-            "lift": 7.07,
+            "jaccard": 0.2,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -12818,8 +13230,8 @@
               "TECH-UX-001"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.25,
-            "lift": 8.83,
+            "jaccard": 0.222,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12830,8 +13242,8 @@
               "TECH-UX-002"
             ],
             "co_occurrence": 2,
-            "jaccard": 0.333,
-            "lift": 17.67,
+            "jaccard": 0.286,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12842,9 +13254,9 @@
               "TECH-UX-008"
             ],
             "co_occurrence": 3,
-            "jaccard": 0.3,
-            "lift": 7.57,
-            "containment": 0.5,
+            "jaccard": 0.273,
+            "lift": 6.55,
+            "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
           },
@@ -12855,7 +13267,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 6.06,
+            "lift": 6.11,
             "containment": 0.4,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12867,7 +13279,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -12879,7 +13291,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -12891,7 +13303,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 15.14,
+            "lift": 15.29,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -12903,7 +13315,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 7.57,
+            "lift": 7.64,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12922,6 +13334,7 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "Dha4nHfovpc",
+        "Dha7VQXqbCS",
         "H98apzTjz9U",
         "MTeMFkdNVNE",
         "PQucl9LBAQ8",
@@ -12975,7 +13388,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.174,
-            "lift": 3.85,
+            "lift": 3.89,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -12987,7 +13400,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 14.13,
+            "lift": 14.27,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12999,7 +13412,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.091,
-            "lift": 4.82,
+            "lift": 4.86,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -13011,7 +13424,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -13023,7 +13436,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.13,
-            "lift": 3.61,
+            "lift": 3.65,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -13035,7 +13448,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 3.21,
+            "lift": 3.24,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -13084,6 +13497,144 @@
       ]
     },
     {
+      "candidate_id": "CAND-FD19EBFC",
+      "supporting_techniques": [
+        "TECH-3D-001",
+        "TECH-3D-008",
+        "TECH-3D-009",
+        "TECH-3D-014",
+        "TECH-ANIM-001",
+        "TECH-UX-001"
+      ],
+      "technique_names": [
+        "Physically Based Rendering",
+        "Volumetric Lighting & Atmosphere",
+        "GPU Particle Systems",
+        "Exploded Teardown View",
+        "Code-Rendered Animation (No Video Model)",
+        "Magnetic Cursor Interaction"
+      ],
+      "state": "needs-review",
+      "reasons": [
+        "passes evidence gates; awaiting human review or strict auto-acceptance"
+      ],
+      "metrics": {
+        "source_reels": 18,
+        "core_reels": 10,
+        "core_source_clusters": 9,
+        "source_clusters": 17,
+        "unique_creators": 17,
+        "dominant_share": 0.39,
+        "semantic_similarity": 0.148,
+        "pair_metrics": [
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-008"
+            ],
+            "co_occurrence": 5,
+            "jaccard": 1.0,
+            "lift": 21.4,
+            "containment": 1.0,
+            "semantic_similarity": 0.148,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-001",
+              "TECH-3D-009"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.029,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-008",
+              "TECH-3D-009"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.034,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-009",
+              "TECH-3D-014"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.029,
+            "same_domain": true
+          },
+          {
+            "techniques": [
+              "TECH-3D-009",
+              "TECH-ANIM-001"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.2,
+            "lift": 6.11,
+            "containment": 0.4,
+            "semantic_similarity": 0.032,
+            "same_domain": false
+          },
+          {
+            "techniques": [
+              "TECH-3D-009",
+              "TECH-UX-001"
+            ],
+            "co_occurrence": 2,
+            "jaccard": 0.222,
+            "lift": 7.64,
+            "containment": 0.5,
+            "semantic_similarity": 0.0,
+            "same_domain": false
+          }
+        ]
+      },
+      "source_reels": [
+        "6_MrVEXM06E",
+        "DfLKZF7usQe",
+        "Dgq1SwyiTUR",
+        "DhDRcVjN9AM",
+        "DhQghd8CJpE",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "DhXnZ0qgwlm",
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "DhcFn48gVcJ",
+        "MTeMFkdNVNE",
+        "PQucl9LBAQ8",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "aq-qxoXvpes",
+        "iUY_UQDmDqA"
+      ],
+      "core_reels": [
+        "6_MrVEXM06E",
+        "Dgq1SwyiTUR",
+        "DhR-3qwxFGy",
+        "DhUj0QZx38l",
+        "Dha4nHfovpc",
+        "Dha7VQXqbCS",
+        "DhbFapateJF",
+        "QrL8yWt7HMM",
+        "RsUVvO-knGo",
+        "iUY_UQDmDqA"
+      ]
+    },
+    {
       "candidate_id": "CAND-FD29C95C",
       "supporting_techniques": [
         "TECH-3D-007",
@@ -13113,7 +13664,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 26.5,
+            "lift": 26.75,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -13162,7 +13713,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 15.9,
+            "lift": 16.05,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false

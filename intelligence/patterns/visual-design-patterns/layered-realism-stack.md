@@ -2,9 +2,9 @@
 
 Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 47 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 4 reels / 4 creators / 4 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 1.0
-- **Discovery:** existing-pattern-matching: 6 techniques, 4 reels / 4 creators / 4 source clusters, 4 core reels, dominant share 1.0.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 50 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 5 reels / 5 creators / 5 source clusters · **Core reels:** 5 across 5 source clusters · **Dominant share:** 1.0
+- **Discovery:** existing-pattern-matching: 6 techniques, 5 reels / 5 creators / 5 source clusters, 5 core reels, dominant share 1.0.
 
 ## Proof — shared mechanism
 
@@ -15,14 +15,14 @@ Visual realism is built in ordered layers: surface, lighting, atmosphere, motion
 - **Volumetric Lighting & Atmosphere** (TECH-3D-008): Visible light shafts/haze that give air depth. (trigger: scene render → atmospheric depth)
 - **Bloom & Post-Processing Grade** (TECH-3D-010): Glow on highlights plus filmic tone mapping/grade as a final image pass. (trigger: final render pass → cinematic finished image)
 
-Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Dha4nHfovpc, DhbFapateJF, QrL8yWt7HMM, RsUVvO-knGo
+Co-occurrence: 5 core reel(s) evidence ≥2 supporting techniques together: Dha4nHfovpc, Dha7VQXqbCS, DhbFapateJF, QrL8yWt7HMM, RsUVvO-knGo
 
 ## Differences
 
 - Different renderers (three.js vs Blender)
 - Different layer subsets per scene
 
-## Evidence grouped by core reel (complete in JSON: 26 excerpts across 4 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 32 excerpts across 5 core reels; Markdown may sample per reel)
 
 ### Core reel Dha4nHfovpc
 
@@ -31,6 +31,15 @@ Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Dha4
 - TECH-3D-002 · analysis.md · B-takeaways · inferred · matched `procedural geometry`: - The six techniques, in order: procedural geometry, PBR textures,
 - TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `atmosphere`: atmosphere/sky, volumetrics, effects, and finally motion/post-processing.
 - TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `volumetric`: atmospheric scattering, volumetric clouds, GPU particles, and motion
+
+### Core reel Dha7VQXqbCS
+
+- TECH-3D-001 · analysis.md · B-takeaways · inferred · matched `pbr`: - Specificity beats adjectives: name the technique (geometry instancing, PBR
+- TECH-3D-001 · analysis.md · D-technical · demonstrated · matched `physically based`: - PBR textures: physically based bark/mud/worn-leather surface response.
+- TECH-3D-004 · analysis.md · B-takeaways · inferred · matched `hdri`: textures, HDRI sky, wet shaders + rain particles, volumetric fog, color
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `atmosphere`: sky/light, then weather/wetness, then atmosphere, then final grade.
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `fog`: textures, HDRI sky, wet shaders + rain particles, volumetric fog, color
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `volumetric`: textures, HDRI sky, wet shaders + rain particles, volumetric fog, color
 
 ### Core reel DhbFapateJF
 
@@ -65,6 +74,7 @@ Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Dha4
 ## Source reels
 
 - [Dha4nHfovpc](../../../reels/Dha4nHfovpc/analysis.md)
+- [Dha7VQXqbCS](../../../reels/Dha7VQXqbCS/analysis.md)
 - [DhbFapateJF](../../../reels/DhbFapateJF/analysis.md)
 - [QrL8yWt7HMM](../../../reels/QrL8yWt7HMM/analysis.md)
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)

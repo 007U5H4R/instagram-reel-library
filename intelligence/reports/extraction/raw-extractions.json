@@ -1,5 +1,5 @@
 {
-  "count": 275,
+  "count": 280,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3869,6 +3869,151 @@
         }
       ],
       "technologies": []
+    },
+    {
+      "reel_id": "Dha7VQXqbCS",
+      "technique_id": "TECH-3D-001",
+      "technique_name": "Physically Based Rendering",
+      "matched_aliases": [
+        "pbr",
+        "physically based"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "physically based",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- PBR textures: physically based bark/mud/worn-leather surface response.",
+          "technologies": []
+        },
+        {
+          "alias": "pbr",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Specificity beats adjectives: name the technique (geometry instancing, PBR",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dha7VQXqbCS",
+      "technique_id": "TECH-3D-004",
+      "technique_name": "HDRI Environment Lighting",
+      "matched_aliases": [
+        "hdri"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "hdri",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "textures, HDRI sky, wet shaders + rain particles, volumetric fog, color",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dha7VQXqbCS",
+      "technique_id": "TECH-3D-008",
+      "technique_name": "Volumetric Lighting & Atmosphere",
+      "matched_aliases": [
+        "atmosphere",
+        "fog",
+        "volumetric"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "volumetric",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "textures, HDRI sky, wet shaders + rain particles, volumetric fog, color",
+          "technologies": []
+        },
+        {
+          "alias": "atmosphere",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "sky/light, then weather/wetness, then atmosphere, then final grade.",
+          "technologies": []
+        },
+        {
+          "alias": "fog",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "textures, HDRI sky, wet shaders + rain particles, volumetric fog, color",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dha7VQXqbCS",
+      "technique_id": "TECH-3D-009",
+      "technique_name": "GPU Particle Systems",
+      "matched_aliases": [
+        "particles"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "particles",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Wet shaders + rain particles: soaked-trail specular/wetness plus falling rain.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dha7VQXqbCS",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "applied to a Blender/Claude game-art workflow with a comment-gated prompt offer.",
+          "technologies": [
+            "blender",
+            "claude"
+          ]
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "applied to a Blender/Claude game-art workflow with a comment-gated prompt offer.",
+          "technologies": [
+            "blender",
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "blender",
+        "claude"
+      ]
     },
     {
       "reel_id": "DhbFapateJF",

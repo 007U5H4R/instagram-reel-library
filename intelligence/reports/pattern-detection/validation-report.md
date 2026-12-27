@@ -1,11 +1,11 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 106/106
+- Indexed/processed reels: 107/107
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 275
+- Raw extractions: 280
 - Techniques: 70 (70 with evidence)
-- Patterns: 14 {'emerging': 4, 'recurring': 10}; pending review: 28
+- Patterns: 14 {'emerging': 4, 'recurring': 10}; pending review: 29
 
 ## Hard failures (0)
 
@@ -34,7 +34,7 @@
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.86
 - reels with zero techniques: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
 
-## Human review items (40)
+## Human review items (41)
 
 - reel DhXnvnPBoR1: incomplete source
 - reel DfoKAmLO2Oj: incomplete source
@@ -59,10 +59,10 @@
 - pattern pending: Skill Files as Reusable Workflows + Reference-Frame Style Extraction + Sound Design for Motion Graphics — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: GPU Particle Systems + Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
-- pattern pending: GPU Particle Systems + Exploded Teardown View + Code-Rendered Animation (No Video Model) — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Volumetric Lighting & Atmosphere + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Volumetric Lighting & Atmosphere + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
@@ -75,6 +75,7 @@
 - pattern pending: Style-Menu Specimen Grids + Animated Loading States + Animated Number Counters — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: GPU Particle Systems + Exploded Teardown View + Magnetic Cursor Interaction — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Maker/Checker Agent Patterns — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- pattern pending: Physically Based Rendering + Volumetric Lighting & Atmosphere + GPU Particle Systems — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 
 ## Passed checks

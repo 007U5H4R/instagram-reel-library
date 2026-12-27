@@ -1,0 +1,46 @@
+{
+  "reel_id": "kEXtgrjOxlM",
+  "source_url": "https://www.youtube.com/watch?v=kEXtgrjOxlM",
+  "title": "One Master Prompt = 10 Minute+ 2D Animated Cartoon Viral Mythology Video Using Gemini (100% Free)",
+  "category": "marketing-content",
+  "summary": "An ~18-minute Hindi tutorial (English auto-captions) shows a claimed free workflow for 10-minute+ 2D animated mythology videos: generate story topics/script with a master prompt in ChatGPT (or Claude per description), split script into 2-3 minute chunks, voice them in ElevenLabs with the 'Ayush' voice, then in Gemini Task Mode paste a second master prompt plus two reference videos (<50MB), upload each audio chunk with its exact script and aspect ratio (9:16 or 16:9), and let Gemini write/run Python to render synced MP4 segments (~20 minutes per ~3-minute chunk). Segments are assembled with BGM/SFX in VN/CapCut/KineMaster; thumbnail via ChatGPT with a thumbnail-prompt PDF. Prompts/references/BGM are distributed via the creator's WhatsApp channel; 'free Gemini Pro' via an 18-month Jio offer is teased for a next video.",
+  "tags": [
+    "Gemini Task Mode",
+    "2D animation",
+    "mythology videos",
+    "master prompt",
+    "ElevenLabs",
+    "faceless YouTube",
+    "Python rendering",
+    "Hindi voiceover"
+  ],
+  "notes": "",
+  "creator_username": "zeniq123",
+  "caption": "Summary (not verbatim): Captions detail each step and its pitfalls: do not skip technical steps or Gemini returns text instead of video; script must exactly match uploaded audio; repeat per audio part; add cinematic BGM; thumbnail quality decides virality. Opening shows a Parshuram/Renuka sample and cites fast-growing mythology channels as proof of demand.",
+  "published_at": "2026-11-15",
+  "duration_seconds": 1087,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 353882,
+    "like_count": 8477,
+    "comment_count": 517
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:50:51+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "video",
+    "channel": "Zen IQ",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "kEXtgrjOxlM",
+  "format": "video",
+  "creator_name": "Zen IQ"
+}

@@ -1,0 +1,46 @@
+{
+  "reel_id": "gN6wl-OX8-Q",
+  "source_url": "https://www.youtube.com/watch?v=gN6wl-OX8-Q",
+  "title": "This Free Repo Lets Claude Code Build Any Mac App",
+  "category": "ai-coding",
+  "summary": "Dave Ebbelaar presents BAMA (Build Any Mac App), a free GitHub set of Claude Code skills for building native Swift/SwiftUI macOS apps, motivated by apps he says he built: Onyx (a menu-bar tool replacing ~10 apps), a private to-do clone, and his own video record/edit/export app. Skills are grouped as start, planning, coding, design and shipping; he shows install, starting from example specs, adding a home screen to Onyx, and tips on design-system extraction from screenshots, performance optimisation, architecture/refactoring, and building an agent-usable CLI under each app.",
+  "tags": [
+    "Claude Code",
+    "BAMA",
+    "macOS",
+    "Swift",
+    "SwiftUI",
+    "agent skills",
+    "native apps",
+    "agent CLI"
+  ],
+  "notes": "",
+  "creator_username": "daveebbelaar",
+  "caption": "Summary (not verbatim): Captions argue native, private, subscription-free personal apps are now feasible with Claude Code; BAMA extends 'reverse engineer anything' by turning understanding into a polished native app, with special attention to UX/design, performance measurement loops, refactoring, and an agent CLI.",
+  "published_at": "2026-10-26",
+  "duration_seconds": 492,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 142555,
+    "like_count": 2754,
+    "comment_count": 132
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:50:51+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "video",
+    "channel": "Dave Ebbelaar",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "gN6wl-OX8-Q",
+  "format": "video",
+  "creator_name": "Dave Ebbelaar"
+}

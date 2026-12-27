@@ -1,0 +1,46 @@
+{
+  "reel_id": "i9fcB987iH0",
+  "source_url": "https://www.youtube.com/watch?v=i9fcB987iH0",
+  "title": "Stop Overpaying for Opus: Use Advisor Instead!",
+  "category": "ai-models-tools",
+  "summary": "A 42-second short recommends Claude Code's Advisor setup: set Sonnet as the main model and Opus as its advisor so Sonnet handles everyday coding while Opus steps in for planning, recurring errors and final review; run sub-agents on Haiku for small jobs like searching files. Claimed benefit: plan limits last longer without losing Opus on hard calls. Description links Claude Code Advisor and sub-agents docs.",
+  "tags": [
+    "Claude Code",
+    "Advisor",
+    "Opus",
+    "Sonnet",
+    "Haiku",
+    "sub-agents",
+    "model routing",
+    "token cost"
+  ],
+  "notes": "",
+  "creator_username": "Itssssss_Jack",
+  "caption": "Summary (not verbatim): Captions frame Opus-for-everything as burning tokens, then explain the Sonnet-main/Opus-advisor split and Haiku sub-agents as a cost/limit optimisation.",
+  "published_at": "2026-12-17",
+  "duration_seconds": 42,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 4386,
+    "like_count": 147,
+    "comment_count": 3
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:50:51+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "shorts",
+    "channel": "Jack Roberts",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "i9fcB987iH0",
+  "format": "shorts",
+  "creator_name": "Jack Roberts"
+}

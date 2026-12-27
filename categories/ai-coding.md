@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+6 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[gN6wl-OX8-Q](../reels/gN6wl-OX8-Q/)** — This Free Repo Lets Claude Code Build Any Mac App · @daveebbelaar · 2026-10-26
+  - Dave Ebbelaar presents BAMA (Build Any Mac App), a free GitHub set of Claude Code skills for building native Swift/SwiftUI macOS apps, motivated by apps he says he built: Onyx (a menu-bar tool replacing ~10 apps), a private to-do clone, and his own video record/edit/export app. Skills are grouped as start, planning, coding, design and shipping; he shows install, starting from example specs, adding a home screen to Onyx, and tips on design-system extraction from screenshots, performance optimisation, architecture/refactoring, and building an agent-usable CLI under each app.
+  - Tags: Claude Code, BAMA, macOS, Swift, SwiftUI, agent skills, native apps, agent CLI
 - **[CX-8UwttDUc](../reels/CX-8UwttDUc/)** — This Free GitHub Repo Fixes Claude's Average Ideas · @Itssssss_Jack · 2026-12-18
   - Introduces Antialgorithm, a free open-source skill that makes Claude reject its most average first idea and deliberately steer to a less obvious direction.
   - Tags: antialgorithm, claude-code, open-source, creative-direction, idea-generation, codex, cursor, github-repo

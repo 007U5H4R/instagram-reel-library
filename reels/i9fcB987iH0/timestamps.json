@@ -1,0 +1,57 @@
+{
+  "reel_id": "i9fcB987iH0",
+  "duration_seconds": 42,
+  "transcript_segments": [
+    {
+      "start": 0.08,
+      "end": 9.24,
+      "speaker": "Speaker 1",
+      "text": "You're literally burning through your tokens if you're using Claude Opus for everything that you do. However, Anthropic built a fix for this right"
+    },
+    {
+      "start": 7.4,
+      "end": 17.28,
+      "speaker": "Speaker 1",
+      "text": "inside Claude code, and it's called Advisor. You just set Sonnet as your main model and Opus as its advisor. Then Sonnet does all the normal coding, and"
+    },
+    {
+      "start": 15.4,
+      "end": 25.84,
+      "speaker": "Speaker 1",
+      "text": "Opus only steps in when it really counts. It'll check the plan, help when the same error keeps coming back, and even review the work at the end. So, you"
+    },
+    {
+      "start": 23.12,
+      "end": 33.52,
+      "speaker": "Speaker 1",
+      "text": "still get Opus on the hard calls without burning [music] it on every single step. Plus, you can run your sub agents on Haiku for small jobs like searching"
+    },
+    {
+      "start": 31.96,
+      "end": 40.84,
+      "speaker": "Speaker 1",
+      "text": "through files. That way, your normal Claude code plan goes way further and you hit your limits way less. And if you want to stay at the cutting edge of AI,"
+    },
+    {
+      "start": 39.2,
+      "end": 42.96,
+      "speaker": "Speaker 1",
+      "text": "hit subscribe for more content like this."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Caption cue: hook about burning tokens using Opus for everything."
+    },
+    {
+      "timestamp": "00:09",
+      "observation": "Caption cue: Sonnet as main model, Opus as advisor configuration described."
+    },
+    {
+      "timestamp": "00:27",
+      "observation": "Caption cue: Haiku sub-agents for file search/small jobs."
+    }
+  ]
+}

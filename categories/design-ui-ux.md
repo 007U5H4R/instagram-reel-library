@@ -2,8 +2,14 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-21 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+23 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[iUY_UQDmDqA](../reels/iUY_UQDmDqA/)** — 10 more website effects AI won't add unless you ask · @charles.unemployed · 2026-12-06
+  - A 49-second 'Part 2' short names website effects to request explicitly from AI: exploded view, before/after hero divider, liquid distortion, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax via depth map (caption: 'death map'), and dither explosion. Premise from description: once you know what they are called, AI can build them. Demos credited to motionsites.ai and Basit A. Khan, with photo credits in description.
+  - Tags: website effects, scroll effects, 3D website, AI web design, interaction design, ASCII art, parallax
+- **[mImbbszCjCI](../reels/mImbbszCjCI/)** — I Studied 10,000 AI Websites… Here’s what I learned · @nateherk · 2026-11-09
+  - An ~11-minute video argues most AI websites feel cheap for fixable reasons and gives five patterns: (1) Mirror test — first screen answers who it's for, what you get, what to do next, using customer language (Truckers Report/CXL, City Click, Campaign Monitor examples); (2) Highlighter rule + 60-30-10 colour — one accent reserved for clicks; (3) Front/middle/back layering instead of flat boxes; (4) Motion with a job — one moving thing per screen, never delay words, respect reduced motion (Apple AirPods Pro as exemplar); (5) Free sample — quiz/price estimator/useful tool before asking for contact details (Doc Braces calculator, IKEA effect). Creator promotes a free 'Scrollcraft' website-design skill for Claude.
+  - Tags: AI websites, web design, conversion, 60-30-10 colour, scroll animation, Scrollcraft, Claude Code, UX
 - **[PQucl9LBAQ8](../reels/PQucl9LBAQ8/)** — 9 UI animation libraries designers should know · @griffinwdesigns · 2026-12-11
   - Griffin Wooldridge (44s) lists nine UI animation libraries by use case, from hero sections and voice orbs to AI chat interfaces and dashboard charts, with links gated behind commenting 'MOTION'.
   - Tags: ui-animation, design-libraries, react, micro-interactions, ai-chat-ui, dashboards, landing-pages

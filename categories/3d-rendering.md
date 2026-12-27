@@ -2,8 +2,11 @@
 
 three.js/WebGL/Blender, shaders, lighting, materials, visual realism techniques.
 
-7 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[eLbVFXri2JM](../reels/eLbVFXri2JM/)** — Blender Skills launches AI pack to build 3D models and animations automatically #AI #3DModeling · @ai.with.andreew · 2026-11-13
+  - A 35-second short claims Claude Code can run Blender via a free, open-source 'Blender Skills' pack of 94 skills. With Blender open and a connecting add-on, the user describes a scene (example: a cyberpunk world for Unreal Engine) and a 'Blender director' skill plans the job, builds characters/props/environment, then adds lighting and textures, optimizes and exports.
+  - Tags: Blender, Claude Code, Blender Skills, AI 3D modeling, agent skills, Unreal Engine, animation
 - **[ZxaMmG71g8c](../reels/ZxaMmG71g8c/)** — Claude Makes 3D Animations Easy Now · @futurepedia_io · 2026-11-12
   - Futurepedia (471s) explains Claude 3D animation via Three.js — describing a lit 3D world rather than painting 2D frames — then demos a one-prompt explainer, a free 37-style copy-paste Style Atlas with built-in sound effects, and a voiceover-synced variant using an SRT transcript.
   - Tags: claude, threejs, 3d-animation, explainer-video, style-atlas, voiceover-sync, sound-design

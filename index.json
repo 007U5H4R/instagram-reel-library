@@ -1,6 +1,299 @@
 {
   "reels": [
     {
+      "reel_id": "eLbVFXri2JM",
+      "title": "Blender Skills launches AI pack to build 3D models and animations automatically #AI #3DModeling",
+      "creator_username": "ai.with.andreew",
+      "source_url": "https://www.youtube.com/watch?v=eLbVFXri2JM",
+      "published_at": "2026-11-13",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "3d-rendering",
+      "summary": "A 35-second short claims Claude Code can run Blender via a free, open-source 'Blender Skills' pack of 94 skills. With Blender open and a connecting add-on, the user describes a scene (example: a cyberpunk world for Unreal Engine) and a 'Blender director' skill plans the job, builds characters/props/environment, then adds lighting and textures, optimizes and exports.",
+      "tags": [
+        "Blender",
+        "Claude Code",
+        "Blender Skills",
+        "AI 3D modeling",
+        "agent skills",
+        "Unreal Engine",
+        "animation"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/eLbVFXri2JM/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "g9xoKm5DEeU",
+      "title": "How to Edit VIRAL Talking Head Videos Using ONLY Claude! (New Minimal Style)",
+      "creator_username": "josephvideoediting",
+      "source_url": "https://www.youtube.com/watch?v=g9xoKm5DEeU",
+      "published_at": "2026-10-31",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "marketing-content",
+      "summary": "A ~21-minute tutorial deconstructs the premium minimal 'Arthur Brooks' talking-head style into 10 principles, shows how to train Claude on it using 20 reference videos plus a Figma breakdown board (~130 screenshots, 225 extracted animations), then plans and builds an edit of an Arthur Brooks podcast clip in Remotion: word-level transcript, silence cuts, human-approved scene plan, asset fetching, captions/animations, six revisions, and sound design. Creator reports ~2 hours total and a $100/month Claude plan, amid repeated promotion of Ultimate Editors 2.0.",
+      "tags": [
+        "Claude",
+        "Remotion",
+        "talking-head editing",
+        "Arthur Brooks style",
+        "video editing skill",
+        "captions",
+        "sound design",
+        "short-form video"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/g9xoKm5DEeU/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "gN6wl-OX8-Q",
+      "title": "This Free Repo Lets Claude Code Build Any Mac App",
+      "creator_username": "daveebbelaar",
+      "source_url": "https://www.youtube.com/watch?v=gN6wl-OX8-Q",
+      "published_at": "2026-10-26",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "ai-coding",
+      "summary": "Dave Ebbelaar presents BAMA (Build Any Mac App), a free GitHub set of Claude Code skills for building native Swift/SwiftUI macOS apps, motivated by apps he says he built: Onyx (a menu-bar tool replacing ~10 apps), a private to-do clone, and his own video record/edit/export app. Skills are grouped as start, planning, coding, design and shipping; he shows install, starting from example specs, adding a home screen to Onyx, and tips on design-system extraction from screenshots, performance optimisation, architecture/refactoring, and building an agent-usable CLI under each app.",
+      "tags": [
+        "Claude Code",
+        "BAMA",
+        "macOS",
+        "Swift",
+        "SwiftUI",
+        "agent skills",
+        "native apps",
+        "agent CLI"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/gN6wl-OX8-Q/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "gaWJ7JPYFk4",
+      "title": "Comment “Erase” and I’ll send you the prompts👇 #ai #claude #claudeprompts #privacy #digitalidentity",
+      "creator_username": "maverickgpt",
+      "source_url": "https://www.youtube.com/watch?v=gaWJ7JPYFk4",
+      "published_at": "2026-10-11",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "ai-agents",
+      "summary": "A 55-second short gives a four-prompt workflow asking Claude to erase the creator's digital identity: (1) search the web and list data-broker/people-search sites exposing personal info with exact opt-out links; (2) draft a custom removal request per site; (3) connect Google Chrome via Customize > Connectors and have Claude submit requests in its own browser; (4) recheck weekly and resubmit ignored ones via a routine. Creator claims it removed him from hundreds of websites; prompts are gated behind commenting 'Erase'.",
+      "tags": [
+        "Claude",
+        "privacy",
+        "data brokers",
+        "opt-out",
+        "Chrome connector",
+        "browser agent",
+        "digital identity"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/gaWJ7JPYFk4/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "i9fcB987iH0",
+      "title": "Stop Overpaying for Opus: Use Advisor Instead!",
+      "creator_username": "Itssssss_Jack",
+      "source_url": "https://www.youtube.com/watch?v=i9fcB987iH0",
+      "published_at": "2026-12-17",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "ai-models-tools",
+      "summary": "A 42-second short recommends Claude Code's Advisor setup: set Sonnet as the main model and Opus as its advisor so Sonnet handles everyday coding while Opus steps in for planning, recurring errors and final review; run sub-agents on Haiku for small jobs like searching files. Claimed benefit: plan limits last longer without losing Opus on hard calls. Description links Claude Code Advisor and sub-agents docs.",
+      "tags": [
+        "Claude Code",
+        "Advisor",
+        "Opus",
+        "Sonnet",
+        "Haiku",
+        "sub-agents",
+        "model routing",
+        "token cost"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/i9fcB987iH0/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "iUY_UQDmDqA",
+      "title": "10 more website effects AI won't add unless you ask",
+      "creator_username": "charles.unemployed",
+      "source_url": "https://www.youtube.com/watch?v=iUY_UQDmDqA",
+      "published_at": "2026-12-06",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "design-ui-ux",
+      "summary": "A 49-second 'Part 2' short names website effects to request explicitly from AI: exploded view, before/after hero divider, liquid distortion, venom button, spiral gallery, particle portrait, image accordion, ASCII animation, 3D parallax via depth map (caption: 'death map'), and dither explosion. Premise from description: once you know what they are called, AI can build them. Demos credited to motionsites.ai and Basit A. Khan, with photo credits in description.",
+      "tags": [
+        "website effects",
+        "scroll effects",
+        "3D website",
+        "AI web design",
+        "interaction design",
+        "ASCII art",
+        "parallax"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/iUY_UQDmDqA/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "kEXtgrjOxlM",
+      "title": "One Master Prompt = 10 Minute+ 2D Animated Cartoon Viral Mythology Video Using Gemini (100% Free)",
+      "creator_username": "zeniq123",
+      "source_url": "https://www.youtube.com/watch?v=kEXtgrjOxlM",
+      "published_at": "2026-11-15",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "marketing-content",
+      "summary": "An ~18-minute Hindi tutorial (English auto-captions) shows a claimed free workflow for 10-minute+ 2D animated mythology videos: generate story topics/script with a master prompt in ChatGPT (or Claude per description), split script into 2-3 minute chunks, voice them in ElevenLabs with the 'Ayush' voice, then in Gemini Task Mode paste a second master prompt plus two reference videos (<50MB), upload each audio chunk with its exact script and aspect ratio (9:16 or 16:9), and let Gemini write/run Python to render synced MP4 segments (~20 minutes per ~3-minute chunk). Segments are assembled with BGM/SFX in VN/CapCut/KineMaster; thumbnail via ChatGPT with a thumbnail-prompt PDF. Prompts/references/BGM are distributed via the creator's WhatsApp channel; 'free Gemini Pro' via an 18-month Jio offer is teased for a next video.",
+      "tags": [
+        "Gemini Task Mode",
+        "2D animation",
+        "mythology videos",
+        "master prompt",
+        "ElevenLabs",
+        "faceless YouTube",
+        "Python rendering",
+        "Hindi voiceover"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/kEXtgrjOxlM/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "lI1MSx8LlLM",
+      "title": "Sending PDFs and hoping clients read them? I turned my proposals into interactive flipbooks with",
+      "creator_username": "moddy.a.m",
+      "source_url": "https://www.youtube.com/watch?v=lI1MSx8LlLM",
+      "published_at": "2026-10-30",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "marketing-content",
+      "summary": "A 46-second short promotes Flipsnack: upload a PDF proposal to get an interactive flipbook with embedded video, clickable links and a contact form, share one link instead of an attachment, and see when recipients open it and which pages they read, informing follow-up; content can be updated after sending. Creator cites Pandora and Electrolux using it for catalogs and offers free trial plus 20% off paid plans via bio link.",
+      "tags": [
+        "Flipsnack",
+        "interactive flipbook",
+        "client proposals",
+        "PDF analytics",
+        "freelancer tips",
+        "lead generation"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/lI1MSx8LlLM/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "mImbbszCjCI",
+      "title": "I Studied 10,000 AI Websites… Here’s what I learned",
+      "creator_username": "nateherk",
+      "source_url": "https://www.youtube.com/watch?v=mImbbszCjCI",
+      "published_at": "2026-11-09",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "design-ui-ux",
+      "summary": "An ~11-minute video argues most AI websites feel cheap for fixable reasons and gives five patterns: (1) Mirror test — first screen answers who it's for, what you get, what to do next, using customer language (Truckers Report/CXL, City Click, Campaign Monitor examples); (2) Highlighter rule + 60-30-10 colour — one accent reserved for clicks; (3) Front/middle/back layering instead of flat boxes; (4) Motion with a job — one moving thing per screen, never delay words, respect reduced motion (Apple AirPods Pro as exemplar); (5) Free sample — quiz/price estimator/useful tool before asking for contact details (Doc Braces calculator, IKEA effect). Creator promotes a free 'Scrollcraft' website-design skill for Claude.",
+      "tags": [
+        "AI websites",
+        "web design",
+        "conversion",
+        "60-30-10 colour",
+        "scroll animation",
+        "Scrollcraft",
+        "Claude Code",
+        "UX"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/mImbbszCjCI/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "oDaixpTfUHk",
+      "title": "This FREE Claude Skill Runs Your ENTIRE LinkedIn for You",
+      "creator_username": "AIwithAbhijay",
+      "source_url": "https://www.youtube.com/watch?v=oDaixpTfUHk",
+      "published_at": "2026-11-20",
+      "processed_at": "2026-12-27T09:50:51+00:00",
+      "category": "ai-agents",
+      "summary": "A 64-second short promotes a free 'LinkedIn agent skill' (GitHub link in description, claimed 3,600+ stars) comprising 11 Claude skills/agents: post writing from 21 hook formulas, commenting (never 'great post'), replying to comments, profile scoring out of 100 with rewrites, weekly content/engagement planning, and a 'humanizer' that strips AI patterns/invisible characters and runs five detection checks for a human score. Nothing posts without the user ('Claude writes, you hit post'); setup is claimed as pasting the link into Claude and typing 'install this skill'.",
+      "tags": [
+        "Claude skill",
+        "LinkedIn agents",
+        "content automation",
+        "humanizer",
+        "GitHub skill",
+        "personal branding"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/oDaixpTfUHk/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "OtbLL6OBNE4",
       "title": "How to Make Viral Animated Shorts Using Claude (Full Workflow)",
       "creator_username": "mr_omix",
@@ -1339,5 +1632,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:50:37+00:00"
+  "updated_at": "2026-12-27T09:50:51+00:00"
 }

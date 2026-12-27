@@ -1,0 +1,407 @@
+{
+  "reel_id": "gN6wl-OX8-Q",
+  "duration_seconds": 492,
+  "transcript_segments": [
+    {
+      "start": 0.0,
+      "end": 8.92,
+      "speaker": "Speaker 1",
+      "text": "I built this app in an afternoon and it replaces 10 apps that I was using on my MacBook. And here's another app that I built today. It's a clone of my favorite"
+    },
+    {
+      "start": 7.2,
+      "end": 16.76,
+      "speaker": "Speaker 1",
+      "text": "to-do app with all the features that I like and nothing else, completely private. And even this video that you are watching right now is completely"
+    },
+    {
+      "start": 14.36,
+      "end": 24.64,
+      "speaker": "Speaker 1",
+      "text": "recorded, edited, and exported in a custom app that I made for my Mac. And I built all of these apps just using Claude code. They're native macOS"
+    },
+    {
+      "start": 22.76,
+      "end": 32.68,
+      "speaker": "Speaker 1",
+      "text": "applications written in Swift. They are optimized to run on my Mac, my data stays private, and when I want a new feature, I just open Claude and ask for"
+    },
+    {
+      "start": 30.92,
+      "end": 40.36,
+      "speaker": "Speaker 1",
+      "text": "it. So, a few weeks ago, a repository called reverse engineer anything blew up on GitHub. And most people started testing it on tools from Adobe or video"
+    },
+    {
+      "start": 38.64,
+      "end": 47.2,
+      "speaker": "Speaker 1",
+      "text": "games. And now the reverse engineer anything repository is great when you really want to understand how something is built. But when you convert that into"
+    },
+    {
+      "start": 45.68,
+      "end": 54.92,
+      "speaker": "Speaker 1",
+      "text": "an application that you are using, you quite quickly run into issues that it doesn't look good, it might not work on your operating system, and it's just not"
+    },
+    {
+      "start": 53.36,
+      "end": 60.84,
+      "speaker": "Speaker 1",
+      "text": "what you're looking for. But I wanted to take this a step further and really see how far I could push this and whether I"
+    },
+    {
+      "start": 58.6,
+      "end": 68.68,
+      "speaker": "Speaker 1",
+      "text": "could literally replace all of the apps that I was using and paying for on a daily basis with this exact approach. And as you can tell from the intro, it"
+    },
+    {
+      "start": 66.48,
+      "end": 77.04,
+      "speaker": "Speaker 1",
+      "text": "worked. So, I turned my entire process for building highly performant macOS native applications into a series of skills that I'm going to share with you"
+    },
+    {
+      "start": 74.84,
+      "end": 85.48,
+      "speaker": "Speaker 1",
+      "text": "for free in this video so you can build anything that you want on your Mac. And I call it Bama, build any Mac app. And now this repository doesn't replace the"
+    },
+    {
+      "start": 83.44,
+      "end": 93.84,
+      "speaker": "Speaker 1",
+      "text": "reverse engineer anything repository, but it's rather an extension of it. With REA, you can figure out how something is built, and with Bama, you can turn this"
+    },
+    {
+      "start": 91.4,
+      "end": 101.28,
+      "speaker": "Speaker 1",
+      "text": "into a beautiful, optimized native macOS application. So, let's quickly go over how this repository works and then I'll show you how you can build with this. It"
+    },
+    {
+      "start": 99.04,
+      "end": 109.12,
+      "speaker": "Speaker 1",
+      "text": "is simply a collection of skills, and they are grouped into the following categories. We got start, we got planning, we got coding, we got design,"
+    },
+    {
+      "start": 107.52,
+      "end": 118.72,
+      "speaker": "Speaker 1",
+      "text": "and we got shipping. And I've really bundled everything that I know as an engineer about building great products into this, and I paid special attention"
+    },
+    {
+      "start": 116.16,
+      "end": 127.76,
+      "speaker": "Speaker 1",
+      "text": "to user experience and design, which is still an area that a lot of these AI coding agents struggle with. And what I've done is I've simply packaged these"
+    },
+    {
+      "start": 124.28,
+      "end": 136.72,
+      "speaker": "Speaker 1",
+      "text": "skills as a plugin for you to install in Claude. So, you can just point your Claude at this repository and it will do it for you or you can do it manually by"
+    },
+    {
+      "start": 134.8,
+      "end": 144.8,
+      "speaker": "Speaker 1",
+      "text": "running the commands over here and simply pasting it into a session. Now, I will show you how to do this with Claude, but if you want to use any other"
+    },
+    {
+      "start": 142.88,
+      "end": 152.72,
+      "speaker": "Speaker 1",
+      "text": "coding harness, you can of course do so in instructions are in the repository. So, you can run the {slash} Bama command in Claude, but you don't really even"
+    },
+    {
+      "start": 150.6,
+      "end": 158.52,
+      "speaker": "Speaker 1",
+      "text": "have to mention that because if you have the skill in the plugins installed, if you just mention anything about building"
+    },
+    {
+      "start": 156.52,
+      "end": 165.76,
+      "speaker": "Speaker 1",
+      "text": "a macOS application, Claude will automatically start to use these skills. And then after the installation, the best place to get started is by looking"
+    },
+    {
+      "start": 164.0,
+      "end": 173.48,
+      "speaker": "Speaker 1",
+      "text": "into the specs. Here are all the features that I built inside the utility tool that I am using right here. So, I can snap the windows, make it bigger,"
+    },
+    {
+      "start": 171.84,
+      "end": 180.04,
+      "speaker": "Speaker 1",
+      "text": "but there's also clipboard history in here, a color picker. So, let's say you want to build the window snapper. What you can do is you can simply just"
+    },
+    {
+      "start": 178.12,
+      "end": 187.84,
+      "speaker": "Speaker 1",
+      "text": "copy-paste this example over here and then you can just paste that URL into a new Claude session and ask something like, \"Can you build me a macOS"
+    },
+    {
+      "start": 185.48,
+      "end": 195.28,
+      "speaker": "Speaker 1",
+      "text": "application based on this spec below? I want to build a window snapper. Make sure to use the Bama skill.\" See that speech bubble? That is a Glido, the"
+    },
+    {
+      "start": 193.6,
+      "end": 203.0,
+      "speaker": "Speaker 1",
+      "text": "world's best dictation tool for developers. It's private by design, lightning fast, and no electron app eating up your RAM. It's also the only"
+    },
+    {
+      "start": 201.12,
+      "end": 210.32,
+      "speaker": "Speaker 1",
+      "text": "dictation tool that lets you send tasks straight to Claude and Code X. And unless you have an H100, this is not an app you can simply rebuild. So, grab the"
+    },
+    {
+      "start": 208.92,
+      "end": 218.88,
+      "speaker": "Speaker 1",
+      "text": "link in the description. You can get a free month of pro so you can try out all the features with unlimited use. And I can guarantee you you will like this app"
+    },
+    {
+      "start": 216.64,
+      "end": 228.64,
+      "speaker": "Speaker 1",
+      "text": "better than whatever tool you are using right now. And Claude will then go to work and start with the main Bama skill, which is"
+    },
+    {
+      "start": 226.2,
+      "end": 236.56,
+      "speaker": "Speaker 1",
+      "text": "the map of what the agent needs to do in order to build the entire application. So, you can see that the whole process is here all the way from ideation to"
+    },
+    {
+      "start": 234.28,
+      "end": 244.08,
+      "speaker": "Speaker 1",
+      "text": "research to improving an application. And it's got all the steps that you need, even creating a beautiful app icon that you can use for your app. So, we"
+    },
+    {
+      "start": 242.48,
+      "end": 251.8,
+      "speaker": "Speaker 1",
+      "text": "start with planning, building, designing, and this is the magic to it that lets Claude be able to handle this all on its own. And then once you have"
+    },
+    {
+      "start": 249.96,
+      "end": 260.04,
+      "speaker": "Speaker 1",
+      "text": "the foundation of an application, which usually takes a couple of minutes, you can just add more and more to it. That's exactly what I did with Onyx. I started"
+    },
+    {
+      "start": 258.36,
+      "end": 267.76,
+      "speaker": "Speaker 1",
+      "text": "with the windows, then I added the switcher, then the launcher. And when I want something else added to this app, I simply come over to Claude and ask"
+    },
+    {
+      "start": 265.84,
+      "end": 276.04,
+      "speaker": "Speaker 1",
+      "text": "something like, \"Hey, can you add a beautiful home screen to Onyx, this application, to give like an overview of how we are using this app?\" And you'll"
+    },
+    {
+      "start": 274.4,
+      "end": 284.52,
+      "speaker": "Speaker 1",
+      "text": "find that building with this will give you so much better and higher quality outputs of applications because all of the decisions that are already made for"
+    },
+    {
+      "start": 282.56,
+      "end": 292.68,
+      "speaker": "Speaker 1",
+      "text": "you. All right, and there you can see we now have this home screen where we see an overview of all of the features that we have in here. We can see our rhythm."
+    },
+    {
+      "start": 290.92,
+      "end": 300.08,
+      "speaker": "Speaker 1",
+      "text": "This is super cool, right? So, when now we can just use the app. And even what I included in here is just a whole bunch of different teams that you can pick"
+    },
+    {
+      "start": 297.84,
+      "end": 307.8,
+      "speaker": "Speaker 1",
+      "text": "from. So, this is really what I like about building something that is truly for you. I have the creator mode in here. I can record. I can take"
+    },
+    {
+      "start": 305.68,
+      "end": 313.72,
+      "speaker": "Speaker 1",
+      "text": "screenshots. I have the launcher. Now I also have this home screen in here. And now the full specs for that app are also"
+    },
+    {
+      "start": 311.56,
+      "end": 320.56,
+      "speaker": "Speaker 1",
+      "text": "in this repository. So, you can clone it, copy it, and change it however you like. And now building your own apps is cool, right? But should you really do"
+    },
+    {
+      "start": 318.72,
+      "end": 328.56,
+      "speaker": "Speaker 1",
+      "text": "this? Is this a good idea? And I would say absolutely yes. And I think in the future more and more people will realize that this is actually now possible. You"
+    },
+    {
+      "start": 326.84,
+      "end": 335.72,
+      "speaker": "Speaker 1",
+      "text": "own your own data, so you don't have to share it with people, no accounts, you don't have to pay for it, no billing. And if you look around you right now,"
+    },
+    {
+      "start": 334.16,
+      "end": 344.2,
+      "speaker": "Speaker 1",
+      "text": "what is going on in the tech industry and with applications and websites as a whole, we got supply chain attacks. Like more and more companies are getting"
+    },
+    {
+      "start": 341.84,
+      "end": 353.04,
+      "speaker": "Speaker 1",
+      "text": "hacked all because of AI. And why would you pay a subscription and share your data with some company just to manage your to-do list, right? That is now all"
+    },
+    {
+      "start": 351.4,
+      "end": 360.72,
+      "speaker": "Speaker 1",
+      "text": "possible by building a simple application natively on your Mac. And now, here are some tips to get the absolute most out of this. So, in the"
+    },
+    {
+      "start": 358.68,
+      "end": 369.84,
+      "speaker": "Speaker 1",
+      "text": "repositories, there is a set of basic skills that if you ask a basic question like build me a to-do list app, then it will build it for you. But, you can go"
+    },
+    {
+      "start": 367.64,
+      "end": 378.76,
+      "speaker": "Speaker 1",
+      "text": "really deep on design. So, if you have a very particular look and feel that you want to replicate or create, there are design skills in here. There is even a"
+    },
+    {
+      "start": 377.16,
+      "end": 386.84,
+      "speaker": "Speaker 1",
+      "text": "feature in there that allows you to screenshot applications that you like, and via Claude Code computer use, it will go through that application or"
+    },
+    {
+      "start": 384.52,
+      "end": 394.52,
+      "speaker": "Speaker 1",
+      "text": "website. It will take screenshots on all of the pages, and then it will create a design system, which is the look and feel of how buttons, fonts, and colors,"
+    },
+    {
+      "start": 392.6,
+      "end": 402.64,
+      "speaker": "Speaker 1",
+      "text": "and all the UI in an application, what that looks like, and it will put it into a design system for you to use. Now, if you want to build highly performant"
+    },
+    {
+      "start": 401.12,
+      "end": 409.8,
+      "speaker": "Speaker 1",
+      "text": "applications, let's say you're working with video, with audio, or anything that really takes a toll on the GPU, there is"
+    },
+    {
+      "start": 407.8,
+      "end": 418.04,
+      "speaker": "Speaker 1",
+      "text": "a skill in there to really optimize the performance of your application. And there is a scientific process and loop in there that specifically instructs"
+    },
+    {
+      "start": 415.76,
+      "end": 426.0,
+      "speaker": "Speaker 1",
+      "text": "Claude how to do this, how to measure, and then improve. Using that process alone, I've been able to cut the export time in my video editor by literally 10"
+    },
+    {
+      "start": 424.36,
+      "end": 432.92,
+      "speaker": "Speaker 1",
+      "text": "times. And now, there's also a skill in there to improve your code base architecture over time. Because as you start with a small idea and a simple"
+    },
+    {
+      "start": 431.28,
+      "end": 440.64,
+      "speaker": "Speaker 1",
+      "text": "application, and you start to add more and more and more code to it, usually your code base gets messy, and you want to apply what's known as refactoring."
+    },
+    {
+      "start": 439.04,
+      "end": 448.28,
+      "speaker": "Speaker 1",
+      "text": "So, this repository will also automatically do that for you, applying all of these software engineering best practices in order to create solid"
+    },
+    {
+      "start": 446.4,
+      "end": 456.64,
+      "speaker": "Speaker 1",
+      "text": "applications. And now, then finally, one cool thing that you can try out is the agent CLI. So, I've set this up in such a way where if you build an application"
+    },
+    {
+      "start": 454.4,
+      "end": 465.36,
+      "speaker": "Speaker 1",
+      "text": "and you want your agents to drive that app, for example, let Claude Code manage the mail app that you create, or the to-do app that you create. There is an"
+    },
+    {
+      "start": 463.48,
+      "end": 474.76,
+      "speaker": "Speaker 1",
+      "text": "agency I skill that builds the application, but then underneath builds a CLI for that, so that your agent can also natively interact with it. So, you"
+    },
+    {
+      "start": 472.72,
+      "end": 482.32,
+      "speaker": "Speaker 1",
+      "text": "can not only build cool tools that you like to use, but also let your agents use it. All right, and that's it for this one. All the links are down here in"
+    },
+    {
+      "start": 480.48,
+      "end": 489.16,
+      "speaker": "Speaker 1",
+      "text": "the repository. Make sure to check it out, and let me know down in the comments what you are going to build with this. And if you like it, make sure"
+    },
+    {
+      "start": 486.56,
+      "end": 493.84,
+      "speaker": "Speaker 1",
+      "text": "to also give it a star on GitHub. All right, and then I hope to see you in the next one."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Caption cue: creator's self-built Mac apps shown, including a menu-bar utility and to-do app."
+    },
+    {
+      "timestamp": "02:40",
+      "observation": "Caption cue: example feature specs in the repo, e.g. window snapper, clipboard history, colour picker."
+    },
+    {
+      "timestamp": "04:25",
+      "observation": "Caption cue: prompting Claude to add a home screen to Onyx, then the resulting overview/themes."
+    },
+    {
+      "timestamp": "06:18",
+      "observation": "Caption cue: screenshot-based design-system extraction described."
+    },
+    {
+      "timestamp": "07:30",
+      "observation": "Caption cue: agent CLI concept explained."
+    }
+  ]
+}

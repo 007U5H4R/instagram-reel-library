@@ -2,8 +2,17 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+8 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[g9xoKm5DEeU](../reels/g9xoKm5DEeU/)** — How to Edit VIRAL Talking Head Videos Using ONLY Claude! (New Minimal Style) · @josephvideoediting · 2026-10-31
+  - A ~21-minute tutorial deconstructs the premium minimal 'Arthur Brooks' talking-head style into 10 principles, shows how to train Claude on it using 20 reference videos plus a Figma breakdown board (~130 screenshots, 225 extracted animations), then plans and builds an edit of an Arthur Brooks podcast clip in Remotion: word-level transcript, silence cuts, human-approved scene plan, asset fetching, captions/animations, six revisions, and sound design. Creator reports ~2 hours total and a $100/month Claude plan, amid repeated promotion of Ultimate Editors 2.0.
+  - Tags: Claude, Remotion, talking-head editing, Arthur Brooks style, video editing skill, captions, sound design, short-form video
+- **[kEXtgrjOxlM](../reels/kEXtgrjOxlM/)** — One Master Prompt = 10 Minute+ 2D Animated Cartoon Viral Mythology Video Using Gemini (100% Free) · @zeniq123 · 2026-11-15
+  - An ~18-minute Hindi tutorial (English auto-captions) shows a claimed free workflow for 10-minute+ 2D animated mythology videos: generate story topics/script with a master prompt in ChatGPT (or Claude per description), split script into 2-3 minute chunks, voice them in ElevenLabs with the 'Ayush' voice, then in Gemini Task Mode paste a second master prompt plus two reference videos (<50MB), upload each audio chunk with its exact script and aspect ratio (9:16 or 16:9), and let Gemini write/run Python to render synced MP4 segments (~20 minutes per ~3-minute chunk). Segments are assembled with BGM/SFX in VN/CapCut/KineMaster; thumbnail via ChatGPT with a thumbnail-prompt PDF. Prompts/references/BGM are distributed via the creator's WhatsApp channel; 'free Gemini Pro' via an 18-month Jio offer is teased for a next video.
+  - Tags: Gemini Task Mode, 2D animation, mythology videos, master prompt, ElevenLabs, faceless YouTube, Python rendering, Hindi voiceover
+- **[lI1MSx8LlLM](../reels/lI1MSx8LlLM/)** — Sending PDFs and hoping clients read them? I turned my proposals into interactive flipbooks with · @moddy.a.m · 2026-10-30
+  - A 46-second short promotes Flipsnack: upload a PDF proposal to get an interactive flipbook with embedded video, clickable links and a contact form, share one link instead of an attachment, and see when recipients open it and which pages they read, informing follow-up; content can be updated after sending. Creator cites Pandora and Electrolux using it for catalogs and offers free trial plus 20% off paid plans via bio link.
+  - Tags: Flipsnack, interactive flipbook, client proposals, PDF analytics, freelancer tips, lead generation
 - **[OtbLL6OBNE4](../reels/OtbLL6OBNE4/)** — How to Make Viral Animated Shorts Using Claude (Full Workflow) · @mr_omix · 2026-11-01
   - Mr omi (712s) reverse-engineers a viral 2D-characters-in-3D-world shorts style by having Claude measure 20 reference shorts frame-by-frame, then builds an original bridge story in Three.js/Remotion and uses a 12-agent team to close the quality gap.
   - Tags: claude, animated-shorts, threejs, remotion, style-bible, multi-agent, short-form-video, frame-analysis

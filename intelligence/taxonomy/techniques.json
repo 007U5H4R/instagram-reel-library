@@ -4730,32 +4730,33 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 79,
-      "confidence_reason": "best evidence demonstrated; 1/5 sources demonstrated, 2 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
+      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 3 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 5})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 2,
-        "mentioned": 2,
+        "mentioned": 3,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
         "DhDRcVjN9AM",
         "DhR-3qwxFGy",
+        "DhXg4LbQBCe",
         "DhXnZ0qgwlm",
         "DhcFn48gVcJ"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 4
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -4839,6 +4840,24 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the \"AI is thinking\" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhXg4LbQBCe",
+          "matched": [
+            "no video model"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "no video model",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "mentioned",
+              "context": "No video model.\" with the flat-clip counterfactual.",
               "technologies": []
             }
           ]
@@ -5504,37 +5523,39 @@
       },
       "technologies": [
         "claude",
+        "figma",
         "remotion"
       ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 62,
-      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3})",
+      "confidence": 61,
+      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 2 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 3,
-        "mentioned": 1,
+        "mentioned": 2,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
+        "DhXg4LbQBCe",
         "cDb-wPq0Iyk",
         "g9xoKm5DEeU",
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -5563,6 +5584,28 @@
               "evidence_type": "inferred",
               "context": "- Style library (8 styles) with preview + customisable prompt + optional storyboard approval before rendering.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhXg4LbQBCe",
+          "matched": [
+            "storyboard"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "figma"
+          ],
+          "provenance": [
+            {
+              "alias": "storyboard",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "ChatGPT generated keyframe pictures (people/places, raster), Claude coded vector layers and motion inside Adobe Illustrator (scissors, paper, snow, stars, light), Figma held rough storyboards (nine ideas narrowed to one), and the human directed, selected and iterated.",
+              "technologies": [
+                "figma"
+              ]
             }
           ]
         },

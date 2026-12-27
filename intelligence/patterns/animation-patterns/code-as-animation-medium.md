@@ -2,9 +2,9 @@
 
 Animation is written as deterministic code and rendered, replacing video-model generation.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 9 reels / 9 creators / 9 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.56
-- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.56.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 64 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 10 reels / 10 creators / 10 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.6
+- **Discovery:** existing-pattern-matching: 3 techniques, 10 reels / 10 creators / 10 source clusters, 3 core reels, dominant share 0.6.
 
 ## Proof — shared mechanism
 
@@ -12,13 +12,13 @@ Animation is written as deterministic code and rendered, replacing video-model g
 - **Voiceover-Synced Animation** (TECH-ANIM-004): Animation timed to narration via transcript/SRT timestamps. (trigger: narration track → synced explainer video)
 - **Storyboard-First Video Production** (TECH-ANIM-005): Approve a numbered storyboard/scene plan before building, then add sound last. (trigger: production start → controlled video build)
 
-Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: 6_MrVEXM06E, g9xoKm5DEeU
+Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: 6_MrVEXM06E, DhXg4LbQBCe, g9xoKm5DEeU
 
 ## Differences
 
 - UI motion vs explainer/documentary video
 
-## Evidence grouped by core reel (complete in JSON: 6 excerpts across 2 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 8 excerpts across 3 core reels; Markdown may sample per reel)
 
 ### Core reel 6_MrVEXM06E
 
@@ -26,6 +26,11 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: 6_Mr
 - TECH-ANIM-004 · analysis.md · B-takeaways · inferred · matched `srt`: - Voiceover: generate in ElevenLabs, attach MP3 + prompt; Claude derives SRT word timings and matches visuals to speech; duration then follows audio.
 - TECH-ANIM-004 · index.json · metadata · mentioned · matched `voiceover sync`: Explainer Videos With Claude Artifacts: Code-Animated Motion Graphics, Styles and Voiceover Sync.
 - TECH-ANIM-005 · analysis.md · B-takeaways · inferred · matched `storyboard`: - Style library (8 styles) with preview + customisable prompt + optional storyboard approval before rendering.
+
+### Core reel DhXg4LbQBCe
+
+- TECH-ANIM-001 · analysis.md · C · mentioned · matched `no video model`: No video model." with the flat-clip counterfactual.
+- TECH-ANIM-005 · analysis.md · A · mentioned · matched `storyboard`: ChatGPT generated keyframe pictures (people/places, raster), Claude coded vector layers and motion inside Adobe Illustrator (scissors, paper, snow, stars, light), Figma held rough storyboards (nine ideas narrowed to one), and the human directed, selected and iterated.
 
 ### Core reel g9xoKm5DEeU
 
@@ -37,6 +42,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: 6_Mr
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
 - [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)
 - [DhR-3qwxFGy](../../../reels/DhR-3qwxFGy/analysis.md)
+- [DhXg4LbQBCe](../../../reels/DhXg4LbQBCe/analysis.md)
 - [DhXnZ0qgwlm](../../../reels/DhXnZ0qgwlm/analysis.md)
 - [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)
 - [ZxaMmG71g8c](../../../reels/ZxaMmG71g8c/analysis.md)

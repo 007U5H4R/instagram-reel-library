@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 108,
-  "processed": 108,
+  "indexed_reels": 109,
+  "processed": 109,
   "incomplete_source": 6,
   "needs_review_reels": [
     "DhXnvnPBoR1",
@@ -20,7 +20,7 @@
     "MxwJXt3sjwM",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 283,
+  "raw_extractions": 285,
   "consolidated_techniques": 70,
   "techniques_with_evidence": 70,
   "patterns": 14,
@@ -28,15 +28,15 @@
     "emerging": 4,
     "recurring": 10
   },
-  "pending_review_patterns": 31,
+  "pending_review_patterns": 33,
   "zero_core_published": 0,
   "candidates": 54,
   "candidates_by_state": {
-    "accepted": 1,
-    "needs-review": 25,
-    "rejected": 28
+    "accepted": 2,
+    "needs-review": 27,
+    "rejected": 25
   },
-  "rejected_candidates": 28,
+  "rejected_candidates": 25,
   "hard_failures": [],
   "warnings": [
     "TECH-AG-005 mentioned-only evidence",
@@ -54,7 +54,7 @@
     "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96",
     "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92",
     "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.8",
-    "PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.92",
+    "PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.85",
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.96",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.78",
     "PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.86",
@@ -86,14 +86,16 @@
     "pattern pending: GPU Particle Systems + Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: Human-in-the-Loop Approval Gates + Code-Rendered Animation (No Video Model) + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Volumetric Lighting & Atmosphere + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Volumetric Lighting & Atmosphere + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Exploded Teardown View + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Procedural Texture & Geometry Generation + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: GPU Particle Systems + Exploded Teardown View + Physics-Based UI Motion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",

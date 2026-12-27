@@ -1,5 +1,5 @@
 {
-  "count": 283,
+  "count": 285,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3556,6 +3556,50 @@
         }
       ],
       "technologies": []
+    },
+    {
+      "reel_id": "DhXg4LbQBCe",
+      "technique_id": "TECH-ANIM-001",
+      "technique_name": "Code-Rendered Animation (No Video Model)",
+      "matched_aliases": [
+        "no video model"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "no video model",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "No video model.\" with the flat-clip counterfactual.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhXg4LbQBCe",
+      "technique_id": "TECH-ANIM-005",
+      "technique_name": "Storyboard-First Video Production",
+      "matched_aliases": [
+        "storyboard"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "storyboard",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "ChatGPT generated keyframe pictures (people/places, raster), Claude coded vector layers and motion inside Adobe Illustrator (scissors, paper, snow, stars, light), Figma held rough storyboards (nine ideas narrowed to one), and the human directed, selected and iterated.",
+          "technologies": [
+            "figma"
+          ]
+        }
+      ],
+      "technologies": [
+        "figma"
+      ]
     },
     {
       "reel_id": "DhXnZ0qgwlm",

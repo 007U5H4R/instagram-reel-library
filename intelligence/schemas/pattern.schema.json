@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "description",
+    "domain",
+    "supporting_techniques",
+    "source_reels",
+    "common_principle",
+    "differences",
+    "evidence_type",
+    "confidence",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "pattern": "^PATTERN-[A-Z0-9]+-[0-9]{3}$"
+    },
+    "status": {
+      "enum": [
+        "emerging",
+        "recurring",
+        "strong"
+      ]
+    },
+    "source_reels": {
+      "type": "array",
+      "minItems": 2
+    }
+  }
+}

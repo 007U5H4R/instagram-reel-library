@@ -81,3 +81,6 @@ videos are not committed (Git LFS / external storage if retention is needed).
 This repository is public (owner's choice). It contains extracted captions/transcripts of
 third-party Reels for personal research; respect creators' copyright and do
 not redistribute.
+
+## Intelligence layer
+Techniques and cross-reel patterns extracted from all reels live in `intelligence/` — see `INTELLIGENCE_README.md` and `INTELLIGENCE_RULES.md`. Query `intelligence/taxonomy/patterns.json` / `techniques.json` for structured retrieval.

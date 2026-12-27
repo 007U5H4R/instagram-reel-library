@@ -2,8 +2,20 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-17 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+21 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[PQucl9LBAQ8](../reels/PQucl9LBAQ8/)** — 9 UI animation libraries designers should know · @griffinwdesigns · 2026-12-11
+  - Griffin Wooldridge (44s) lists nine UI animation libraries by use case, from hero sections and voice orbs to AI chat interfaces and dashboard charts, with links gated behind commenting 'MOTION'.
+  - Tags: ui-animation, design-libraries, react, micro-interactions, ai-chat-ui, dashboards, landing-pages
+- **[RaGn-CAHCPo](../reels/RaGn-CAHCPo/)** — Bookmark this if you're learning AI motion design · @100xEngineers · 2026-10-20
+  - 100x Engineers (42s) showcases Prompt Motion, described as a gallery of 200+ motion graphics made with Claude Opus 5.5 where each example is paired with the prompt or skill that created it.
+  - Tags: ai-motion-design, prompt-motion, claude-opus, motion-graphics, prompt-library, design-inspiration
+- **[ZFMkX0WAiC4](../reels/ZFMkX0WAiC4/)** — This one trick makes Claude disgustingly good at app design · @wyattfeaster · 2026-11-23
+  - Wyatt Feaster (782s) A/Bs Claude app design with and without the Mobbin MCP server: same invite-flow prompt for a fitness app, generic 'AI slop' without references vs a cleaner, trust-aware flow when Claude can pull from 620,000 shipped-app screens — provided it references only one design style.
+  - Tags: claude, mobbin, mcp, app-design, figma, prd, design-references, ux-patterns
+- **[ag5ziGt4NR8](../reels/ag5ziGt4NR8/)** — Designing with AI? Save this · @charles.unemployed · 2026-12-12
+  - Charles Liu (41s) lists seven design resources for AI-assisted design: Archetype (font inspo by use case/vibe), Screen Design (mobile screens/onboarding), Iconly (900+ icons), Venture.dev (pre-made interactive UI component code), Collect UI (inspiration catalogue), Motion Sites (premium UI interactions), Inspora (social-media design inspo).
+  - Tags: design-resources, ai-design, typography, icons, ui-inspiration, onboarding, design-tools
 - **[9EV68rINQ48](../reels/9EV68rINQ48/)** — Most Unique SaaS Site I’ve Seen in 2025 · @magier_com · 2025-10-08
   - A walkthrough praising Finout's SaaS site for a consistent custom illustration style, bold black-outlined UI, layered badges and playful motion.
   - Tags: saas-web-design, finout, b2b-marketing, illustration-style, hero-design, brand-differentiation, ux-ui

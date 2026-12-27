@@ -1,0 +1,95 @@
+{
+  "reel_id": "coR_heX82LI",
+  "duration_seconds": 131,
+  "transcript_segments": [
+    {
+      "start": 0.0,
+      "end": 10.72,
+      "speaker": "Speaker 1",
+      "text": "I loaded FlightDeck into Claude code and had five sub agents audit its own source. This pane showed all five while they worked, plus every permission"
+    },
+    {
+      "start": 9.52,
+      "end": 21.24,
+      "speaker": "Speaker 1",
+      "text": "check. I'll answer three things: what it shows, what it only guesses, and whether it's safe to install. One command line flag loads it for a"
+    },
+    {
+      "start": 19.36,
+      "end": 33.44,
+      "speaker": "Speaker 1",
+      "text": "single session and nothing gets installed. The pane docks on the right, and the top box is the main loop: model, effort, permission mode, context, cost,"
+    },
+    {
+      "start": 30.28,
+      "end": 44.28,
+      "speaker": "Speaker 1",
+      "text": "and your 5-hour and 7-day limits. Then the audit. Five explore agents, one per hook file. Past three agents, the cards turn into swim lanes on one time axis,"
+    },
+    {
+      "start": 41.92,
+      "end": 54.72,
+      "speaker": "Speaker 1",
+      "text": "each with a running clock. The quickest took 15 seconds, the slowest 40. The pane put the whole audit at 95 cents. The gate strip is the reason to"
+    },
+    {
+      "start": 52.32,
+      "end": 66.88,
+      "speaker": "Speaker 1",
+      "text": "install it. Every permission check gets one cell. My run had 17. Six allowed without asking, 11 cleared by the auto mode classifier, and zero denied. Press"
+    },
+    {
+      "start": 64.12,
+      "end": 75.44,
+      "speaker": "Speaker 1",
+      "text": "F, S, or O in the pane, and you get the last five file, shell, or other checks. Some of it is a guess. Architect moments"
+    },
+    {
+      "start": 73.0,
+      "end": 85.76,
+      "speaker": "Speaker 1",
+      "text": "are labeled inferred, and advice from a server-side advisor is encrypted, so the pane can count it but not show it. My run had no advisor, so that panel never"
+    },
+    {
+      "start": 82.88,
+      "end": 96.72,
+      "speaker": "Speaker 1",
+      "text": "showed up. And per agent context isn't cost cuz the API has no per agent cost. As for safety, none of the five agents found a network request, a process"
+    },
+    {
+      "start": 93.72,
+      "end": 106.48,
+      "speaker": "Speaker 1",
+      "text": "spawn, file access, or a model call. Claude's verdict? On this commit, it only watches. It does keep the start of your prompts in its own state. The docs"
+    },
+    {
+      "start": 104.24,
+      "end": 115.96,
+      "speaker": "Speaker 1",
+      "text": "say that ends with the session. Claude wasn't so sure, so check before you put secrets in a prompt. Install FlightDeck if you run sub agents or auto mode, and"
+    },
+    {
+      "start": 113.64,
+      "end": 124.68,
+      "speaker": "Speaker 1",
+      "text": "pin the commit you checked cuz mods are early access and an update can change it. Skip it for one plain session. If you only want the numbers, Claude HUD"
+    },
+    {
+      "start": 122.76,
+      "end": 130.12,
+      "speaker": "Speaker 1",
+      "text": "puts them in your status line. Do you watch your sub agents while they work or just wait for the answer?"
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:04 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): terminal pane with five subagent lanes and permission checks described"
+    },
+    {
+      "timestamp": "00:49 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): gate strip with one cell per permission check"
+    }
+  ]
+}

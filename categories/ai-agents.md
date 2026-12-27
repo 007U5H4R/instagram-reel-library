@@ -2,8 +2,11 @@
 
 Agents, MCP, multi-agent systems, automation workflows, agent tooling.
 
-5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+6 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[coR_heX82LI](../reels/coR_heX82LI/)** — Why everyone is talking about FlightDeck #claude #ai #coding · @DIYSmartCode · 2026-10-23
+  - DIY Smart Code (131s) reviews FlightDeck, a third-party Claude Code mod loaded for one session via --plugin-dir: a right-docked pane showing main-loop model/effort/permissions/context/cost/limits, subagent swimlanes, and a per-permission-check gate strip — audited by five subagents, with explicit limits on what it only infers.
+  - Tags: claude-code, flightdeck, subagents, observability, permissions, auto-mode, developer-tools
 - **[9289-uJnAwQ](../reels/9289-uJnAwQ/)** — Three videos for people building with AI · @ShareeficoClips · 2026-12-20
   - A 56-second pointer to three talks: Karpathy on agentic engineering, Pocock on building agent skills, and Cherny on how the Claude Code team works.
   - Tags: agentic-engineering, claude-code, agent-skills, andrej-karpathy, matt-pocock, boris-cherny, ai-building

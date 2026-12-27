@@ -1,0 +1,44 @@
+{
+  "reel_id": "aq-qxoXvpes",
+  "source_url": "https://www.youtube.com/watch?v=aq-qxoXvpes",
+  "title": "Turn Any Image into a 3D Model with AI",
+  "category": "3d-rendering",
+  "summary": "Jack Roberts (37s) demos Cutaway, a free Claude skill (GitHub link in description): upload an image, type /cutaway, Claude builds every part in code, checks the build against the picture, and after still approval films an exploded teardown/reassembly with sound effects.",
+  "tags": [
+    "claude-code",
+    "cutaway",
+    "image-to-3d",
+    "claude-skill",
+    "teardown-video",
+    "blender-alternative"
+  ],
+  "notes": "",
+  "creator_username": "Itssssss_Jack",
+  "caption": "Summary (not verbatim): Captions: upload image + '/cutaway' in Claude Code (auto-captioned 'chord code') yields a 3D model; robotic-octopus example builds a self-disassembling model, no Blender needed; Claude builds every shell/gear in code, verifies against the image 'line by line' rather than guessing, then on approval films it coming apart and back together, adding sound effects. Description adds: approve the still first; 'like a LEGO manual that builds itself'; repo github.com/Nyxera0x/cutaway.",
+  "published_at": "2026-11-25",
+  "duration_seconds": 37,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 20017,
+    "like_count": 680,
+    "comment_count": 12
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:50:37+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "shorts",
+    "channel": "Jack Roberts",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "aq-qxoXvpes",
+  "format": "shorts",
+  "creator_name": "Jack Roberts"
+}

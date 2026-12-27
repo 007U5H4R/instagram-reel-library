@@ -1,0 +1,499 @@
+{
+  "reel_id": "ZFMkX0WAiC4",
+  "duration_seconds": 782,
+  "transcript_segments": [
+    {
+      "start": 0.0,
+      "end": 12.2,
+      "speaker": "Speaker 1",
+      "text": "This is what Claude designs when I ask it for an invite for inflow. And this is what Claude designs when I add 620,000 different UI screens from"
+    },
+    {
+      "start": 9.2,
+      "end": 22.0,
+      "speaker": "Speaker 1",
+      "text": "companies like Strava, Headspace, and Uber via the Mobbin MCP server. It's the same prompt, the same ask, wildly different results. If you've ever"
+    },
+    {
+      "start": 20.6,
+      "end": 31.3,
+      "speaker": "Speaker 1",
+      "text": "built anything with AI, you know it generally spits out the same stuff, the same colors, [music] gradients, fonts, shadows. It all looks"
+    },
+    {
+      "start": 28.5,
+      "end": 39.8,
+      "speaker": "Speaker 1",
+      "text": "the same and it's all AI slop. Well, in this video, we're going to dive into how to get better design outcomes when you give Claude really great design"
+    },
+    {
+      "start": 36.7,
+      "end": 49.4,
+      "speaker": "Speaker 1",
+      "text": "references to design and build from. So by the end of this video, you can take these learnings away and immediately go apply them to your app today. And this"
+    },
+    {
+      "start": 46.7,
+      "end": 60.6,
+      "speaker": "Speaker 1",
+      "text": "one is going to be much more of a deep dive, raw. I'm going to walk you through everything, the setup, the prompting, the connections, what outputs look like."
+    },
+    {
+      "start": 58.1,
+      "end": 69.5,
+      "speaker": "Speaker 1",
+      "text": "So grab a cup of coffee and let's dive in. What we need to do before anything else is define what we're building and the"
+    },
+    {
+      "start": 66.9,
+      "end": 79.3,
+      "speaker": "Speaker 1",
+      "text": "why behind it, the requirements, and everything that goes into building a product or a flow or a design, right? So traditionally, a project manager will"
+    },
+    {
+      "start": 77.7,
+      "end": 86.9,
+      "speaker": "Speaker 1",
+      "text": "create what they call a project requirements document or a PRD. And that's where it basically outlines everything that you need to know about"
+    },
+    {
+      "start": 84.6,
+      "end": 94.7,
+      "speaker": "Speaker 1",
+      "text": "the requirements, what to build, what features to build, who you're targeting, what success looks like, and all of the things surrounding what you"
+    },
+    {
+      "start": 92.5,
+      "end": 103.0,
+      "speaker": "Speaker 1",
+      "text": "traditionally would get from your team members. And so we're going to go in and we're going to have Claude create that. You don't have to do that necessarily."
+    },
+    {
+      "start": 100.9,
+      "end": 111.1,
+      "speaker": "Speaker 1",
+      "text": "You could be a little bit more brief, but I think to get the best outcomes, if you tell Claude you want a project requirements document created because"
+    },
+    {
+      "start": 109.3,
+      "end": 119.6,
+      "speaker": "Speaker 1",
+      "text": "we'll be creating an app, it gives it better and better context to be able to then execute even further on a great outcome. So now let's start drafting"
+    },
+    {
+      "start": 118.1,
+      "end": 128.29,
+      "speaker": "Speaker 1",
+      "text": "this. So I'm going to just talk to Claude and we're going to tell it. Hey Claude, I am building a fitness app and I want to create a project requirements"
+    },
+    {
+      "start": 127.29,
+      "end": 137.69,
+      "speaker": "Speaker 1",
+      "text": "document [music] that outlines everything we need to know to be able to effectively build this and design it. And so, create that project"
+    },
+    {
+      "start": 136.09,
+      "end": 148.69,
+      "speaker": "Speaker 1",
+      "text": "requirements document [music] and then keep in mind that we'll probably be going flow by flow to create this. So, create that and then we will check back"
+    },
+    {
+      "start": 146.69,
+      "end": 157.99,
+      "speaker": "Speaker 1",
+      "text": "in. So, I'm going to go ahead and generate that and then we'll check back in when everything is ready to go. Okay, so now"
+    },
+    {
+      "start": 155.89,
+      "end": 165.79,
+      "speaker": "Speaker 1",
+      "text": "we've had it created the PRD document and it took about 5 minutes to create, but now we can kind of see the whole breadth of what it's explaining,"
+    },
+    {
+      "start": 164.29,
+      "end": 173.99,
+      "speaker": "Speaker 1",
+      "text": "what the loops are. It's telling a product overview, a bunch of decisions around it, the goals and the success metrics, who we're trying to target,"
+    },
+    {
+      "start": 172.79,
+      "end": 183.29,
+      "speaker": "Speaker 1",
+      "text": "scope, and then flows, flow specs, all that kind of stuff. You could be very specific with telling it exactly what you want on front and I would suggest"
+    },
+    {
+      "start": 181.89,
+      "end": 190.29,
+      "speaker": "Speaker 1",
+      "text": "that, but for us we're just doing it like bare bones like okay, do the PRD document for us as if we don't really know yet. We're exploring and we're"
+    },
+    {
+      "start": 188.79,
+      "end": 196.49,
+      "speaker": "Speaker 1",
+      "text": "trying to just really say like help guide us through this experience because I think a lot of people that will be watching this video that is what they're"
+    },
+    {
+      "start": 195.59,
+      "end": 204.99,
+      "speaker": "Speaker 1",
+      "text": "going to be doing. They're like hey, I just know I want to make a workout tracking app. [music] Help me make the best and get the best outcomes that I"
+    },
+    {
+      "start": 202.49,
+      "end": 213.79,
+      "speaker": "Speaker 1",
+      "text": "possibly can. So, it created this for us. Now we want to take this over, give it to Claude and say hey, generate us a flow."
+    },
+    {
+      "start": 211.79,
+      "end": 223.09,
+      "speaker": "Speaker 1",
+      "text": "Okay, so now let's talk to Claude and have it generated. Hey Claude, I want you to ingest, read through the entire project requirements"
+    },
+    {
+      "start": 219.69,
+      "end": 236.19,
+      "speaker": "Speaker 1",
+      "text": "document that you have created and then I want you to create me a flow for inviting a friend to the app. Make sure you generate it in Figma"
+    },
+    {
+      "start": 231.39,
+      "end": 247.09,
+      "speaker": "Speaker 1",
+      "text": "and you use auto layout and frames. Then check back with me. So, we're going to do that. We're going to give it the Figma link to"
+    },
+    {
+      "start": 244.39,
+      "end": 255.49,
+      "speaker": "Speaker 1",
+      "text": "create the thing in, [music] and then we are going to let it cook. So we'll check back in once it's generated all that in the Figma file,"
+    },
+    {
+      "start": 254.19,
+      "end": 264.69,
+      "speaker": "Speaker 1",
+      "text": "and then we'll be able to continue from there. Okay, so it's back and it's generated our invite flow. There's nothing bad"
+    },
+    {
+      "start": 261.99,
+      "end": 272.69,
+      "speaker": "Speaker 1",
+      "text": "necessarily about this, um except that it looks like every other AI generated app out there. It is exactly what I was expecting, right? So"
+    },
+    {
+      "start": 270.49,
+      "end": 282.79,
+      "speaker": "Speaker 1",
+      "text": "it's got the, you know, single color gradient. It's got the placeholder lighter colored stuff behind it. You know, it's got the just generic AI"
+    },
+    {
+      "start": 280.69,
+      "end": 289.79,
+      "speaker": "Speaker 1",
+      "text": "slop feeling. It's not as bad as some of them, but it is this sloppy kind of just like, ah, I've seen it a bunch of times"
+    },
+    {
+      "start": 287.69,
+      "end": 299.29,
+      "speaker": "Speaker 1",
+      "text": "and it feels AI generated, even though it has kind of the core features and functionality that we need. And so now let's see the results when we prompt"
+    },
+    {
+      "start": 296.99,
+      "end": 309.49,
+      "speaker": "Speaker 1",
+      "text": "basically the same thing and [music] we also go and connect the Mobbin MCP, which is the sponsor of today's video. Mobbin is a website that allows you to"
+    },
+    {
+      "start": 307.29,
+      "end": 319.69,
+      "speaker": "Speaker 1",
+      "text": "go look through inspiration from mobile apps, websites, animations from thousands and thousands and thousands of real shipped products to get inspiration"
+    },
+    {
+      "start": 317.19,
+      "end": 329.29,
+      "speaker": "Speaker 1",
+      "text": "for your own product and be able to elevate it to the next level. Okay, so now just to show that we are [music] starting from scratch, we have a"
+    },
+    {
+      "start": 327.19,
+      "end": 339.19,
+      "speaker": "Speaker 1",
+      "text": "brand new chat window and we are going to paste [music] the exact same prompt that we did from the last one in here. We are going to remove"
+    },
+    {
+      "start": 337.99,
+      "end": 347.69,
+      "speaker": "Speaker 1",
+      "text": "the old Figma [music] link cuz we're going to have our generated in a brand new Figma link because we want to make sure that it is"
+    },
+    {
+      "start": 344.89,
+      "end": 359.79,
+      "speaker": "Speaker 1",
+      "text": "it is as raw and doesn't sample anything else as possible. And then the one thing that we want to make sure we have is we want to"
+    },
+    {
+      "start": 356.79,
+      "end": 385.6,
+      "speaker": "Speaker 1",
+      "text": "make sure we say connect to the Mobbin MCP reference uh other apps invite flows to get a better understanding of the experience"
+    },
+    {
+      "start": 385.69,
+      "end": 411.1,
+      "speaker": "Speaker 1",
+      "text": "you should be building. But when you generates the designs in Figma [music] reference only one and this I cannot stress enough if you"
+    },
+    {
+      "start": 409.3,
+      "end": 429.0,
+      "speaker": "Speaker 1",
+      "text": "want good outputs tell it to reference [music] one design style not multiple. So this will this one line here will cause you"
+    },
+    {
+      "start": 426.89,
+      "end": 441.6,
+      "speaker": "Speaker 1",
+      "text": "so much less headache when it comes to getting outstanding design outcomes when you leverage [music] AI MCP connections, anything like that it"
+    },
+    {
+      "start": 439.3,
+      "end": 452.3,
+      "speaker": "Speaker 1",
+      "text": "is like paramount. You can think about this as you're giving direction to a junior or a rookie or somebody that's brand new in"
+    },
+    {
+      "start": 449.3,
+      "end": 459.9,
+      "speaker": "Speaker 1",
+      "text": "the space and they need that guidance because if you give somebody 15 different design references and say make something like these 15 it's so hard to"
+    },
+    {
+      "start": 458.1,
+      "end": 467.09,
+      "speaker": "Speaker 1",
+      "text": "understand, but if you say make something that's like this it's way easier for somebody to catch on and [music] understand the concept. So"
+    },
+    {
+      "start": 465.1,
+      "end": 475.5,
+      "speaker": "Speaker 1",
+      "text": "AI is no different than that and so just make sure you include that when you [music] are prompting. So now we're going to go connect"
+    },
+    {
+      "start": 473.1,
+      "end": 484.69,
+      "speaker": "Speaker 1",
+      "text": "the MCP. Okay, so if we go into our connections [music] in our settings and we go down to customize and then we see Mobbin down"
+    },
+    {
+      "start": 483.0,
+      "end": 491.9,
+      "speaker": "Speaker 1",
+      "text": "here if you don't have it search for it up here for Mobbin. But we're going to go ahead and connect that. It's going to then route us over"
+    },
+    {
+      "start": 490.3,
+      "end": 499.7,
+      "speaker": "Speaker 1",
+      "text": "to connect it. We'll continue connecting. You'll have to have a paid version for this, but link [music] in the description if you"
+    },
+    {
+      "start": 496.3,
+      "end": 510.5,
+      "speaker": "Speaker 1",
+      "text": "want 20% off of your plan. Uh you can go ahead and join there and check it out. Uh but it is very very helpful. So we'll connect that and then [music]"
+    },
+    {
+      "start": 508.6,
+      "end": 521.8,
+      "speaker": "Speaker 1",
+      "text": "boom, we're now connected. And so now let's move over to back to our chat window and let's finish up this uh piece to see what kind of output we're"
+    },
+    {
+      "start": 518.5,
+      "end": 531.2,
+      "speaker": "Speaker 1",
+      "text": "going to get from this. So so now we can see as it's going over here, it's pulling in these references, right? So it's crawling through"
+    },
+    {
+      "start": 529.5,
+      "end": 545.62,
+      "speaker": "Speaker 1",
+      "text": "and it's pulling in real mobile app references. It's pulling in a flow for Havy, for Health Mate, Future Pro, Fitbit. And it's going in"
+    },
+    {
+      "start": 544.0,
+      "end": 553.2,
+      "speaker": "Speaker 1",
+      "text": "and pulling all these real references [music] that it can go and see so that it understands how real apps are doing it. And it does"
+    },
+    {
+      "start": 552.2,
+      "end": 561.7,
+      "speaker": "Speaker 1",
+      "text": "it for a ton of them, [music] right? Invite a friend in general. Sometimes it's for a fitness app. Sometimes it's just general invite a friend links."
+    },
+    {
+      "start": 559.7,
+      "end": 571.7,
+      "speaker": "Speaker 1",
+      "text": "And it's able to pull those across all of its thousands and thousands of apps. And I use this on the daily because it's basically just like references from"
+    },
+    {
+      "start": 569.4,
+      "end": 579.7,
+      "speaker": "Speaker 1",
+      "text": "world-class designers and teams that have spent millions of dollars to actually get to the point where they've shipped these things. And so there's"
+    },
+    {
+      "start": 577.8,
+      "end": 591.1,
+      "speaker": "Speaker 1",
+      "text": "a bunch of research. It's not just out of the blue, nothing behind it. And so there's a lot of proven patterns and styles and things in this, which is what"
+    },
+    {
+      "start": 587.5,
+      "end": 602.3,
+      "speaker": "Speaker 1",
+      "text": "makes this so effective and powerful. Okay, so Claude worked for about 10 15 minutes, but now we have the invite a friend flow, [clears throat] which is"
+    },
+    {
+      "start": 599.4,
+      "end": 612.2,
+      "speaker": "Speaker 1",
+      "text": "significantly cleaner and better than what we had in the last one, right? So there's stuff we can do to make it even better, but this is extremely better of"
+    },
+    {
+      "start": 609.3,
+      "end": 624.9,
+      "speaker": "Speaker 1",
+      "text": "output for a single prompt and a single connector update, right? So it does the flow of inviting a friend, adding a message to invite that friend"
+    },
+    {
+      "start": 621.2,
+      "end": 635.5,
+      "speaker": "Speaker 1",
+      "text": "so the message that your friend sees is custom so it doesn't feel like a spammy invite which is a nice nod to trust. It then has a nice QR code,"
+    },
+    {
+      "start": 633.3,
+      "end": 645.3,
+      "speaker": "Speaker 1",
+      "text": "the share sheet, invite sent bringing in the toast, who you invited, what their process is or where they're at within the invite and"
+    },
+    {
+      "start": 643.0,
+      "end": 655.8,
+      "speaker": "Speaker 1",
+      "text": "the accepting of the invite flow, and then a little bit of a notification when that person has joined. And so this looks significantly better than if"
+    },
+    {
+      "start": 652.8,
+      "end": 664.6,
+      "speaker": "Speaker 1",
+      "text": "we go over here to this, right? Very much not AI slop versus AI slop. [music] And one thing that I will show you real quick also is"
+    },
+    {
+      "start": 662.9,
+      "end": 674.0,
+      "speaker": "Speaker 1",
+      "text": "the way that we make this feel even more polished very very simply if we were to use ChatGPT this would have probably done this for us but because we use"
+    },
+    {
+      "start": 670.7,
+      "end": 683.0,
+      "speaker": "Speaker 1",
+      "text": "Claude as our AI connector with Mobbin uh it can't generate images but watch I will go real quickly and I will add in real profile pictures across this"
+    },
+    {
+      "start": 680.7,
+      "end": 691.5,
+      "speaker": "Speaker 1",
+      "text": "experience rather than just initials and you'll see how much more polished that feels uh for bringing this to life to feel"
+    },
+    {
+      "start": 688.4,
+      "end": 700.1,
+      "speaker": "Speaker 1",
+      "text": "even less like it was generated by AI. And [music] so let's go put that in and then we will check back in just one sec. Okay, so we're back and we've generated"
+    },
+    {
+      "start": 697.1,
+      "end": 708.0,
+      "speaker": "Speaker 1",
+      "text": "it and we've added the profile images in, right? And so you can tell significantly like how just adding in some profile images"
+    },
+    {
+      "start": 706.0,
+      "end": 717.6,
+      "speaker": "Speaker 1",
+      "text": "and some pictures makes a huge difference in just the quality and the polish level. So that shows you some of the impact that these MCP"
+    },
+    {
+      "start": 714.6,
+      "end": 726.9,
+      "speaker": "Speaker 1",
+      "text": "connectors and like detailing out what your design should be, having it reference one image and just being very specific with these pieces. So"
+    },
+    {
+      "start": 725.7,
+      "end": 739.1,
+      "speaker": "Speaker 1",
+      "text": "yeah, I just kind of wanted to give a full walkthrough of a real use case of how this makes a huge on the design output. So your outcomes will"
+    },
+    {
+      "start": 737.0,
+      "end": 748.3,
+      "speaker": "Speaker 1",
+      "text": "vary, but if there's two things you can take away from this entire video, it is number one to connect the mob in MCP server so that your agent has the"
+    },
+    {
+      "start": 746.6,
+      "end": 758.6,
+      "speaker": "Speaker 1",
+      "text": "ability to reference thousands and thousands and thousands of shipped products so it can understand the why behind the designs that you're creating. And number"
+    },
+    {
+      "start": 756.3,
+      "end": 769.2,
+      "speaker": "Speaker 1",
+      "text": "two, tell it to reference only one design style, not multiple, so that it executes better and doesn't drift. If you made it to the end of the video,"
+    },
+    {
+      "start": 766.8,
+      "end": 774.6,
+      "speaker": "Speaker 1",
+      "text": "I appreciate you so much for being here. Drop in the comments what you'd like to see me cover in the next video. Hit the"
+    },
+    {
+      "start": 772.9,
+      "end": 777.2,
+      "speaker": "Speaker 1",
+      "text": "like and subscribe button and we'll see you next time."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): before/after invite-flow designs contrasted"
+    },
+    {
+      "timestamp": "04:17 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): generic gradient invite flow in Figma described"
+    },
+    {
+      "timestamp": "08:41 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): Mobbin reference screens being pulled in"
+    },
+    {
+      "timestamp": "09:51 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): cleaner multi-screen invite flow described screen by screen"
+    }
+  ]
+}

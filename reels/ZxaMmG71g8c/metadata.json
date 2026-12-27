@@ -1,0 +1,45 @@
+{
+  "reel_id": "ZxaMmG71g8c",
+  "source_url": "https://www.youtube.com/watch?v=ZxaMmG71g8c",
+  "title": "Claude Makes 3D Animations Easy Now",
+  "category": "3d-rendering",
+  "summary": "Futurepedia (471s) explains Claude 3D animation via Three.js — describing a lit 3D world rather than painting 2D frames — then demos a one-prompt explainer, a free 37-style copy-paste Style Atlas with built-in sound effects, and a voiceover-synced variant using an SRT transcript.",
+  "tags": [
+    "claude",
+    "threejs",
+    "3d-animation",
+    "explainer-video",
+    "style-atlas",
+    "voiceover-sync",
+    "sound-design"
+  ],
+  "notes": "",
+  "creator_username": "futurepedia_io",
+  "caption": "Summary (not verbatim): Captions: contrasts prior frame-by-frame JavaScript 2D (flat shapes, faked shading) with Three.js scene description (objects, materials, lamp, camera/lens; engine computes light/shadow/focus; animate by moving objects/camera). Demo: 'Use Three.js to make a 15-second animated explainer on how closed-loop cooling works in a data center' (~12 min on high effort, solid but style-generic; sound effects on request). Style Atlas: 37 copy-paste prompts with full style code + JS sound-effects library embedded, saving tokens vs from-scratch; low-poly volcano example reuses water-cycle style for cohesion; brand colours/recurring characters adaptable; convert a refined style into a skill. Voiceover: generate TTS in Google AI Studio (Gemini TTS as captioned), Claude extracts timestamped SRT (word-level possible), paste transcript into Atlas voiceover mode, upload audio — paper pop-up history-of-computers result syncs to narration.",
+  "published_at": "2026-11-12",
+  "duration_seconds": 471,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 323731,
+    "like_count": 5232,
+    "comment_count": 197
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:50:37+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "video",
+    "channel": "Futurepedia",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "ZxaMmG71g8c",
+  "format": "video",
+  "creator_name": "Futurepedia"
+}

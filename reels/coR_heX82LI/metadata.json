@@ -1,0 +1,45 @@
+{
+  "reel_id": "coR_heX82LI",
+  "source_url": "https://www.youtube.com/watch?v=coR_heX82LI",
+  "title": "Why everyone is talking about FlightDeck #claude #ai #coding",
+  "category": "ai-agents",
+  "summary": "DIY Smart Code (131s) reviews FlightDeck, a third-party Claude Code mod loaded for one session via --plugin-dir: a right-docked pane showing main-loop model/effort/permissions/context/cost/limits, subagent swimlanes, and a per-permission-check gate strip — audited by five subagents, with explicit limits on what it only infers.",
+  "tags": [
+    "claude-code",
+    "flightdeck",
+    "subagents",
+    "observability",
+    "permissions",
+    "auto-mode",
+    "developer-tools"
+  ],
+  "notes": "",
+  "creator_username": "DIYSmartCode",
+  "caption": "Summary (not verbatim): Captions: five Explore subagents audited FlightDeck's own source (one per hook file) while the pane showed all lanes + permission checks. Top box: model, effort, permission mode, context, cost, 5-hour/7-day limits. Past 3 agents (maxCards default 3) cards become swimlanes on one time axis with clocks (quickest 15s, slowest 40s; pane session cost $0.95). Gate strip: 17 checks — 6 allowed without asking, 11 cleared by auto-mode classifier, 0 denied; f/s/o keys show last five file/shell/other checks. Guesses: 'architect moments' labelled inferred; server-side advisor advice encrypted (counted, not shown; none in this run); per-agent context isn't cost (no per-agent cost in API). Safety: no network request, process spawn, file access or model call found; 'on this commit, it only watches' — but it retains prompt starts in its state, docs say session-only, Claude unsure, so keep secrets out. Verdict: install if running subagents/auto mode, pin the checked commit (mods early access); skip for plain sessions; claude-hud if only numbers wanted. Description adds test setup (Claude Code 2.1.309, Sonnet 5.5 xhigh, FlightDeck 0.4.0, commit 6150b9f) and that $0.95 is API-equivalent on Max, not a bill.",
+  "published_at": "2026-10-23",
+  "duration_seconds": 131,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 264994,
+    "like_count": 1095,
+    "comment_count": 30
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:50:37+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "shorts",
+    "channel": "DIY Smart Code",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "coR_heX82LI",
+  "format": "shorts",
+  "creator_name": "DIY Smart Code"
+}

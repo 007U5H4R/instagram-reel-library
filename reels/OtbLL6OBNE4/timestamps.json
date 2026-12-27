@@ -1,0 +1,517 @@
+{
+  "reel_id": "OtbLL6OBNE4",
+  "duration_seconds": 712,
+  "transcript_segments": [
+    {
+      "start": 0.0,
+      "end": 12.8,
+      "speaker": "Speaker 1",
+      "text": "Look at these two videos. This one has 29 million views and it's not a one-off. That channel is brand new, and its last 80 shorts got over 200 million views."
+    },
+    {
+      "start": 10.8,
+      "end": 21.8,
+      "speaker": "Speaker 1",
+      "text": "The other one? That's mine. And no, it didn't come out of an AI video generator. Claude built it in 3D with code every single frame. In this video,"
+    },
+    {
+      "start": 19.7,
+      "end": 30.7,
+      "speaker": "Speaker 1",
+      "text": "I'll show you exactly how I made this animated short, how I trained Claude on this style frame by frame, what went wrong, and how I fixed it, and how you"
+    },
+    {
+      "start": 28.6,
+      "end": 39.2,
+      "speaker": "Speaker 1",
+      "text": "can get it too. You're going to get all of that for completely free. All right, let's get into it. If you've never seen this type of short, it's this. The"
+    },
+    {
+      "start": 36.9,
+      "end": 47.8,
+      "speaker": "Speaker 1",
+      "text": "characters are 2D, but the world around them is 3D. So how do you train Claude to make this? First, you need references, a lot of them. I went to the"
+    },
+    {
+      "start": 45.8,
+      "end": 53.8,
+      "speaker": "Speaker 1",
+      "text": "channel and had Claude download the last 20 shorts in this style, the ones that look this good. Now here's the thing. If"
+    },
+    {
+      "start": 51.7,
+      "end": 60.0,
+      "speaker": "Speaker 1",
+      "text": "you just tell Claude to analyze a video, it won't look at every frame. It grabs a few here and there, but a normal video"
+    },
+    {
+      "start": 57.9,
+      "end": 68.2,
+      "speaker": "Speaker 1",
+      "text": "runs at 30 frames per second, and you've probably seen this style all over your feed. Most of those look trash. The reason is the tiny stuff, micro"
+    },
+    {
+      "start": 66.2,
+      "end": 76.3,
+      "speaker": "Speaker 1",
+      "text": "animations, a little camera move, a little shading, a little light. That's what makes it feel real, and you only catch that at 30 frames per second,"
+    },
+    {
+      "start": 74.0,
+      "end": 83.6,
+      "speaker": "Speaker 1",
+      "text": "every single frame, every camera move, every little change in the light. So that's the main thing I told Claude, watch all of them at 30 frames per"
+    },
+    {
+      "start": 81.8,
+      "end": 93.4,
+      "speaker": "Speaker 1",
+      "text": "second and check everything, the lighting, the contrast, the shadows, the movement, the effects, the cuts, everything. 20 shorts, about 18 minutes"
+    },
+    {
+      "start": 90.6,
+      "end": 102.1,
+      "speaker": "Speaker 1",
+      "text": "of video, over 32,000 frames, and it came back with a rule book. So what's the actual workflow behind these shorts? It comes down to three layers, how the"
+    },
+    {
+      "start": 100.1,
+      "end": 110.7,
+      "speaker": "Speaker 1",
+      "text": "script is engineered, how the visuals are constructed, and how Claude measured all of it. First, the script. To decode it, Claude needed the audio, and the"
+    },
+    {
+      "start": 108.4,
+      "end": 118.8,
+      "speaker": "Speaker 1",
+      "text": "first time YouTube handed it the German dub, classic. So it pulled the original English track and transcribed all 20 itself, and every single one opens like"
+    },
+    {
+      "start": 118.0,
+      "end": 128.39,
+      "speaker": "Speaker 1",
+      "text": "this. >> They buried a man alive with >> tied to his finger. He bet his life savings on the slowest horse in the race. A night paid a priest to forgive a"
+    },
+    {
+      "start": 126.29,
+      "end": 137.29,
+      "speaker": "Speaker 1",
+      "text": "crime he hadn't committed yet. There's a button in the middle of town and nobody's allowed to press it. >> A paradox in the very first sentence. No"
+    },
+    {
+      "start": 134.29,
+      "end": 146.29,
+      "speaker": "Speaker 1",
+      "text": "intro, no setup. Then it escalates. Then comes the pivot where the real reason comes out. Then the payoff. One last line and the twist lands. And there's a"
+    },
+    {
+      "start": 143.69,
+      "end": 154.39,
+      "speaker": "Speaker 1",
+      "text": "signature move. 14 of the 20 flip into the explanation with the exact same two words. >> You see you see you see you see you see"
+    },
+    {
+      "start": 152.19,
+      "end": 162.29,
+      "speaker": "Speaker 1",
+      "text": ">> And the delivery is relentless. Almost four words a second with basically zero dead air. Second, the visuals. The characters are flat, two-dimensional,"
+    },
+    {
+      "start": 160.79,
+      "end": 171.19,
+      "speaker": "Speaker 1",
+      "text": "but they're lit like they physically exist in that world. They catch the key light and they cast real shadows. The world is real 3D geometry traced with"
+    },
+    {
+      "start": 168.99,
+      "end": 179.09,
+      "speaker": "Speaker 1",
+      "text": "black ink outlines like a comic book. The colors are heavily saturated. Warm highlights, cool blue shadows. And the lighting follows the story. Warm and"
+    },
+    {
+      "start": 177.39,
+      "end": 187.89,
+      "speaker": "Speaker 1",
+      "text": "bright while it sets things up, then a deep night blue right as the explanation begins. And the camera almost never cuts. 12 of the 20 have one hard cut or"
+    },
+    {
+      "start": 186.19,
+      "end": 196.29,
+      "speaker": "Speaker 1",
+      "text": "none at all. Instead, the camera physically travels into the next moment. Third, and this is the real secret, how Claude analyzed all of it. It didn't"
+    },
+    {
+      "start": 194.39,
+      "end": 205.39,
+      "speaker": "Speaker 1",
+      "text": "just eyeball it. It wrote its own measuring tool. Every two seconds of video became one contact sheet. 60 frames on a single image. 549 of them."
+    },
+    {
+      "start": 203.59,
+      "end": 214.09,
+      "speaker": "Speaker 1",
+      "text": "Then it tracked the camera with phase correlation, measuring how far the image shifts frame by frame. It flagged every hard cut and it measured the brightness,"
+    },
+    {
+      "start": 212.09,
+      "end": 222.59,
+      "speaker": "Speaker 1",
+      "text": "the contrast, and the saturation of every shot. That's how it found that in about 80% of the frames the camera is almost perfectly still. Just tiny"
+    },
+    {
+      "start": 220.39,
+      "end": 231.29,
+      "speaker": "Speaker 1",
+      "text": "drifts. So here's the tip. Don't ask Claude what it thinks of a video. Make it measure. You can't recreate an opinion. You can recreate a number. So"
+    },
+    {
+      "start": 228.79,
+      "end": 240.39,
+      "speaker": "Speaker 1",
+      "text": "now I had the whole blueprint. Now the story. We made the same type of short, but with our own story. Same lighting, same camera, same cuts, same script"
+    },
+    {
+      "start": 238.29,
+      "end": 248.69,
+      "speaker": "Speaker 1",
+      "text": "formula, just our own characters. My first topic was why time seems to slow down when you're in danger? But while Claude studied the 20, it noticed one of"
+    },
+    {
+      "start": 246.79,
+      "end": 259.89,
+      "speaker": "Speaker 1",
+      "text": "them already covered the exact same experiment with 5.7 million views. So, we threw it out and picked a new story, one the channel had never told. 1831, 74"
+    },
+    {
+      "start": 257.69,
+      "end": 268.49,
+      "speaker": "Speaker 1",
+      "text": "soldiers march across an iron bridge, all in step, and one end of the bridge drops into the river. Before writing a single word, Claude checked every fact,"
+    },
+    {
+      "start": 266.29,
+      "end": 276.49,
+      "speaker": "Speaker 1",
+      "text": "the date, the number of soldiers, even how deep the river was, 2 ft. And that turned into the best joke in the whole short."
+    },
+    {
+      "start": 273.89,
+      "end": 286.89,
+      "speaker": "Speaker 1",
+      "text": "Luckily, the river was only 2 ft deep. Unluckily, the river was only 2 ft deep. Then it wrote the script with the exact formula from the 20, a paradox in the"
+    },
+    {
+      "start": 283.89,
+      "end": 296.29,
+      "speaker": "Speaker 1",
+      "text": "very first line. 74 soldiers knock [music] down an iron bridge just by walking across it. Then it builds up, then you see, then the twist. After"
+    },
+    {
+      "start": 293.59,
+      "end": 303.19,
+      "speaker": "Speaker 1",
+      "text": "that, Claude started building. At first, it used Blender, same as my very first test. Before any of this, I asked Claude"
+    },
+    {
+      "start": 300.99,
+      "end": 311.39,
+      "speaker": "Speaker 1",
+      "text": "for a quick 5-second test just to see the look. Claude designed its own character, a little courier. It grabbed free 3D buildings, made flat cartoon"
+    },
+    {
+      "start": 309.49,
+      "end": 319.09,
+      "speaker": "Speaker 1",
+      "text": "clouds, and matched the camera timing from the channel's frames. There was just one problem. On the third camera push, the camera flew right past the"
+    },
+    {
+      "start": 316.99,
+      "end": 328.29,
+      "speaker": "Speaker 1",
+      "text": "character. So, for the bridge, Claude started in Blender again. It tested the inclines there and drew the whole cast in code, soldiers, an officer, people"
+    },
+    {
+      "start": 325.69,
+      "end": 336.89,
+      "speaker": "Speaker 1",
+      "text": "from the town, a kid, and a parent. Then I had a hunch. Maybe these shorts are made with 3.js. That's 3D built with code right in the browser. Claude"
+    },
+    {
+      "start": 334.89,
+      "end": 347.19,
+      "speaker": "Speaker 1",
+      "text": "checked the frames, flat characters standing in a real 3D world. 3.js can do exactly that. So, it moved everything over and Remotion turns it into a video"
+    },
+    {
+      "start": 344.59,
+      "end": 358.19,
+      "speaker": "Speaker 1",
+      "text": "frame by frame. Then it built the world, 37 free 3D models, trees, rocks, flowers, market stalls, a cart, even a windmill. And every texture, the grass,"
+    },
+    {
+      "start": 355.89,
+      "end": 369.29,
+      "speaker": "Speaker 1",
+      "text": "the cobblestones, the roofs, the water was painted by code. The characters got 14 different faces, laughing, whistling, nervous, shocked. Then the bridge, Two"
+    },
+    {
+      "start": 365.89,
+      "end": 376.89,
+      "speaker": "Speaker 1",
+      "text": "towers, iron chains, and a deck 5m wide. 74 soldiers march across it, four side by side. Every step makes it bounce, and"
+    },
+    {
+      "start": 374.5,
+      "end": 385.19,
+      "speaker": "Speaker 1",
+      "text": "the bounce keeps growing until it snaps. For the inclines, Claude wrote its own effect. It finds the edges in the 3D world and draws a black line on them."
+    },
+    {
+      "start": 382.8,
+      "end": 394.39,
+      "speaker": "Speaker 1",
+      "text": "About an hour after the switch, all 15 shots were working. 2025 frames. But before rendering any video, Claude checked still frames. Good thing it did."
+    },
+    {
+      "start": 392.3,
+      "end": 402.3,
+      "speaker": "Speaker 1",
+      "text": "In three shots, the camera was stuck inside a house. The trees were teal, and a chain was right in front of everyone's faces. While Claude was fixing that, I"
+    },
+    {
+      "start": 400.69,
+      "end": 411.9,
+      "speaker": "Speaker 1",
+      "text": "put one of our frames next to the original, and it looked cheap. Here's what I told Claude. The original is colorful, high contrast. It looks"
+    },
+    {
+      "start": 408.89,
+      "end": 421.5,
+      "speaker": "Speaker 1",
+      "text": "premium. Ours looks dull. So go analyze it frame by frame. Take your time. Use 10 agents if you have to. Just make it as close as you possibly can. And Claude"
+    },
+    {
+      "start": 419.0,
+      "end": 429.39,
+      "speaker": "Speaker 1",
+      "text": "agreed. Ours looked cheap. Then it broke down exactly why. The original has black inclines on the whole 3D world. Ours had"
+    },
+    {
+      "start": 426.8,
+      "end": 438.1,
+      "speaker": "Speaker 1",
+      "text": "almost none. Their colors are bold with long blue shadows and deep darks. Ours were pastel and flat. Their wood and stone look hand painted. You can see the"
+    },
+    {
+      "start": 436.19,
+      "end": 445.79,
+      "speaker": "Speaker 1",
+      "text": "grain and the dark gaps between the planks. Ours were plain. Their backgrounds are blurry, so your eye goes straight to the character. Ours were"
+    },
+    {
+      "start": 443.6,
+      "end": 454.5,
+      "speaker": "Speaker 1",
+      "text": "mostly sharp. And the characters, theirs have egg shaped heads and thin little limbs. Ours had perfect circle heads and chunky bodies. They look like clip art"
+    },
+    {
+      "start": 452.3,
+      "end": 463.8,
+      "speaker": "Speaker 1",
+      "text": "pasted on top. And this is where it gets interesting. I asked for 10 agents. Claude used 12. And it didn't just throw them at the problem. It built a team."
+    },
+    {
+      "start": 461.69,
+      "end": 473.0,
+      "speaker": "Speaker 1",
+      "text": "Seven agents to study the gap. One for color, one for the inclines, one for light and shadows, one for textures, one for the characters, one for depth and"
+    },
+    {
+      "start": 470.6,
+      "end": 480.89,
+      "speaker": "Speaker 1",
+      "text": "framing, and one for motion, the camera and the characters. Each one put the original frames next to ours and measured the difference. No guessing,"
+    },
+    {
+      "start": 478.8,
+      "end": 489.2,
+      "speaker": "Speaker 1",
+      "text": "real numbers. An eighth agent worked on the sound. Then four more agents to rebuild everything. One for the camera, one for the world, one for the"
+    },
+    {
+      "start": 486.8,
+      "end": 497.5,
+      "speaker": "Speaker 1",
+      "text": "characters, and one for the final look. But here's the problem. Four agents working on the same project can break each other's work. So, Claude gave each"
+    },
+    {
+      "start": 495.3,
+      "end": 506.1,
+      "speaker": "Speaker 1",
+      "text": "one its own copy of the project, and each agent owned its own files. Nobody else could touch them. When they were done, Claude merged everything back file"
+    },
+    {
+      "start": 504.2,
+      "end": 515.5,
+      "speaker": "Speaker 1",
+      "text": "by file. So, here's the tip. When you use a lot of agents, don't just split the jobs, split the files. Then I gave Claude 10 hours, 10 hours to learn this"
+    },
+    {
+      "start": 513.5,
+      "end": 524.9,
+      "speaker": "Speaker 1",
+      "text": "style and make the finished video. Here's what the seven agents found. First, the ink lines. The original has black lines on almost three out of four"
+    },
+    {
+      "start": 522.2,
+      "end": 533.1,
+      "speaker": "Speaker 1",
+      "text": "edges. On ours, the agent found zero. The ink effect was there, but the blur effect ran in the same step and wiped it out. And the blur itself, it was so weak"
+    },
+    {
+      "start": 531.2,
+      "end": 543.3,
+      "speaker": "Speaker 1",
+      "text": "you couldn't see it anywhere. Next, the camera. Ours snapped from one spot to the next in three frames. The original glides over about 23 frames. Slow in,"
+    },
+    {
+      "start": 541.2,
+      "end": 552.1,
+      "speaker": "Speaker 1",
+      "text": "slow out. Then the color. The original has no pure black anywhere. Ours went almost black, and at sunset their shadows are purple. Ours were brown. And"
+    },
+    {
+      "start": 550.2,
+      "end": 560.5,
+      "speaker": "Speaker 1",
+      "text": "the characters, their bodies are three and a half heads tall. Ours were under three, and our arms and legs were five times too thick. But the agents also"
+    },
+    {
+      "start": 558.5,
+      "end": 568.2,
+      "speaker": "Speaker 1",
+      "text": "found something I didn't expect. Some of our own notes were wrong. Remember the egg-shaped heads? The agent measured 38 of them. Their heads are actually"
+    },
+    {
+      "start": 566.4,
+      "end": 576.0,
+      "speaker": "Speaker 1",
+      "text": "rounder than ours. Ours were the egg-shaped ones. And remember the measuring tool from the start? It said the camera is almost still 80% of the"
+    },
+    {
+      "start": 573.8,
+      "end": 586.1,
+      "speaker": "Speaker 1",
+      "text": "time. It's not. The camera is moving in 65% of the frames, slowly pushing in. The tool just couldn't see moves that slow. And this is exactly the part other"
+    },
+    {
+      "start": 583.5,
+      "end": 596.5,
+      "speaker": "Speaker 1",
+      "text": "tutorials skip. I found only two other tutorials on this style. One sells it inside an app, $67 a month or $97 for everything. The other one gives you a"
+    },
+    {
+      "start": 594.2,
+      "end": 605.5,
+      "speaker": "Speaker 1",
+      "text": "few prompts, and it says your first results might not look as clean. So, here's how you can get mine. Everything from this video, every rule, and every"
+    },
+    {
+      "start": 602.8,
+      "end": 614.4,
+      "speaker": "Speaker 1",
+      "text": "fix I saved as one skill for Claude, and I'm giving it away fully free on my GitHub. You get the whole repository with 5,000 images. The link is in the"
+    },
+    {
+      "start": 612.7,
+      "end": 622.6,
+      "speaker": "Speaker 1",
+      "text": "description. So you don't have to do anything. Just install it and start making videos. Everything is already set up, so the output should be as polished"
+    },
+    {
+      "start": 620.8,
+      "end": 630.2,
+      "speaker": "Speaker 1",
+      "text": "as it gets. And I'm going to keep uploading new things there. I'll keep updating it and making it better, and you get all of that for free. And here's"
+    },
+    {
+      "start": 628.3,
+      "end": 639.4,
+      "speaker": "Speaker 1",
+      "text": "one more thing. I'm making a video on it tomorrow. This realistic 3D video. As you can see, I made it. That's my name on it. Here's something wild. Pull every"
+    },
+    {
+      "start": 637.5,
+      "end": 648.4,
+      "speaker": "Speaker 1",
+      "text": "blood vessel out of your body and lay them in one straight line. Most people guess it would reach across a football field. Not even close. Your body hides"
+    },
+    {
+      "start": 646.1,
+      "end": 655.8,
+      "speaker": "Speaker 1",
+      "text": "billions of microscopic tubes branching through every muscle, every organ, even your bones. [music] Lay them all out and the line would"
+    },
+    {
+      "start": 653.2,
+      "end": 664.3,
+      "speaker": "Speaker 1",
+      "text": "leave your city, cross entire countries, stretch over oceans, and keep on going. [music] Scientists estimate about 100,000 km. That's enough to wrap around"
+    },
+    {
+      "start": 662.4,
+      "end": 673.0,
+      "speaker": "Speaker 1",
+      "text": "the whole earth roughly two and a half times. Just so you know, I've never seen anything like this made with AI. Other people have made this style with Claude,"
+    },
+    {
+      "start": 670.9,
+      "end": 681.3,
+      "speaker": "Speaker 1",
+      "text": "but not like this. I looked and I couldn't find a single tutorial that gets this close. If this showed up on your feed, you'd never guess AI touched"
+    },
+    {
+      "start": 679.1,
+      "end": 689.0,
+      "speaker": "Speaker 1",
+      "text": "it. In that video, I'll show you exactly how I made it. How to animate a realistic face with an open source AI model. How to rig the character for free"
+    },
+    {
+      "start": 687.4,
+      "end": 698.6,
+      "speaker": "Speaker 1",
+      "text": "on your own computer. How to make the world look real. How to cut the render from 7 and 1/2 hours to 1 hour. And how to render it smaller, then upscale it so"
+    },
+    {
+      "start": 696.4,
+      "end": 705.8,
+      "speaker": "Speaker 1",
+      "text": "it renders as fast as it gets. You can find the skill and everything in the description. The link to the GitHub repository is right there, completely"
+    },
+    {
+      "start": 704.0,
+      "end": 713.2,
+      "speaker": "Speaker 1",
+      "text": "free. That's all for today. Make sure to subscribe and like. And with this type of workflow, you can pretty much clone any style. Bye."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): side-by-side comparison of reference short and creator's version"
+    },
+    {
+      "timestamp": "02:36 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): 2D characters in a 3D, ink-outlined world described"
+    },
+    {
+      "timestamp": "05:44 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): Three.js town/bridge scene with marching soldiers"
+    },
+    {
+      "timestamp": "08:35 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): frame comparisons of original vs recreation for agent findings"
+    }
+  ]
+}

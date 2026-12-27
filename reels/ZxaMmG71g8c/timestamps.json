@@ -1,0 +1,355 @@
+{
+  "reel_id": "ZxaMmG71g8c",
+  "duration_seconds": 471,
+  "transcript_segments": [
+    {
+      "start": 0.4,
+      "end": 11.0,
+      "speaker": "Speaker 1",
+      "text": "Claude can make these incredible 3D animations, and it's really easy to do across tons of different styles. I'll show you exactly how you can make them"
+    },
+    {
+      "start": 8.7,
+      "end": 21.0,
+      "speaker": "Speaker 1",
+      "text": "for yourself. It blows my mind how simple this is to do now. And to make it even easier, I actually created a huge free database with 37 copy-paste prompts"
+    },
+    {
+      "start": 18.9,
+      "end": 28.1,
+      "speaker": "Speaker 1",
+      "text": "for different styles, plus the option to add a transcript where it will sync up perfectly to a voiceover. I'll show that, but I want to show you how to"
+    },
+    {
+      "start": 26.3,
+      "end": 37.6,
+      "speaker": "Speaker 1",
+      "text": "create them from scratch without it first. I want to start with a quick explanation of how these work. A lot of the people"
+    },
+    {
+      "start": 35.4,
+      "end": 46.6,
+      "speaker": "Speaker 1",
+      "text": "who decided to click on this probably saw my last Claude motion graphics video where I showed the technique of Claude drawing animations frame by frame with"
+    },
+    {
+      "start": 44.3,
+      "end": 54.6,
+      "speaker": "Speaker 1",
+      "text": "JavaScript. I showed that across a bunch of styles, too. Those are really cool, but this is a different approach using Three.js. You don't need to understand"
+    },
+    {
+      "start": 52.7,
+      "end": 63.4,
+      "speaker": "Speaker 1",
+      "text": "it to make these, but I always like to learn what's going on. Three.js is a free library written in JavaScript that makes it easier to create 3D animations"
+    },
+    {
+      "start": 61.6,
+      "end": 73.3,
+      "speaker": "Speaker 1",
+      "text": "and graphics on the web. With the JavaScript 2D version I covered last time, the browser gives the code a flat blank rectangle and some drawing"
+    },
+    {
+      "start": 71.0,
+      "end": 82.6,
+      "speaker": "Speaker 1",
+      "text": "commands. Then every frame gets painted from scratch like an animator drawing each cell. And if I want something to look 3D, the code has to fake it. It"
+    },
+    {
+      "start": 80.0,
+      "end": 90.7,
+      "speaker": "Speaker 1",
+      "text": "will draw the three faces of a cube as flat shapes, and it'll shade one a little darker and paint a shadow underneath. With Three.js, the code"
+    },
+    {
+      "start": 88.4,
+      "end": 100.5,
+      "speaker": "Speaker 1",
+      "text": "doesn't draw things, it describes a world. Like here's a box this size made of matte clay. Here's a lamp. Here is a camera with this lens. Then Three.js"
+    },
+    {
+      "start": 98.4,
+      "end": 109.0,
+      "speaker": "Speaker 1",
+      "text": "works out what the camera would actually see. So it knows which surfaces catch the light, which parts of the scene are in shadow, and what's out of focus. Then"
+    },
+    {
+      "start": 106.7,
+      "end": 117.1,
+      "speaker": "Speaker 1",
+      "text": "to animate, it moves the objects or moves the camera around and films the scene. So the shadows and the reflections and the depth all come from"
+    },
+    {
+      "start": 115.2,
+      "end": 126.39,
+      "speaker": "Speaker 1",
+      "text": "the scene itself instead of being painted in. It's similar to what you do in Blender, not the same. And maybe I'll make a separate video on that, but I'm"
+    },
+    {
+      "start": 123.59,
+      "end": 137.89,
+      "speaker": "Speaker 1",
+      "text": "focusing on Three.js here. It's a really adaptable approach. To make one of these, just tell Claude what to use and describe your scene. Use"
+    },
+    {
+      "start": 134.89,
+      "end": 147.09,
+      "speaker": "Speaker 1",
+      "text": "Three.js to make a 15-second animated explainer on how closed-loop cooling works in a data center. I just send that off and now Claude's going to write the"
+    },
+    {
+      "start": 144.29,
+      "end": 155.79,
+      "speaker": "Speaker 1",
+      "text": "code that builds the whole scene in 3D. It will set up the lights and a camera, then animate it to tell the story. That took about 12 minutes since I had it on"
+    },
+    {
+      "start": 153.49,
+      "end": 165.09,
+      "speaker": "Speaker 1",
+      "text": "Fable with high effort, but here's what came back. That looks really solid and does a great job of getting across the information."
+    },
+    {
+      "start": 162.49,
+      "end": 172.49,
+      "speaker": "Speaker 1",
+      "text": "So it's easy as that to generate these. This one didn't have sound effects, but you can ask it to create them and it will. It just adds a little bit to the"
+    },
+    {
+      "start": 170.19,
+      "end": 180.89,
+      "speaker": "Speaker 1",
+      "text": "generation time. But this one doesn't have a particularly unique style because I didn't specify any of the aesthetics. So it could look much better than this."
+    },
+    {
+      "start": 179.19,
+      "end": 189.39,
+      "speaker": "Speaker 1",
+      "text": "You can add all sorts of things to your prompts to guide it towards different aesthetics and explain the style you want. Or I already sent Claude off to"
+    },
+    {
+      "start": 187.39,
+      "end": 199.29,
+      "speaker": "Speaker 1",
+      "text": "build out a bunch of different styles and make demo videos for each. And I sent Fable 5.2 off on that project. It used up a bunch of tokens so that you"
+    },
+    {
+      "start": 196.69,
+      "end": 207.49,
+      "speaker": "Speaker 1",
+      "text": "don't have to. I've added it all to a 3D style atlas where you can just open one, enter your topic, click to copy the prompt, then paste it in and you're good"
+    },
+    {
+      "start": 205.49,
+      "end": 214.19,
+      "speaker": "Speaker 1",
+      "text": "to go. It saves a lot of tokens when Claude has already built all the components of a style out like this rather than creating it all from"
+    },
+    {
+      "start": 212.09,
+      "end": 222.09,
+      "speaker": "Speaker 1",
+      "text": "scratch. And these also include a whole JavaScript-based sound effects library so it can do all the sound design natively as well. I added a ton of"
+    },
+    {
+      "start": 220.19,
+      "end": 230.59,
+      "speaker": "Speaker 1",
+      "text": "really cool styles in here. Some are adaptable to any scene. Some are a little more specific. There's a couple that work best as title screens, but"
+    },
+    {
+      "start": 228.29,
+      "end": 238.59,
+      "speaker": "Speaker 1",
+      "text": "there's 37 total right now. You can access this for free at the first link in the description. I'll create something with this low poly style that"
+    },
+    {
+      "start": 236.19,
+      "end": 245.89,
+      "speaker": "Speaker 1",
+      "text": "has a demo video of the water cycle. Looks awesome. Now I'm going to try something different. How about how volcanoes work?"
+    },
+    {
+      "start": 244.69,
+      "end": 256.49,
+      "speaker": "Speaker 1",
+      "text": "And there is the option to add a voiceover. I'll show that in a minute. But for this one, that's all I need to enter. Then I click copy prompt,"
+    },
+    {
+      "start": 252.69,
+      "end": 259.59,
+      "speaker": "Speaker 1",
+      "text": "paste it into Claude, and hit send. Here's what came back."
+    },
+    {
+      "start": 268.49,
+      "end": 279.49,
+      "speaker": "Speaker 1",
+      "text": "It [music] used that same low poly style but to describe how volcanoes work, and it looks awesome. Then I could reuse this same style for different animations"
+    },
+    {
+      "start": 277.49,
+      "end": 287.99,
+      "speaker": "Speaker 1",
+      "text": "across one video so it all stays cohesive. And the reason it can do all this smoothly and consistently is it includes all the code to create it"
+    },
+    {
+      "start": 285.89,
+      "end": 296.59,
+      "speaker": "Speaker 1",
+      "text": "within the prompt you copy. So it's a super long prompt, but you don't even have to look at it. And from here, since it's all code, it's really easy to make"
+    },
+    {
+      "start": 294.39,
+      "end": 304.69,
+      "speaker": "Speaker 1",
+      "text": "any change you want to what unfolds in the scene or to fix any errors or to change the style. You can adapt any of these styles more to what you want to"
+    },
+    {
+      "start": 302.89,
+      "end": 313.29,
+      "speaker": "Speaker 1",
+      "text": "use them for, like using your brand's colors or including recurring objects or characters. If you do modify it, once you're done iterating to a new style you"
+    },
+    {
+      "start": 311.29,
+      "end": 322.09,
+      "speaker": "Speaker 1",
+      "text": "like, ask Claude to turn that into a skill. Then you can just call that skill rather than coming back to the style atlas every time you need it."
+    },
+    {
+      "start": 320.3,
+      "end": 329.69,
+      "speaker": "Speaker 1",
+      "text": "[music] So now I'll show you how to use this if you have a voiceover. Instead of recording one myself, I'm going to jump"
+    },
+    {
+      "start": 327.09,
+      "end": 339.09,
+      "speaker": "Speaker 1",
+      "text": "into Google AI Studio. Just go to the model selection on the right, hit audio, then Gemini 3.8 Flash text-to-speech. Then paste in my script, and I'll just"
+    },
+    {
+      "start": 337.19,
+      "end": 347.09,
+      "speaker": "Speaker 1",
+      "text": "use their default voice option, but there's a ton of really natural sounding voice options. I will switch it over to narration for the style though and have"
+    },
+    {
+      "start": 345.29,
+      "end": 355.99,
+      "speaker": "Speaker 1",
+      "text": "it generate. That only takes a second, so I will download the results. Then I can drop that into Claude and ask for an SRT transcript from my audio. It will go"
+    },
+    {
+      "start": 354.09,
+      "end": 361.19,
+      "speaker": "Speaker 1",
+      "text": "off and analyze it. Might take a minute, but then it gives me back the transcript with timestamps. And this has the timing"
+    },
+    {
+      "start": 359.49,
+      "end": 369.1,
+      "speaker": "Speaker 1",
+      "text": "of each line because that will work for what I'm making. You can have it get more granular all the way down to the word-by-word timings if you need. Then I"
+    },
+    {
+      "start": 366.8,
+      "end": 378.3,
+      "speaker": "Speaker 1",
+      "text": "will come back to the Style Atlas. I'll try this paper pop-up style. I'll switch over to with voice over and my topic will be a short history of talking to"
+    },
+    {
+      "start": 376.39,
+      "end": 388.19,
+      "speaker": "Speaker 1",
+      "text": "computers. Then I paste in the transcript Claude gave me. Copy the prompt. I'll open a new chat and paste it in. Then I'm good to go."
+    },
+    {
+      "start": 385.89,
+      "end": 396.0,
+      "speaker": "Speaker 1",
+      "text": "That came back. Now there's an option to upload the voice over I have. So I just select that. Then here is the final result."
+    },
+    {
+      "start": 393.5,
+      "end": 408.19,
+      "speaker": "Speaker 1",
+      "text": ">> To talk to the first computers, you punched holes in cards and fed them in. Then came the keyboard. You could type, but only in the computer's own language."
+    },
+    {
+      "start": 405.89,
+      "end": 418.5,
+      "speaker": "Speaker 1",
+      "text": "Then the mouse and you could simply point at what you wanted. Then touch screens put all of it under your thumb. And now"
+    },
+    {
+      "start": 416.0,
+      "end": 427.89,
+      "speaker": "Speaker 1",
+      "text": "you just say what you want in plain English. >> That worked perfectly. And there are so many more really cool styles in the"
+    },
+    {
+      "start": 426.5,
+      "end": 433.7,
+      "speaker": "Speaker 1",
+      "text": "Style Atlas. I've been messing around with a lot of these. I could keep showing examples, but that's probably good to get it across. You can go play"
+    },
+    {
+      "start": 432.0,
+      "end": 440.69,
+      "speaker": "Speaker 1",
+      "text": "around with it for yourself. Just browse through and check them out until you find one you like. Again, that is free at the first link in the description."
+    },
+    {
+      "start": 438.8,
+      "end": 448.8,
+      "speaker": "Speaker 1",
+      "text": "And if you already have a free Futurepedia account, you can actually just go to the resources section of the site then all the resources we make are"
+    },
+    {
+      "start": 446.89,
+      "end": 456.3,
+      "speaker": "Speaker 1",
+      "text": "right there. And there's a ton of other awesome stuff on the site. We released a completely revamped version recently. It's all free, but creating an account"
+    },
+    {
+      "start": 454.5,
+      "end": 464.39,
+      "speaker": "Speaker 1",
+      "text": "gives you access to a bunch of other features and the ability to save things plus all our resources and things like that. And I'm doing a bunch of testing"
+    },
+    {
+      "start": 462.5,
+      "end": 472.8,
+      "speaker": "Speaker 1",
+      "text": "of different animation techniques and across different models to see which is best at what. I'll be making more videos on the results. Subscribe for that and"
+    },
+    {
+      "start": 470.0,
+      "end": 472.8,
+      "speaker": "Speaker 1",
+      "text": "I'll see you in the next one."
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:54 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): 3D explainer styles montage described"
+    },
+    {
+      "timestamp": "02:35 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): closed-loop cooling 3D scene result"
+    },
+    {
+      "timestamp": "04:16 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): low-poly volcano animation"
+    },
+    {
+      "timestamp": "06:32 (approximate, from caption/description cues)",
+      "observation": "Approximate, inferred only from caption/description cues (no frames inspected): paper pop-up style synced to voiceover"
+    }
+  ]
+}

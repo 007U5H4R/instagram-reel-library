@@ -1,0 +1,46 @@
+{
+  "reel_id": "ZFMkX0WAiC4",
+  "source_url": "https://www.youtube.com/watch?v=ZFMkX0WAiC4",
+  "title": "This one trick makes Claude disgustingly good at app design",
+  "category": "design-ui-ux",
+  "summary": "Wyatt Feaster (782s) A/Bs Claude app design with and without the Mobbin MCP server: same invite-flow prompt for a fitness app, generic 'AI slop' without references vs a cleaner, trust-aware flow when Claude can pull from 620,000 shipped-app screens — provided it references only one design style.",
+  "tags": [
+    "claude",
+    "mobbin",
+    "mcp",
+    "app-design",
+    "figma",
+    "prd",
+    "design-references",
+    "ux-patterns"
+  ],
+  "notes": "",
+  "creator_username": "wyattfeaster",
+  "caption": "Summary (not verbatim): Captions: baseline invite flow (from a Claude-written PRD, generated in Figma with auto-layout/frames) looks like every AI app — single-colour gradient, placeholder blocks. Then fresh chat, same prompt, Mobbin MCP connected (paid; sponsor, 20% link in description), with the key instruction to reference other apps' invite flows but generate in only ONE design style. Claude pulls real references (Hevy/Health Mate/Future Pro/Fitbit-type flows as captioned), works 10-15 min, returns a cleaner flow: invite, custom message (anti-spam trust), QR code, share sheet, invite-sent toast, invitee status, accept flow, joined notification. Adding real profile photos instead of initials further lifts polish (Claude can't generate images in this setup). Two takeaways: connect Mobbin MCP; reference one style only.",
+  "published_at": "2026-11-23",
+  "duration_seconds": 782,
+  "audio_info": null,
+  "metrics": {
+    "view_count": 52635,
+    "like_count": 843,
+    "comment_count": 18
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded)",
+  "transcription_provider": "youtube-auto-captions en-orig",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T09:50:37+00:00",
+  "provenance": {
+    "platform": "youtube",
+    "format": "video",
+    "channel": "Wyatt Feaster",
+    "description": "summarized, not verbatim",
+    "frames": "none committed; visual observations from title/description/caption cues, approximate",
+    "transcript_timestamps": "auto-caption timings"
+  },
+  "schema_version": 1,
+  "platform": "youtube",
+  "video_id": "ZFMkX0WAiC4",
+  "format": "video",
+  "creator_name": "Wyatt Feaster"
+}

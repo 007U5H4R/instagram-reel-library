@@ -1,6 +1,296 @@
 {
   "reels": [
     {
+      "reel_id": "OtbLL6OBNE4",
+      "title": "How to Make Viral Animated Shorts Using Claude (Full Workflow)",
+      "creator_username": "mr_omix",
+      "source_url": "https://www.youtube.com/watch?v=OtbLL6OBNE4",
+      "published_at": "2026-11-01",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "marketing-content",
+      "summary": "Mr omi (712s) reverse-engineers a viral 2D-characters-in-3D-world shorts style by having Claude measure 20 reference shorts frame-by-frame, then builds an original bridge story in Three.js/Remotion and uses a 12-agent team to close the quality gap.",
+      "tags": [
+        "claude",
+        "animated-shorts",
+        "threejs",
+        "remotion",
+        "style-bible",
+        "multi-agent",
+        "short-form-video",
+        "frame-analysis"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/OtbLL6OBNE4/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "PQucl9LBAQ8",
+      "title": "9 UI animation libraries designers should know",
+      "creator_username": "griffinwdesigns",
+      "source_url": "https://www.youtube.com/watch?v=PQucl9LBAQ8",
+      "published_at": "2026-12-11",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "design-ui-ux",
+      "summary": "Griffin Wooldridge (44s) lists nine UI animation libraries by use case, from hero sections and voice orbs to AI chat interfaces and dashboard charts, with links gated behind commenting 'MOTION'.",
+      "tags": [
+        "ui-animation",
+        "design-libraries",
+        "react",
+        "micro-interactions",
+        "ai-chat-ui",
+        "dashboards",
+        "landing-pages"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/PQucl9LBAQ8/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "RaGn-CAHCPo",
+      "title": "Bookmark this if you're learning AI motion design",
+      "creator_username": "100xEngineers",
+      "source_url": "https://www.youtube.com/watch?v=RaGn-CAHCPo",
+      "published_at": "2026-10-20",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "design-ui-ux",
+      "summary": "100x Engineers (42s) showcases Prompt Motion, described as a gallery of 200+ motion graphics made with Claude Opus 5.5 where each example is paired with the prompt or skill that created it.",
+      "tags": [
+        "ai-motion-design",
+        "prompt-motion",
+        "claude-opus",
+        "motion-graphics",
+        "prompt-library",
+        "design-inspiration"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/RaGn-CAHCPo/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "UUVVz6AmLn4",
+      "title": "You can tell when something's written by AI. One line in Claude's settings makes it write like a real human",
+      "creator_username": "allenbuttsai",
+      "source_url": "https://www.youtube.com/watch?v=UUVVz6AmLn4",
+      "published_at": "2026-12-17",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "ai-models-tools",
+      "summary": "Allen Butts (28s) gives a Claude custom-instructions prompt intended to make output sound like a natural human: professional, conversational, no buzzwords/jargon/em dashes, never like a press release.",
+      "tags": [
+        "claude",
+        "ai-writing",
+        "custom-instructions",
+        "prompting",
+        "tone-of-voice",
+        "copywriting"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/UUVVz6AmLn4/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "ZFMkX0WAiC4",
+      "title": "This one trick makes Claude disgustingly good at app design",
+      "creator_username": "wyattfeaster",
+      "source_url": "https://www.youtube.com/watch?v=ZFMkX0WAiC4",
+      "published_at": "2026-11-23",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "design-ui-ux",
+      "summary": "Wyatt Feaster (782s) A/Bs Claude app design with and without the Mobbin MCP server: same invite-flow prompt for a fitness app, generic 'AI slop' without references vs a cleaner, trust-aware flow when Claude can pull from 620,000 shipped-app screens — provided it references only one design style.",
+      "tags": [
+        "claude",
+        "mobbin",
+        "mcp",
+        "app-design",
+        "figma",
+        "prd",
+        "design-references",
+        "ux-patterns"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/ZFMkX0WAiC4/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "ZxaMmG71g8c",
+      "title": "Claude Makes 3D Animations Easy Now",
+      "creator_username": "futurepedia_io",
+      "source_url": "https://www.youtube.com/watch?v=ZxaMmG71g8c",
+      "published_at": "2026-11-12",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "3d-rendering",
+      "summary": "Futurepedia (471s) explains Claude 3D animation via Three.js — describing a lit 3D world rather than painting 2D frames — then demos a one-prompt explainer, a free 37-style copy-paste Style Atlas with built-in sound effects, and a voiceover-synced variant using an SRT transcript.",
+      "tags": [
+        "claude",
+        "threejs",
+        "3d-animation",
+        "explainer-video",
+        "style-atlas",
+        "voiceover-sync",
+        "sound-design"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/ZxaMmG71g8c/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "ag5ziGt4NR8",
+      "title": "Designing with AI? Save this",
+      "creator_username": "charles.unemployed",
+      "source_url": "https://www.youtube.com/watch?v=ag5ziGt4NR8",
+      "published_at": "2026-12-12",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "design-ui-ux",
+      "summary": "Charles Liu (41s) lists seven design resources for AI-assisted design: Archetype (font inspo by use case/vibe), Screen Design (mobile screens/onboarding), Iconly (900+ icons), Venture.dev (pre-made interactive UI component code), Collect UI (inspiration catalogue), Motion Sites (premium UI interactions), Inspora (social-media design inspo).",
+      "tags": [
+        "design-resources",
+        "ai-design",
+        "typography",
+        "icons",
+        "ui-inspiration",
+        "onboarding",
+        "design-tools"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/ag5ziGt4NR8/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "aq-qxoXvpes",
+      "title": "Turn Any Image into a 3D Model with AI",
+      "creator_username": "Itssssss_Jack",
+      "source_url": "https://www.youtube.com/watch?v=aq-qxoXvpes",
+      "published_at": "2026-11-25",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "3d-rendering",
+      "summary": "Jack Roberts (37s) demos Cutaway, a free Claude skill (GitHub link in description): upload an image, type /cutaway, Claude builds every part in code, checks the build against the picture, and after still approval films an exploded teardown/reassembly with sound effects.",
+      "tags": [
+        "claude-code",
+        "cutaway",
+        "image-to-3d",
+        "claude-skill",
+        "teardown-video",
+        "blender-alternative"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/aq-qxoXvpes/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "cDb-wPq0Iyk",
+      "title": "Claude Opus 5.5: How To Make Motion Graphics",
+      "creator_username": "RourkeHeath",
+      "source_url": "https://www.youtube.com/watch?v=cDb-wPq0Iyk",
+      "published_at": "2026-11-06",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "marketing-content",
+      "summary": "Rourke (1078s) teaches Claude motion graphics in three levels — prompt-only app ads, plus AI voiceover/music connectors, plus Claude driving Blender for cinematic 3D product ads — all on one four-step loop: ingredients, approved numbered storyboard, build, then sound/music/voiceover.",
+      "tags": [
+        "claude",
+        "motion-graphics",
+        "saas-animation",
+        "blender",
+        "storyboard",
+        "elevenlabs",
+        "suno",
+        "product-ads"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/cDb-wPq0Iyk/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
+      "reel_id": "coR_heX82LI",
+      "title": "Why everyone is talking about FlightDeck #claude #ai #coding",
+      "creator_username": "DIYSmartCode",
+      "source_url": "https://www.youtube.com/watch?v=coR_heX82LI",
+      "published_at": "2026-10-23",
+      "processed_at": "2026-12-27T09:50:37+00:00",
+      "category": "ai-agents",
+      "summary": "DIY Smart Code (131s) reviews FlightDeck, a third-party Claude Code mod loaded for one session via --plugin-dir: a right-docked pane showing main-loop model/effort/permissions/context/cost/limits, subagent swimlanes, and a per-permission-check gate strip — audited by five subagents, with explicit limits on what it only infers.",
+      "tags": [
+        "claude-code",
+        "flightdeck",
+        "subagents",
+        "observability",
+        "permissions",
+        "auto-mode",
+        "developer-tools"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/coR_heX82LI/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "9289-uJnAwQ",
       "title": "Three videos for people building with AI",
       "creator_username": "ShareeficoClips",
@@ -1049,5 +1339,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:50:27+00:00"
+  "updated_at": "2026-12-27T09:50:37+00:00"
 }

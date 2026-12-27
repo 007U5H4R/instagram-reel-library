@@ -4,9 +4,10 @@ Light a scene from a high-dynamic-range environment image for coherent reflectio
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: scene render → output: coherent environmental light
-- **Technologies (named in source reels only):** claude, three.js
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 80
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** hdri
 
 ## Source reels (1)

@@ -4,9 +4,10 @@ Animated character living on the desktop prompting breaks/focus.
 
 - **Domain:** other
 - **Mechanism:** trigger: idle time → output: ambient wellness nudges
-- **Technologies (named in source reels only):** none named
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 80
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** desk buddy, desktop companion, desk-setup
 
 ## Source reels (2)

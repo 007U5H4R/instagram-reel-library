@@ -4,14 +4,13 @@ Route everyday work to cheaper/faster models, escalating hard calls to stronger 
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: task execution → output: lower cost, kept quality
-- **Technologies (named in source reels only):** chatgpt, claude, claude code, elevenlabs, remotion
+- **Technologies (evidence-passage level only):** claude code
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** model routing, advisor, opus as, sonnet as the main, haiku for
 
-## Source reels (4)
+## Source reels (2)
 
-- [5f6LW1V72Do](../../../reels/5f6LW1V72Do/analysis.md)
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
-- [coR_heX82LI](../../../reels/coR_heX82LI/analysis.md)
 - [i9fcB987iH0](../../../reels/i9fcB987iH0/analysis.md)

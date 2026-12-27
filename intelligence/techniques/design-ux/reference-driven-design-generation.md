@@ -4,13 +4,12 @@ Ground AI design generation in shipped-app reference screens to avoid generic ou
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: design prompt → output: non-generic UI output
-- **Technologies (named in source reels only):** chatgpt, claude, figma, higgsfield
+- **Technologies (evidence-passage level only):** mobbin
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** mentioned {'demonstrated': 0, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 40 (best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** mobbin, design references, reference screens, screen design
 
-## Source reels (3)
+## Source reels (1)
 
 - [ZFMkX0WAiC4](../../../reels/ZFMkX0WAiC4/analysis.md)
-- [ag5ziGt4NR8](../../../reels/ag5ziGt4NR8/analysis.md)
-- [t0-chnMIDQM](../../../reels/t0-chnMIDQM/analysis.md)

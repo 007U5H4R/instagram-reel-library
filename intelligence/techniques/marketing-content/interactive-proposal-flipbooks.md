@@ -4,13 +4,12 @@ Turn PDF proposals into trackable interactive flipbooks with embedded media/form
 
 - **Domain:** marketing-content
 - **Mechanism:** trigger: send proposal → output: measured client engagement
-- **Technologies (named in source reels only):** anime.js, babylon.js, claude, claude code, gsap, lenis, lottie, p5.js, pixijs, react, react three fiber, rive
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 88
-- **Aliases:** flipbook, flipsnack, proposal
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
+- **Aliases:** flipbook, flipsnack
 
-## Source reels (3)
+## Source reels (1)
 
-- [DgaprhGxfsr](../../../reels/DgaprhGxfsr/analysis.md)
-- [gN6wl-OX8-Q](../../../reels/gN6wl-OX8-Q/analysis.md)
 - [lI1MSx8LlLM](../../../reels/lI1MSx8LlLM/analysis.md)

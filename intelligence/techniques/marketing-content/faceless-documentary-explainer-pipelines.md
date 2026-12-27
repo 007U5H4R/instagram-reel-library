@@ -4,14 +4,15 @@ End-to-end pipeline: research, script, voiceover, code visuals, assembly for fac
 
 - **Domain:** marketing-content
 - **Mechanism:** trigger: topic input → output: finished explainer video
-- **Technologies (named in source reels only):** chatgpt, claude, claude code, elevenlabs, gemini
+- **Technologies (evidence-passage level only):** claude, claude code, elevenlabs, gemini, python
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 2, 'unknown': 0} · **Confidence:** 60 (best evidence inferred; 0/4 sources demonstrated, 2 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** documentary, faceless, explainer video, master prompt
 
 ## Source reels (4)
 
-- [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)
+- [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
 - [kEXtgrjOxlM](../../../reels/kEXtgrjOxlM/analysis.md)
 - [vbNXhtxBNUc](../../../reels/vbNXhtxBNUc/analysis.md)
 - [wRQjaZg6RKk](../../../reels/wRQjaZg6RKk/analysis.md)

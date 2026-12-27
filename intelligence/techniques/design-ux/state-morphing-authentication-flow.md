@@ -4,9 +4,10 @@ Auth states (locked/checking/unlocked) shown as one morphing object rather than 
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: code entry → output: legible auth state
-- **Technologies (named in source reels only):** framer motion, react
+- **Technologies (evidence-passage level only):** framer motion, react
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** otp, padlock, locked → checking, unlocked
 
 ## Source reels (1)

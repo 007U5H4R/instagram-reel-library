@@ -4,21 +4,17 @@ Connect agents to external tools/data via MCP servers/connectors instead of besp
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: setup → output: agent access to tools/data
-- **Technologies (named in source reels only):** apify, blender, canvas, chatgpt, claude, claude code, composio, css, elevenlabs, figma, firecrawl, higgsfield
+- **Technologies (evidence-passage level only):** apify, claude, composio, figma, firecrawl, higgsfield, mobbin, perplexity, playwright, posthog
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 93
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 2, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/8 sources demonstrated, 2 mentioned-only; 8 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** mcp, connector, connectors
 
-## Source reels (13)
+## Source reels (8)
 
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
 - [6yzYmd2aMVM](../../../reels/6yzYmd2aMVM/analysis.md)
 - [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)
-- [DfybnbITXu0](../../../reels/DfybnbITXu0/analysis.md)
-- [Dfym_jPRnH7](../../../reels/Dfym_jPRnH7/analysis.md)
-- [DhQU2FijVt1](../../../reels/DhQU2FijVt1/analysis.md)
-- [DhZwbMQxax0](../../../reels/DhZwbMQxax0/analysis.md)
-- [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
 - [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
 - [ZFMkX0WAiC4](../../../reels/ZFMkX0WAiC4/analysis.md)
 - [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)

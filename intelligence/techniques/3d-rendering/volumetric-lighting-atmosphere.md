@@ -4,9 +4,10 @@ Visible light shafts/haze that give air depth.
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: scene render → output: atmospheric depth
-- **Technologies (named in source reels only):** blender, claude, claude code, three.js, webgl, yt-dlp
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 4, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** volumetric, atmosphere, fog
 
 ## Source reels (4)

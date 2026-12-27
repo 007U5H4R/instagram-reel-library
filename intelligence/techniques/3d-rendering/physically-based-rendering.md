@@ -4,9 +4,10 @@ Material/lighting model using surface maps so light responds plausibly to roughn
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: scene render → output: realistic surface response
-- **Technologies (named in source reels only):** blender, claude, claude code, three.js, webgl, yt-dlp
+- **Technologies (evidence-passage level only):** three.js
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 3/4 sources demonstrated, 0 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** physically based, pbr, normal map, roughness map
 
 ## Source reels (4)

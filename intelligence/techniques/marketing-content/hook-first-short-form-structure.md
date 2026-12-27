@@ -4,24 +4,12 @@ Open with a sharp hook/problem, demonstrate named levers, close with CTA.
 
 - **Domain:** marketing-content
 - **Mechanism:** trigger: video start → output: retained attention
-- **Technologies (named in source reels only):** blender, canvas, chatgpt, claude, claude code, composio, css, elevenlabs, ffmpeg, figma, firecrawl, lottie
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 93
-- **Aliases:** opening hook, hook-first, hook →
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
+- **Aliases:** hook-first, hook first, sharp hook, hook structure
 
-## Source reels (14)
+## Source reels (1)
 
-- [CX-8UwttDUc](../../../reels/CX-8UwttDUc/analysis.md)
-- [Dge0Yz6g7PZ](../../../reels/Dge0Yz6g7PZ/analysis.md)
-- [DhXnZ0qgwlm](../../../reels/DhXnZ0qgwlm/analysis.md)
-- [Dha4nHfovpc](../../../reels/Dha4nHfovpc/analysis.md)
-- [DhbFapateJF](../../../reels/DhbFapateJF/analysis.md)
-- [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)
-- [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
-- [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
 - [OtbLL6OBNE4](../../../reels/OtbLL6OBNE4/analysis.md)
-- [QrL8yWt7HMM](../../../reels/QrL8yWt7HMM/analysis.md)
-- [ZFMkX0WAiC4](../../../reels/ZFMkX0WAiC4/analysis.md)
-- [ag5ziGt4NR8](../../../reels/ag5ziGt4NR8/analysis.md)
-- [vOZ93oivUVQ](../../../reels/vOZ93oivUVQ/analysis.md)
-- [vbNXhtxBNUc](../../../reels/vbNXhtxBNUc/analysis.md)

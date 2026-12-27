@@ -4,12 +4,12 @@ Same word rendered in many named type treatments; typography as a selectable sty
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: style selection → output: distinct type identity
-- **Technologies (named in source reels only):** canvas, css, lottie
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** type style, typographic treatment, halftone, blackletter, reeded glass
 
-## Source reels (2)
+## Source reels (1)
 
 - [DhZwbMQxax0](../../../reels/DhZwbMQxax0/analysis.md)
-- [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)

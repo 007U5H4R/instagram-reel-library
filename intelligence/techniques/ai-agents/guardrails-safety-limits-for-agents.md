@@ -4,24 +4,14 @@ Explicit limits, permission checks and default-off risky capabilities for autono
 
 - **Domain:** ai-agents
 - **Mechanism:** trigger: agent setup → output: bounded autonomy
-- **Technologies (named in source reels only):** apify, chatgpt, claude, claude code, composio, elevenlabs, firecrawl, next.js, perplexity, playwright, posthog, react
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 93
-- **Aliases:** guardrail, safety, permissions
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/3 sources demonstrated, 1 mentioned-only; 3 independent source reels (capped contribution))
+- **Status:** discovered
+- **Aliases:** guardrail, safety, permissions, guardrails
 
-## Source reels (14)
+## Source reels (3)
 
-- [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
-- [6cSkyeH_jl4](../../../reels/6cSkyeH_jl4/analysis.md)
-- [6yzYmd2aMVM](../../../reels/6yzYmd2aMVM/analysis.md)
-- [9EV68rINQ48](../../../reels/9EV68rINQ48/analysis.md)
-- [Dg26UzwBxGW](../../../reels/Dg26UzwBxGW/analysis.md)
-- [DgsY_L_yGjK](../../../reels/DgsY_L_yGjK/analysis.md)
-- [DhH2XMYCUnW](../../../reels/DhH2XMYCUnW/analysis.md)
-- [DhLxAIrhddp](../../../reels/DhLxAIrhddp/analysis.md)
 - [DhOjdVPDbxu](../../../reels/DhOjdVPDbxu/analysis.md)
-- [DhQghd8CJpE](../../../reels/DhQghd8CJpE/analysis.md)
-- [DhVayFsq9ly](../../../reels/DhVayFsq9ly/analysis.md)
-- [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
 - [coR_heX82LI](../../../reels/coR_heX82LI/analysis.md)
-- [vbNXhtxBNUc](../../../reels/vbNXhtxBNUc/analysis.md)
+- [qzQT1K8Z0yM](../../../reels/qzQT1K8Z0yM/analysis.md)

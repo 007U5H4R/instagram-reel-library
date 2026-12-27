@@ -4,13 +4,13 @@ Glow on highlights plus filmic tone mapping/grade as a final image pass.
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: final render pass → output: cinematic finished image
-- **Technologies (named in source reels only):** blender, claude, claude code, three.js, webgl, yt-dlp
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** bloom, aces
 
-## Source reels (3)
+## Source reels (2)
 
-- [DhTZ5Gayl9F](../../../reels/DhTZ5Gayl9F/analysis.md)
 - [QrL8yWt7HMM](../../../reels/QrL8yWt7HMM/analysis.md)
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)

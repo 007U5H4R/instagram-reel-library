@@ -18,11 +18,15 @@
     "TECH-3D-008": [
       "PATTERN-3D-001"
     ],
-    "TECH-3D-009": [],
+    "TECH-3D-009": [
+      "PATTERN-UX-006"
+    ],
     "TECH-3D-010": [
       "PATTERN-3D-001"
     ],
-    "TECH-3D-011": [],
+    "TECH-3D-011": [
+      "PATTERN-UX-006"
+    ],
     "TECH-3D-012": [],
     "TECH-3D-013": [],
     "TECH-3D-014": [],
@@ -79,17 +83,21 @@
       "PATTERN-ANIM-002"
     ],
     "TECH-ANIM-004": [
-      "PATTERN-ANIM-001"
+      "PATTERN-ANIM-001",
+      "PATTERN-ANIM-003"
     ],
     "TECH-ANIM-005": [
-      "PATTERN-ANIM-001"
+      "PATTERN-ANIM-001",
+      "PATTERN-ANIM-003"
     ],
     "TECH-ANIM-006": [
       "PATTERN-AI-002",
       "PATTERN-AI-004",
       "PATTERN-ANIM-002"
     ],
-    "TECH-ANIM-007": [],
+    "TECH-ANIM-007": [
+      "PATTERN-ANIM-003"
+    ],
     "TECH-MK-001": [
       "PATTERN-MK-001"
     ],
@@ -97,13 +105,20 @@
       "PATTERN-MK-002"
     ],
     "TECH-MK-003": [],
-    "TECH-MK-004": [],
-    "TECH-MK-005": [
-      "PATTERN-MK-001"
+    "TECH-MK-004": [
+      "PATTERN-MK-003"
     ],
-    "TECH-MK-006": [],
+    "TECH-MK-005": [
+      "PATTERN-MK-001",
+      "PATTERN-MK-003"
+    ],
+    "TECH-MK-006": [
+      "PATTERN-ANIM-003"
+    ],
     "TECH-OT-001": [],
-    "TECH-OT-002": [],
+    "TECH-OT-002": [
+      "PATTERN-UX-007"
+    ],
     "TECH-OT-003": [],
     "TECH-UX-001": [
       "PATTERN-UX-002"
@@ -128,7 +143,8 @@
       "PATTERN-UX-004"
     ],
     "TECH-UX-008": [
-      "PATTERN-UX-002"
+      "PATTERN-UX-002",
+      "PATTERN-UX-006"
     ],
     "TECH-UX-009": [],
     "TECH-UX-010": [
@@ -148,7 +164,9 @@
     ],
     "TECH-UX-017": [],
     "TECH-UX-018": [],
-    "TECH-UX-019": [],
+    "TECH-UX-019": [
+      "PATTERN-MK-003"
+    ],
     "TECH-UX-020": [
       "PATTERN-UX-004"
     ],
@@ -158,9 +176,112 @@
     "TECH-UX-022": [
       "PATTERN-UX-005"
     ],
-    "TECH-UX-023": [],
+    "TECH-UX-023": [
+      "PATTERN-UX-007"
+    ],
     "TECH-UX-024": [
       "PATTERN-AI-004"
+    ]
+  },
+  "pattern_to_techniques": {
+    "PATTERN-3D-001": [
+      "TECH-3D-001",
+      "TECH-3D-002",
+      "TECH-3D-003",
+      "TECH-3D-004",
+      "TECH-3D-008",
+      "TECH-3D-010"
+    ],
+    "PATTERN-AG-001": [
+      "TECH-AI-008",
+      "TECH-AG-001",
+      "TECH-AG-004"
+    ],
+    "PATTERN-AI-001": [
+      "TECH-AI-001",
+      "TECH-AI-003",
+      "TECH-AI-010"
+    ],
+    "PATTERN-AI-002": [
+      "TECH-AI-002",
+      "TECH-AG-005",
+      "TECH-ANIM-006"
+    ],
+    "PATTERN-AI-003": [
+      "TECH-AG-003",
+      "TECH-AI-006",
+      "TECH-AG-006",
+      "TECH-AI-007"
+    ],
+    "PATTERN-AI-004": [
+      "TECH-UX-024",
+      "TECH-ANIM-006",
+      "TECH-AI-002"
+    ],
+    "PATTERN-ANIM-001": [
+      "TECH-ANIM-001",
+      "TECH-ANIM-004",
+      "TECH-ANIM-005"
+    ],
+    "PATTERN-ANIM-002": [
+      "TECH-ANIM-002",
+      "TECH-ANIM-003",
+      "TECH-ANIM-006"
+    ],
+    "PATTERN-ANIM-003": [
+      "TECH-ANIM-007",
+      "TECH-ANIM-004",
+      "TECH-ANIM-005",
+      "TECH-MK-006"
+    ],
+    "PATTERN-MK-001": [
+      "TECH-MK-001",
+      "TECH-MK-005"
+    ],
+    "PATTERN-MK-002": [
+      "TECH-MK-002",
+      "TECH-AI-003"
+    ],
+    "PATTERN-MK-003": [
+      "TECH-MK-005",
+      "TECH-UX-019",
+      "TECH-MK-004"
+    ],
+    "PATTERN-UX-001": [
+      "TECH-UX-003",
+      "TECH-UX-004",
+      "TECH-UX-006",
+      "TECH-UX-015",
+      "TECH-UX-007"
+    ],
+    "PATTERN-UX-002": [
+      "TECH-UX-001",
+      "TECH-UX-002",
+      "TECH-UX-008"
+    ],
+    "PATTERN-UX-003": [
+      "TECH-ANIM-002",
+      "TECH-UX-011",
+      "TECH-UX-010"
+    ],
+    "PATTERN-UX-004": [
+      "TECH-UX-016",
+      "TECH-UX-005",
+      "TECH-UX-007",
+      "TECH-UX-020"
+    ],
+    "PATTERN-UX-005": [
+      "TECH-UX-022",
+      "TECH-UX-021"
+    ],
+    "PATTERN-UX-006": [
+      "TECH-3D-009",
+      "TECH-UX-008",
+      "TECH-3D-011"
+    ],
+    "PATTERN-UX-007": [
+      "TECH-UX-023",
+      "TECH-OT-002"
     ]
   }
 }

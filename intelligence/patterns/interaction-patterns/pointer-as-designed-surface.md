@@ -2,14 +2,15 @@
 
 The cursor/pointer is treated as a designed feedback surface, not a default arrow.
 
-- **Status:** recurring · **Confidence:** 78 · **Evidence:** demonstrated
-- **Independent source reels:** 9
+- **Status:** recurring · **Confidence:** 58 · **Evidence:** demonstrated
+- **Independent source reels:** 9 · **Core reels (≥2 techniques):** 2 · **Dominant share:** 0.78
+- **Discovery:** existing-pattern-matching: 3 techniques, 9 independent reels, 2 core reels evidencing ≥2 techniques, dominant share 0.78.
 
 ## Supporting techniques
 
-- TECH-UX-001 Magnetic Cursor Interaction (3 reels)
-- TECH-UX-002 Cursor Trail & Pointer Effects (2 reels)
-- TECH-UX-008 Physics-Based UI Motion (8 reels)
+- TECH-UX-001
+- TECH-UX-002
+- TECH-UX-008
 
 ## Differences
 
@@ -21,8 +22,8 @@ The cursor/pointer is treated as a designed feedback surface, not a default arro
 - [Dge0Yz6g7PZ](../../../reels/Dge0Yz6g7PZ/analysis.md)
 - [DgiB6tJs5LE](../../../reels/DgiB6tJs5LE/analysis.md)
 - [Dgq1SwyiTUR](../../../reels/Dgq1SwyiTUR/analysis.md)
-- [DhB18uut7Kn](../../../reels/DhB18uut7Kn/analysis.md)
 - [DhQghd8CJpE](../../../reels/DhQghd8CJpE/analysis.md)
-- [DhSZ8pizkZl](../../../reels/DhSZ8pizkZl/analysis.md)
 - [DhUj0QZx38l](../../../reels/DhUj0QZx38l/analysis.md)
+- [H98apzTjz9U](../../../reels/H98apzTjz9U/analysis.md)
+- [PQucl9LBAQ8](../../../reels/PQucl9LBAQ8/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)

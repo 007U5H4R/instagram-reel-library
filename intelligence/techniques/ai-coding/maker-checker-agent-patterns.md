@@ -4,9 +4,10 @@ Separate generation from adversarial review (council/personas) to counter sycoph
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: decision point → output: checked output
-- **Technologies (named in source reels only):** claude, claude code
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 59 (best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** maker/checker, blind review, council, chairman, adversarial
 
 ## Source reels (2)

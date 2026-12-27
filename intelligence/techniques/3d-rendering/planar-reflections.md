@@ -4,9 +4,10 @@ Mirror-like reflection of the scene across a flat surface such as water or glass
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: scene render → output: mirrored surface reflection
-- **Technologies (named in source reels only):** claude, claude code, three.js, webgl, yt-dlp
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 80
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** planar reflection
 
 ## Source reels (2)

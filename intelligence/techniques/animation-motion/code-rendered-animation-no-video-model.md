@@ -4,9 +4,10 @@ Animation generated as code (Canvas/SVG/three.js/Remotion) and rendered, instead
 
 - **Domain:** animation-motion
 - **Mechanism:** trigger: prompt/script → output: deterministic animated video
-- **Technologies (named in source reels only):** canvas, chatgpt, claude, claude code, css, elevenlabs, ffmpeg, lottie, remotion, three.js
+- **Technologies (evidence-passage level only):** canvas, claude
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 93
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 2, 'unknown': 0} · **Confidence:** 79 (best evidence demonstrated; 1/5 sources demonstrated, 2 mentioned-only; 5 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** code-drawn, code animation, code-animated, rendered frame-by-frame, no video model, animation styles, all code
 
 ## Source reels (5)

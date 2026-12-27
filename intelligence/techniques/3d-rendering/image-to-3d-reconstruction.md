@@ -4,9 +4,10 @@ Build a 3D model/scene from a reference image, checking the build against the pi
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: image upload → output: editable 3D model
-- **Technologies (named in source reels only):** blender, claude, claude code, three.js
+- **Technologies (evidence-passage level only):** blender, claude
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 59 (best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** image-to-3d, image into a 3d, turn any image into a 3d, tripo
 
 ## Source reels (2)

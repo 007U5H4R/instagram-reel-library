@@ -4,13 +4,15 @@ Content animates as the user scrolls, pacing narrative reveal.
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: scroll position → output: progressive reveal
-- **Technologies (named in source reels only):** canvas, claude, claude code, webgl
+- **Technologies (evidence-passage level only):** claude code
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 2/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** scroll-triggered, scroll effect, pour scroll, scroll animation, scrollcraft
 
-## Source reels (3)
+## Source reels (4)
 
 - [9EV68rINQ48](../../../reels/9EV68rINQ48/analysis.md)
 - [Dg2GAkOh_MM](../../../reels/Dg2GAkOh_MM/analysis.md)
+- [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)
 - [mImbbszCjCI](../../../reels/mImbbszCjCI/analysis.md)

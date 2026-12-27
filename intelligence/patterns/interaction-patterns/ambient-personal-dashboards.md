@@ -2,13 +2,14 @@
 
 Habit/life dashboards use theme, world and gentle gamification to sustain daily return.
 
-- **Status:** recurring · **Confidence:** 84 · **Evidence:** demonstrated
-- **Independent source reels:** 12
+- **Status:** recurring · **Confidence:** 51 · **Evidence:** demonstrated
+- **Independent source reels:** 6 · **Core reels (≥2 techniques):** 0 · **Dominant share:** 0.67
+- **Discovery:** existing-pattern-matching: 2 techniques, 6 independent reels, 0 core reels evidencing ≥2 techniques, dominant share 0.67.
 
 ## Supporting techniques
 
-- TECH-UX-022 Themed Ambient Dashboards (8 reels)
-- TECH-UX-021 Dashboard Data Visualisation Patterns (5 reels)
+- TECH-UX-022
+- TECH-UX-021
 
 ## Differences
 
@@ -18,13 +19,7 @@ Habit/life dashboards use theme, world and gentle gamification to sustain daily 
 
 - [DfC09EUBJwJ](../../../reels/DfC09EUBJwJ/analysis.md)
 - [DghPd8WTK7o](../../../reels/DghPd8WTK7o/analysis.md)
-- [DhB18uut7Kn](../../../reels/DhB18uut7Kn/analysis.md)
-- [DhGoJJCqIb_](../../../reels/DhGoJJCqIb_/analysis.md)
-- [DhLxAIrhddp](../../../reels/DhLxAIrhddp/analysis.md)
-- [DhNUfQFxLMq](../../../reels/DhNUfQFxLMq/analysis.md)
 - [DhTZ5Gayl9F](../../../reels/DhTZ5Gayl9F/analysis.md)
-- [DhVayFsq9ly](../../../reels/DhVayFsq9ly/analysis.md)
 - [DhXnvnPBoR1](../../../reels/DhXnvnPBoR1/analysis.md)
-- [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
 - [H98apzTjz9U](../../../reels/H98apzTjz9U/analysis.md)
-- [t0-chnMIDQM](../../../reels/t0-chnMIDQM/analysis.md)
+- [PQucl9LBAQ8](../../../reels/PQucl9LBAQ8/analysis.md)

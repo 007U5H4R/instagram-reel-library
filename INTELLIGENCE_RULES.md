@@ -1,29 +1,76 @@
-# Intelligence Rules — source of truth
+# Intelligence Rules — source of truth (v2)
 
-## Pipeline (single, sequential; no agents/orchestration)
-Audit → Source inspection → Per-reel extraction → Normalisation → Pattern detection → Evidence validation → JSON+Markdown generation → Quality report. Stages: `python3 scripts/intelligence.py extract|normalise|patterns|validate|reports|all [--rebuild]`. Incremental: rerun `all` after adding a reel — stable IDs and full regeneration of derived files make reruns idempotent (no duplicate records); `--rebuild` is the same full regeneration after rule/schema changes.
+## Pipeline (sequential stages, independently runnable)
+`python3 scripts/intelligence.py audit|extract|normalise|patterns|validate|reports|all [--rebuild] [--only REEL_ID]`
+- `audit`: regenerate current-audit stats. Baseline v1 audit is preserved at
+  `intelligence/reports/audit/baseline-audit.md`.
+- `extract`: context-aware per-reel evidence → raw-extractions + manifest.
+  `--only REEL_ID` re-extracts one reel and merges, preserving all others;
+  unknown IDs error. Incremental ingest = `extract --only <id>` then
+  `normalise`, `patterns`, `validate`.
+- `normalise`: genuine stage over raw extractions (never re-extracts):
+  canonical records, attribution preserved, overlap review candidates.
+- `patterns`: Process A existing-pattern matching + Process B co-occurrence
+  discovery (edges ∩≥3 with lift≥3 or containment≥0.75, clustered, then
+  orchestrator-reviewed acceptances; unaccepted clusters stay pending-review).
+- `validate`: schema-enforcing gate; exit 1 on hard failures. Report separates
+  hard failures / warnings / human-review items / passed checks.
+- `reports`: validation + current audit regeneration. `all`: extract→normalise→patterns→validate.
+- `--rebuild`: deletes derived intelligence files (techniques/patterns Markdown,
+  taxonomy JSON except id-registry, raw/manifest) then regenerates. Audit
+  reports and the ID registry are preserved. Outputs are deterministic
+  (no timestamps); reruns are byte-idempotent and create no duplicates.
 
-## Extraction
-- Inputs per reel: analysis.md, visual_analysis.md, transcript.md, index metadata. Never transcript alone.
-- A technique is extracted only when a curated alias matches (word-boundary) in the reel's own files. Matched aliases are recorded as evidence.
-- Technologies are recorded only when named in that reel's files. Never infer a stack from an effect.
-- Evidence: `demonstrated` = matched in visual_analysis/analysis; `inferred` = matched only in title/summary/tags/transcript. Confidence 62 inferred / 80 demonstrated / 88 multi-alias demonstrated, +5 (cap 95) at ≥5 source reels.
+## Extraction & evidence
+- Sources: analysis §A–D, visual_analysis (caveat lines dropped), transcript,
+  index metadata. Analysis §E (fact verification) and §F (implementation
+  opportunities) are analyst commentary and are EXCLUDED as evidence.
+- Alias matches need context: generic aliases require a domain term in the
+  same sentence (ALIAS_GUARDS); negated occurrences ("no spring parameters",
+  "without installing any skills") are rejected. Plurals/variants match.
+- Evidence types: `demonstrated` = visual analysis or analysis §D technical
+  description; `inferred` = §B takeaways or mechanism-describing context;
+  `mentioned` = named in summary/structure/transcript/metadata only;
+  `unknown` = no surviving evidence. Every evidence record stores alias,
+  source file, section, context excerpt and passage-level technologies.
+- Technologies attach only when named within ±80 chars of the alias evidence.
+  Empty technology lists are valid. Never infer a stack from an effect.
+- Confidence reflects evidence quality (best type, demonstrated share,
+  mentioned penalty) with a capped source-count contribution and a written
+  reason. Frequency alone never inflates confidence.
 
 ## Naming, IDs, taxonomy
-- IDs: `TECH-{DOMAIN}-{NNN}`, `PATTERN-{DOMAIN}-{NNN}`, assigned in taxonomy definition order, never regenerated or reused.
-- Domains: design-ux, animation-motion, 3d-rendering, ai-coding, ai-agents, marketing-content, other.
-- Complexity: low|medium|high|very-high. Reusability: high|context-dependent|highly-specialised.
+- IDs `TECH-{DOMAIN}-{NNN}` / `PATTERN-{DOMAIN}-{NNN}` live in
+  `intelligence/taxonomy/id-registry.json` (name→ID), seeded from v1 and never
+  renumbered or reused. New records take the next free number per prefix.
+- Domains: design-ux, animation-motion, 3d-rendering, ai-coding, ai-agents,
+  marketing-content, other. Complexity low|medium|high|very-high;
+  reusability high|context-dependent|highly-specialised.
 
 ## Normalisation
-- Aliases map to one canonical technique only when mechanism/trigger/outcome match (curated in scripts/intelligence.py). Meaningful differences stay separate records. Consolidation retains every source reel, alias and evidence entry; nothing is discarded.
+Aliases consolidate only when mechanism/trigger/outcome are equivalent
+(curated definitions). Semantic-overlap pairs are emitted as review candidates
+in `intelligence/reports/normalisation/` and kept separate until human review.
+Consolidation retains every source reel, alias, evidence record and provenance.
+Records with no surviving evidence are flagged `needs-review`, never deleted.
 
 ## Patterns
-- A pattern needs ≥2 supporting techniques and ≥2 independent source reels (one reel never counts twice).
-- Status: emerging <6 source reels, recurring 6–14, strong ≥15. Candidates failing evidence are recorded as rejected, not published as patterns.
-- Every pattern states common principle, supporting techniques, source reels and meaningful differences.
+- Published patterns need ≥2 supporting techniques and ≥2 independent source
+  reels (one reel never counts twice). Status by independent sources:
+  emerging 2–5, recurring 6–14, strong ≥15 (frequency, not proof of value).
+- Every pattern reports core reels (≥2 supporting techniques), dominant share,
+  differences, evidence excerpts, discovery method and rationale. Confidence
+  is discounted for zero core / dominant share >0.75. Weak candidates are
+  stored as pending-review, not published.
 
 ## Validation (non-negotiable)
-Every technique ≥1 valid source; every pattern ≥2 independent sources; unique IDs; no broken references; valid JSON; demonstrated/inferred distinguishable; reruns create no duplicates. See intelligence/reports/pattern-detection/validation-report.md.
+Schemas in `intelligence/schemas/` are enforced by a dependency-free validator.
+Checks: schema compliance, unique IDs/names, source existence, pattern refs,
+relationships inverse, manifest/raw/technique reconciliation, evidence
+provenance, Markdown orphans, confidence ranges. Hard failures exit non-zero;
+warnings and human-review items are always reported, never concealed.
 
 ## Incomplete data & errors
-Reels with limited extraction / caption-only / no captions are processed but flagged `needs-review` in the processing manifest; their techniques carry the evidence actually present. Original reel files are never modified.
+Limited-extraction / caption-only / no-caption reels are flagged needs-review
+in the manifest and processed only on evidence present. Zero-technique reels
+are reported as warnings. Original files under `reels/` are never modified.

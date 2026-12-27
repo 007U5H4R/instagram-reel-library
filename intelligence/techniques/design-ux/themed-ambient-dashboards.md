@@ -4,18 +4,13 @@ Planner/dashboard whose theme/world changes with time of day or season to sustai
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: time/context change → output: ambient personal dashboard
-- **Technologies (named in source reels only):** chatgpt, claude, claude code, css, figma, higgsfield
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 93
-- **Aliases:** theme shifts, cozy planner, life planner, habit
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 59 (best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
+- **Aliases:** theme shifts, cozy planner, life planner
 
-## Source reels (8)
+## Source reels (2)
 
-- [DhB18uut7Kn](../../../reels/DhB18uut7Kn/analysis.md)
-- [DhGoJJCqIb_](../../../reels/DhGoJJCqIb_/analysis.md)
-- [DhLxAIrhddp](../../../reels/DhLxAIrhddp/analysis.md)
-- [DhNUfQFxLMq](../../../reels/DhNUfQFxLMq/analysis.md)
 - [DhTZ5Gayl9F](../../../reels/DhTZ5Gayl9F/analysis.md)
-- [DhVayFsq9ly](../../../reels/DhVayFsq9ly/analysis.md)
 - [DhXnvnPBoR1](../../../reels/DhXnvnPBoR1/analysis.md)
-- [t0-chnMIDQM](../../../reels/t0-chnMIDQM/analysis.md)

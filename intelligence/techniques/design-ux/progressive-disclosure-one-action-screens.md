@@ -4,9 +4,10 @@ Reveal complexity gradually; one primary action per screen to reduce cognitive l
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: screen flow → output: lower decision friction
-- **Technologies (named in source reels only):** claude, claude code, expo, gemini
+- **Technologies (evidence-passage level only):** claude code
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** progressive disclosure, one action per page, don't make people think
 
 ## Source reels (2)

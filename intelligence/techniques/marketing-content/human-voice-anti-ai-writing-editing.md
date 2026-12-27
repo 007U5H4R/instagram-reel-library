@@ -4,9 +4,10 @@ Remove AI-writing tells using documented style signals so text reads human.
 
 - **Domain:** marketing-content
 - **Mechanism:** trigger: draft text → output: natural-sounding copy
-- **Technologies (named in source reels only):** claude
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** humanizer, human-voice, ai writing, writing tells, watermark
 
 ## Source reels (4)

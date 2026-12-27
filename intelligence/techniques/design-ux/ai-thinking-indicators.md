@@ -4,9 +4,10 @@ Wait-state animation specific to model processing, communicating that the AI is 
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: model processing → output: legible AI wait
-- **Technologies (named in source reels only):** canvas, css
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** ai thinking, thinking indicator, token stream, pulse core
 
 ## Source reels (1)

@@ -4,9 +4,10 @@ Animation timed to narration via transcript/SRT timestamps.
 
 - **Domain:** animation-motion
 - **Mechanism:** trigger: narration track → output: synced explainer video
-- **Technologies (named in source reels only):** blender, chatgpt, claude, claude code, elevenlabs, figma, gemini, remotion, three.js
+- **Technologies (evidence-passage level only):** claude, elevenlabs, remotion
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** voiceover sync, voiceover-synced, srt, word-level transcript
 
 ## Source reels (3)

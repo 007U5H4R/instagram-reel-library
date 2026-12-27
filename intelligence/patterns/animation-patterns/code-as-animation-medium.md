@@ -2,14 +2,15 @@
 
 Animation is written as deterministic code and rendered, replacing video-model generation.
 
-- **Status:** recurring · **Confidence:** 78 · **Evidence:** demonstrated
-- **Independent source reels:** 9
+- **Status:** recurring · **Confidence:** 73 · **Evidence:** demonstrated
+- **Independent source reels:** 9 · **Core reels (≥2 techniques):** 2 · **Dominant share:** 0.56
+- **Discovery:** existing-pattern-matching: 3 techniques, 9 independent reels, 2 core reels evidencing ≥2 techniques, dominant share 0.56.
 
 ## Supporting techniques
 
-- TECH-ANIM-001 Code-Rendered Animation (No Video Model) (5 reels)
-- TECH-ANIM-004 Voiceover-Synced Animation (3 reels)
-- TECH-ANIM-005 Storyboard-First Video Production (4 reels)
+- TECH-ANIM-001
+- TECH-ANIM-004
+- TECH-ANIM-005
 
 ## Differences
 

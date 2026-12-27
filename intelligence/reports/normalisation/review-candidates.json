@@ -1,0 +1,48 @@
+{
+  "review_candidates": [
+    {
+      "type": "technique-mentioned-only",
+      "id": "TECH-UX-005",
+      "name": "Pull-to-Refresh Microinteraction",
+      "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "technique-mentioned-only",
+      "id": "TECH-UX-014",
+      "name": "Visual Product Builder With Live Price",
+      "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "technique-mentioned-only",
+      "id": "TECH-UX-024",
+      "name": "Reference-Driven Design Generation",
+      "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "technique-mentioned-only",
+      "id": "TECH-AI-010",
+      "name": "Pre-Launch Legal/Compliance Checklist",
+      "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "technique-mentioned-only",
+      "id": "TECH-AG-005",
+      "name": "Knowledge Extraction Into Skills",
+      "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "possible-overlap",
+      "ids": [
+        "TECH-3D-004",
+        "TECH-3D-008"
+      ],
+      "names": [
+        "HDRI Environment Lighting",
+        "Volumetric Lighting & Atmosphere"
+      ],
+      "similarity": 0.43,
+      "shared_aliases": [],
+      "reason": "kept separate: mechanism/trigger/outcome not proven equivalent; human review"
+    }
+  ]
+}

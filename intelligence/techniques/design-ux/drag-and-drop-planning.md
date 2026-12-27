@@ -4,9 +4,10 @@ Direct manipulation of calendar/planner items with immediate outcome feedback.
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: drag item → output: visible plan outcome
-- **Technologies (named in source reels only):** none named
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** drag-and-drop, drag 4 leave, drag-and-drop leave
 
 ## Source reels (1)

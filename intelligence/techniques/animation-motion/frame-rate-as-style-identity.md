@@ -4,16 +4,12 @@ Deliberate frame rate (8/12/16/24fps) as part of an animation style's identity.
 
 - **Domain:** animation-motion
 - **Mechanism:** trigger: style selection → output: recognisable motion character
-- **Technologies (named in source reels only):** blender, chatgpt, claude, claude code, elevenlabs, higgsfield, remotion, three.js
+- **Technologies (evidence-passage level only):** higgsfield
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 93
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** frame rate, fps, 12fps, 8fps, 24fps
 
-## Source reels (6)
+## Source reels (1)
 
-- [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
-- [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)
-- [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)
-- [DhH2XMYCUnW](../../../reels/DhH2XMYCUnW/analysis.md)
 - [DhQU2FijVt1](../../../reels/DhQU2FijVt1/analysis.md)
-- [OtbLL6OBNE4](../../../reels/OtbLL6OBNE4/analysis.md)

@@ -4,12 +4,13 @@ Error page as a playful simulated environment (water, fish, shake) instead of a 
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: error state → output: memorable recovery moment
-- **Technologies (named in source reels only):** canvas, claude, claude code, three.js, webgl
+- **Technologies (evidence-passage level only):** canvas
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** 404 page, living ui, water physics, sank
 
 ## Source reels (2)
 
 - [DgiB6tJs5LE](../../../reels/DgiB6tJs5LE/analysis.md)
-- [DgsJZzqsIVx](../../../reels/DgsJZzqsIVx/analysis.md)
+- [ag5ziGt4NR8](../../../reels/ag5ziGt4NR8/analysis.md)

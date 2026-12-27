@@ -4,9 +4,10 @@ Refresh gesture modelled on a real pulling action (seatbelt, guitar string) for 
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: pull gesture → output: refresh with physical metaphor
-- **Technologies (named in source reels only):** claude
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 80
+- **Evidence:** mentioned {'demonstrated': 0, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 40 (best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** pull-to-refresh
 
 ## Source reels (1)

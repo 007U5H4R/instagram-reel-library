@@ -4,14 +4,14 @@ Metrics animate between values (odometer, flip, scramble) so change is felt, not
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: value change → output: legible data transition
-- **Technologies (named in source reels only):** canvas, css, lottie
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** number animation, odometer, count up, animated number, delta badge
 
-## Source reels (4)
+## Source reels (3)
 
-- [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [DhB18uut7Kn](../../../reels/DhB18uut7Kn/analysis.md)
 - [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)
 - [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)

@@ -8,15 +8,33 @@
     "domain",
     "supporting_techniques",
     "source_reels",
+    "core_reels",
     "common_principle",
     "differences",
     "evidence_type",
     "confidence",
-    "status"
+    "status",
+    "discovery_method"
   ],
+  "additionalProperties": true,
   "properties": {
     "id": {
+      "type": "string",
       "pattern": "^PATTERN-[A-Z0-9]+-[0-9]{3}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "domain": {
+      "enum": [
+        "design-ux",
+        "animation-motion",
+        "3d-rendering",
+        "ai-coding",
+        "ai-agents",
+        "marketing-content",
+        "other"
+      ]
     },
     "status": {
       "enum": [
@@ -25,9 +43,40 @@
         "strong"
       ]
     },
+    "evidence_type": {
+      "enum": [
+        "demonstrated",
+        "inferred",
+        "mentioned",
+        "unknown"
+      ]
+    },
+    "confidence": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "supporting_techniques": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    },
     "source_reels": {
       "type": "array",
-      "minItems": 2
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "core_reels": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     }
   }
 }

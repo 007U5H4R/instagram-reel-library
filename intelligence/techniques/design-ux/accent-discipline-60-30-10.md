@@ -4,9 +4,10 @@ Reserve a single accent colour for interactive elements within a 60-30-10 palett
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: design system → output: scannable click targets
-- **Technologies (named in source reels only):** claude, claude code
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** 60-30-10, highlighter rule, one accent
 
 ## Source reels (1)

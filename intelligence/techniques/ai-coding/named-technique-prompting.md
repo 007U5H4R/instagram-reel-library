@@ -4,9 +4,10 @@ Replace vague quality adjectives with named, checkable techniques in prompts.
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: prompt writing → output: concrete generated output
-- **Technologies (named in source reels only):** blender, claude, claude code, three.js, webgl, yt-dlp
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 2, 'unknown': 0} · **Confidence:** 78 (best evidence demonstrated; 1/4 sources demonstrated, 2 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** named technique, twelve words, 12 words, specific prompt, vague vs specific, forbidden words, say these
 
 ## Source reels (4)

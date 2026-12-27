@@ -4,9 +4,10 @@ Systematic speed fixes: caching, image formats, pagination, indexes, streaming, 
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: slow app → output: faster product
-- **Technologies (named in source reels only):** claude
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** performance fixes, skeleton screens, webp, redis, n+1, virtualisation, cdn
 
 ## Source reels (1)

@@ -4,12 +4,12 @@ Prompt-driven check of policies, consent, tracking, accessibility, claims before
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: pre-launch → output: reduced legal exposure
-- **Technologies (named in source reels only):** chatgpt, claude
+- **Technologies (evidence-passage level only):** chatgpt, claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
-- **Aliases:** legal checklist, compliance, policies, consent, get sued
+- **Evidence:** mentioned {'demonstrated': 0, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 40 (best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
+- **Aliases:** legal checklist, policies, consent, get sued
 
-## Source reels (2)
+## Source reels (1)
 
 - [DhGoJJCqIb_](../../../reels/DhGoJJCqIb_/analysis.md)
-- [gaWJ7JPYFk4](../../../reels/gaWJ7JPYFk4/analysis.md)

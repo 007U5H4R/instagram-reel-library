@@ -2,13 +2,14 @@
 
 Systematically removing AI tells (writing, design, video) so output reads handmade/human.
 
-- **Status:** recurring · **Confidence:** 86 · **Evidence:** demonstrated
-- **Independent source reels:** 13
+- **Status:** recurring · **Confidence:** 53 · **Evidence:** demonstrated
+- **Independent source reels:** 8 · **Core reels (≥2 techniques):** 0 · **Dominant share:** 0.5
+- **Discovery:** existing-pattern-matching: 2 techniques, 8 independent reels, 0 core reels evidencing ≥2 techniques, dominant share 0.5.
 
 ## Supporting techniques
 
-- TECH-MK-002 Human-Voice / Anti-AI-Writing Editing (4 reels)
-- TECH-AI-003 Anti-Slop Design Audits (9 reels)
+- TECH-MK-002
+- TECH-AI-003
 
 ## Differences
 
@@ -18,14 +19,9 @@ Systematically removing AI tells (writing, design, video) so output reads handma
 
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
 - [CX-8UwttDUc](../../../reels/CX-8UwttDUc/analysis.md)
-- [DfYJGHxKsL2](../../../reels/DfYJGHxKsL2/analysis.md)
 - [Dg_mSjVsBZR](../../../reels/Dg_mSjVsBZR/analysis.md)
 - [DgsY_L_yGjK](../../../reels/DgsY_L_yGjK/analysis.md)
-- [Dgtu1cRyLXi](../../../reels/Dgtu1cRyLXi/analysis.md)
-- [DhQU2FijVt1](../../../reels/DhQU2FijVt1/analysis.md)
 - [KSRiO_MjPnM](../../../reels/KSRiO_MjPnM/analysis.md)
 - [UUVVz6AmLn4](../../../reels/UUVVz6AmLn4/analysis.md)
-- [ZFMkX0WAiC4](../../../reels/ZFMkX0WAiC4/analysis.md)
 - [oDaixpTfUHk](../../../reels/oDaixpTfUHk/analysis.md)
 - [uIiUlZZdinM](../../../reels/uIiUlZZdinM/analysis.md)
-- [wRQjaZg6RKk](../../../reels/wRQjaZg6RKk/analysis.md)

@@ -4,9 +4,10 @@ Headline text enters/changes through named motion treatments (typewriter, scramb
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: content change → output: expressive text transition
-- **Technologies (named in source reels only):** blender, chatgpt, claude, claude code, css, elevenlabs, figma, remotion, suno
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 61 (best evidence inferred; 0/3 sources demonstrated, 1 mentioned-only; 3 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** text animation, typography transition, typewriter, scramble decode, mask rise, word stagger
 
 ## Source reels (3)

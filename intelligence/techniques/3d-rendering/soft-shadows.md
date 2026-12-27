@@ -4,11 +4,14 @@ Feathered shadow edges that read as natural light falloff.
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: scene render → output: natural grounding shadows
-- **Technologies (named in source reels only):** claude, claude code
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** inferred · **Confidence:** 62
-- **Aliases:** soft shadow
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 61 (best evidence inferred; 0/3 sources demonstrated, 1 mentioned-only; 3 independent source reels (capped contribution))
+- **Status:** discovered
+- **Aliases:** soft shadow, soft shadows
 
-## Source reels (1)
+## Source reels (3)
 
+- [DhbFapateJF](../../../reels/DhbFapateJF/analysis.md)
+- [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)
 - [mImbbszCjCI](../../../reels/mImbbszCjCI/analysis.md)

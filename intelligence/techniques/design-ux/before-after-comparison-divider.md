@@ -4,13 +4,14 @@ Draggable divider comparing two states of an image/hero in place.
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: drag divider → output: direct visual comparison
-- **Technologies (named in source reels only):** canvas, claude, css, gsap, webgl
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** before/after divider, before/after hero, before/after comparison, comparison divider
 
 ## Source reels (3)
 
 - [Dgq1SwyiTUR](../../../reels/Dgq1SwyiTUR/analysis.md)
-- [DhB18uut7Kn](../../../reels/DhB18uut7Kn/analysis.md)
+- [Dha4nHfovpc](../../../reels/Dha4nHfovpc/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)

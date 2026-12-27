@@ -4,18 +4,14 @@ Agent re-runs a task on a schedule and resubmits/reports changes.
 
 - **Domain:** ai-agents
 - **Mechanism:** trigger: schedule → output: maintained outcome over time
-- **Technologies (named in source reels only):** claude, claude code, next.js, react
+- **Technologies (evidence-passage level only):** claude, claude code
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 93
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** weekly, routine, recheck, scheduled
 
-## Source reels (8)
+## Source reels (3)
 
-- [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)
-- [Dg26UzwBxGW](../../../reels/Dg26UzwBxGW/analysis.md)
-- [DhTZ5Gayl9F](../../../reels/DhTZ5Gayl9F/analysis.md)
-- [DhW3sgxBaEz](../../../reels/DhW3sgxBaEz/analysis.md)
-- [MTeMFkdNVNE](../../../reels/MTeMFkdNVNE/analysis.md)
 - [gaWJ7JPYFk4](../../../reels/gaWJ7JPYFk4/analysis.md)
 - [i9fcB987iH0](../../../reels/i9fcB987iH0/analysis.md)
 - [oDaixpTfUHk](../../../reels/oDaixpTfUHk/analysis.md)

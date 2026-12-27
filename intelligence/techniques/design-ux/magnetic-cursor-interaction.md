@@ -4,13 +4,15 @@ Interactive element is attracted toward the pointer, signalling clickability thr
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: pointer proximity → output: element leans to cursor
-- **Technologies (named in source reels only):** canvas, claude, gsap, webgl
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 80
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** magnetic cursor, magnetic snap, magnetic type, magnetic button
 
-## Source reels (3)
+## Source reels (4)
 
 - [Dgq1SwyiTUR](../../../reels/Dgq1SwyiTUR/analysis.md)
 - [DhQghd8CJpE](../../../reels/DhQghd8CJpE/analysis.md)
 - [DhUj0QZx38l](../../../reels/DhUj0QZx38l/analysis.md)
+- [PQucl9LBAQ8](../../../reels/PQucl9LBAQ8/analysis.md)

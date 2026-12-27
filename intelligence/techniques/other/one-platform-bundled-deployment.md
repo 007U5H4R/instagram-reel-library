@@ -4,12 +4,12 @@ Hosting, database, auth and API bundled with GitHub deploy and rollback.
 
 - **Domain:** other
 - **Mechanism:** trigger: deploy → output: shipped app with less glue
-- **Technologies (named in source reels only):** aws amplify, canvas, claude, claude code, lovart, next.js, postgresql, supabase, vercel
+- **Technologies (evidence-passage level only):** aws amplify, next.js, postgresql
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** amplify, hosting +, one-click rollback, framework auto-detection
 
-## Source reels (2)
+## Source reels (1)
 
 - [DhSy0fKzI93](../../../reels/DhSy0fKzI93/analysis.md)
-- [eQEkqBqFF6s](../../../reels/eQEkqBqFF6s/analysis.md)

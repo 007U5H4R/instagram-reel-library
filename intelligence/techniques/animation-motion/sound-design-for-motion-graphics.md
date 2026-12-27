@@ -4,18 +4,18 @@ Add designed SFX/music so motion graphics feel finished; tooling to source licen
 
 - **Domain:** animation-motion
 - **Mechanism:** trigger: edit stage → output: audible motion feedback
-- **Technologies (named in source reels only):** blender, canvas, chatgpt, claude, claude code, elevenlabs, expo, figma, gemini, react, remotion, suno
+- **Technologies (evidence-passage level only):** claude, remotion
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 93
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 4, 'mentioned': 5, 'unknown': 0} · **Confidence:** 79 (best evidence demonstrated; 2/11 sources demonstrated, 5 mentioned-only; 11 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** sound effects, sfx, sound design, earshot
 
-## Source reels (12)
+## Source reels (11)
 
 - [1x38WvVdvO8](../../../reels/1x38WvVdvO8/analysis.md)
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
 - [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)
 - [DhH2XMYCUnW](../../../reels/DhH2XMYCUnW/analysis.md)
-- [DhX6N4coHyk](../../../reels/DhX6N4coHyk/analysis.md)
 - [Duv4RQZVtSo](../../../reels/Duv4RQZVtSo/analysis.md)
 - [ZxaMmG71g8c](../../../reels/ZxaMmG71g8c/analysis.md)
 - [aq-qxoXvpes](../../../reels/aq-qxoXvpes/analysis.md)

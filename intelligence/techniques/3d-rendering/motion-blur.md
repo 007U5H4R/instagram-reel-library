@@ -4,9 +4,10 @@ Directional blur on fast movement to sell speed.
 
 - **Domain:** 3d-rendering
 - **Mechanism:** trigger: fast motion → output: perceived velocity
-- **Technologies (named in source reels only):** blender, canvas, claude, three.js, yt-dlp
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 80
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 82 (best evidence demonstrated; 1/4 sources demonstrated, 0 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** motion blur
 
 ## Source reels (4)

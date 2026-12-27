@@ -4,15 +4,12 @@ Keep interactive tools alive in persistent sessions the agent can drive over tim
 
 - **Domain:** ai-agents
 - **Mechanism:** trigger: long task → output: stateful tool use
-- **Technologies (named in source reels only):** claude, claude code, expo, gemini, vercel
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 93
-- **Aliases:** tmux, persistent, interactive tools
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
+- **Aliases:** tmux, interactive tools, persistent session, tmux session, interactive session
 
-## Source reels (5)
+## Source reels (1)
 
-- [Dfvask1IEgM](../../../reels/Dfvask1IEgM/analysis.md)
-- [DhX6N4coHyk](../../../reels/DhX6N4coHyk/analysis.md)
-- [GtUjxhVbmro](../../../reels/GtUjxhVbmro/analysis.md)
-- [UUVVz6AmLn4](../../../reels/UUVVz6AmLn4/analysis.md)
 - [qzQT1K8Z0yM](../../../reels/qzQT1K8Z0yM/analysis.md)

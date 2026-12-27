@@ -4,9 +4,10 @@ Translucent blurred panels for navigation/chrome, expanding from icons to full w
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: hover/click → output: layered translucent navigation
-- **Technologies (named in source reels only):** canvas, chatgpt, claude, claude code, css, elevenlabs, react, remotion, webgl
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** context-dependent
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** glassmorphism, glass sidebar, liquid glass
 
 ## Source reels (4)

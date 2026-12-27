@@ -4,12 +4,12 @@ Audit agent configuration (prompts, skills, hooks) to remove bloat and ritual ru
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: config review → output: leaner, cheaper agent runs
-- **Technologies (named in source reels only):** claude, claude code, swiftui
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated · **Confidence:** 88
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 independent source reels (capped contribution))
+- **Status:** discovered
 - **Aliases:** harness, prompt-audit, claude.md, bloated prompt
 
-## Source reels (2)
+## Source reels (1)
 
 - [DhVayFsq9ly](../../../reels/DhVayFsq9ly/analysis.md)
-- [gN6wl-OX8-Q](../../../reels/gN6wl-OX8-Q/analysis.md)

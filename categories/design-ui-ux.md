@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-47 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+48 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[eQEkqBqFF6s](../reels/eQEkqBqFF6s/)** — Animated mobile invitation website with AI — Lovart visuals, one Claude Code prompt, how to sell it · @rbnstm · 2026-10-19
+  - Builds a mobile-first animated wedding-invitation site (paper-card opening reveal) with Lovart/Arti visuals and one Claude Code prompt, then pitches selling it for any occasion. Sponsored by Lovart.
+  - Tags: web-design, mobile-first, claude-code, ai-design, invitation, animation, lovart
 - **[DhSZ8pizkZl](../reels/DhSZ8pizkZl/)** — 8 Pull-to-Refresh Loaders Made From Things You Actually Pull · @ali.builds.things · 2026-12-23
   - Screen-recorded demo by ali.builds.things of eight AI-built pull-to-refresh loaders modelled on real pulling actions, from a seatbelt buckle to a guitar string, with prompts/code offered for commenting BUCKLE.
   - Tags: pull-to-refresh, microinteractions, ui-design, tactile-ui, claude-ai, mobile-ui, motion-design

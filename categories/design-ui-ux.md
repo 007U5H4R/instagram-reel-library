@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-4 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhR-3qwxFGy](../reels/DhR-3qwxFGy/)** — 25 Ways to Show AI Thinking: AI loading specimen · @builtbyzeroth · 2026-12-22
+  - Twenty-five named code-drawn animations for the AI-thinking wait state (pulse core, token stream, matrix scan, radar sweep) in a 5x5 specimen grid — the same AI wait, felt 25 ways.
+  - Tags: ui-design, ux-design, microinteractions, loading-states, ai-ux, motion-design, creative-coding, design-system
 - **[Df3BsGshhwq](../reels/Df3BsGshhwq/)** — 20 Text Animations: text motion specimen · @crownzdesigns · 2026-11-17
   - Twenty named text-animation styles (typewriter, mask rise, scramble decode, gradient flow, glitch, split halves) demonstrated in sequence — headline text as a motion-treatment menu.
   - Tags: ui-design, ux-design, text-animation, motion-design, web-design, typography, creative-coding, design-system

@@ -1,5 +1,5 @@
 {
-  "count": 289,
+  "count": 291,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2480,6 +2480,55 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "8 animation styles.; 1 Dark pixel grunge; 2 Stick figure story; 3 Paper cutout puppet; 4 HD pixel sprite 3D; 5 Cardboard diorama; 6 Minimal counter story; ml poured; 7 Hand puppet theatre; 8 Whiteboard explainer; KETTLE; GLASS; 8 Claude runs.; 44 minutes.; No video model.; Which ",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhESFFfhT0P",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style-menu specimen grids: twenty numbered, named hero treatments make",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhESFFfhT0P",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead",
           "technologies": []
         }
       ],

@@ -4981,10 +4981,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 3/13 sources demonstrated, 0 mentioned-only; 10 source clusters (capped per source cluster); independence: 13 reels / 10 creators / 13 content families / 10 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 8})",
+      "confidence_reason": "best evidence demonstrated; 3/14 sources demonstrated, 0 mentioned-only; 10 source clusters (capped per source cluster); independence: 14 reels / 10 creators / 14 content families / 10 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 7})",
       "evidence_quality": {
         "demonstrated": 3,
-        "inferred": 10,
+        "inferred": 11,
         "mentioned": 0,
         "unknown": 0
       },
@@ -4994,6 +4994,7 @@
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
         "DhDRcVjN9AM",
+        "DhESFFfhT0P",
         "DhQU2FijVt1",
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
@@ -5004,22 +5005,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 13,
+        "unique_reels": 14,
         "unique_creators": 10,
         "unknown_creator_reels": 0,
-        "unique_content_families": 13,
+        "unique_content_families": 14,
         "source_clusters": 10,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.23,
-        "creator_concentration": 0.31,
+        "repeated_content_share": 0.29,
+        "creator_concentration": 0.29,
         "independence_states": {
-          "likely-related": 5,
-          "not-detected-as-related": 8
+          "likely-related": 7,
+          "not-detected-as-related": 7
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 13 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 14 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5147,6 +5148,24 @@
               "section": "visual",
               "evidence_type": "demonstrated",
               "context": "8 animation styles.; 1 Dark pixel grunge; 2 Stick figure story; 3 Paper cutout puppet; 4 HD pixel sprite 3D; 5 Cardboard diorama; 6 Minimal counter story; ml poured; 7 Hand puppet theatre; 8 Whiteboard explainer; KETTLE; GLASS; 8 Claude runs.; 44 minutes.; No video model.; Which ",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhESFFfhT0P",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style-menu specimen grids: twenty numbered, named hero treatments make",
               "technologies": []
             }
           ]
@@ -6341,11 +6360,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/47 sources demonstrated, 21 mentioned-only; 39 source clusters (capped per source cluster); independence: 47 reels / 39 creators / 47 content families / 39 source clusters (capped per source cluster; states {'likely-related': 17, 'not-detected-as-related': 30})",
+      "confidence_reason": "best evidence demonstrated; 5/48 sources demonstrated, 22 mentioned-only; 39 source clusters (capped per source cluster); independence: 48 reels / 39 creators / 48 content families / 39 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 29})",
       "evidence_quality": {
         "demonstrated": 5,
         "inferred": 21,
-        "mentioned": 21,
+        "mentioned": 22,
         "unknown": 0
       },
       "source_reels": [
@@ -6368,6 +6387,7 @@
         "Dgq1SwyiTUR",
         "DgsY_L_yGjK",
         "Dgtu1cRyLXi",
+        "DhESFFfhT0P",
         "DhGoJJCqIb_",
         "DhH2XMYCUnW",
         "DhQU2FijVt1",
@@ -6398,22 +6418,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 47,
+        "unique_reels": 48,
         "unique_creators": 39,
         "unknown_creator_reels": 0,
-        "unique_content_families": 47,
+        "unique_content_families": 48,
         "source_clusters": 39,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.17,
+        "repeated_content_share": 0.19,
         "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 17,
-          "not-detected-as-related": 30
+          "likely-related": 19,
+          "not-detected-as-related": 29
         },
         "uncertainty_flags": [
-          "17 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 47 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 48 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6813,6 +6833,33 @@
               "section": "transcript",
               "evidence_type": "mentioned",
               "context": "S1: Comment NAV and I'll send you all ten.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhESFFfhT0P",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead",
               "technologies": []
             }
           ]
@@ -9795,7 +9842,7 @@
       "reusability": "high",
       "evidence_type": "inferred",
       "confidence": 61,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 1 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'not-detected-as-related': 3})",
+      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 1 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 2,
@@ -9817,9 +9864,11 @@
         "repeated_content_share": 0.0,
         "creator_concentration": 0.33,
         "independence_states": {
-          "not-detected-as-related": 3
+          "likely-related": 1,
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },

@@ -6,7 +6,7 @@ Translucent blurred panels for navigation/chrome, expanding from icons to full w
 - **Mechanism:** trigger: hover/click → output: layered translucent navigation
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** glassmorphism, glass sidebar, liquid glass
 

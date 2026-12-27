@@ -14,7 +14,14 @@
     "evidence_type",
     "confidence",
     "status",
-    "discovery_method"
+    "discovery_method",
+    "evidence_maturity",
+    "recurrence",
+    "review_state",
+    "evidence_status",
+    "evidence_by_reel",
+    "proof",
+    "independence"
   ],
   "additionalProperties": true,
   "properties": {
@@ -76,7 +83,46 @@
       "type": "array",
       "items": {
         "type": "string"
-      }
+      },
+      "minItems": 1
+    },
+    "evidence_maturity": {
+      "enum": [
+        "emerging",
+        "recurring",
+        "strong"
+      ]
+    },
+    "review_state": {
+      "enum": [
+        "published",
+        "pending-review"
+      ]
+    },
+    "evidence_status": {
+      "enum": [
+        "core-evidenced",
+        "family-resemblance-only",
+        "insufficient-evidence"
+      ]
+    },
+    "evidence_by_reel": {
+      "type": "array",
+      "minItems": 1
+    },
+    "proof": {
+      "type": "object",
+      "required": [
+        "shared_principle",
+        "technique_contributions",
+        "co_occurrence"
+      ]
+    },
+    "independence": {
+      "type": "object"
+    },
+    "recurrence": {
+      "type": "object"
     }
   }
 }

@@ -2,19 +2,50 @@
 
 Reusable skill/style files package expertise so agents behave consistently across tasks and tools.
 
-- **Status:** strong · **Confidence:** 76 · **Evidence:** demonstrated
-- **Independent source reels:** 23 · **Core reels (≥2 techniques):** 4 · **Dominant share:** 0.96
-- **Discovery:** existing-pattern-matching: 3 techniques, 23 independent reels, 4 core reels evidencing ≥2 techniques, dominant share 0.96.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 63 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 23 reels / 21 creators / 23 independent clusters · **Core reels:** 4 across 4 creator clusters · **Dominant share:** 0.96
+- **Discovery:** existing-pattern-matching: 3 techniques, 23 reels / 21 creators / 23 independent clusters, 4 core reels, dominant share 0.96.
 
-## Supporting techniques
+## Proof — shared mechanism
 
-- TECH-AI-002
-- TECH-AG-005
-- TECH-ANIM-006
+- **Skill Files as Reusable Workflows** (TECH-AI-002): Package instructions/design rules into reusable skill/style files the agent loads per task. (trigger: task start → consistent agent behaviour)
+- **Knowledge Extraction Into Skills** (TECH-AG-005): Convert source material (videos/docs) into step-by-step, self-checking agent skills. (trigger: source material → repeatable agent workflow)
+- **Reference-Frame Style Extraction** (TECH-ANIM-006): Measure reference videos frame-by-frame to extract a reusable style bible/skill. (trigger: reference set → reproducible style system)
+
+Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: 2OCR_Cxlq_4, g9xoKm5DEeU, kEXtgrjOxlM, ol51oxOzOi4
 
 ## Differences
 
 - Hand-written rules vs extracted-from-examples skills
+
+## Evidence grouped by core reel
+
+### Core reel 2OCR_Cxlq_4
+
+- TECH-AG-005 · analysis.md · mentioned · matched `extraction prompt`: Claim/hook (0-13s), system 1 watch skill (13-25s), system 2 discovery (25-33s), system 3 extraction prompt (33-51s), why it matters + test advice (51-65s), CTA (65-70s).
+- TECH-AG-005 · index.json · mentioned · matched `self-checking skill`: A 70s workflow: give Claude Code a YouTube-to-agent skill, a 'last 30 days' discovery skill, and an extraction prompt to convert creator lessons into a step-by-step, self-checking skill..
+- TECH-AG-005 · index.json · mentioned · matched `turn lessons`: Teach Claude Code From YouTube: Turn Lessons Into Repeatable Agent Skills.
+- TECH-AI-002 · transcript.md · mentioned · matched `agent skill`: First, to give Claude code the ability to watch YouTube videos and make agents out of them, use this YouTube to agent skill.
+- TECH-AI-002 · transcript.md · mentioned · matched `skills`: need to set up [music] to teach your agents the skills you need to run your business.
+
+### Core reel g9xoKm5DEeU
+
+- TECH-AI-002 · analysis.md · demonstrated · matched `skill file`: Skill files are explicitly not shared in the video.
+- TECH-AI-002 · analysis.md · inferred · matched `claude skill`: The video teaches a repeatable method to turn a reference editing style into a Claude skill, then applies it to a real clip, emphasising that human edit planning and revision — not one-shot generation — produce the premium result.
+- TECH-AI-002 · transcript.md · mentioned · matched `skills`: And if you don't have any skill files, we give you the skills for the viral edits that you
+- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: - Train with both reference videos (animation logic/placement) and a categorised Figma board (design).
+- TECH-ANIM-006 · transcript.md · mentioned · matched `frame-by-frame`: Start by creating a word-by-word transcript and a frame-by-frame breakdown of every single
+
+### Core reel kEXtgrjOxlM
+
+- TECH-AI-002 · transcript.md · mentioned · matched `skills`: Many YouTubers are explaining this process by installing cloud code skills , which is entirely paid.
+- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: The workflow chains ChatGPT (story), ElevenLabs (voice) and Gemini Task Mode (code-rendered 2D animation synced to audio) using two master prompts and reference videos, producing a long mythology video segment by segment.
+
+### Core reel ol51oxOzOi4
+
+- TECH-AI-002 · analysis.md · inferred · matched `claude skill`: A promotional Short for Zelwa Style Kit, presented as a ready-made Claude skill/workflow for recreating viral (Disney/Pixar-evoking) animation styles from a story, without building each step from scratch.
+- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
+- TECH-ANIM-006 · analysis.md · inferred · matched `32,000 frames`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
 
 ## Source reels
 

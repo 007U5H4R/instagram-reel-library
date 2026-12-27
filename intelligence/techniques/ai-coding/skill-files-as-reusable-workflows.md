@@ -6,7 +6,7 @@ Package instructions/design rules into reusable skill/style files the agent load
 - **Mechanism:** trigger: task start → output: consistent agent behaviour
 - **Technologies (evidence-passage level only):** blender, claude, claude code, codex, swift, swiftui
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 6, 'inferred': 10, 'mentioned': 6, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 6/22 sources demonstrated, 6 mentioned-only; 22 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 6, 'inferred': 10, 'mentioned': 6, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 6/22 sources demonstrated, 6 mentioned-only; 22 independent source reels (capped contribution); independence: 22 reels / 20 creators / 22 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** skill file, claude skill, skills, skill.md, design.md, landing-page-design, agent skill
 

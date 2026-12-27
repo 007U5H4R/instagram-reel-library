@@ -2,19 +2,35 @@
 
 Animation is written as deterministic code and rendered, replacing video-model generation.
 
-- **Status:** recurring · **Confidence:** 73 · **Evidence:** demonstrated
-- **Independent source reels:** 9 · **Core reels (≥2 techniques):** 2 · **Dominant share:** 0.56
-- **Discovery:** existing-pattern-matching: 3 techniques, 9 independent reels, 2 core reels evidencing ≥2 techniques, dominant share 0.56.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 9 reels / 9 creators / 9 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.56
+- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 independent clusters, 2 core reels, dominant share 0.56.
 
-## Supporting techniques
+## Proof — shared mechanism
 
-- TECH-ANIM-001
-- TECH-ANIM-004
-- TECH-ANIM-005
+- **Code-Rendered Animation (No Video Model)** (TECH-ANIM-001): Animation generated as code (Canvas/SVG/three.js/Remotion) and rendered, instead of a video model. (trigger: prompt/script → deterministic animated video)
+- **Voiceover-Synced Animation** (TECH-ANIM-004): Animation timed to narration via transcript/SRT timestamps. (trigger: narration track → synced explainer video)
+- **Storyboard-First Video Production** (TECH-ANIM-005): Approve a numbered storyboard/scene plan before building, then add sound last. (trigger: production start → controlled video build)
+
+Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: 6_MrVEXM06E, g9xoKm5DEeU
 
 ## Differences
 
 - UI motion vs explainer/documentary video
+
+## Evidence grouped by core reel
+
+### Core reel 6_MrVEXM06E
+
+- TECH-ANIM-001 · index.json · mentioned · matched `code-animated`: Explainer Videos With Claude Artifacts: Code-Animated Motion Graphics, Styles and Voiceover Sync.
+- TECH-ANIM-004 · analysis.md · inferred · matched `srt`: - Voiceover: generate in ElevenLabs, attach MP3 + prompt; Claude derives SRT word timings and matches visuals to speech; duration then follows audio.
+- TECH-ANIM-004 · index.json · mentioned · matched `voiceover sync`: Explainer Videos With Claude Artifacts: Code-Animated Motion Graphics, Styles and Voiceover Sync.
+- TECH-ANIM-005 · analysis.md · inferred · matched `storyboard`: - Style library (8 styles) with preview + customisable prompt + optional storyboard approval before rendering.
+
+### Core reel g9xoKm5DEeU
+
+- TECH-ANIM-004 · index.json · inferred · matched `word-level transcript`: A ~21-minute tutorial deconstructs the premium minimal 'Arthur Brooks' talking-head style into 10 principles, shows how to train Claude on it using 20 reference videos plus a Figma breakdown board (~130 screenshots, 225 extracted animations), then plans and builds an edit of an A
+- TECH-ANIM-005 · index.json · inferred · matched `scene plan`: A ~21-minute tutorial deconstructs the premium minimal 'Arthur Brooks' talking-head style into 10 principles, shows how to train Claude on it using 20 reference videos plus a Figma breakdown board (~130 screenshots, 225 extracted animations), then plans and builds an edit of an A
 
 ## Source reels
 

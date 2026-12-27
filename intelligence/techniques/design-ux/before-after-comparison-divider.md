@@ -6,7 +6,7 @@ Draggable divider comparing two states of an image/hero in place.
 - **Mechanism:** trigger: drag divider → output: direct visual comparison
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution); independence: 3 reels / 3 creators / 3 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** before/after divider, before/after hero, before/after comparison, comparison divider
 

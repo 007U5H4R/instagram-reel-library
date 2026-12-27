@@ -6,7 +6,7 @@ Remove AI-writing tells using documented style signals so text reads human.
 - **Mechanism:** trigger: draft text → output: natural-sounding copy
 - **Technologies (evidence-passage level only):** claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** humanizer, human-voice, ai writing, writing tells, watermark
 

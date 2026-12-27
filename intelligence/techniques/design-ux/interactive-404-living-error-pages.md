@@ -6,7 +6,7 @@ Error page as a playful simulated environment (water, fish, shake) instead of a 
 - **Mechanism:** trigger: error state → output: memorable recovery moment
 - **Technologies (evidence-passage level only):** canvas
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution); independence: 2 reels / 2 creators / 2 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** 404 page, living ui, water physics, sank
 

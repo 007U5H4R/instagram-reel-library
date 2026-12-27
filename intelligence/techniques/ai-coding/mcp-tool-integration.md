@@ -6,7 +6,7 @@ Connect agents to external tools/data via MCP servers/connectors instead of besp
 - **Mechanism:** trigger: setup → output: agent access to tools/data
 - **Technologies (evidence-passage level only):** apify, claude, composio, figma, firecrawl, higgsfield, mobbin, perplexity, playwright, posthog
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 2, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/8 sources demonstrated, 2 mentioned-only; 8 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 2, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/8 sources demonstrated, 2 mentioned-only; 8 independent source reels (capped contribution); independence: 8 reels / 7 creators / 8 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** mcp, connector, connectors
 

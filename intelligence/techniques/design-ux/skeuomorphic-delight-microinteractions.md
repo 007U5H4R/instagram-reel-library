@@ -6,7 +6,7 @@ Real-world object metaphors (receipt tear, light switch) as shareable interface 
 - **Mechanism:** trigger: user action → output: delightful physical feedback
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution); independence: 3 reels / 3 creators / 3 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** skeuomorphic, receipt print, tear receipt
 

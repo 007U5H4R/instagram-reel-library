@@ -6,7 +6,7 @@ Replace vague quality adjectives with named, checkable techniques in prompts.
 - **Mechanism:** trigger: prompt writing → output: concrete generated output
 - **Technologies (evidence-passage level only):** claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 2, 'unknown': 0} · **Confidence:** 78 (best evidence demonstrated; 1/4 sources demonstrated, 2 mentioned-only; 4 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 2, 'unknown': 0} · **Confidence:** 78 (best evidence demonstrated; 1/4 sources demonstrated, 2 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** named technique, twelve words, 12 words, specific prompt, vague vs specific, forbidden words, say these
 

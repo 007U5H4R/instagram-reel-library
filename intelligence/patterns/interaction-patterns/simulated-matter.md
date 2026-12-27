@@ -2,19 +2,46 @@
 
 Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.
 
-- **Status:** recurring · **Confidence:** 81 · **Evidence:** demonstrated
-- **Independent source reels:** 13 · **Core reels (≥2 techniques):** 4 · **Dominant share:** 0.54
-- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 13 independent reels, 4 core reels evidencing ≥2 techniques, dominant share 0.54.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 81 · **Evidence:** demonstrated (core-evidenced)
+- **Recurrence:** 13 reels / 11 creators / 13 independent clusters · **Core reels:** 4 across 4 creator clusters · **Dominant share:** 0.54
+- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 13 independent clusters, 4 core reels, dominant share 0.54.
 
-## Supporting techniques
+## Proof — shared mechanism
 
-- TECH-3D-009
-- TECH-UX-008
-- TECH-3D-011
+- **GPU Particle Systems** (TECH-3D-009): Thousands of small elements simulated/rendered for spray, sparks, dust or portraits. (trigger: scene/event → dense dynamic detail)
+- **Physics-Based UI Motion** (TECH-UX-008): Elements move with spring/gravity/fluid simulation so interfaces feel physical. (trigger: interaction → tactile, weighty motion)
+- **Motion Blur** (TECH-3D-011): Directional blur on fast movement to sell speed. (trigger: fast motion → perceived velocity)
+
+Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Dgq1SwyiTUR, DhUj0QZx38l, Dha4nHfovpc, iUY_UQDmDqA
 
 ## Differences
 
 - 3D particle spectacle vs 2D UI springs vs blur as speed cue
+
+## Evidence grouped by core reel
+
+### Core reel Dgq1SwyiTUR
+
+- TECH-3D-009 · analysis.md · inferred · matched `particle portrait`: A catalogue of high-end marketing-site effects, each demonstrated in a few seconds: scroll-driven exploded product view, wipe hero, liquid melt transitions, 3D particle portrait, dither burst, magnetic typography, cursor spotlight, physics headline, and airport-board split-flap t
+- TECH-UX-008 · visual_analysis.md · demonstrated · matched `gravity`: - **00:38** — Spotlight reveal hidden layer, gravity headline letters falling/bouncing, split-flap keyword flipping BRANDS/WEBSITES/MOTION, comment-for-#10 CTA (approximate)
+- TECH-UX-008 · visual_analysis.md · demonstrated · matched `liquid distortion`: | 3) Liquid distortion | Drift.
+
+### Core reel DhUj0QZx38l
+
+- TECH-3D-009 · analysis.md · demonstrated · matched `particles`: - Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come
+- TECH-UX-008 · analysis.md · demonstrated · matched `spring`: - Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come
+- TECH-UX-008 · analysis.md · inferred · matched `gooey`: A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid.
+
+### Core reel Dha4nHfovpc
+
+- TECH-3D-009 · analysis.md · inferred · matched `gpu particle`: atmospheric scattering, volumetric clouds, GPU particles, and motion
+- TECH-3D-009 · analysis.md · inferred · matched `particles`: atmospheric scattering, volumetric clouds, GPU particles, and motion
+- TECH-3D-011 · analysis.md · demonstrated · matched `motion blur`: - Motion blur + color grading: post-processing that sells 900 km/h speed
+
+### Core reel iUY_UQDmDqA
+
+- TECH-3D-009 · analysis.md · inferred · matched `particle portrait`: - Effects span scroll (exploded view, liquid distortion, dither), hover (accordion, venom button) and media transforms (particle portrait, ASCII, depth-map parallax).
+- TECH-UX-008 · analysis.md · inferred · matched `liquid distortion`: - Effects span scroll (exploded view, liquid distortion, dither), hover (accordion, venom button) and media transforms (particle portrait, ASCII, depth-map parallax).
 
 ## Source reels
 

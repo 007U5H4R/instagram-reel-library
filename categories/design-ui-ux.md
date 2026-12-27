@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-53 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+54 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhKxel4ylwi](../reels/DhKxel4ylwi/)** — 10 Claude animation styles: one raincoat girl, ten treatments · @tonistelk · 2026-12-20
+  - One raincoat-girl scene cycled through ten named animation styles (soft clay to brick town), prompts gated behind comment RAINCOAT.
+  - Tags: animation-styles, style-menu, specimen-grid, character-design, comment-gate, claude
 - **[Dg1V4wevdvG](../reels/Dg1V4wevdvG/)** — 10 Claude animation styles: one ship, ten print treatments · @aisenseii · 2026-12-11
   - One sailing-ship image cycled through ten named print styles (halftone to banknote engraving), prompts gated behind comment ANIMATION.
   - Tags: animation-styles, style-menu, specimen-grid, print-styles, risograph, woodblock, comment-gate, claude

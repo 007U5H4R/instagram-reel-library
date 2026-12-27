@@ -1,0 +1,46 @@
+{
+  "reel_id": "DhKxel4ylwi",
+  "source_url": "https://www.instagram.com/reel/DhKxel4ylwi/",
+  "title": "10 Claude animation styles: one raincoat girl, ten treatments",
+  "category": "design-ui-ux",
+  "summary": "One raincoat-girl scene cycled through ten named animation styles (soft clay to brick town), prompts gated behind comment RAINCOAT.",
+  "tags": [
+    "animation-styles",
+    "style-menu",
+    "specimen-grid",
+    "character-design",
+    "comment-gate",
+    "claude"
+  ],
+  "notes": "",
+  "creator_username": "tonistelk",
+  "caption": "Summary (not verbatim): creator presents ten animation styles of one little raincoat girl as made with Claude, offers all ten prompts to viewers who comment RAINCOAT, and invites follows for more AI tips.",
+  "published_at": "2026-12-20 03:16:10 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": {
+    "artist": "Antracto",
+    "note": "licensed-track duration 235384ms deliberately not used as reel duration; stored transcript lists a narrator naming each style",
+    "title": "Future Technology",
+    "type": "licensed_music"
+  },
+  "metrics": {
+    "comments": 3801,
+    "creator_followers_at_extraction": 35973,
+    "likes": 4343,
+    "views_play_count": 317063
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (instagram-cli post + media-understanding)",
+  "transcription_provider": "instagram-stored-transcript (no timestamps; 00:00 placeholders, two near-identical passes as returned)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T15:38:53+00:00",
+  "provenance": {
+    "caption": "summarized, not stored verbatim",
+    "duration": "not returned; licensed-track length 235384ms not used as reel duration",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative",
+    "frames": "none — no authorized video bytes or thumbnail retrieved; visual observations from stored narrative/on_screen_text, timestamps unavailable",
+    "metrics": "point-in-time at extraction 2026-12-27",
+    "transcript": "stored transcript, no timing; two near-identical passes preserved as returned"
+  },
+  "schema_version": 1
+}

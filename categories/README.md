@@ -12,10 +12,10 @@ the listed Reel folders (`transcript.md`, `visual_analysis.md`, `analysis.md`).
 | AI Agents & Automation (`ai-agents`) | 0 | Agents, MCP, multi-agent systems, automation workflows, agent tooling |
 | AI Models & Tools (`ai-models-tools`) | 0 | New models, AI products/tools, prompting techniques, model comparisons |
 | Product Management (`product-management`) | 0 | PM frameworks, discovery, prioritisation, metrics, interviews, strategy |
-| Design, UI & UX (`design-ui-ux`) | 0 | Product/website/UI/UX design, design systems, Figma, visual design |
+| [Design, UI & UX](design-ui-ux.md) (`design-ui-ux`) | 1 | Product/website/UI/UX design, design systems, Figma, visual design |
 | Marketing & Content (`marketing-content`) | 0 | Content creation, social growth, video/Reels craft, distribution, SEO |
 | Business & Startups (`business-startups`) | 0 | Startups, business models, pricing, sales, founder lessons, finance |
 | Parenting & Childcare (`parenting-childcare`) | 0 | Baby care, childcare, parenting guidance (e.g. Cradlekin-relevant) |
 | Other (`other`) | 0 | Anything that does not fit the categories above |
 
-Total: 5 Reels. Taxonomy is fixed at 10 categories; new topics go in tags, not new categories, unless a category is deliberately added to `pipeline/categories.py`.
+Total: 6 Reels. Taxonomy is fixed at 10 categories; new topics go in tags, not new categories, unless a category is deliberately added to `pipeline/categories.py`.

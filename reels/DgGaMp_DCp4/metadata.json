@@ -1,0 +1,49 @@
+{
+  "reel_id": "DgGaMp_DCp4",
+  "source_url": "https://www.instagram.com/reel/DgGaMp_DCp4/",
+  "title": "10 Claude animation styles that went viral",
+  "category": "design-ui-ux",
+  "summary": "Numbered menu of ten Claude Code animation styles (globe arcs to iceberg dive) in phone mockups, prompts gated behind comment ANIMATE.",
+  "tags": [
+    "claude-code",
+    "animation",
+    "motion-design",
+    "specimen-menu",
+    "comment-gate",
+    "prompts",
+    "3d-teardown",
+    "globe-arcs",
+    "data-storytelling"
+  ],
+  "notes": "",
+  "creator_username": "viashaan",
+  "caption": "Summary (not verbatim): creator offers every prompt behind ten animation styles said to have gone viral, each made with a single prompt in Claude Code; paste a prompt in with your own story and Claude animates it; comment ANIMATE to receive them.",
+  "published_at": "2026-11-23 14:07:06 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 18,
+  "audio_info": {
+    "type": "original_sounds",
+    "title": "Original audio",
+    "artist": "viashaan",
+    "note": "voiceover listing the ten styles plus comment CTA; original-audio duration 18.05s used to infer reel duration"
+  },
+  "metrics": {
+    "views_play_count": 218763,
+    "likes": 2881,
+    "comments": 1832,
+    "creator_followers_at_extraction": 111094
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (instagram-cli post + media-understanding)",
+  "transcription_provider": "instagram-stored-transcript (no timestamps; segment times distributed across inferred duration, approximate)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T11:29:38+00:00",
+  "provenance": {
+    "caption": "summarized, not stored verbatim",
+    "duration": "inferred ~18s from original-audio duration 18.05s; not returned directly",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative",
+    "frames": "none — no authorized video bytes or thumbnail retrieved; visual observations from stored narrative/on-screen text, timestamps approximate",
+    "metrics": "point-in-time at extraction 2026-12-27",
+    "transcript": "stored transcript, no timing; two near-identical passes (S1/S2) as returned, segment times approximate"
+  },
+  "schema_version": 1
+}

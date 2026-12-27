@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-50 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+51 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DgGaMp_DCp4](../reels/DgGaMp_DCp4/)** — 10 Claude animation styles that went viral · @viashaan · 2026-11-23
+  - Numbered menu of ten Claude Code animation styles (globe arcs to iceberg dive) in phone mockups, prompts gated behind comment ANIMATE.
+  - Tags: claude-code, animation, motion-design, specimen-menu, comment-gate, prompts, 3d-teardown, globe-arcs, data-storytelling
 - **[DhXg4LbQBCe](../reels/DhXg4LbQBCe/)** — 660 frames, no video model: layered AI Christmas film · @uimukaram · 2026-12-25
   - 660-frame Christmas film without a video model: ChatGPT key pictures plus Claude-coded vector layers/motion in Illustrator, human-directed.
   - Tags: claude, chatgpt, illustrator, figma, motion-design, animation, vector-layers, keyframes, christmas, process

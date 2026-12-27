@@ -2,8 +2,20 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-13 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+17 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[9EV68rINQ48](../reels/9EV68rINQ48/)** — Most Unique SaaS Site I’ve Seen in 2025 · @magier_com · 2025-10-08
+  - A walkthrough praising Finout's SaaS site for a consistent custom illustration style, bold black-outlined UI, layered badges and playful motion.
+  - Tags: saas-web-design, finout, b2b-marketing, illustration-style, hero-design, brand-differentiation, ux-ui
+- **[Duv4RQZVtSo](../reels/Duv4RQZVtSo/)** — 6 iPhone Apps. Zero Regrets. · @mobiscrub · 2026-12-01
+  - A five-minute tour of six aesthetic iOS apps — retro music player, weather, expense tracker, camera, timer and voice-dump reminders — chosen for design polish.
+  - Tags: iphone-apps, ios-design, app-design, not-boring-apps, voice-reminders, expense-tracker, widgets, dynamic-island
+- **[H98apzTjz9U](../reels/H98apzTjz9U/)** — 3 Open Source Projects for your Claude Websites · @Itssssss_Jack · 2026-11-09
+  - Three libraries to make Claude-built websites feel alive: motion.dev for transitions, anime.js for custom motion, and shadcn charts for data display.
+  - Tags: motion-dev, anime-js, shadcn-charts, web-animation, claude-websites, open-source, data-visualisation
+- **[KSRiO_MjPnM](../reels/KSRiO_MjPnM/)** — Stop Making 'AI Slop' Websites: The Unslop Skill · @Itssssss_Jack · 2026-11-14
+  - Unslop is a Claude skill that audits an existing site for AI-slop tells (purple gradients, glowing buttons, emoji icons) and fixes them in the product's own style.
+  - Tags: unslop, ai-slop, web-design-audit, claude-skills, design-system, website-redesign, open-source
 - **[3Bqda-M-9mc](../reels/3Bqda-M-9mc/)** — Make Claude Design in Your Style With a design.md Style File · @alex_tsoi · 2026-10-29
   - A 29s tip: have Claude Code extract a reference site's colours, fonts, spacing and animations into design.md, then instruct it to follow that file on every build.
   - Tags: claude-code, design-md, web-design, style-guide, vibe-coding, design-system

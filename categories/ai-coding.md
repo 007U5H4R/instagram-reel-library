@@ -2,8 +2,14 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-3 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[CX-8UwttDUc](../reels/CX-8UwttDUc/)** — This Free GitHub Repo Fixes Claude's Average Ideas · @Itssssss_Jack · 2026-12-18
+  - Introduces Antialgorithm, a free open-source skill that makes Claude reject its most average first idea and deliberately steer to a less obvious direction.
+  - Tags: antialgorithm, claude-code, open-source, creative-direction, idea-generation, codex, cursor, github-repo
+- **[GtUjxhVbmro](../reels/GtUjxhVbmro/)** — 5 Claude Code skills every beginner should install · @ChineseAIMaster · 2026-12-17
+  - Five beginner Claude Code add-ons: a founder board-of-directors skill, a mistake notebook, a minimal-code skill, cross-session memory, and brand DESIGN.md files.
+  - Tags: claude-code, claude-skills, beginner-setup, agent-memory, design-md, code-minimalism, open-source
 - **[1x38WvVdvO8](../reels/1x38WvVdvO8/)** — Build an Animated iPhone App With Claude Code in 7 Prompts: Research to Launch Pack · @RakhulKarthick · 2026-11-01
   - A 33m28s course rebuilding a Finch-like self-care pet app with Claude Code: research, pet/logo/style design, clickable screens, Expo build, multi-size QA loop, and an App Store launch pack, in 7 prompts.
   - Tags: claude-code, expo, mobile-app, app-store, product-research, ai-design, qa-automation, launch-pack

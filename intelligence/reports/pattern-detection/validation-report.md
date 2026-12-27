@@ -1,9 +1,9 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 111/111
+- Indexed/processed reels: 112/112
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 291
+- Raw extractions: 293
 - Techniques: 70 (70 with evidence)
 - Patterns: 14 {'emerging': 4, 'recurring': 10}; pending review: 33
 
@@ -28,7 +28,7 @@
 - PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92
 - PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.82
-- PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.85
+- PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.86
 - PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.96
 - PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.78
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.88

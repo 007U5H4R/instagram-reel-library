@@ -1,5 +1,5 @@
 {
-  "count": 291,
+  "count": 293,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -4296,6 +4296,64 @@
         "blender",
         "claude"
       ]
+    },
+    {
+      "reel_id": "DhaBjAkBo-L",
+      "technique_id": "TECH-ANIM-007",
+      "technique_name": "Sound Design for Motion Graphics",
+      "matched_aliases": [
+        "sound design"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "sound design",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Sound design as the demo, not the garnish: the audio layers are the",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhaBjAkBo-L",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead magnets",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead magnets",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead magnets",
+          "technologies": []
+        }
+      ],
+      "technologies": []
     },
     {
       "reel_id": "DhbFapateJF",

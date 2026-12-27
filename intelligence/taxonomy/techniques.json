@@ -5994,11 +5994,11 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 79,
-      "confidence_reason": "best evidence demonstrated; 2/11 sources demonstrated, 5 mentioned-only; 11 source clusters (capped per source cluster); independence: 11 reels / 11 creators / 11 content families / 11 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 9})",
+      "confidence": 81,
+      "confidence_reason": "best evidence demonstrated; 2/12 sources demonstrated, 5 mentioned-only; 12 source clusters (capped per source cluster); independence: 12 reels / 12 creators / 12 content families / 12 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 10})",
       "evidence_quality": {
         "demonstrated": 2,
-        "inferred": 4,
+        "inferred": 5,
         "mentioned": 5,
         "unknown": 0
       },
@@ -6007,6 +6007,7 @@
         "6_MrVEXM06E",
         "DfFGLzcon-T",
         "DhH2XMYCUnW",
+        "DhaBjAkBo-L",
         "Duv4RQZVtSo",
         "ZxaMmG71g8c",
         "aq-qxoXvpes",
@@ -6016,17 +6017,17 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 11,
-        "unique_creators": 11,
+        "unique_reels": 12,
+        "unique_creators": 12,
         "unknown_creator_reels": 0,
-        "unique_content_families": 11,
-        "source_clusters": 11,
+        "unique_content_families": 12,
+        "source_clusters": 12,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.09,
+        "creator_concentration": 0.08,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 9
+          "not-detected-as-related": 10
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -6145,6 +6146,24 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhaBjAkBo-L",
+          "matched": [
+            "sound design"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "sound design",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Sound design as the demo, not the garnish: the audio layers are the",
+              "technologies": []
             }
           ]
         },
@@ -6360,11 +6379,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/48 sources demonstrated, 22 mentioned-only; 39 source clusters (capped per source cluster); independence: 48 reels / 39 creators / 48 content families / 39 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 29})",
+      "confidence_reason": "best evidence demonstrated; 5/49 sources demonstrated, 23 mentioned-only; 40 source clusters (capped per source cluster); independence: 49 reels / 40 creators / 49 content families / 40 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 30})",
       "evidence_quality": {
         "demonstrated": 5,
         "inferred": 21,
-        "mentioned": 22,
+        "mentioned": 23,
         "unknown": 0
       },
       "source_reels": [
@@ -6403,6 +6422,7 @@
         "DhZwbMQxax0",
         "Dha4nHfovpc",
         "Dha7VQXqbCS",
+        "DhaBjAkBo-L",
         "DhbFapateJF",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
@@ -6418,22 +6438,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 48,
-        "unique_creators": 39,
+        "unique_reels": 49,
+        "unique_creators": 40,
         "unknown_creator_reels": 0,
-        "unique_content_families": 48,
-        "source_clusters": 39,
+        "unique_content_families": 49,
+        "source_clusters": 40,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.19,
+        "repeated_content_share": 0.18,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 19,
-          "not-detected-as-related": 29
+          "not-detected-as-related": 30
         },
         "uncertainty_flags": [
           "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 48 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 49 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7199,6 +7219,42 @@
                 "blender",
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhaBjAkBo-L",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead magnets",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead magnets",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead magnets",
+              "technologies": []
             }
           ]
         },

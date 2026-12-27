@@ -1,0 +1,117 @@
+{
+  "reel_id": "QrL8yWt7HMM",
+  "video_id": "QrL8yWt7HMM",
+  "platform": "youtube",
+  "duration_seconds": 40,
+  "transcript_segments": [
+    {
+      "start": 0.18,
+      "end": 2.02,
+      "speaker": "S1",
+      "text": "Stop prompting \"make it realistic.\"",
+      "uncertain": false
+    },
+    {
+      "start": 2.02,
+      "end": 3.94,
+      "speaker": "S1",
+      "text": "Use these 12 rendering words.",
+      "uncertain": false
+    },
+    {
+      "start": 3.94,
+      "end": 5.98,
+      "speaker": "S1",
+      "text": "Procedural noise adds grain.",
+      "uncertain": false
+    },
+    {
+      "start": 5.98,
+      "end": 8.94,
+      "speaker": "S1",
+      "text": "Normal mapping cuts real grooves into the planks.",
+      "uncertain": false
+    },
+    {
+      "start": 8.94,
+      "end": 11.86,
+      "speaker": "S1",
+      "text": "A roughness map splits wet puddles from dry wood.",
+      "uncertain": false
+    },
+    {
+      "start": 11.86,
+      "end": 14.42,
+      "speaker": "S1",
+      "text": "Ambient occlusion darkens every crease.",
+      "uncertain": false
+    },
+    {
+      "start": 14.42,
+      "end": 17.38,
+      "speaker": "S1",
+      "text": "Soft directional shadows stop the stools from floating.",
+      "uncertain": false
+    },
+    {
+      "start": 17.38,
+      "end": 20.3,
+      "speaker": "S1",
+      "text": "Subsurface scattering lights the lanterns from inside.",
+      "uncertain": false
+    },
+    {
+      "start": 20.3,
+      "end": 23.02,
+      "speaker": "S1",
+      "text": "Planar reflection mirrors the stand in the water.",
+      "uncertain": false
+    },
+    {
+      "start": 23.02,
+      "end": 25.66,
+      "speaker": "S1",
+      "text": "Water caustics ripple over the sunken stones.",
+      "uncertain": false
+    },
+    {
+      "start": 25.66,
+      "end": 27.94,
+      "speaker": "S1",
+      "text": "Fresnel rim light traces the edges.",
+      "uncertain": false
+    },
+    {
+      "start": 27.94,
+      "end": 30.82,
+      "speaker": "S1",
+      "text": "Volumetric fog pushes the far rooftops back.",
+      "uncertain": false
+    },
+    {
+      "start": 30.82,
+      "end": 34.22,
+      "speaker": "S1",
+      "text": "Emissive bloom lets the neon sign bleed into the fog.",
+      "uncertain": false
+    },
+    {
+      "start": 34.22,
+      "end": 37.0,
+      "speaker": "S1",
+      "text": "ACES filmic tone mapping balances it all.",
+      "uncertain": false
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "thumbnail",
+      "observation": "Split-screen before/after ramen stand: flat daylight cartoon left, dusk cinematic with glowing lantern, wet planks, caustic stones and fog right; 'Stop prompting / make it realistic' struck-through pill, before/after labels."
+    },
+    {
+      "timestamp": "~00:04-00:37 (inferred)",
+      "observation": "Single Three.js scene gains the 12 named effects in narration order; inferred from narration/description, not frame-inspected."
+    }
+  ]
+}

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-48 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+49 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DgKneS2s-pc](../reels/DgKneS2s-pc/)** — 10 Claude animations for real estate agents · @matt_penny_applied_ai · 2026-11-25
+  - Ten numbered Claude-built real-estate listing animations (maps, exploded plan, route, before/after, buy-vs-rent) in a specimen index with comment gate.
+  - Tags: claude, real-estate, animation, maps, floor-plan, exploded-view, before-after, comment-gate, lead-generation, specimen
 - **[eQEkqBqFF6s](../reels/eQEkqBqFF6s/)** — Animated mobile invitation website with AI — Lovart visuals, one Claude Code prompt, how to sell it · @rbnstm · 2026-10-19
   - Builds a mobile-first animated wedding-invitation site (paper-card opening reveal) with Lovart/Arti visuals and one Claude Code prompt, then pitches selling it for any occasion. Sponsored by Lovart.
   - Tags: web-design, mobile-first, claude-code, ai-design, invitation, animation, lovart

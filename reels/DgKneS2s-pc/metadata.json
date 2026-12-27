@@ -1,0 +1,49 @@
+{
+  "reel_id": "DgKneS2s-pc",
+  "source_url": "https://www.instagram.com/reel/DgKneS2s-pc/",
+  "title": "10 Claude animations for real estate agents",
+  "category": "design-ui-ux",
+  "summary": "Ten numbered Claude-built real-estate listing animations (maps, exploded plan, route, before/after, buy-vs-rent) in a specimen index with comment gate.",
+  "tags": [
+    "claude",
+    "real-estate",
+    "animation",
+    "maps",
+    "floor-plan",
+    "exploded-view",
+    "before-after",
+    "comment-gate",
+    "lead-generation",
+    "specimen"
+  ],
+  "notes": "",
+  "creator_username": "matt_penny_applied_ai",
+  "caption": "Summary (not verbatim): creator invites viewers to comment ANIMATION for a guide; presents ten real-estate animations said to be built with Claude in code, opening on an isometric 3D property map and cycling through exploded duplex plans, 3D building reveals, and a buy-vs-rent breakdown.",
+  "published_at": "2026-11-25 05:17:03 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": {
+    "artist": "Ice Spice",
+    "note": "licensed track; no speech transcript returned; track length is not reel duration",
+    "title": "Did It First (Instrumental)",
+    "type": "licensed_music"
+  },
+  "metrics": {
+    "comments": 1673,
+    "creator_followers_at_extraction": 11589,
+    "likes": 1876,
+    "views_play_count": 110129
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (instagram-cli post + media-understanding)",
+  "transcription_provider": "none — no stored transcript returned; licensed instrumental music, no speech evidenced",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-27T11:17:10+00:00",
+  "provenance": {
+    "caption": "summarized, not stored verbatim",
+    "duration": "not returned; licensed audio track length (118s) is not reel duration and was not used",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored on_screen_text/narrative; transcript null",
+    "frames": "none — no authorized video bytes or thumbnail retrieved; visual observations from stored narrative/on-screen text, no timestamps available",
+    "metrics": "point-in-time at extraction 2026-12-27"
+  },
+  "schema_version": 1
+}

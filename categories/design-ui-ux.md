@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-5 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+6 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhUj0QZx38l](../reels/DhUj0QZx38l/)** — 36 Ways to Move a Cursor: cursor effect specimen · @builtbyzeroth · 2026-12-23
+  - Thirty-six named cursor effects (dot trail, lag ring, gooey follow, magnetic snap, spotlight, click ripple) in a 6x6 specimen grid — the pointer as a designed surface, not a default.
+  - Tags: ui-design, ux-design, microinteractions, cursor-effects, web-design, motion-design, creative-coding, design-system
 - **[DhR-3qwxFGy](../reels/DhR-3qwxFGy/)** — 25 Ways to Show AI Thinking: AI loading specimen · @builtbyzeroth · 2026-12-22
   - Twenty-five named code-drawn animations for the AI-thinking wait state (pulse core, token stream, matrix scan, radar sweep) in a 5x5 specimen grid — the same AI wait, felt 25 ways.
   - Tags: ui-design, ux-design, microinteractions, loading-states, ai-ux, motion-design, creative-coding, design-system

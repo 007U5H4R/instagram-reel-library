@@ -22,45 +22,45 @@ Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Dha4
 - Different renderers (three.js vs Blender)
 - Different layer subsets per scene
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 26 excerpts across 4 core reels; Markdown may sample per reel)
 
 ### Core reel Dha4nHfovpc
 
-- TECH-3D-001 · analysis.md · demonstrated · matched `physically based`: - PBR textures: physically based rock, snow and scratched paint materials
-- TECH-3D-001 · analysis.md · inferred · matched `pbr`: - The six techniques, in order: procedural geometry, PBR textures,
-- TECH-3D-002 · analysis.md · inferred · matched `procedural geometry`: - The six techniques, in order: procedural geometry, PBR textures,
-- TECH-3D-008 · analysis.md · inferred · matched `atmosphere`: atmosphere/sky, volumetrics, effects, and finally motion/post-processing.
-- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: atmospheric scattering, volumetric clouds, GPU particles, and motion
+- TECH-3D-001 · analysis.md · B-takeaways · inferred · matched `pbr`: - The six techniques, in order: procedural geometry, PBR textures,
+- TECH-3D-001 · analysis.md · D-technical · demonstrated · matched `physically based`: - PBR textures: physically based rock, snow and scratched paint materials
+- TECH-3D-002 · analysis.md · B-takeaways · inferred · matched `procedural geometry`: - The six techniques, in order: procedural geometry, PBR textures,
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `atmosphere`: atmosphere/sky, volumetrics, effects, and finally motion/post-processing.
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `volumetric`: atmospheric scattering, volumetric clouds, GPU particles, and motion
 
 ### Core reel DhbFapateJF
 
-- TECH-3D-001 · analysis.md · inferred · matched `normal map`: - The twelve techniques, in order: procedural noise, normal maps, roughness
-- TECH-3D-001 · analysis.md · demonstrated · matched `roughness map`: roughness maps (ice vs rubber specular response), ambient occlusion
-- TECH-3D-002 · analysis.md · inferred · matched `procedural noise`: - The twelve techniques, in order: procedural noise, normal maps, roughness
-- TECH-3D-003 · analysis.md · inferred · matched `ambient occlusion`: maps, ambient occlusion, HDRI sky, soft shadows, planar reflection,
-- TECH-3D-004 · analysis.md · inferred · matched `hdri`: maps, ambient occlusion, HDRI sky, soft shadows, planar reflection,
-- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: subsurface scattering, particles, volumetric light, motion blur, color grade.
+- TECH-3D-001 · analysis.md · B-takeaways · inferred · matched `normal map`: - The twelve techniques, in order: procedural noise, normal maps, roughness
+- TECH-3D-001 · analysis.md · D-technical · demonstrated · matched `roughness map`: roughness maps (ice vs rubber specular response), ambient occlusion
+- TECH-3D-002 · analysis.md · B-takeaways · inferred · matched `procedural noise`: - The twelve techniques, in order: procedural noise, normal maps, roughness
+- TECH-3D-003 · analysis.md · B-takeaways · inferred · matched `ambient occlusion`: maps, ambient occlusion, HDRI sky, soft shadows, planar reflection,
+- TECH-3D-004 · analysis.md · B-takeaways · inferred · matched `hdri`: maps, ambient occlusion, HDRI sky, soft shadows, planar reflection,
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `volumetric`: subsurface scattering, particles, volumetric light, motion blur, color grade.
 
 ### Core reel QrL8yWt7HMM
 
-- TECH-3D-001 · analysis.md · demonstrated · matched `roughness map`: - Roughness map: per-area shininess — wet puddles vs dry wood.
-- TECH-3D-001 · index.json · inferred · matched `pbr`: Three.js ramen stand: 12 named rendering techniques (noise, PBR maps, AO, caustics, Fresnel, bloom, ACES) switched on one by one..
-- TECH-3D-002 · analysis.md · inferred · matched `procedural noise`: - The 12 techniques, in order: procedural noise, normal mapping, roughness
-- TECH-3D-003 · analysis.md · inferred · matched `ambient occlusion`: map, ambient occlusion, soft directional shadows, subsurface scattering,
-- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: planar reflection, water caustics, Fresnel rim light, volumetric fog,
-- TECH-3D-008 · analysis.md · inferred · matched `fog`: planar reflection, water caustics, Fresnel rim light, volumetric fog,
-- TECH-3D-010 · analysis.md · inferred · matched `bloom`: emissive bloom, ACES filmic tone mapping.
-- TECH-3D-010 · analysis.md · inferred · matched `aces`: emissive bloom, ACES filmic tone mapping.
+- TECH-3D-001 · analysis.md · D-technical · demonstrated · matched `roughness map`: - Roughness map: per-area shininess — wet puddles vs dry wood.
+- TECH-3D-001 · index.json · metadata · inferred · matched `pbr`: Three.js ramen stand: 12 named rendering techniques (noise, PBR maps, AO, caustics, Fresnel, bloom, ACES) switched on one by one..
+- TECH-3D-002 · analysis.md · B-takeaways · inferred · matched `procedural noise`: - The 12 techniques, in order: procedural noise, normal mapping, roughness
+- TECH-3D-003 · analysis.md · B-takeaways · inferred · matched `ambient occlusion`: map, ambient occlusion, soft directional shadows, subsurface scattering,
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `fog`: planar reflection, water caustics, Fresnel rim light, volumetric fog,
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `volumetric`: planar reflection, water caustics, Fresnel rim light, volumetric fog,
+- TECH-3D-010 · analysis.md · B-takeaways · inferred · matched `aces`: emissive bloom, ACES filmic tone mapping.
+- TECH-3D-010 · analysis.md · B-takeaways · inferred · matched `bloom`: emissive bloom, ACES filmic tone mapping.
 
 ### Core reel RsUVvO-knGo
 
-- TECH-3D-001 · analysis.md · inferred · matched `normal map`: - The 12 terms, in order: procedural textures, normal map, roughness,
-- TECH-3D-002 · analysis.md · inferred · matched `procedural texture`: - The 12 terms, in order: procedural textures, normal map, roughness,
-- TECH-3D-003 · analysis.md · inferred · matched `ambient occlusion`: golden hour sun, soft shadows, ambient occlusion, subsurface scattering,
-- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
-- TECH-3D-008 · analysis.md · inferred · matched `fog`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
-- TECH-3D-010 · analysis.md · inferred · matched `bloom`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
-- TECH-3D-010 · analysis.md · inferred · matched `aces`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
+- TECH-3D-001 · analysis.md · B-takeaways · inferred · matched `normal map`: - The 12 terms, in order: procedural textures, normal map, roughness,
+- TECH-3D-002 · analysis.md · B-takeaways · inferred · matched `procedural texture`: - The 12 terms, in order: procedural textures, normal map, roughness,
+- TECH-3D-003 · analysis.md · B-takeaways · inferred · matched `ambient occlusion`: golden hour sun, soft shadows, ambient occlusion, subsurface scattering,
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `fog`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
+- TECH-3D-008 · analysis.md · B-takeaways · inferred · matched `volumetric`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
+- TECH-3D-010 · analysis.md · B-takeaways · inferred · matched `aces`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
+- TECH-3D-010 · analysis.md · B-takeaways · inferred · matched `bloom`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
 
 ## Source reels
 

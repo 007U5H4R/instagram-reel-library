@@ -6,7 +6,7 @@ Separate generation from adversarial review (council/personas) to counter sycoph
 - **Mechanism:** trigger: decision point → output: checked output
 - **Technologies (evidence-passage level only):** claude
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 59 (best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution); independence: 2 reels / 2 creators / 2 content families (capped per family))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 59 (best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 independent source clusters (capped per creator/family); independence: 2 reels / 2 creators / 2 content families / 2 independent clusters (capped per creator/family; states {'not-detected-as-related': 2}))
 - **Status:** discovered
 - **Aliases:** maker/checker, blind review, council, chairman, adversarial
 

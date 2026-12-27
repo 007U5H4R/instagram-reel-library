@@ -6,7 +6,7 @@ Binary control rendered as a tiny themed world with a state-change story.
 - **Mechanism:** trigger: tap toggle → output: expressive on/off feedback
 - **Technologies (evidence-passage level only):** claude
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 3/4 sources demonstrated, 0 mentioned-only; 4 independent source reels (capped contribution); independence: 4 reels / 4 creators / 4 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 3/4 sources demonstrated, 0 mentioned-only; 4 independent source clusters (capped per creator/family); independence: 4 reels / 4 creators / 4 content families / 4 independent clusters (capped per creator/family; states {'not-detected-as-related': 4}))
 - **Status:** discovered
 - **Aliases:** toggle switch, toggle squash, themed toggle, toggle switches, toggles
 

@@ -6,7 +6,7 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - **Mechanism:** trigger: comparison → output: named, reusable style options
 - **Technologies (evidence-passage level only):** chatgpt, claude, higgsfield
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 9, 'mentioned': 0, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 3/12 sources demonstrated, 0 mentioned-only; 12 independent source reels (capped contribution); independence: 12 reels / 9 creators / 12 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 9, 'mentioned': 0, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 3/12 sources demonstrated, 0 mentioned-only; 9 independent source clusters (capped per creator/family); independence: 12 reels / 9 creators / 12 content families / 9 independent clusters (capped per creator/family; states {'not-detected-as-related': 12}))
 - **Status:** discovered
 - **Aliases:** specimen grid, style menu, named styles, animation styles, style sampler, numbered grid, named variants
 

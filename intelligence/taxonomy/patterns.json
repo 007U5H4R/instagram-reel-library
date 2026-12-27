@@ -29,15 +29,21 @@
       "independence": {
         "unique_reels": 4,
         "unique_creators": 4,
+        "unknown_creator_reels": 0,
         "unique_content_families": 4,
         "independent_source_clusters": 4,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.25,
         "independence_states": {
-          "confirmed-independent": 4
-        }
+          "not-detected-as-related": 4
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ]
       },
       "core_creator_clusters": 4,
+      "core_independent_clusters": 4,
+      "core_content_families": 4,
       "common_principle": "Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.",
       "differences": [
         "Different renderers (three.js vs Blender)",
@@ -52,17 +58,9 @@
             "TECH-3D-002",
             "TECH-3D-008"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
-            {
-              "technique_id": "TECH-3D-001",
-              "technique_name": "Physically Based Rendering",
-              "reel_id": "Dha4nHfovpc",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "matched_alias": "physically based",
-              "context": "- PBR textures: physically based rock, snow and scratched paint materials"
-            },
             {
               "technique_id": "TECH-3D-001",
               "technique_name": "Physically Based Rendering",
@@ -72,6 +70,16 @@
               "evidence_type": "inferred",
               "matched_alias": "pbr",
               "context": "- The six techniques, in order: procedural geometry, PBR textures,"
+            },
+            {
+              "technique_id": "TECH-3D-001",
+              "technique_name": "Physically Based Rendering",
+              "reel_id": "Dha4nHfovpc",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "matched_alias": "physically based",
+              "context": "- PBR textures: physically based rock, snow and scratched paint materials"
             },
             {
               "technique_id": "TECH-3D-002",
@@ -114,6 +122,8 @@
             "TECH-3D-004",
             "TECH-3D-008"
           ],
+          "excerpt_count": 6,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-3D-001",
@@ -186,6 +196,8 @@
             "TECH-3D-008",
             "TECH-3D-010"
           ],
+          "excerpt_count": 8,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-3D-001",
@@ -234,7 +246,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "volumetric",
+              "matched_alias": "fog",
               "context": "planar reflection, water caustics, Fresnel rim light, volumetric fog,"
             },
             {
@@ -244,7 +256,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "fog",
+              "matched_alias": "volumetric",
               "context": "planar reflection, water caustics, Fresnel rim light, volumetric fog,"
             },
             {
@@ -254,7 +266,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "bloom",
+              "matched_alias": "aces",
               "context": "emissive bloom, ACES filmic tone mapping."
             },
             {
@@ -264,7 +276,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "aces",
+              "matched_alias": "bloom",
               "context": "emissive bloom, ACES filmic tone mapping."
             }
           ]
@@ -278,6 +290,8 @@
             "TECH-3D-008",
             "TECH-3D-010"
           ],
+          "excerpt_count": 7,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-3D-001",
@@ -316,7 +330,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "volumetric",
+              "matched_alias": "fog",
               "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping."
             },
             {
@@ -326,17 +340,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "fog",
-              "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping."
-            },
-            {
-              "technique_id": "TECH-3D-010",
-              "technique_name": "Bloom & Post-Processing Grade",
-              "reel_id": "RsUVvO-knGo",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "matched_alias": "bloom",
+              "matched_alias": "volumetric",
               "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping."
             },
             {
@@ -348,10 +352,28 @@
               "evidence_type": "inferred",
               "matched_alias": "aces",
               "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping."
+            },
+            {
+              "technique_id": "TECH-3D-010",
+              "technique_name": "Bloom & Post-Processing Grade",
+              "reel_id": "RsUVvO-knGo",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "bloom",
+              "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping."
             }
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 4,
+        "core_reels_with_evidence": 4,
+        "excerpts_total": 26,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.",
         "technique_contributions": [
@@ -399,9 +421,19 @@
       "recurrence": {
         "unique_reels": 4,
         "unique_creators": 4,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 4,
         "independent_source_clusters": 4,
         "core_reels": 4,
         "core_creator_clusters": 4,
+        "core_independent_clusters": 4,
+        "core_content_families": 4,
+        "independence_states": {
+          "not-detected-as-related": 4
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
@@ -438,15 +470,22 @@
       "independence": {
         "unique_reels": 9,
         "unique_creators": 8,
+        "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 9,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 8,
+        "repeated_content_share": 0.11,
         "creator_concentration": 0.22,
         "independence_states": {
-          "confirmed-independent": 9
-        }
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 2,
+      "core_independent_clusters": 2,
+      "core_content_families": 2,
       "common_principle": "Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.",
       "differences": [
         "Read-only data tools vs acting browser tools"
@@ -459,6 +498,8 @@
             "TECH-AG-001",
             "TECH-AI-008"
           ],
+          "excerpt_count": 4,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AG-001",
@@ -487,7 +528,7 @@
               "source_file": "index.json",
               "section": "metadata",
               "evidence_type": "mentioned",
-              "matched_alias": "mcp",
+              "matched_alias": "connectors",
               "context": "claude-connectors perplexity firecrawl posthog playwright composio business-automation mcp-tools"
             },
             {
@@ -497,7 +538,7 @@
               "source_file": "index.json",
               "section": "metadata",
               "evidence_type": "mentioned",
-              "matched_alias": "connectors",
+              "matched_alias": "mcp",
               "context": "claude-connectors perplexity firecrawl posthog playwright composio business-automation mcp-tools"
             }
           ]
@@ -508,6 +549,8 @@
             "TECH-AG-001",
             "TECH-AI-008"
           ],
+          "excerpt_count": 4,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AG-001",
@@ -525,9 +568,9 @@
               "reel_id": "gaWJ7JPYFk4",
               "source_file": "index.json",
               "section": "metadata",
-              "evidence_type": "inferred",
-              "matched_alias": "submit requests",
-              "context": "A 55-second short gives a four-prompt workflow asking Claude to erase the creator's digital identity: (1) search the web and list data-broker/people-search sites exposing personal info with exact opt-out links; (2) draft a custom removal request per site; (3) connect Google Chrom"
+              "evidence_type": "mentioned",
+              "matched_alias": "browser agent",
+              "context": "Claude privacy data brokers opt-out Chrome connector browser agent digital identity"
             },
             {
               "technique_id": "TECH-AG-001",
@@ -535,9 +578,9 @@
               "reel_id": "gaWJ7JPYFk4",
               "source_file": "index.json",
               "section": "metadata",
-              "evidence_type": "mentioned",
-              "matched_alias": "browser agent",
-              "context": "Claude privacy data brokers opt-out Chrome connector browser agent digital identity"
+              "evidence_type": "inferred",
+              "matched_alias": "submit requests",
+              "context": "A 55-second short gives a four-prompt workflow asking Claude to erase the creator's digital identity: (1) search the web and list data-broker/people-search sites exposing personal info with exact opt-out links; (2) draft a custom removal request per site; (3) connect Google Chrom"
             },
             {
               "technique_id": "TECH-AI-008",
@@ -552,6 +595,14 @@
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 2,
+        "core_reels_with_evidence": 2,
+        "excerpts_total": 8,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.",
         "technique_contributions": [
@@ -577,21 +628,32 @@
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 44,
+      "confidence": 43,
       "status": "recurring",
       "evidence_maturity": "recurring",
       "recurrence": {
         "unique_reels": 9,
         "unique_creators": 8,
-        "independent_source_clusters": 9,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 9,
+        "independent_source_clusters": 8,
         "core_reels": 2,
         "core_creator_clusters": 2,
+        "core_independent_clusters": 2,
+        "core_content_families": 2,
+        "independence_states": {
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 9 independent clusters, 2 core reels, dominant share 0.89."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 8 independent clusters, 2 core reels, dominant share 0.89."
     },
     {
       "id": "PATTERN-AI-002",
@@ -638,15 +700,22 @@
       "independence": {
         "unique_reels": 23,
         "unique_creators": 21,
+        "unknown_creator_reels": 0,
         "unique_content_families": 23,
-        "independent_source_clusters": 23,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 21,
+        "repeated_content_share": 0.09,
         "creator_concentration": 0.09,
         "independence_states": {
-          "confirmed-independent": 23
-        }
+          "not-detected-as-related": 23
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 23 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 4,
+      "core_independent_clusters": 4,
+      "core_content_families": 4,
       "common_principle": "Reusable skill/style files package expertise so agents behave consistently across tasks and tools.",
       "differences": [
         "Hand-written rules vs extracted-from-examples skills"
@@ -659,6 +728,8 @@
             "TECH-AG-005",
             "TECH-AI-002"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AG-005",
@@ -718,6 +789,8 @@
             "TECH-AI-002",
             "TECH-ANIM-006"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AI-002",
@@ -777,6 +850,8 @@
             "TECH-AI-002",
             "TECH-ANIM-006"
           ],
+          "excerpt_count": 2,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AI-002",
@@ -806,6 +881,8 @@
             "TECH-AI-002",
             "TECH-ANIM-006"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AI-002",
@@ -824,7 +901,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "reference videos",
+              "matched_alias": "32,000 frames",
               "context": "- Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill."
             },
             {
@@ -834,12 +911,20 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "32,000 frames",
+              "matched_alias": "reference videos",
               "context": "- Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill."
             }
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 4,
+        "core_reels_with_evidence": 4,
+        "excerpts_total": 15,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Reusable skill/style files package expertise so agents behave consistently across tasks and tools.",
         "technique_contributions": [
@@ -871,9 +956,20 @@
       "recurrence": {
         "unique_reels": 23,
         "unique_creators": 21,
-        "independent_source_clusters": 23,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 23,
+        "independent_source_clusters": 21,
         "core_reels": 4,
         "core_creator_clusters": 4,
+        "core_independent_clusters": 4,
+        "core_content_families": 4,
+        "independence_states": {
+          "not-detected-as-related": 23
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 23 reels, counted once per cluster"
+        ],
         "maturity_caps": [
           "capped at recurring: dominant share >0.90 (single-technique dominance)"
         ]
@@ -881,7 +977,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 23 reels / 21 creators / 23 independent clusters, 4 core reels, dominant share 0.96."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 23 reels / 21 creators / 21 independent clusters, 4 core reels, dominant share 0.96."
     },
     {
       "id": "PATTERN-AI-003",
@@ -913,15 +1009,21 @@
       "independence": {
         "unique_reels": 10,
         "unique_creators": 10,
+        "unknown_creator_reels": 0,
         "unique_content_families": 10,
         "independent_source_clusters": 10,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.1,
         "independence_states": {
-          "confirmed-independent": 10
-        }
+          "not-detected-as-related": 10
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ]
       },
       "core_creator_clusters": 1,
+      "core_independent_clusters": 1,
+      "core_content_families": 1,
       "common_principle": "Agents act, but humans/adversarial reviewers gate external or consequential actions.",
       "differences": [
         "Human gate vs model-vs-model review vs hard limits"
@@ -934,6 +1036,8 @@
             "TECH-AG-006",
             "TECH-AI-007"
           ],
+          "excerpt_count": 6,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AG-006",
@@ -960,6 +1064,16 @@
               "technique_name": "Agent Observability & Permission Gates",
               "reel_id": "coR_heX82LI",
               "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "matched_alias": "observability",
+              "context": "Observability for agentic coding: make subagent lanes, permission decisions and cost visible in-session, while honestly labelling inferred/encrypted/unavailable signals — plus a self-audit safety check before trusting a third-party mod."
+            },
+            {
+              "technique_id": "TECH-AI-007",
+              "technique_name": "Agent Observability & Permission Gates",
+              "reel_id": "coR_heX82LI",
+              "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "matched_alias": "permission gate",
@@ -979,16 +1093,6 @@
               "technique_id": "TECH-AI-007",
               "technique_name": "Agent Observability & Permission Gates",
               "reel_id": "coR_heX82LI",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "matched_alias": "observability",
-              "context": "Observability for agentic coding: make subagent lanes, permission decisions and cost visible in-session, while honestly labelling inferred/encrypted/unavailable signals — plus a self-audit safety check before trusting a third-party mod."
-            },
-            {
-              "technique_id": "TECH-AI-007",
-              "technique_name": "Agent Observability & Permission Gates",
-              "reel_id": "coR_heX82LI",
               "source_file": "index.json",
               "section": "metadata",
               "evidence_type": "mentioned",
@@ -998,6 +1102,14 @@
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 1,
+        "core_reels_with_evidence": 1,
+        "excerpts_total": 6,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Agents act, but humans/adversarial reviewers gate external or consequential actions.",
         "technique_contributions": [
@@ -1034,11 +1146,21 @@
       "recurrence": {
         "unique_reels": 10,
         "unique_creators": 10,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 10,
         "independent_source_clusters": 10,
         "core_reels": 1,
         "core_creator_clusters": 1,
+        "core_independent_clusters": 1,
+        "core_content_families": 1,
+        "independence_states": {
+          "not-detected-as-related": 10
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ],
         "maturity_caps": [
-          "capped at emerging: core evidence spans <2 creator clusters"
+          "capped at emerging: core evidence spans <2 independent clusters"
         ]
       },
       "review_state": "published",
@@ -1091,15 +1213,22 @@
       "independence": {
         "unique_reels": 24,
         "unique_creators": 22,
+        "unknown_creator_reels": 0,
         "unique_content_families": 24,
-        "independent_source_clusters": 24,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 22,
+        "repeated_content_share": 0.08,
         "creator_concentration": 0.08,
         "independence_states": {
-          "confirmed-independent": 24
-        }
+          "not-detected-as-related": 24
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 24 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 3,
+      "core_independent_clusters": 3,
+      "core_content_families": 3,
       "common_principle": "Grounding generation in real references (screens, frames, sites) prevents generic AI output.",
       "differences": [
         "Design references vs motion references"
@@ -1112,6 +1241,8 @@
             "TECH-AI-002",
             "TECH-ANIM-006"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AI-002",
@@ -1171,6 +1302,8 @@
             "TECH-AI-002",
             "TECH-ANIM-006"
           ],
+          "excerpt_count": 2,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AI-002",
@@ -1200,6 +1333,8 @@
             "TECH-AI-002",
             "TECH-ANIM-006"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-AI-002",
@@ -1218,7 +1353,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "reference videos",
+              "matched_alias": "32,000 frames",
               "context": "- Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill."
             },
             {
@@ -1228,12 +1363,20 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "32,000 frames",
+              "matched_alias": "reference videos",
               "context": "- Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill."
             }
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 3,
+        "core_reels_with_evidence": 3,
+        "excerpts_total": 10,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Grounding generation in real references (screens, frames, sites) prevents generic AI output.",
         "technique_contributions": [
@@ -1265,9 +1408,20 @@
       "recurrence": {
         "unique_reels": 24,
         "unique_creators": 22,
-        "independent_source_clusters": 24,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 24,
+        "independent_source_clusters": 22,
         "core_reels": 3,
         "core_creator_clusters": 3,
+        "core_independent_clusters": 3,
+        "core_content_families": 3,
+        "independence_states": {
+          "not-detected-as-related": 24
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 24 reels, counted once per cluster"
+        ],
         "maturity_caps": [
           "capped at recurring: dominant share >0.90 (single-technique dominance)"
         ]
@@ -1275,7 +1429,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 24 independent clusters, 3 core reels, dominant share 0.92."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 22 independent clusters, 3 core reels, dominant share 0.92."
     },
     {
       "id": "PATTERN-ANIM-001",
@@ -1306,15 +1460,21 @@
       "independence": {
         "unique_reels": 9,
         "unique_creators": 9,
+        "unknown_creator_reels": 0,
         "unique_content_families": 9,
         "independent_source_clusters": 9,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.11,
         "independence_states": {
-          "confirmed-independent": 9
-        }
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ]
       },
       "core_creator_clusters": 2,
+      "core_independent_clusters": 2,
+      "core_content_families": 2,
       "common_principle": "Animation is written as deterministic code and rendered, replacing video-model generation.",
       "differences": [
         "UI motion vs explainer/documentary video"
@@ -1328,6 +1488,8 @@
             "TECH-ANIM-004",
             "TECH-ANIM-005"
           ],
+          "excerpt_count": 4,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-001",
@@ -1377,6 +1539,8 @@
             "TECH-ANIM-004",
             "TECH-ANIM-005"
           ],
+          "excerpt_count": 2,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-004",
@@ -1401,6 +1565,14 @@
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 2,
+        "core_reels_with_evidence": 2,
+        "excerpts_total": 6,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Animation is written as deterministic code and rendered, replacing video-model generation.",
         "technique_contributions": [
@@ -1432,9 +1604,19 @@
       "recurrence": {
         "unique_reels": 9,
         "unique_creators": 9,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 9,
         "independent_source_clusters": 9,
         "core_reels": 2,
         "core_creator_clusters": 2,
+        "core_independent_clusters": 2,
+        "core_content_families": 2,
+        "independence_states": {
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
@@ -1477,15 +1659,22 @@
       "independence": {
         "unique_reels": 15,
         "unique_creators": 12,
+        "unknown_creator_reels": 0,
         "unique_content_families": 15,
-        "independent_source_clusters": 15,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 12,
+        "repeated_content_share": 0.2,
         "creator_concentration": 0.27,
         "independence_states": {
-          "confirmed-independent": 15
-        }
+          "not-detected-as-related": 15
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 4 of 15 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 2,
+      "core_independent_clusters": 2,
+      "core_content_families": 2,
       "common_principle": "One scene/character, many named styles: style is a promptable layer independent of content.",
       "differences": [
         "2D styles vs folk-art styles vs 3D styles"
@@ -1498,6 +1687,8 @@
             "TECH-ANIM-002",
             "TECH-ANIM-003"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-002",
@@ -1516,7 +1707,7 @@
               "source_file": "analysis.md",
               "section": "A",
               "evidence_type": "inferred",
-              "matched_alias": "frame rate",
+              "matched_alias": "fps",
               "context": "A 7-slide carousel (5 video slides, 2 image slides) by @grafikcem testing four AI 2D animation styles in Higgsfield's Anime Studio: Dry Ink Print (12 fps), Neon Angular (24 fps), Layered Paper (8 fps) and Pixel Grid (16 fps), each with its own original character, world, camera/le"
             },
             {
@@ -1526,7 +1717,7 @@
               "source_file": "analysis.md",
               "section": "A",
               "evidence_type": "inferred",
-              "matched_alias": "fps",
+              "matched_alias": "frame rate",
               "context": "A 7-slide carousel (5 video slides, 2 image slides) by @grafikcem testing four AI 2D animation styles in Higgsfield's Anime Studio: Dry Ink Print (12 fps), Neon Angular (24 fps), Layered Paper (8 fps) and Pixel Grid (16 fps), each with its own original character, world, camera/le"
             },
             {
@@ -1557,6 +1748,8 @@
             "TECH-ANIM-002",
             "TECH-ANIM-006"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-002",
@@ -1575,7 +1768,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "reference videos",
+              "matched_alias": "32,000 frames",
               "context": "- Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill."
             },
             {
@@ -1585,12 +1778,20 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "32,000 frames",
+              "matched_alias": "reference videos",
               "context": "- Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill."
             }
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 2,
+        "core_reels_with_evidence": 2,
+        "excerpts_total": 8,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "One scene/character, many named styles: style is a promptable layer independent of content.",
         "technique_contributions": [
@@ -1616,23 +1817,32 @@
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 50,
+      "confidence": 47,
       "status": "recurring",
       "evidence_maturity": "recurring",
       "recurrence": {
         "unique_reels": 15,
         "unique_creators": 12,
-        "independent_source_clusters": 15,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 15,
+        "independent_source_clusters": 12,
         "core_reels": 2,
         "core_creator_clusters": 2,
-        "maturity_caps": [
-          "capped at recurring: strong requires ≥3 core reels across ≥3 creator clusters"
-        ]
+        "core_independent_clusters": 2,
+        "core_content_families": 2,
+        "independence_states": {
+          "not-detected-as-related": 15
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 4 of 15 reels, counted once per cluster"
+        ],
+        "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 15 reels / 12 creators / 15 independent clusters, 2 core reels, dominant share 0.8."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 15 reels / 12 creators / 12 independent clusters, 2 core reels, dominant share 0.8."
     },
     {
       "id": "PATTERN-ANIM-003",
@@ -1671,15 +1881,21 @@
       "independence": {
         "unique_reels": 12,
         "unique_creators": 12,
+        "unknown_creator_reels": 0,
         "unique_content_families": 12,
         "independent_source_clusters": 12,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.08,
         "independence_states": {
-          "confirmed-independent": 12
-        }
+          "not-detected-as-related": 12
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ]
       },
       "core_creator_clusters": 6,
+      "core_independent_clusters": 6,
+      "core_content_families": 6,
       "common_principle": "Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.",
       "differences": [
         "SFX sweetening vs narration timing vs pipeline assembly",
@@ -1695,6 +1911,8 @@
             "TECH-ANIM-007",
             "TECH-MK-006"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-004",
@@ -1754,6 +1972,8 @@
             "TECH-ANIM-004",
             "TECH-ANIM-007"
           ],
+          "excerpt_count": 6,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-004",
@@ -1762,7 +1982,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "voiceover sync",
+              "matched_alias": "srt",
               "context": "- Voiceover sync via SRT timestamps (line- or word-level) rather than manual keyframing."
             },
             {
@@ -1772,7 +1992,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "srt",
+              "matched_alias": "voiceover sync",
               "context": "- Voiceover sync via SRT timestamps (line- or word-level) rather than manual keyframing."
             },
             {
@@ -1823,6 +2043,8 @@
             "TECH-ANIM-005",
             "TECH-ANIM-007"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-005",
@@ -1883,6 +2105,8 @@
             "TECH-ANIM-005",
             "TECH-ANIM-007"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-004",
@@ -1922,6 +2146,8 @@
             "TECH-ANIM-007",
             "TECH-MK-006"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-007",
@@ -1962,6 +2188,8 @@
             "TECH-ANIM-007",
             "TECH-MK-006"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-005",
@@ -2000,8 +2228,8 @@
               "source_file": "transcript.md",
               "section": "transcript",
               "evidence_type": "mentioned",
-              "matched_alias": "explainer video",
-              "context": "Here's how you can make these viral animated explainer videos in under 10 minutes with Claude code completely free."
+              "matched_alias": "documentary",
+              "context": "teaches your Claude to animate in 66 different art styles like whiteboard explainer, cartoon animations, watercolor documentary, and much more."
             },
             {
               "technique_id": "TECH-MK-006",
@@ -2010,12 +2238,20 @@
               "source_file": "transcript.md",
               "section": "transcript",
               "evidence_type": "mentioned",
-              "matched_alias": "documentary",
-              "context": "teaches your Claude to animate in 66 different art styles like whiteboard explainer, cartoon animations, watercolor documentary, and much more."
+              "matched_alias": "explainer video",
+              "context": "Here's how you can make these viral animated explainer videos in under 10 minutes with Claude code completely free."
             }
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 6,
+        "core_reels_with_evidence": 6,
+        "excerpts_total": 27,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.",
         "technique_contributions": [
@@ -2053,9 +2289,19 @@
       "recurrence": {
         "unique_reels": 12,
         "unique_creators": 12,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 12,
         "independent_source_clusters": 12,
         "core_reels": 6,
         "core_creator_clusters": 6,
+        "core_independent_clusters": 6,
+        "core_content_families": 6,
+        "independence_states": {
+          "not-detected-as-related": 12
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
@@ -2134,15 +2380,22 @@
       "independence": {
         "unique_reels": 46,
         "unique_creators": 38,
+        "unknown_creator_reels": 0,
         "unique_content_families": 46,
-        "independent_source_clusters": 46,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 38,
+        "repeated_content_share": 0.17,
         "creator_concentration": 0.07,
         "independence_states": {
-          "confirmed-independent": 46
-        }
+          "not-detected-as-related": 46
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 3 of 46 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 1,
+      "core_independent_clusters": 1,
+      "core_content_families": 1,
       "common_principle": "Keyword comments gate resources, converting content views into engagement and leads.",
       "differences": [
         "Gated prompts vs gated tools/guides"
@@ -2155,6 +2408,8 @@
             "TECH-MK-001",
             "TECH-MK-005"
           ],
+          "excerpt_count": 2,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-MK-001",
@@ -2179,6 +2434,14 @@
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 1,
+        "core_reels_with_evidence": 1,
+        "excerpts_total": 2,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Keyword comments gate resources, converting content views into engagement and leads.",
         "technique_contributions": [
@@ -2205,17 +2468,28 @@
       "recurrence": {
         "unique_reels": 46,
         "unique_creators": 38,
-        "independent_source_clusters": 46,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 46,
+        "independent_source_clusters": 38,
         "core_reels": 1,
         "core_creator_clusters": 1,
+        "core_independent_clusters": 1,
+        "core_content_families": 1,
+        "independence_states": {
+          "not-detected-as-related": 46
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 3 of 46 reels, counted once per cluster"
+        ],
         "maturity_caps": [
-          "capped at emerging: core evidence spans <2 creator clusters"
+          "capped at emerging: core evidence spans <2 independent clusters"
         ]
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 46 independent clusters, 1 core reels, dominant share 0.96."
+      "discovery_rationale": "existing-pattern-matching: 2 techniques, 46 reels / 38 creators / 38 independent clusters, 1 core reels, dominant share 0.96."
     },
     {
       "id": "PATTERN-UX-001",
@@ -2253,15 +2527,22 @@
       "independence": {
         "unique_reels": 13,
         "unique_creators": 11,
+        "unknown_creator_reels": 0,
         "unique_content_families": 13,
-        "independent_source_clusters": 13,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 11,
+        "repeated_content_share": 0.15,
         "creator_concentration": 0.15,
         "independence_states": {
-          "confirmed-independent": 13
-        }
+          "not-detected-as-related": 13
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 13 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 2,
+      "core_independent_clusters": 2,
+      "core_content_families": 3,
       "common_principle": "Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.",
       "differences": [
         "Different triggers (wait, value change, auth)",
@@ -2275,17 +2556,9 @@
             "TECH-UX-003",
             "TECH-UX-004"
           ],
+          "excerpt_count": 6,
+          "complete": true,
           "excerpts": [
-            {
-              "technique_id": "TECH-UX-003",
-              "technique_name": "Animated Loading States",
-              "reel_id": "DhR-3qwxFGy",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "matched_alias": "loader",
-              "context": "01 — one state, 25 motions\" turns a loader into a named design vocabulary, like the type/number specimens."
-            },
             {
               "technique_id": "TECH-UX-003",
               "technique_name": "Animated Loading States",
@@ -2307,14 +2580,24 @@
               "context": "A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the \"AI is thinking\" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label."
             },
             {
+              "technique_id": "TECH-UX-003",
+              "technique_name": "Animated Loading States",
+              "reel_id": "DhR-3qwxFGy",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "loader",
+              "context": "01 — one state, 25 motions\" turns a loader into a named design vocabulary, like the type/number specimens."
+            },
+            {
               "technique_id": "TECH-UX-004",
               "technique_name": "AI Thinking Indicators",
               "reel_id": "DhR-3qwxFGy",
               "source_file": "analysis.md",
-              "section": "C",
+              "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "ai thinking",
-              "context": "- Hook: title \"25 Ways to Show AI Thinking\" over the full grid (breadth visible instantly)."
+              "matched_alias": "pulse core",
+              "context": "- The 25 named styles: Pulse Core, Token Stream, Matrix Scan, Orbital Pair, Neural Spark, Waveform, Phase Dial, Pendulum, Cube Wire, Folding Grid, Ripple Ping, Cipher Lock, Shimmer Bar, Liquid Merge, Radar Sweep, Step Ladder, Prism Split, Morph Poly, Elastic Dots, Type Cursor, Fo"
             },
             {
               "technique_id": "TECH-UX-004",
@@ -2331,10 +2614,10 @@
               "technique_name": "AI Thinking Indicators",
               "reel_id": "DhR-3qwxFGy",
               "source_file": "analysis.md",
-              "section": "B-takeaways",
+              "section": "C",
               "evidence_type": "inferred",
-              "matched_alias": "pulse core",
-              "context": "- The 25 named styles: Pulse Core, Token Stream, Matrix Scan, Orbital Pair, Neural Spark, Waveform, Phase Dial, Pendulum, Cube Wire, Folding Grid, Ripple Ping, Cipher Lock, Shimmer Bar, Liquid Merge, Radar Sweep, Step Ladder, Prism Split, Morph Poly, Elastic Dots, Type Cursor, Fo"
+              "matched_alias": "ai thinking",
+              "context": "- Hook: title \"25 Ways to Show AI Thinking\" over the full grid (breadth visible instantly)."
             }
           ]
         },
@@ -2344,27 +2627,9 @@
             "TECH-UX-003",
             "TECH-UX-006"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
-            {
-              "technique_id": "TECH-UX-003",
-              "technique_name": "Animated Loading States",
-              "reel_id": "DhcFn48gVcJ",
-              "source_file": "analysis.md",
-              "section": "C",
-              "evidence_type": "mentioned",
-              "matched_alias": "loading state",
-              "context": "- Conclusion: footer \"Save this for your next loading state.\""
-            },
-            {
-              "technique_id": "TECH-UX-003",
-              "technique_name": "Animated Loading States",
-              "reel_id": "DhcFn48gVcJ",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "matched_alias": "skeleton sweep",
-              "context": "- The 16 named patterns: Comet Ring, Elastic Dots, Liquid Fill, Odometer, Skeleton Sweep, Halftone Blob, Tilted Orbit, Pulse Bars, Check Morph, Button Morph, Hourglass Flip, Infinity Trace, Card Shuffle, Grid Ripple, Thinking Text, Newton's Cradle."
-            },
             {
               "technique_id": "TECH-UX-003",
               "technique_name": "Animated Loading States",
@@ -2384,6 +2649,26 @@
               "evidence_type": "inferred",
               "matched_alias": "loading animations",
               "context": "A 12-second, no-dialogue showcase by UI/UX designer @uiximran presenting 16 loading animations drawn in code, arranged as a numbered 4x4 \"specimen\" grid on a black background with blue accents."
+            },
+            {
+              "technique_id": "TECH-UX-003",
+              "technique_name": "Animated Loading States",
+              "reel_id": "DhcFn48gVcJ",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "skeleton sweep",
+              "context": "- The 16 named patterns: Comet Ring, Elastic Dots, Liquid Fill, Odometer, Skeleton Sweep, Halftone Blob, Tilted Orbit, Pulse Bars, Check Morph, Button Morph, Hourglass Flip, Infinity Trace, Card Shuffle, Grid Ripple, Thinking Text, Newton's Cradle."
+            },
+            {
+              "technique_id": "TECH-UX-003",
+              "technique_name": "Animated Loading States",
+              "reel_id": "DhcFn48gVcJ",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "mentioned",
+              "matched_alias": "loading state",
+              "context": "- Conclusion: footer \"Save this for your next loading state.\""
             },
             {
               "technique_id": "TECH-UX-006",
@@ -2403,6 +2688,8 @@
             "TECH-UX-003",
             "TECH-UX-006"
           ],
+          "excerpt_count": 4,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-UX-003",
@@ -2413,16 +2700,6 @@
               "evidence_type": "inferred",
               "matched_alias": "loader",
               "context": "- Companion piece to the loader specimen (DhcFn48gVcJ): same named-grid vocabulary approach for a different UI moment."
-            },
-            {
-              "technique_id": "TECH-UX-006",
-              "technique_name": "Animated Number Counters",
-              "reel_id": "DhcSMF-xDhd",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "matched_alias": "odometer",
-              "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,"
             },
             {
               "technique_id": "TECH-UX-006",
@@ -2443,10 +2720,28 @@
               "evidence_type": "inferred",
               "matched_alias": "delta badge",
               "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,"
+            },
+            {
+              "technique_id": "TECH-UX-006",
+              "technique_name": "Animated Number Counters",
+              "reel_id": "DhcSMF-xDhd",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "matched_alias": "odometer",
+              "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,"
             }
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 3,
+        "core_reels_with_evidence": 3,
+        "excerpts_total": 15,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.",
         "technique_contributions": [
@@ -2483,21 +2778,32 @@
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 65,
+      "confidence": 63,
       "status": "recurring",
       "evidence_maturity": "recurring",
       "recurrence": {
         "unique_reels": 13,
         "unique_creators": 11,
-        "independent_source_clusters": 13,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 13,
+        "independent_source_clusters": 11,
         "core_reels": 3,
         "core_creator_clusters": 2,
+        "core_independent_clusters": 2,
+        "core_content_families": 3,
+        "independence_states": {
+          "not-detected-as-related": 13
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 13 reels, counted once per cluster"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 13 independent clusters, 3 core reels, dominant share 0.54."
+      "discovery_rationale": "existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 11 independent clusters, 3 core reels, dominant share 0.54."
     },
     {
       "id": "PATTERN-UX-002",
@@ -2528,15 +2834,21 @@
       "independence": {
         "unique_reels": 9,
         "unique_creators": 9,
+        "unknown_creator_reels": 0,
         "unique_content_families": 9,
         "independent_source_clusters": 9,
         "repeated_content_share": 0.0,
         "creator_concentration": 0.11,
         "independence_states": {
-          "confirmed-independent": 9
-        }
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ]
       },
       "core_creator_clusters": 2,
+      "core_independent_clusters": 2,
+      "core_content_families": 2,
       "common_principle": "The cursor/pointer is treated as a designed feedback surface, not a default arrow.",
       "differences": [
         "Attraction vs trail vs physics response"
@@ -2550,6 +2862,8 @@
             "TECH-UX-002",
             "TECH-UX-008"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-UX-001",
@@ -2610,6 +2924,8 @@
             "TECH-UX-002",
             "TECH-UX-008"
           ],
+          "excerpt_count": 7,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-UX-001",
@@ -2626,10 +2942,10 @@
               "technique_name": "Cursor Trail & Pointer Effects",
               "reel_id": "DhUj0QZx38l",
               "source_file": "analysis.md",
-              "section": "B-takeaways",
+              "section": "A",
               "evidence_type": "inferred",
-              "matched_alias": "lag ring",
-              "context": "- Cursor behaviour decomposes into families: trails (dot/line/ghost/comet/ink/pixel), followers (lag ring, elastic blob, gooey follow, orbit dots, follow chain), hover affordances (hover grow, magnetic, snap to button, view label, tooltip, text ring), click feedback (ripple, burs"
+              "matched_alias": "cursor effect",
+              "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid."
             },
             {
               "technique_id": "TECH-UX-002",
@@ -2646,10 +2962,10 @@
               "technique_name": "Cursor Trail & Pointer Effects",
               "reel_id": "DhUj0QZx38l",
               "source_file": "analysis.md",
-              "section": "A",
+              "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "cursor effect",
-              "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid."
+              "matched_alias": "lag ring",
+              "context": "- Cursor behaviour decomposes into families: trails (dot/line/ghost/comet/ink/pixel), followers (lag ring, elastic blob, gooey follow, orbit dots, follow chain), hover affordances (hover grow, magnetic, snap to button, view label, tooltip, text ring), click feedback (ripple, burs"
             },
             {
               "technique_id": "TECH-UX-002",
@@ -2666,24 +2982,32 @@
               "technique_name": "Physics-Based UI Motion",
               "reel_id": "DhUj0QZx38l",
               "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "matched_alias": "spring",
-              "context": "- Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come"
+              "section": "A",
+              "evidence_type": "inferred",
+              "matched_alias": "gooey",
+              "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid."
             },
             {
               "technique_id": "TECH-UX-008",
               "technique_name": "Physics-Based UI Motion",
               "reel_id": "DhUj0QZx38l",
               "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "inferred",
-              "matched_alias": "gooey",
-              "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid."
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "matched_alias": "spring",
+              "context": "- Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come"
             }
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 2,
+        "core_reels_with_evidence": 2,
+        "excerpts_total": 12,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "The cursor/pointer is treated as a designed feedback surface, not a default arrow.",
         "technique_contributions": [
@@ -2715,9 +3039,19 @@
       "recurrence": {
         "unique_reels": 9,
         "unique_creators": 9,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 9,
         "independent_source_clusters": 9,
         "core_reels": 2,
         "core_creator_clusters": 2,
+        "core_independent_clusters": 2,
+        "core_content_families": 2,
+        "independence_states": {
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
@@ -2759,15 +3093,22 @@
       "independence": {
         "unique_reels": 14,
         "unique_creators": 11,
+        "unknown_creator_reels": 0,
         "unique_content_families": 14,
-        "independent_source_clusters": 14,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 11,
+        "repeated_content_share": 0.21,
         "creator_concentration": 0.29,
         "independence_states": {
-          "confirmed-independent": 14
-        }
+          "not-detected-as-related": 14
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 4 of 14 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 2,
+      "core_independent_clusters": 2,
+      "core_content_families": 2,
       "common_principle": "Presenting N named variants in a grid turns taste into a selectable, promptable menu.",
       "differences": [
         "Menus of motion vs type vs loading variants"
@@ -2780,17 +3121,9 @@
             "TECH-ANIM-002",
             "TECH-UX-010"
           ],
+          "excerpt_count": 6,
+          "complete": true,
           "excerpts": [
-            {
-              "technique_id": "TECH-ANIM-002",
-              "technique_name": "Style-Menu Specimen Grids",
-              "reel_id": "Df3BsGshhwq",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "matched_alias": "named styles",
-              "context": "- The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik"
-            },
             {
               "technique_id": "TECH-ANIM-002",
               "technique_name": "Style-Menu Specimen Grids",
@@ -2802,14 +3135,14 @@
               "context": "A fast-paced, music-only specimen Reel by @crownzdesigns demonstrating 20 named text-animation styles in sequence inside a simulated browser window, ending with all 20 running in a grid."
             },
             {
-              "technique_id": "TECH-UX-010",
-              "technique_name": "Dynamic Typography Transitions",
+              "technique_id": "TECH-ANIM-002",
+              "technique_name": "Style-Menu Specimen Grids",
               "reel_id": "Df3BsGshhwq",
               "source_file": "analysis.md",
-              "section": "C",
+              "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "text animation",
-              "context": "- Hook: title card '20 Text Animations' with empty numbered list (open loop)."
+              "matched_alias": "named styles",
+              "context": "- The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik"
             },
             {
               "technique_id": "TECH-UX-010",
@@ -2818,7 +3151,7 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "typewriter",
+              "matched_alias": "mask rise",
               "context": "- The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik"
             },
             {
@@ -2838,8 +3171,18 @@
               "source_file": "analysis.md",
               "section": "B-takeaways",
               "evidence_type": "inferred",
-              "matched_alias": "mask rise",
+              "matched_alias": "typewriter",
               "context": "- The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik"
+            },
+            {
+              "technique_id": "TECH-UX-010",
+              "technique_name": "Dynamic Typography Transitions",
+              "reel_id": "Df3BsGshhwq",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "inferred",
+              "matched_alias": "text animation",
+              "context": "- Hook: title card '20 Text Animations' with empty numbered list (open loop)."
             }
           ]
         },
@@ -2849,6 +3192,8 @@
             "TECH-ANIM-002",
             "TECH-UX-011"
           ],
+          "excerpt_count": 5,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-ANIM-002",
@@ -2867,7 +3212,7 @@
               "source_file": "analysis.md",
               "section": "A",
               "evidence_type": "inferred",
-              "matched_alias": "typographic treatment",
+              "matched_alias": "blackletter",
               "context": "A 6×6 type-style specimen grid showing the same word (\"LOOK\") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg"
             },
             {
@@ -2887,7 +3232,7 @@
               "source_file": "analysis.md",
               "section": "A",
               "evidence_type": "inferred",
-              "matched_alias": "blackletter",
+              "matched_alias": "typographic treatment",
               "context": "A 6×6 type-style specimen grid showing the same word (\"LOOK\") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg"
             },
             {
@@ -2903,6 +3248,14 @@
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 2,
+        "core_reels_with_evidence": 2,
+        "excerpts_total": 11,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Presenting N named variants in a grid turns taste into a selectable, promptable menu.",
         "technique_contributions": [
@@ -2928,21 +3281,32 @@
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 49,
+      "confidence": 46,
       "status": "recurring",
       "evidence_maturity": "recurring",
       "recurrence": {
         "unique_reels": 14,
         "unique_creators": 11,
-        "independent_source_clusters": 14,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 14,
+        "independent_source_clusters": 11,
         "core_reels": 2,
         "core_creator_clusters": 2,
+        "core_independent_clusters": 2,
+        "core_content_families": 2,
+        "independence_states": {
+          "not-detected-as-related": 14
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 4 of 14 reels, counted once per cluster"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 14 independent clusters, 2 core reels, dominant share 0.86."
+      "discovery_rationale": "existing-pattern-matching: 3 techniques, 14 reels / 11 creators / 11 independent clusters, 2 core reels, dominant share 0.86."
     },
     {
       "id": "PATTERN-UX-004",
@@ -2973,15 +3337,22 @@
       "independence": {
         "unique_reels": 9,
         "unique_creators": 8,
+        "unknown_creator_reels": 0,
         "unique_content_families": 9,
-        "independent_source_clusters": 9,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 8,
+        "repeated_content_share": 0.11,
         "creator_concentration": 0.22,
         "independence_states": {
-          "confirmed-independent": 9
-        }
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 1,
+      "core_independent_clusters": 1,
+      "core_content_families": 1,
       "common_principle": "Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.",
       "differences": [
         "Metaphor as delight vs as core gesture"
@@ -2994,6 +3365,8 @@
             "TECH-UX-007",
             "TECH-UX-016"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-UX-007",
@@ -3028,6 +3401,14 @@
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 1,
+        "core_reels_with_evidence": 1,
+        "excerpts_total": 3,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.",
         "technique_contributions": [
@@ -3058,23 +3439,34 @@
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 65,
+      "confidence": 64,
       "status": "emerging",
       "evidence_maturity": "emerging",
       "recurrence": {
         "unique_reels": 9,
         "unique_creators": 8,
-        "independent_source_clusters": 9,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 9,
+        "independent_source_clusters": 8,
         "core_reels": 1,
         "core_creator_clusters": 1,
+        "core_independent_clusters": 1,
+        "core_content_families": 1,
+        "independence_states": {
+          "not-detected-as-related": 9
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per cluster"
+        ],
         "maturity_caps": [
-          "capped at emerging: core evidence spans <2 creator clusters"
+          "capped at emerging: core evidence spans <2 independent clusters"
         ]
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 9 independent clusters, 1 core reels, dominant share 0.44."
+      "discovery_rationale": "existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 8 independent clusters, 1 core reels, dominant share 0.44."
     },
     {
       "id": "PATTERN-UX-006",
@@ -3111,15 +3503,22 @@
       "independence": {
         "unique_reels": 13,
         "unique_creators": 11,
+        "unknown_creator_reels": 0,
         "unique_content_families": 13,
-        "independent_source_clusters": 13,
-        "repeated_content_share": 0.0,
+        "independent_source_clusters": 11,
+        "repeated_content_share": 0.15,
         "creator_concentration": 0.23,
         "independence_states": {
-          "confirmed-independent": 13
-        }
+          "not-detected-as-related": 13
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 3 of 13 reels, counted once per cluster"
+        ]
       },
       "core_creator_clusters": 4,
+      "core_independent_clusters": 4,
+      "core_content_families": 4,
       "common_principle": "Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.",
       "differences": [
         "3D particle spectacle vs 2D UI springs vs blur as speed cue"
@@ -3132,6 +3531,8 @@
             "TECH-3D-009",
             "TECH-UX-008"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-3D-009",
@@ -3171,6 +3572,8 @@
             "TECH-3D-009",
             "TECH-UX-008"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-3D-009",
@@ -3187,20 +3590,20 @@
               "technique_name": "Physics-Based UI Motion",
               "reel_id": "DhUj0QZx38l",
               "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "matched_alias": "spring",
-              "context": "- Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come"
+              "section": "A",
+              "evidence_type": "inferred",
+              "matched_alias": "gooey",
+              "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid."
             },
             {
               "technique_id": "TECH-UX-008",
               "technique_name": "Physics-Based UI Motion",
               "reel_id": "DhUj0QZx38l",
               "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "inferred",
-              "matched_alias": "gooey",
-              "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid."
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "matched_alias": "spring",
+              "context": "- Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come"
             }
           ]
         },
@@ -3210,6 +3613,8 @@
             "TECH-3D-009",
             "TECH-3D-011"
           ],
+          "excerpt_count": 3,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-3D-009",
@@ -3249,6 +3654,8 @@
             "TECH-3D-009",
             "TECH-UX-008"
           ],
+          "excerpt_count": 2,
+          "complete": true,
           "excerpts": [
             {
               "technique_id": "TECH-3D-009",
@@ -3273,6 +3680,14 @@
           ]
         }
       ],
+      "evidence_coverage": {
+        "core_reels_total": 4,
+        "core_reels_with_evidence": 4,
+        "excerpts_total": 11,
+        "complete": true,
+        "sampled": false,
+        "note": "complete machine-readable provenance; Markdown excerpts are labelled samples"
+      },
       "proof": {
         "shared_principle": "Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.",
         "technique_contributions": [
@@ -3298,21 +3713,32 @@
         ],
         "reusability_rationale": "Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."
       },
-      "confidence": 81,
+      "confidence": 79,
       "status": "recurring",
       "evidence_maturity": "recurring",
       "recurrence": {
         "unique_reels": 13,
         "unique_creators": 11,
-        "independent_source_clusters": 13,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 13,
+        "independent_source_clusters": 11,
         "core_reels": 4,
         "core_creator_clusters": 4,
+        "core_independent_clusters": 4,
+        "core_content_families": 4,
+        "independence_states": {
+          "not-detected-as-related": 13
+        },
+        "uncertainty_flags": [
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 3 of 13 reels, counted once per cluster"
+        ],
         "maturity_caps": []
       },
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "co-occurrence-discovery-reviewed",
-      "discovery_rationale": "co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 13 independent clusters, 4 core reels, dominant share 0.54.",
+      "discovery_rationale": "co-occurrence-discovery-reviewed: 3 techniques, 13 reels / 11 creators / 11 independent clusters, 4 core reels, dominant share 0.54.",
       "review_decision": {
         "candidate_id": "CAND-B6AAE157",
         "decision": "accepted",
@@ -3341,7 +3767,7 @@
         "source_reels": 23,
         "core_reels": 4,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 23,
+        "independent_source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.033,
@@ -3545,7 +3971,7 @@
         "source_reels": 22,
         "core_reels": 2,
         "core_creator_clusters": 2,
-        "independent_source_clusters": 22,
+        "independent_source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 1.0,
         "semantic_similarity": 0.031,
@@ -3807,7 +4233,7 @@
         "source_reels": 23,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 23,
+        "independent_source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.115,
@@ -3933,7 +4359,7 @@
         "source_reels": 8,
         "core_reels": 2,
         "core_creator_clusters": 2,
-        "independent_source_clusters": 8,
+        "independent_source_clusters": 7,
         "unique_creators": 7,
         "dominant_share": 1.0,
         "semantic_similarity": 0.062,
@@ -4261,7 +4687,7 @@
         "source_reels": 6,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 6,
+        "independent_source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -4368,7 +4794,7 @@
         "source_reels": 13,
         "core_reels": 4,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 13,
+        "independent_source_clusters": 10,
         "unique_creators": 10,
         "dominant_share": 0.92,
         "semantic_similarity": 0.0,
@@ -4926,7 +5352,7 @@
         "source_reels": 23,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 23,
+        "independent_source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 0.96,
         "semantic_similarity": 0.032,
@@ -5055,7 +5481,7 @@
         "source_reels": 12,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 12,
+        "independent_source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.58,
         "semantic_similarity": 0.067,
@@ -5852,7 +6278,7 @@
         "source_reels": 30,
         "core_reels": 5,
         "core_creator_clusters": 5,
-        "independent_source_clusters": 30,
+        "independent_source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.115,
@@ -5981,7 +6407,7 @@
         "source_reels": 20,
         "core_reels": 7,
         "core_creator_clusters": 5,
-        "independent_source_clusters": 20,
+        "independent_source_clusters": 17,
         "unique_creators": 17,
         "dominant_share": 0.6,
         "semantic_similarity": 0.069,
@@ -6099,7 +6525,7 @@
         "source_reels": 30,
         "core_reels": 8,
         "core_creator_clusters": 8,
-        "independent_source_clusters": 30,
+        "independent_source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -6299,7 +6725,7 @@
         "source_reels": 30,
         "core_reels": 7,
         "core_creator_clusters": 7,
-        "independent_source_clusters": 30,
+        "independent_source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -6635,7 +7061,7 @@
         "source_reels": 18,
         "core_reels": 5,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 18,
+        "independent_source_clusters": 16,
         "unique_creators": 16,
         "dominant_share": 0.39,
         "semantic_similarity": 0.067,
@@ -6893,7 +7319,7 @@
         "source_reels": 15,
         "core_reels": 7,
         "core_creator_clusters": 7,
-        "independent_source_clusters": 15,
+        "independent_source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -7102,7 +7528,7 @@
         "source_reels": 18,
         "core_reels": 5,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 18,
+        "independent_source_clusters": 15,
         "unique_creators": 15,
         "dominant_share": 0.67,
         "semantic_similarity": 0.069,
@@ -7257,7 +7683,7 @@
         "source_reels": 13,
         "core_reels": 4,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 13,
+        "independent_source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.54,
         "semantic_similarity": 0.032,
@@ -7638,7 +8064,7 @@
         "source_reels": 17,
         "core_reels": 3,
         "core_creator_clusters": 2,
-        "independent_source_clusters": 17,
+        "independent_source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.71,
         "semantic_similarity": 0.029,
@@ -7728,7 +8154,7 @@
         "source_reels": 16,
         "core_reels": 6,
         "core_creator_clusters": 6,
-        "independent_source_clusters": 16,
+        "independent_source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.44,
         "semantic_similarity": 0.067,
@@ -7904,7 +8330,7 @@
         "source_reels": 26,
         "core_reels": 10,
         "core_creator_clusters": 10,
-        "independent_source_clusters": 26,
+        "independent_source_clusters": 23,
         "unique_creators": 23,
         "dominant_share": 0.85,
         "semantic_similarity": 0.115,
@@ -8103,7 +8529,7 @@
         "source_reels": 23,
         "core_reels": 4,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 23,
+        "independent_source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.033,
@@ -8307,7 +8733,7 @@
         "source_reels": 22,
         "core_reels": 2,
         "core_creator_clusters": 2,
-        "independent_source_clusters": 22,
+        "independent_source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 1.0,
         "semantic_similarity": 0.031,
@@ -8699,7 +9125,7 @@
         "source_reels": 30,
         "core_reels": 5,
         "core_creator_clusters": 5,
-        "independent_source_clusters": 30,
+        "independent_source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.115,
@@ -8887,7 +9313,7 @@
         "source_reels": 10,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 10,
+        "independent_source_clusters": 9,
         "unique_creators": 9,
         "dominant_share": 0.7,
         "semantic_similarity": 0.032,
@@ -8946,7 +9372,7 @@
         "source_reels": 20,
         "core_reels": 7,
         "core_creator_clusters": 5,
-        "independent_source_clusters": 20,
+        "independent_source_clusters": 17,
         "unique_creators": 17,
         "dominant_share": 0.6,
         "semantic_similarity": 0.069,
@@ -9101,7 +9527,7 @@
         "source_reels": 23,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 23,
+        "independent_source_clusters": 21,
         "unique_creators": 21,
         "dominant_share": 0.96,
         "semantic_similarity": 0.115,
@@ -9177,7 +9603,7 @@
         "source_reels": 30,
         "core_reels": 8,
         "core_creator_clusters": 8,
-        "independent_source_clusters": 30,
+        "independent_source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -9440,7 +9866,7 @@
         "source_reels": 30,
         "core_reels": 7,
         "core_creator_clusters": 7,
-        "independent_source_clusters": 30,
+        "independent_source_clusters": 28,
         "unique_creators": 28,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -9604,7 +10030,7 @@
         "source_reels": 8,
         "core_reels": 2,
         "core_creator_clusters": 2,
-        "independent_source_clusters": 8,
+        "independent_source_clusters": 7,
         "unique_creators": 7,
         "dominant_share": 1.0,
         "semantic_similarity": 0.062,
@@ -9904,7 +10330,7 @@
         "source_reels": 18,
         "core_reels": 5,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 18,
+        "independent_source_clusters": 16,
         "unique_creators": 16,
         "dominant_share": 0.39,
         "semantic_similarity": 0.067,
@@ -10392,7 +10818,7 @@
         "source_reels": 6,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 6,
+        "independent_source_clusters": 5,
         "unique_creators": 5,
         "dominant_share": 1.0,
         "semantic_similarity": 0.0,
@@ -10507,7 +10933,7 @@
         "source_reels": 15,
         "core_reels": 7,
         "core_creator_clusters": 7,
-        "independent_source_clusters": 15,
+        "independent_source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.73,
         "semantic_similarity": 0.061,
@@ -10667,7 +11093,7 @@
         "source_reels": 13,
         "core_reels": 4,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 13,
+        "independent_source_clusters": 10,
         "unique_creators": 10,
         "dominant_share": 0.92,
         "semantic_similarity": 0.0,
@@ -11275,7 +11701,7 @@
         "source_reels": 23,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 23,
+        "independent_source_clusters": 20,
         "unique_creators": 20,
         "dominant_share": 0.96,
         "semantic_similarity": 0.032,
@@ -11347,7 +11773,7 @@
         "source_reels": 18,
         "core_reels": 5,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 18,
+        "independent_source_clusters": 15,
         "unique_creators": 15,
         "dominant_share": 0.67,
         "semantic_similarity": 0.069,
@@ -11571,7 +11997,7 @@
         "source_reels": 13,
         "core_reels": 4,
         "core_creator_clusters": 4,
-        "independent_source_clusters": 13,
+        "independent_source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.54,
         "semantic_similarity": 0.032,
@@ -11694,7 +12120,7 @@
         "source_reels": 12,
         "core_reels": 3,
         "core_creator_clusters": 3,
-        "independent_source_clusters": 12,
+        "independent_source_clusters": 11,
         "unique_creators": 11,
         "dominant_share": 0.58,
         "semantic_similarity": 0.067,
@@ -12237,7 +12663,7 @@
         "source_reels": 17,
         "core_reels": 3,
         "core_creator_clusters": 2,
-        "independent_source_clusters": 17,
+        "independent_source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.71,
         "semantic_similarity": 0.029,
@@ -12331,7 +12757,7 @@
         "source_reels": 16,
         "core_reels": 6,
         "core_creator_clusters": 6,
-        "independent_source_clusters": 16,
+        "independent_source_clusters": 14,
         "unique_creators": 14,
         "dominant_share": 0.44,
         "semantic_similarity": 0.067,
@@ -12499,7 +12925,7 @@
         "source_reels": 26,
         "core_reels": 10,
         "core_creator_clusters": 10,
-        "independent_source_clusters": 26,
+        "independent_source_clusters": 23,
         "unique_creators": 23,
         "dominant_share": 0.85,
         "semantic_similarity": 0.115,

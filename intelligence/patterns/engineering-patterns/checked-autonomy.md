@@ -19,16 +19,16 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: coR_
 
 - Human gate vs model-vs-model review vs hard limits
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 6 excerpts across 1 core reels; Markdown may sample per reel)
 
 ### Core reel coR_heX82LI
 
-- TECH-AG-006 · analysis.md · mentioned · matched `safety`: Observability for agentic coding: make subagent lanes, permission decisions and cost visible in-session, while honestly labelling inferred/encrypted/unavailable signals — plus a self-audit safety check before trusting a third-party mod.
-- TECH-AG-006 · index.json · mentioned · matched `permissions`: DIY Smart Code (131s) reviews FlightDeck, a third-party Claude Code mod loaded for one session via --plugin-dir: a right-docked pane showing main-loop model/effort/permissions/context/cost/limits, subagent swimlanes, and a per-permission-check gate strip — audited by five subagen
-- TECH-AI-007 · analysis.md · inferred · matched `permission gate`: - Permission gate strip is the killer feature for auto mode: every check visible, classified (allowed/classifier/denied), drill-down by type.
-- TECH-AI-007 · analysis.md · demonstrated · matched `flightdeck`: - Test config per description: Claude Code 2.1.309 on Windows, Sonnet 5.5 (xhigh), auto mode, FlightDeck 0.4.0 at commit 6150b9f; audit clip at 4.4x.
-- TECH-AI-007 · analysis.md · mentioned · matched `observability`: Observability for agentic coding: make subagent lanes, permission decisions and cost visible in-session, while honestly labelling inferred/encrypted/unavailable signals — plus a self-audit safety check before trusting a third-party mod.
-- TECH-AI-007 · index.json · mentioned · matched `swimlane`: DIY Smart Code (131s) reviews FlightDeck, a third-party Claude Code mod loaded for one session via --plugin-dir: a right-docked pane showing main-loop model/effort/permissions/context/cost/limits, subagent swimlanes, and a per-permission-check gate strip — audited by five subagen
+- TECH-AG-006 · analysis.md · A · mentioned · matched `safety`: Observability for agentic coding: make subagent lanes, permission decisions and cost visible in-session, while honestly labelling inferred/encrypted/unavailable signals — plus a self-audit safety check before trusting a third-party mod.
+- TECH-AG-006 · index.json · metadata · mentioned · matched `permissions`: DIY Smart Code (131s) reviews FlightDeck, a third-party Claude Code mod loaded for one session via --plugin-dir: a right-docked pane showing main-loop model/effort/permissions/context/cost/limits, subagent swimlanes, and a per-permission-check gate strip — audited by five subagen
+- TECH-AI-007 · analysis.md · A · mentioned · matched `observability`: Observability for agentic coding: make subagent lanes, permission decisions and cost visible in-session, while honestly labelling inferred/encrypted/unavailable signals — plus a self-audit safety check before trusting a third-party mod.
+- TECH-AI-007 · analysis.md · B-takeaways · inferred · matched `permission gate`: - Permission gate strip is the killer feature for auto mode: every check visible, classified (allowed/classifier/denied), drill-down by type.
+- TECH-AI-007 · analysis.md · D-technical · demonstrated · matched `flightdeck`: - Test config per description: Claude Code 2.1.309 on Windows, Sonnet 5.5 (xhigh), auto mode, FlightDeck 0.4.0 at commit 6150b9f; audit clip at 4.4x.
+- TECH-AI-007 · index.json · metadata · mentioned · matched `swimlane`: DIY Smart Code (131s) reviews FlightDeck, a third-party Claude Code mod loaded for one session via --plugin-dir: a right-docked pane showing main-loop model/effort/permissions/context/cost/limits, subagent swimlanes, and a per-permission-check gate strip — audited by five subagen
 
 ## Source reels
 

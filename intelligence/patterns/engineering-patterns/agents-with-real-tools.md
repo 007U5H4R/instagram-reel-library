@@ -2,9 +2,9 @@
 
 Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 44 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 9 reels / 8 creators / 9 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.89
-- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 9 independent clusters, 2 core reels, dominant share 0.89.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 43 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 9 reels / 8 creators / 8 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.89
+- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 8 creators / 8 independent clusters, 2 core reels, dominant share 0.89.
 
 ## Proof — shared mechanism
 
@@ -18,21 +18,21 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Meun
 
 - Read-only data tools vs acting browser tools
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 8 excerpts across 2 core reels; Markdown may sample per reel)
 
 ### Core reel Meun2jweYZo
 
-- TECH-AG-001 · analysis.md · inferred · matched `playwright`: A connector stack pitch covering five capability layers for a business agent: live research (Perplexity), web extraction (Firecrawl), product analytics (PostHog), browser actuation (Playwright), and broad SaaS integration (Composio).
-- TECH-AI-008 · analysis.md · inferred · matched `connector`: A connector stack pitch covering five capability layers for a business agent: live research (Perplexity), web extraction (Firecrawl), product analytics (PostHog), browser actuation (Playwright), and broad SaaS integration (Composio).
-- TECH-AI-008 · index.json · mentioned · matched `mcp`: claude-connectors perplexity firecrawl posthog playwright composio business-automation mcp-tools
-- TECH-AI-008 · index.json · mentioned · matched `connectors`: claude-connectors perplexity firecrawl posthog playwright composio business-automation mcp-tools
+- TECH-AG-001 · analysis.md · other · inferred · matched `playwright`: A connector stack pitch covering five capability layers for a business agent: live research (Perplexity), web extraction (Firecrawl), product analytics (PostHog), browser actuation (Playwright), and broad SaaS integration (Composio).
+- TECH-AI-008 · analysis.md · other · inferred · matched `connector`: A connector stack pitch covering five capability layers for a business agent: live research (Perplexity), web extraction (Firecrawl), product analytics (PostHog), browser actuation (Playwright), and broad SaaS integration (Composio).
+- TECH-AI-008 · index.json · metadata · mentioned · matched `connectors`: claude-connectors perplexity firecrawl posthog playwright composio business-automation mcp-tools
+- TECH-AI-008 · index.json · metadata · mentioned · matched `mcp`: claude-connectors perplexity firecrawl posthog playwright composio business-automation mcp-tools
 
 ### Core reel gaWJ7JPYFk4
 
-- TECH-AG-001 · analysis.md · mentioned · matched `chrome connector`: Hook claim (removed from hundreds of sites) -> prompt 1 discovery -> prompt 2 removal drafts -> Chrome connector trick -> prompt 3 submit -> prompt 4 weekly recheck -> comment-'Erase' CTA.
-- TECH-AG-001 · index.json · inferred · matched `submit requests`: A 55-second short gives a four-prompt workflow asking Claude to erase the creator's digital identity: (1) search the web and list data-broker/people-search sites exposing personal info with exact opt-out links; (2) draft a custom removal request per site; (3) connect Google Chrom
-- TECH-AG-001 · index.json · mentioned · matched `browser agent`: Claude privacy data brokers opt-out Chrome connector browser agent digital identity
-- TECH-AI-008 · analysis.md · mentioned · matched `connector`: Hook claim (removed from hundreds of sites) -> prompt 1 discovery -> prompt 2 removal drafts -> Chrome connector trick -> prompt 3 submit -> prompt 4 weekly recheck -> comment-'Erase' CTA.
+- TECH-AG-001 · analysis.md · C · mentioned · matched `chrome connector`: Hook claim (removed from hundreds of sites) -> prompt 1 discovery -> prompt 2 removal drafts -> Chrome connector trick -> prompt 3 submit -> prompt 4 weekly recheck -> comment-'Erase' CTA.
+- TECH-AG-001 · index.json · metadata · mentioned · matched `browser agent`: Claude privacy data brokers opt-out Chrome connector browser agent digital identity
+- TECH-AG-001 · index.json · metadata · inferred · matched `submit requests`: A 55-second short gives a four-prompt workflow asking Claude to erase the creator's digital identity: (1) search the web and list data-broker/people-search sites exposing personal info with exact opt-out links; (2) draft a custom removal request per site; (3) connect Google Chrom
+- TECH-AI-008 · analysis.md · C · mentioned · matched `connector`: Hook claim (removed from hundreds of sites) -> prompt 1 discovery -> prompt 2 removal drafts -> Chrome connector trick -> prompt 3 submit -> prompt 4 weekly recheck -> comment-'Erase' CTA.
 
 ## Source reels
 

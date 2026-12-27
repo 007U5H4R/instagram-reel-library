@@ -3,8 +3,8 @@
 Grounding generation in real references (screens, frames, sites) prevents generic AI output.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 24 reels / 22 creators / 24 independent clusters · **Core reels:** 3 across 3 creator clusters · **Dominant share:** 0.92
-- **Discovery:** existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 24 independent clusters, 3 core reels, dominant share 0.92.
+- **Recurrence:** 24 reels / 22 creators / 22 independent clusters · **Core reels:** 3 across 3 creator clusters · **Dominant share:** 0.92
+- **Discovery:** existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 22 independent clusters, 3 core reels, dominant share 0.92.
 
 ## Proof — shared mechanism
 
@@ -18,26 +18,26 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: g9xo
 
 - Design references vs motion references
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 10 excerpts across 3 core reels; Markdown may sample per reel)
 
 ### Core reel g9xoKm5DEeU
 
-- TECH-AI-002 · analysis.md · demonstrated · matched `skill file`: Skill files are explicitly not shared in the video.
-- TECH-AI-002 · analysis.md · inferred · matched `claude skill`: The video teaches a repeatable method to turn a reference editing style into a Claude skill, then applies it to a real clip, emphasising that human edit planning and revision — not one-shot generation — produce the premium result.
-- TECH-AI-002 · transcript.md · mentioned · matched `skills`: And if you don't have any skill files, we give you the skills for the viral edits that you
-- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: - Train with both reference videos (animation logic/placement) and a categorised Figma board (design).
-- TECH-ANIM-006 · transcript.md · mentioned · matched `frame-by-frame`: Start by creating a word-by-word transcript and a frame-by-frame breakdown of every single
+- TECH-AI-002 · analysis.md · D-technical · demonstrated · matched `skill file`: Skill files are explicitly not shared in the video.
+- TECH-AI-002 · analysis.md · other · inferred · matched `claude skill`: The video teaches a repeatable method to turn a reference editing style into a Claude skill, then applies it to a real clip, emphasising that human edit planning and revision — not one-shot generation — produce the premium result.
+- TECH-AI-002 · transcript.md · transcript · mentioned · matched `skills`: And if you don't have any skill files, we give you the skills for the viral edits that you
+- TECH-ANIM-006 · analysis.md · B-takeaways · inferred · matched `reference videos`: - Train with both reference videos (animation logic/placement) and a categorised Figma board (design).
+- TECH-ANIM-006 · transcript.md · transcript · mentioned · matched `frame-by-frame`: Start by creating a word-by-word transcript and a frame-by-frame breakdown of every single
 
 ### Core reel kEXtgrjOxlM
 
-- TECH-AI-002 · transcript.md · mentioned · matched `skills`: Many YouTubers are explaining this process by installing cloud code skills , which is entirely paid.
-- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: The workflow chains ChatGPT (story), ElevenLabs (voice) and Gemini Task Mode (code-rendered 2D animation synced to audio) using two master prompts and reference videos, producing a long mythology video segment by segment.
+- TECH-AI-002 · transcript.md · transcript · mentioned · matched `skills`: Many YouTubers are explaining this process by installing cloud code skills , which is entirely paid.
+- TECH-ANIM-006 · analysis.md · other · inferred · matched `reference videos`: The workflow chains ChatGPT (story), ElevenLabs (voice) and Gemini Task Mode (code-rendered 2D animation synced to audio) using two master prompts and reference videos, producing a long mythology video segment by segment.
 
 ### Core reel ol51oxOzOi4
 
-- TECH-AI-002 · analysis.md · inferred · matched `claude skill`: A promotional Short for Zelwa Style Kit, presented as a ready-made Claude skill/workflow for recreating viral (Disney/Pixar-evoking) animation styles from a story, without building each step from scratch.
-- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
-- TECH-ANIM-006 · analysis.md · inferred · matched `32,000 frames`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
+- TECH-AI-002 · analysis.md · other · inferred · matched `claude skill`: A promotional Short for Zelwa Style Kit, presented as a ready-made Claude skill/workflow for recreating viral (Disney/Pixar-evoking) animation styles from a story, without building each step from scratch.
+- TECH-ANIM-006 · analysis.md · B-takeaways · inferred · matched `32,000 frames`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
+- TECH-ANIM-006 · analysis.md · B-takeaways · inferred · matched `reference videos`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
 
 ## Source reels
 

@@ -2,9 +2,9 @@
 
 Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 65 · **Evidence:** demonstrated (core-evidenced)
-- **Recurrence:** 9 reels / 8 creators / 9 independent clusters · **Core reels:** 1 across 1 creator clusters · **Dominant share:** 0.44
-- **Discovery:** existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 9 independent clusters, 1 core reels, dominant share 0.44.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 64 · **Evidence:** demonstrated (core-evidenced)
+- **Recurrence:** 9 reels / 8 creators / 8 independent clusters · **Core reels:** 1 across 1 creator clusters · **Dominant share:** 0.44
+- **Discovery:** existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 8 independent clusters, 1 core reels, dominant share 0.44.
 
 ## Proof — shared mechanism
 
@@ -19,13 +19,13 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DgdY
 
 - Metaphor as delight vs as core gesture
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 3 excerpts across 1 core reels; Markdown may sample per reel)
 
 ### Core reel DgdYBSSPhPP
 
-- TECH-UX-007 · visual_analysis.md · demonstrated · matched `toggles`: - **00:05** — Presenter to camera with overlaid phone demos: pull-cord light switch toggles dark mode, receipt prints from top of screen on pay (approximate)
-- TECH-UX-016 · index.json · inferred · matched `skeuomorphic`: Rapid-fire list of ten skeuomorphic, shareable app micro-animations, each shown on an overlaid phone, ending with an offer of a Claude prompt to build all ten..
-- TECH-UX-016 · visual_analysis.md · demonstrated · matched `receipt print`: Receipt print | Tap Pay | and a receipt prints out | at the top of the screen | 3.
+- TECH-UX-007 · visual_analysis.md · visual · demonstrated · matched `toggles`: - **00:05** — Presenter to camera with overlaid phone demos: pull-cord light switch toggles dark mode, receipt prints from top of screen on pay (approximate)
+- TECH-UX-016 · index.json · metadata · inferred · matched `skeuomorphic`: Rapid-fire list of ten skeuomorphic, shareable app micro-animations, each shown on an overlaid phone, ending with an offer of a Claude prompt to build all ten..
+- TECH-UX-016 · visual_analysis.md · visual · demonstrated · matched `receipt print`: Receipt print | Tap Pay | and a receipt prints out | at the top of the screen | 3.
 
 ## Source reels
 

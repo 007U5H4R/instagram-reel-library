@@ -6,7 +6,7 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - **Mechanism:** trigger: post publish → output: comments + lead capture
 - **Technologies (evidence-passage level only):** claude, ffmpeg, framer motion, react, whisper
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 19, 'mentioned': 20, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 5/44 sources demonstrated, 20 mentioned-only; 44 independent source reels (capped contribution); independence: 44 reels / 36 creators / 44 content families (capped per family))
+- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 19, 'mentioned': 20, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 5/44 sources demonstrated, 20 mentioned-only; 36 independent source clusters (capped per creator/family); independence: 44 reels / 36 creators / 44 content families / 36 independent clusters (capped per creator/family; states {'not-detected-as-related': 44}))
 - **Status:** discovered
 - **Aliases:** comment-gated, lead magnet, commenting, comment ', comment ", __comment_gate__
 

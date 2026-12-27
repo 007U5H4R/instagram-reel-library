@@ -1,4 +1,4 @@
-# Intelligence Validation Report (v2.1)
+# Intelligence Validation Report (v2.1.1)
 
 - Indexed/processed reels: 106/106
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
@@ -81,6 +81,8 @@
 
 - schema compliance (techniques+patterns)
 - unique IDs/names checked
+- core-reel + demonstrated recomputation
+- source-independence semantics checked
 - relationships inverse checked
 - manifest/raw/technique reconciliation
 - markdown orphan check

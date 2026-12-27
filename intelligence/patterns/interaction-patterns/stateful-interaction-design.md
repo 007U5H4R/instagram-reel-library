@@ -2,9 +2,9 @@
 
 Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 65 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 13 reels / 11 creators / 13 independent clusters · **Core reels:** 3 across 2 creator clusters · **Dominant share:** 0.54
-- **Discovery:** existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 13 independent clusters, 3 core reels, dominant share 0.54.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 63 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 13 reels / 11 creators / 11 independent clusters · **Core reels:** 3 across 2 creator clusters · **Dominant share:** 0.54
+- **Discovery:** existing-pattern-matching: 5 techniques, 13 reels / 11 creators / 11 independent clusters, 3 core reels, dominant share 0.54.
 
 ## Proof — shared mechanism
 
@@ -21,31 +21,31 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: DhR-
 - Different triggers (wait, value change, auth)
 - Different feedback channels (motion, number, object morph)
 
-## Evidence grouped by core reel
+## Evidence grouped by core reel (complete in JSON: 15 excerpts across 3 core reels; Markdown may sample per reel)
 
 ### Core reel DhR-3qwxFGy
 
-- TECH-UX-003 · analysis.md · inferred · matched `loader`: 01 — one state, 25 motions" turns a loader into a named design vocabulary, like the type/number specimens.
-- TECH-UX-003 · analysis.md · inferred · matched `loading animation`: A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the "AI is thinking" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label.
-- TECH-UX-003 · analysis.md · inferred · matched `loading animations`: A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the "AI is thinking" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label.
-- TECH-UX-004 · analysis.md · inferred · matched `ai thinking`: - Hook: title "25 Ways to Show AI Thinking" over the full grid (breadth visible instantly).
-- TECH-UX-004 · analysis.md · inferred · matched `token stream`: - The 25 named styles: Pulse Core, Token Stream, Matrix Scan, Orbital Pair, Neural Spark, Waveform, Phase Dial, Pendulum, Cube Wire, Folding Grid, Ripple Ping, Cipher Lock, Shimmer Bar, Liquid Merge, Radar Sweep, Step Ladder, Prism Split, Morph Poly, Elastic Dots, Type Cursor, Fo
-- TECH-UX-004 · analysis.md · inferred · matched `pulse core`: - The 25 named styles: Pulse Core, Token Stream, Matrix Scan, Orbital Pair, Neural Spark, Waveform, Phase Dial, Pendulum, Cube Wire, Folding Grid, Ripple Ping, Cipher Lock, Shimmer Bar, Liquid Merge, Radar Sweep, Step Ladder, Prism Split, Morph Poly, Elastic Dots, Type Cursor, Fo
+- TECH-UX-003 · analysis.md · A · inferred · matched `loading animation`: A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the "AI is thinking" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label.
+- TECH-UX-003 · analysis.md · A · inferred · matched `loading animations`: A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the "AI is thinking" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label.
+- TECH-UX-003 · analysis.md · B-takeaways · inferred · matched `loader`: 01 — one state, 25 motions" turns a loader into a named design vocabulary, like the type/number specimens.
+- TECH-UX-004 · analysis.md · B-takeaways · inferred · matched `pulse core`: - The 25 named styles: Pulse Core, Token Stream, Matrix Scan, Orbital Pair, Neural Spark, Waveform, Phase Dial, Pendulum, Cube Wire, Folding Grid, Ripple Ping, Cipher Lock, Shimmer Bar, Liquid Merge, Radar Sweep, Step Ladder, Prism Split, Morph Poly, Elastic Dots, Type Cursor, Fo
+- TECH-UX-004 · analysis.md · B-takeaways · inferred · matched `token stream`: - The 25 named styles: Pulse Core, Token Stream, Matrix Scan, Orbital Pair, Neural Spark, Waveform, Phase Dial, Pendulum, Cube Wire, Folding Grid, Ripple Ping, Cipher Lock, Shimmer Bar, Liquid Merge, Radar Sweep, Step Ladder, Prism Split, Morph Poly, Elastic Dots, Type Cursor, Fo
+- TECH-UX-004 · analysis.md · C · inferred · matched `ai thinking`: - Hook: title "25 Ways to Show AI Thinking" over the full grid (breadth visible instantly).
 
 ### Core reel DhcFn48gVcJ
 
-- TECH-UX-003 · analysis.md · mentioned · matched `loading state`: - Conclusion: footer "Save this for your next loading state."
-- TECH-UX-003 · analysis.md · inferred · matched `skeleton sweep`: - The 16 named patterns: Comet Ring, Elastic Dots, Liquid Fill, Odometer, Skeleton Sweep, Halftone Blob, Tilted Orbit, Pulse Bars, Check Morph, Button Morph, Hourglass Flip, Infinity Trace, Card Shuffle, Grid Ripple, Thinking Text, Newton's Cradle.
-- TECH-UX-003 · analysis.md · inferred · matched `loading animation`: A 12-second, no-dialogue showcase by UI/UX designer @uiximran presenting 16 loading animations drawn in code, arranged as a numbered 4x4 "specimen" grid on a black background with blue accents.
-- TECH-UX-003 · analysis.md · inferred · matched `loading animations`: A 12-second, no-dialogue showcase by UI/UX designer @uiximran presenting 16 loading animations drawn in code, arranged as a numbered 4x4 "specimen" grid on a black background with blue accents.
-- TECH-UX-006 · analysis.md · inferred · matched `odometer`: - The 16 named patterns: Comet Ring, Elastic Dots, Liquid Fill, Odometer, Skeleton Sweep, Halftone Blob, Tilted Orbit, Pulse Bars, Check Morph, Button Morph, Hourglass Flip, Infinity Trace, Card Shuffle, Grid Ripple, Thinking Text, Newton's Cradle.
+- TECH-UX-003 · analysis.md · A · inferred · matched `loading animation`: A 12-second, no-dialogue showcase by UI/UX designer @uiximran presenting 16 loading animations drawn in code, arranged as a numbered 4x4 "specimen" grid on a black background with blue accents.
+- TECH-UX-003 · analysis.md · A · inferred · matched `loading animations`: A 12-second, no-dialogue showcase by UI/UX designer @uiximran presenting 16 loading animations drawn in code, arranged as a numbered 4x4 "specimen" grid on a black background with blue accents.
+- TECH-UX-003 · analysis.md · B-takeaways · inferred · matched `skeleton sweep`: - The 16 named patterns: Comet Ring, Elastic Dots, Liquid Fill, Odometer, Skeleton Sweep, Halftone Blob, Tilted Orbit, Pulse Bars, Check Morph, Button Morph, Hourglass Flip, Infinity Trace, Card Shuffle, Grid Ripple, Thinking Text, Newton's Cradle.
+- TECH-UX-003 · analysis.md · C · mentioned · matched `loading state`: - Conclusion: footer "Save this for your next loading state."
+- TECH-UX-006 · analysis.md · B-takeaways · inferred · matched `odometer`: - The 16 named patterns: Comet Ring, Elastic Dots, Liquid Fill, Odometer, Skeleton Sweep, Halftone Blob, Tilted Orbit, Pulse Bars, Check Morph, Button Morph, Hourglass Flip, Infinity Trace, Card Shuffle, Grid Ripple, Thinking Text, Newton's Cradle.
 
 ### Core reel DhcSMF-xDhd
 
-- TECH-UX-003 · analysis.md · inferred · matched `loader`: - Companion piece to the loader specimen (DhcFn48gVcJ): same named-grid vocabulary approach for a different UI moment.
-- TECH-UX-006 · analysis.md · inferred · matched `odometer`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
-- TECH-UX-006 · analysis.md · inferred · matched `count up`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
-- TECH-UX-006 · analysis.md · inferred · matched `delta badge`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
+- TECH-UX-003 · analysis.md · B-takeaways · inferred · matched `loader`: - Companion piece to the loader specimen (DhcFn48gVcJ): same named-grid vocabulary approach for a different UI moment.
+- TECH-UX-006 · analysis.md · B-takeaways · inferred · matched `count up`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
+- TECH-UX-006 · analysis.md · B-takeaways · inferred · matched `delta badge`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
+- TECH-UX-006 · analysis.md · B-takeaways · inferred · matched `odometer`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
 
 ## Source reels
 

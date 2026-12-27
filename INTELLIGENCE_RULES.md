@@ -106,3 +106,29 @@ are reported as warnings. Original files under `reels/` are never modified.
   work. Incremental = `extract --only <id>` then `normalise`, `patterns`,
   `validate` (downstream always from complete data). Outputs deterministic
   and byte-idempotent.
+
+## v2.1.1 Reliability & Evidence Integrity Hardening
+- **Independence semantics:** `confirmed-independent` is never auto-assigned;
+  absence of detected similarity is not proof of independence. Auto states:
+  `not-detected-as-related` (singleton family, known creator),
+  `likely-related` (multi-reel family, reason recorded),
+  `unknown-independence` (missing creator; forms no cluster, never counts
+  as independent). Unique creators, content families and independent source
+  clusters (components over same known creator OR same family) are distinct;
+  recurrence/confidence count clusters, so one creator's many reels count
+  once. Family signals: same-creator title/summary ≥0.50, same-creator
+  series markers + ≥0.30, near-duplicate title/caption/transcript ≥0.75,
+  transcript similarity ≥0.50. Uncertainty flags travel with every metric.
+- **Destructive CLI:** `--rebuild` only via
+  `all --rebuild --confirm-rebuild`; `extract --rebuild` is rejected before
+  any mutation. Prerequisites (index, id-registry, review decisions, reels/)
+  are preflight-parsed before deletion. Rebuild preserves `reels/`,
+  id-registry, review decisions and audit reports, and leaves a
+  `.rebuild-incomplete` marker (validation hard-fails) until downstream
+  regeneration completes.
+- **Evidence provenance:** complete machine-readable evidence for every core
+  reel in `taxonomy/patterns.json` (`evidence_coverage.complete=true`, no
+  6-reel/8-excerpt caps); Markdown excerpts are labelled samples. Validation
+  recomputes core reels from technique evidence and checks coverage,
+  excerpt-set equality, duplicates, allowlisted source files and both
+  directions of the demonstrated-together rule.

@@ -6,7 +6,7 @@ The pointer leaves trails/rings/ripples or reveals content, making pointing itse
 - **Mechanism:** trigger: pointer move/click → output: visible pointer feedback
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 89 (best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 89 (best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution); independence: 2 reels / 2 creators / 2 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** cursor effect, dot trail, lag ring, gooey follow, click ripple, spotlight reveal
 

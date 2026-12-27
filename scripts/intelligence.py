@@ -364,11 +364,113 @@ def confidence_for(evidence_types,source_count):
             f"{evidence_types.count('mentioned')} mentioned-only; {source_count} independent source reels (capped contribution)")
     return score,reason
 
+
+# ---- v2.1: source independence ----
+STOPWORDS=set("the a an and or of to in for with on how your you this that from into using use ai".split())
+def _tokens(text):
+    return {w for w in re.findall(r"[a-z0-9]{3,}",(text or "").lower()) if w not in STOPWORDS}
+def _jaccard(a,b):
+    return len(a&b)/max(1,len(a|b))
+def normalise_creator(handle):
+    h=(handle or "").strip().lower().lstrip("@")
+    h=re.sub(r"[^a-z0-9._]","",h)
+    return h or "unknown"
+def source_independence(reels=None):
+    """Creator clusters + content families. Deterministic; uncertain = flagged."""
+    reels=reels if reels is not None else load_index()
+    parent={r["reel_id"]:r["reel_id"] for r in reels}
+    def find(x):
+        while parent[x]!=x: parent[x]=parent[parent[x]]; x=parent[x]
+        return x
+    def union(a,b):
+        ra,rb=find(a),find(b)
+        if ra!=rb: parent[max(ra,rb)]=min(ra,rb)
+    info={}
+    for r in reels:
+        rid=r["reel_id"]; creator=normalise_creator(r.get("creator_username"))
+        caption=""
+        mp=os.path.join(ROOT,"reels",rid,"metadata.json")
+        if os.path.exists(mp):
+            try: caption=read_json(mp,{}).get("caption","") or ""
+            except Exception: caption=""
+        info[rid]={"creator":creator,"title_tokens":_tokens(r.get("title","")+" "+r.get("summary","")),
+                   "caption_tokens":_tokens(caption)}
+    reasons=collections.defaultdict(list)
+    rids=sorted(info)
+    for i,a in enumerate(rids):
+        for b in rids[i+1:]:
+            same_creator=info[a]["creator"]==info[b]["creator"] and info[a]["creator"]!="unknown"
+            tj=_jaccard(info[a]["title_tokens"],info[b]["title_tokens"])
+            cj=_jaccard(info[a]["caption_tokens"],info[b]["caption_tokens"]) if info[a]["caption_tokens"] and info[b]["caption_tokens"] else 0
+            if same_creator and tj>=0.5:
+                union(a,b); reasons[tuple(sorted((a,b)))].append(f"same creator + title/summary similarity {tj:.2f}")
+            elif tj>=0.75 or cj>=0.75:
+                union(a,b); reasons[tuple(sorted((a,b)))].append(f"near-duplicate content similarity title={tj:.2f} caption={cj:.2f}")
+    groups=collections.defaultdict(list)
+    for rid in rids: groups[find(rid)].append(rid)
+    families={}; reel_family={}
+    for n,members in enumerate(sorted(groups.values(),key=lambda m:sorted(m)[0]),1):
+        fid=f"FAM-{n:03d}"; families[fid]=sorted(members)
+        for rid in members: reel_family[rid]=fid
+    creators=collections.defaultdict(list)
+    for rid in rids: creators[info[rid]["creator"]].append(rid)
+    reel_info={}
+    for rid in rids:
+        fam=families[reel_family[rid]]
+        if info[rid]["creator"]=="unknown": indep="unknown-independence"
+        elif len(fam)>1: indep="likely-related"
+        else: indep="confirmed-independent"
+        reel_info[rid]={"creator":info[rid]["creator"],"creator_cluster":info[rid]["creator"],
+                        "content_family":reel_family[rid],"family_size":len(fam),
+                        "creator_reel_count":len(creators[info[rid]["creator"]]),
+                        "independence":indep}
+    data={"reels":reel_info,
+          "creators":{c:sorted(v) for c,v in sorted(creators.items())},
+          "content_families":families,
+          "family_link_reasons":{f"{a}|{b}":v for (a,b),v in sorted(reasons.items())},
+          "summary":{"reels":len(rids),"unique_creators":len([c for c in creators if c!="unknown"]),
+                     "unknown_creator_reels":len(creators.get("unknown",[])),
+                     "content_families":len(families),
+                     "multi_reel_families":sum(1 for v in families.values() if len(v)>1),
+                     "largest_creator_clusters":sorted(({"creator":c,"reels":len(v)} for c,v in creators.items()),
+                                                       key=lambda x:(-x["reels"],x["creator"]))[:10]}}
+    return data
+def write_independence(data=None):
+    data=data or source_independence()
+    write_json(os.path.join(INTEL,"taxonomy/source-independence.json"),data)
+    sm=data["summary"]
+    md=("# Source Independence Report (v2.1)\n\n"
+        f"- Reels: {sm['reels']} · unique creators: {sm['unique_creators']} · unknown-creator reels: {sm['unknown_creator_reels']}\n"
+        f"- Content families: {sm['content_families']} (multi-reel families: {sm['multi_reel_families']})\n\n"
+        "## Largest creator clusters\n\n"
+        +"\n".join(f"- @{c['creator']}: {c['reels']} reels" for c in sm["largest_creator_clusters"])
+        +"\n\n## Content families (multi-reel only)\n\n"
+        +("\n".join(f"- {fid}: {', '.join(m)}" for fid,m in data["content_families"].items() if len(m)>1) or "- none detected at current thresholds")
+        +"\n\n## Method & uncertainty\n\n"
+        "Creator = normalised handle from index/metadata (different handles are NOT assumed to be the same person). "
+        "Content families union reels only on same-creator + title/summary Jaccard ≥0.50, or near-duplicate "
+        "title/caption Jaccard ≥0.75. Series/campaign membership without textual similarity remains "
+        "`unknown-independence` risk and is not guessed. Recurrence and confidence use content-family / "
+        "creator-cluster counts with capped per-family contribution; raw reel counts remain visible everywhere.\n")
+    write_text(os.path.join(INTEL,"reports/source-independence/source-independence-report.md"),md)
+    return data
+def independence_metrics(reel_ids,indep):
+    rids=sorted(set(reel_ids)); info=indep["reels"]
+    creators={info[r]["creator"] for r in rids if r in info}
+    families={info[r]["content_family"] for r in rids if r in info}
+    creator_counts=collections.Counter(info[r]["creator"] for r in rids if r in info)
+    return {"unique_reels":len(rids),"unique_creators":len(creators),
+            "unique_content_families":len(families),"independent_source_clusters":len(families),
+            "repeated_content_share":round(1-len(families)/max(1,len(rids)),2),
+            "creator_concentration":round(max(creator_counts.values(),default=0)/max(1,len(rids)),2),
+            "independence_states":dict(sorted(collections.Counter(info[r]["independence"] for r in rids if r in info).items()))}
+
 def normalise():
     """Genuine stage: canonicalise raw extractions, preserve attribution, flag overlaps."""
     raw=read_json(os.path.join(INTEL,"reports/extraction/raw-extractions.json"))
     if raw is None: raise SystemExit("normalise: run extract first")
     defs={d["name"]:d for d in technique_defs()}; reg=id_registry()
+    indep=write_independence()
     by_tech=collections.defaultdict(list)
     for r in raw["raw_extractions"]: by_tech[r["technique_name"]].append(r)
     records=[]; review=[]
@@ -376,7 +478,9 @@ def normalise():
         rows=by_tech.get(name,[])
         sources=sorted({r["reel_id"] for r in rows})
         ev_types=[r["evidence_type"] for r in rows]
-        conf,reason=confidence_for(ev_types,len(sources))
+        imetrics=independence_metrics(sources,indep)
+        conf,reason=confidence_for(ev_types,imetrics["independent_source_clusters"])
+        reason+=f"; independence: {imetrics['unique_reels']} reels / {imetrics['unique_creators']} creators / {imetrics['unique_content_families']} content families (capped per family)"
         best=max(ev_types,key=lambda e:EVIDENCE_RANK[e]) if ev_types else "unknown"
         rec={"id":reg["techniques"][name],"name":name,"description":d["description"],"domain":d["domain"],
              "mechanism":{"input":[],"trigger":d["trigger"],"output":d["output"]},
@@ -385,7 +489,7 @@ def normalise():
              "evidence_type":best,"confidence":conf,"confidence_reason":reason,
              "evidence_quality":{"demonstrated":ev_types.count("demonstrated"),"inferred":ev_types.count("inferred"),
                                  "mentioned":ev_types.count("mentioned"),"unknown":ev_types.count("unknown")},
-             "source_reels":sources,"aliases":d["aliases"],
+             "source_reels":sources,"independence":imetrics,"aliases":d["aliases"],
              "status":"discovered" if sources else "needs-review",
              "evidence":[{"reel_id":r["reel_id"],"matched":r["matched_aliases"],"evidence_type":r["evidence_type"],
                           "technologies":r["technologies"],"provenance":r["evidence"]} for r in sorted(rows,key=lambda x:x["reel_id"])]}
@@ -432,63 +536,112 @@ def normalise():
     print(f"normalise: techniques={len(records)} review={len(review)}")
     return records,review
 
-# Reviewed acceptances from Process-B discovery candidates (orchestrator review).
-ACCEPTED_DISCOVERED = [
- ("ANIM","Audio as the Finishing Layer","animation-motion",
-  "Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.",
-  ["Sound Design for Motion Graphics","Voiceover-Synced Animation","Storyboard-First Video Production","Faceless Documentary/Explainer Pipelines"],
-  ["SFX sweetening vs narration timing vs pipeline assembly","Sound as polish vs sound as structural clock"]),
- ("UX","Simulated Matter","design-ux",
-  "Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.",
-  ["GPU Particle Systems","Physics-Based UI Motion","Motion Blur"],
-  ["3D particle spectacle vs 2D UI springs vs blur as speed cue"]),
- ("UX","Character as Guide & Companion","design-ux",
-  "A persistent character guides onboarding or accompanies the user, turning instruction/presence into a relationship.",
-  ["Mascot-Led Onboarding","Desktop Companion Characters"],
-  ["First-run guidance vs ambient desktop presence"]),
- ("MK","Preview Before Commitment","marketing-content",
-  "Show the result/preview before asking for spend, signup or send, so commitment is informed by evidence.",
-  ["Prompt Libraries With Previews","Before/After Comparison Divider","Interactive Proposal Flipbooks"],
-  ["Prompt previews vs visual comparison vs proposal tracking"]),
-]
-
-def pattern_record(reg,prefix,name,domain,principle,supporting,diffs,method):
+# ---- v2.1: algorithmic discovery, core-evidence gate, evidence proof ----
+import hashlib
+def _candidate_id(tech_ids):
+    return "CAND-"+hashlib.sha256("|".join(sorted(tech_ids)).encode()).hexdigest()[:8].upper()
+def _mechanism_tokens(t):
+    return _tokens(t["name"]+" "+t["mechanism"]["trigger"]+" "+t["mechanism"]["output"]+" "+t["description"])
+def core_reels_for(supporting):
+    per=collections.Counter(rid for t in supporting for rid in t["source_reels"])
+    return sorted(rid for rid,c in per.items() if c>=2)
+def evidence_by_reel(supporting,core):
+    out=[]
+    for rid in core:
+        ex=[]
+        for t in supporting:
+            for e in t["evidence"]:
+                if e["reel_id"]!=rid: continue
+                for prov in e["provenance"]:
+                    ex.append({"technique_id":t["id"],"technique_name":t["name"],"reel_id":rid,
+                               "source_file":prov["source_file"],"section":prov["section"],
+                               "evidence_type":prov["evidence_type"],"matched_alias":prov["alias"],
+                               "context":prov["context"]})
+        out.append({"reel_id":rid,"techniques_evidenced":sorted({x["technique_id"] for x in ex}),
+                    "excerpts":sorted(ex,key=lambda x:(x["technique_id"],x["source_file"],x["context"]))[:8]})
+    return out
+def evaluate_support(supporting,indep):
     sources=sorted({rid for t in supporting for rid in t["source_reels"]})
-    per_reel=collections.Counter(rid for t in supporting for rid in t["source_reels"])
-    core=sorted(rid for rid,c in per_reel.items() if c>=2)
+    core=core_reels_for(supporting)
+    imetrics=independence_metrics(sources,indep)
+    core_creator_clusters=len({indep["reels"][r]["creator"] for r in core if r in indep["reels"]})
+    core_families=len({indep["reels"][r]["content_family"] for r in core if r in indep["reels"]})
     dominant=max((len(t["source_reels"]) for t in supporting),default=0)/max(1,len(sources))
-    status="strong" if len(sources)>=15 else "recurring" if len(sources)>=6 else "emerging"
-    conf=round(45+min(25,len(sources))+ (15 if core else 0) + min(10,len(core)*2) - (15 if dominant>0.75 else 0))
-    conf=max(30,min(92,conf))
-    ev_types=[t["evidence_type"] for t in supporting]
-    excerpts=[]
-    for t in supporting:
-        for e in t["evidence"][:1]:
-            if e["provenance"]: excerpts.append({"technique_id":t["id"],"reel_id":e["reel_id"],
-                "context":e["provenance"][0]["context"][:200],"source_file":e["provenance"][0]["source_file"]})
+    failures=[]
+    if len(supporting)<2: failures.append("fewer than two supporting techniques")
+    if len(sources)<2: failures.append("fewer than two unique source reels")
+    if not core: failures.append("zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only)")
+    return {"source_reels":sources,"core_reels":core,"independence":imetrics,
+            "core_creator_clusters":core_creator_clusters,"core_content_families":core_families,
+            "dominant_share":round(dominant,2),"gate_failures":failures}
+def maturity_for(ev):
+    fam=ev["independence"]["independent_source_clusters"]
+    maturity="strong" if fam>=15 else "recurring" if fam>=6 else "emerging"
+    caps=[]
+    if maturity in ("recurring","strong") and ev["core_creator_clusters"]<2:
+        maturity="emerging"; caps.append("capped at emerging: core evidence spans <2 creator clusters")
+    if maturity=="strong" and (len(ev["core_reels"])<3 or ev["core_creator_clusters"]<3):
+        maturity="recurring"; caps.append("capped at recurring: strong requires ≥3 core reels across ≥3 creator clusters")
+    if maturity=="strong" and ev["dominant_share"]>0.9:
+        maturity="recurring"; caps.append("capped at recurring: dominant share >0.90 (single-technique dominance)")
+    return maturity,caps
+def pattern_record(reg,prefix,name,domain,principle,supporting,diffs,method,indep):
+    ev=evaluate_support(supporting,indep)
+    maturity,caps=maturity_for(ev)
+    grouped=evidence_by_reel(supporting,ev["core_reels"][:6])
+    # pattern demonstrated only if a core reel demonstrates ≥2 techniques together
+    demonstrated_together=any(
+        len({x["technique_id"] for x in g["excerpts"] if x["evidence_type"]=="demonstrated"})>=2
+        for g in grouped)
+    ev_type="demonstrated" if demonstrated_together else ("inferred" if ev["core_reels"] else "mentioned")
+    fam=ev["independence"]["independent_source_clusters"]
+    conf=round(40+min(20,fam)+(12 if ev["core_reels"] else 0)+min(10,len(ev["core_reels"])*2)
+               +min(8,ev["core_creator_clusters"]*2)-(15 if ev["dominant_share"]>0.75 else 0)
+               -(10 if ev_type!="demonstrated" else 0))
+    conf=max(25,min(92,conf))
     return {"id":reg["patterns"].setdefault(name,next_id(reg,"patterns",prefix)),"name":name,
             "description":principle,"domain":domain,"supporting_techniques":[t["id"] for t in supporting],
-            "source_reels":sources,"core_reels":core,"dominant_share":round(dominant,2),
-            "common_principle":principle,"differences":diffs,
-            "evidence_type":max(ev_types,key=lambda e:EVIDENCE_RANK[e]) if ev_types else "unknown",
-            "evidence_excerpts":excerpts,"confidence":conf,"status":status,"discovery_method":method,
-            "discovery_rationale":f"{method}: {len(supporting)} techniques, {len(sources)} independent reels, {len(core)} core reels evidencing ≥2 techniques, dominant share {round(dominant,2)}."}
-
-def discover_candidates(techs):
-    """Process B: co-occurrence graph clustering, independent of PATTERN_DEFS."""
-    by_id={t["id"]:t for t in techs}; N=len(load_index())
-    edges=[]
+            "source_reels":ev["source_reels"],"core_reels":ev["core_reels"],
+            "dominant_share":ev["dominant_share"],"independence":ev["independence"],
+            "core_creator_clusters":ev["core_creator_clusters"],
+            "common_principle":principle,"differences":diffs,"evidence_type":ev_type,
+            "evidence_by_reel":grouped,
+            "proof":{"shared_principle":principle,
+                     "technique_contributions":[{"technique_id":t["id"],"name":t["name"],
+                        "contribution":f"{t['description']} (trigger: {t['mechanism']['trigger']} → {t['mechanism']['output']})"} for t in supporting],
+                     "co_occurrence":f"{len(ev['core_reels'])} core reel(s) evidence ≥2 supporting techniques together: {', '.join(ev['core_reels'][:6]) or 'none'}",
+                     "meaningful_differences":diffs,
+                     "reusability_rationale":"Reusable where the shared principle, not merely the topic, transfers; see differences for boundary conditions."},
+            "confidence":conf,"status":maturity,"evidence_maturity":maturity,
+            "recurrence":{"unique_reels":ev["independence"]["unique_reels"],
+                          "unique_creators":ev["independence"]["unique_creators"],
+                          "independent_source_clusters":fam,"core_reels":len(ev["core_reels"]),
+                          "core_creator_clusters":ev["core_creator_clusters"],"maturity_caps":caps},
+            "review_state":"published","evidence_status":"core-evidenced" if ev["core_reels"] else "family-resemblance-only",
+            "discovery_method":method,
+            "discovery_rationale":f"{method}: {len(supporting)} techniques, {len(ev['source_reels'])} reels / {ev['independence']['unique_creators']} creators / {fam} independent clusters, {len(ev['core_reels'])} core reels, dominant share {ev['dominant_share']}."}
+def pair_metrics(techs):
+    by_id={t["id"]:t for t in techs}; N=len(load_index()); pairs=[]
     ids=[t["id"] for t in techs if t["source_reels"]]
     for i,a in enumerate(ids):
         for b in ids[i+1:]:
-            A,B=set(by_id[a]["source_reels"]),set(by_id[b]["source_reels"])
-            inter=len(A&B)
-            if inter<3: continue
-            lift=inter*N/(len(A)*len(B)); containment=inter/min(len(A),len(B))
-            if lift>=3 or containment>=0.75:
-                edges.append((a,b,inter,round(lift,2),round(containment,2)))
+            A,B=set(by_id[a]["source_reels"]),set(by_id[b]["source_reels"]); inter=len(A&B)
+            if inter<2: continue
+            jac=inter/max(1,len(A|B)); lift=inter*N/max(1,len(A)*len(B)); cont=inter/max(1,min(len(A),len(B)))
+            sem=_jaccard(_mechanism_tokens(by_id[a]),_mechanism_tokens(by_id[b]))
+            same_domain=by_id[a]["domain"]==by_id[b]["domain"]
+            # anti-hub gate: containment alone admits hub techniques (e.g. a
+            # technique in 44/106 reels); require lift AND non-trivial Jaccard
+            if lift>=3 and jac>=0.08:
+                pairs.append({"techniques":[a,b],"co_occurrence":inter,"jaccard":round(jac,3),
+                              "lift":round(lift,2),"containment":round(cont,2),
+                              "semantic_similarity":round(sem,3),"same_domain":same_domain})
+    return pairs
+def discover_candidates(techs,indep,existing_sets):
+    """Process B candidate generation+evaluation. No hardcoded names."""
+    by_id={t["id"]:t for t in techs}; pairs=pair_metrics(techs)
     adj=collections.defaultdict(set)
-    for a,b,*_ in edges: adj[a].add(b); adj[b].add(a)
+    for p in pairs: adj[p["techniques"][0]].add(p["techniques"][1]); adj[p["techniques"][1]].add(p["techniques"][0])
     seen=set(); clusters=[]
     for n in sorted(adj):
         if n in seen: continue
@@ -498,75 +651,171 @@ def discover_candidates(techs):
             if x in seen: continue
             seen.add(x); comp.append(x); stack.extend(adj[x]-seen)
         if 2<=len(comp)<=8: clusters.append(sorted(comp))
-    return edges,clusters
-
+        elif len(comp)>8:
+            # never silently discard a giant component: seed subsets per node
+            for n in sorted(comp):
+                subset=sorted({n}|{m for m in adj[n] if m in comp})[:6]
+                if len(subset)>=2: clusters.append(subset)
+    candidate_sets={tuple(c) for c in clusters}
+    for p in pairs:
+        if p["co_occurrence"]>=3 and (p["lift"]>=4 or p["containment"]>=0.75):
+            candidate_sets.add(tuple(sorted(p["techniques"])))
+    candidates=[]
+    for tech_ids in sorted(candidate_sets):
+        supporting=[by_id[i] for i in tech_ids]
+        ev=evaluate_support(supporting,indep)
+        rel_pairs=[p for p in pairs if set(p["techniques"])<=set(tech_ids)]
+        sem=max([p["semantic_similarity"] for p in rel_pairs],default=0)
+        dup=None
+        for es in existing_sets:
+            if _jaccard(set(tech_ids),es)>=0.6: dup=sorted(es); break
+        reasons=list(ev["gate_failures"])
+        if dup: reasons.append("duplicate/semantically equivalent to an existing pattern technique set")
+        if ev["dominant_share"]>0.9: reasons.append("dominant share >0.90: single-technique dominance")
+        state="rejected" if reasons else "needs-review"
+        candidates.append({"candidate_id":_candidate_id(list(tech_ids)),
+            "supporting_techniques":list(tech_ids),
+            "technique_names":[by_id[i]["name"] for i in tech_ids],
+            "state":state,"reasons":reasons or ["passes evidence gates; awaiting human review or strict auto-acceptance"],
+            "metrics":{"source_reels":len(ev["source_reels"]),"core_reels":len(ev["core_reels"]),
+                       "core_creator_clusters":ev["core_creator_clusters"],
+                       "independent_source_clusters":ev["independence"]["independent_source_clusters"],
+                       "unique_creators":ev["independence"]["unique_creators"],
+                       "dominant_share":ev["dominant_share"],"semantic_similarity":sem,
+                       "pair_metrics":rel_pairs},
+            "source_reels":ev["source_reels"],"core_reels":ev["core_reels"]})
+    candidates.sort(key=lambda c:c["candidate_id"])
+    return pairs,clusters,candidates
+def load_review_decisions():
+    p=os.path.join(INTEL,"taxonomy/review-decisions.json")
+    return read_json(p,{"decisions":[]})
 def patterns():
     tech_data=read_json(os.path.join(INTEL,"taxonomy/techniques.json"))
     if not tech_data: raise SystemExit("patterns: run normalise first")
-    techs=tech_data["techniques"]; by_name={t["name"]:t for t in techs}; reg=id_registry()
-    out=[]; rejected=[]; pending=[]
-    # Process A: existing definitions
+    techs=tech_data["techniques"]; by_name={t["name"]:t for t in techs}; by_id={t["id"]:t for t in techs}
+    reg=id_registry(); indep=write_independence()
+    out=[]; pending=[]; rejected=[]
+    # Process A: known-pattern matching with core-evidence gate
     for prefix,name,domain,principle,tech_names,diffs in PATTERN_DEFS:
         supporting=[by_name[n] for n in tech_names if n in by_name and by_name[n]["source_reels"]]
-        sources={rid for t in supporting for rid in t["source_reels"]}
-        if len(sources)<2 or len(supporting)<2:
+        ev=evaluate_support(supporting,indep) if supporting else {"gate_failures":["no evidenced techniques"],"source_reels":[],"core_reels":[]}
+        if ev["gate_failures"]:
             pending.append({"id":reg["patterns"].get(name),"name":name,"status":"pending-review",
-                            "reason":f"only {len(sources)} independent source reels / {len(supporting)} evidenced techniques after v2 guards; preserved, not published",
-                            "source_reels":sorted(sources)}); continue
-        out.append(pattern_record(reg,prefix,name,domain,principle,supporting,diffs,"existing-pattern-matching"))
-    # Process B: discovery
-    edges,clusters=discover_candidates(techs)
+                "review_state":"pending-review","evidence_status":"family-resemblance-only" if not ev["core_reels"] else "insufficient-evidence",
+                "reason":"; ".join(ev["gate_failures"])+"; preserved and flagged, not published, not deleted",
+                "supporting_techniques":[t["id"] for t in supporting],
+                "source_reels":ev["source_reels"],"core_reels":ev["core_reels"]}); continue
+        out.append(pattern_record(reg,prefix,name,domain,principle,supporting,diffs,"existing-pattern-matching",indep))
+    # Process B: algorithmic candidates, independent of known definitions
     existing_sets=[set(p["supporting_techniques"]) for p in out]
-    accepted_names=set()
-    for prefix,name,domain,principle,tech_names,diffs in ACCEPTED_DISCOVERED:
-        supporting=[by_name[n] for n in tech_names if n in by_name and by_name[n]["source_reels"]]
-        sources={rid for t in supporting for rid in t["source_reels"]}
-        if len(sources)<2 or len(supporting)<2:
-            pending.append({"id":reg["patterns"].get(name),"name":name,"status":"pending-review",
-                            "reason":"discovered candidate failed evidence gate after v2 guards","source_reels":sorted(sources)}); continue
-        out.append(pattern_record(reg,prefix,name,domain,principle,supporting,diffs,"co-occurrence-discovery-reviewed"))
-        accepted_names.add(name)
-    accepted_sets=[set(p["supporting_techniques"]) for p in out]
-    for comp in clusters:
-        if any(set(comp)<=s or s<=set(comp) for s in accepted_sets):
+    pairs,clusters,candidates=discover_candidates(techs,indep,existing_sets)
+    decisions=load_review_decisions()["decisions"]
+    decided_sets=[]
+    for d in decisions:
+        if d.get("decision")!="accepted": continue
+        tech_ids=[by_name[n]["id"] for n in d["technique_names"] if n in by_name]
+        supporting=[by_id[i] for i in tech_ids if by_id[i]["source_reels"]]
+        ev=evaluate_support(supporting,indep) if supporting else {"gate_failures":["no evidenced techniques"],"source_reels":[],"core_reels":[]}
+        decided_sets.append(set(tech_ids))
+        if ev["gate_failures"]:
+            pending.append({"id":reg["patterns"].get(d["pattern_name"]),"name":d["pattern_name"],
+                "status":"pending-review","review_state":"pending-review",
+                "evidence_status":"family-resemblance-only" if not ev["core_reels"] else "insufficient-evidence",
+                "reason":"review-accepted in v2 but fails v2.1 core-evidence gate: "+"; ".join(ev["gate_failures"])+"; preserved and flagged",
+                "supporting_techniques":tech_ids,"source_reels":ev["source_reels"],"core_reels":ev["core_reels"],
+                "review_decision":d}); continue
+        rec=pattern_record(reg,d["prefix"],d["pattern_name"],d["domain"],d["common_principle"],
+                           supporting,d["differences"],"co-occurrence-discovery-reviewed",indep)
+        rec["review_decision"]={k:d[k] for k in ("candidate_id","decision","reviewer","reason","date") if k in d}
+        out.append(rec)
+    # strict auto-acceptance for genuinely novel candidates (no name in code)
+    for c in candidates:
+        if any(set(c["supporting_techniques"])==ds or set(c["supporting_techniques"])<=ds for ds in decided_sets):
+            c["state"]="accepted" if c["state"]!="rejected" else c["state"]
+            c["reasons"]=["matched persistent review decision"] if c["state"]=="accepted" else c["reasons"]
             continue
-        names=[next(t["name"] for t in techs if t["id"]==cid) for cid in comp]
-        sources=sorted({rid for cid in comp for rid in by_id_sources(techs,cid)})
-        pending.append({"id":None,"name":" + ".join(names[:3]),"status":"pending-review",
-                        "reason":"co-occurrence cluster not accepted as a shared-principle pattern on review",
-                        "supporting_techniques":comp,"source_reels":sources})
+        m=c["metrics"]
+        if (c["state"]=="needs-review" and m["core_reels"]>=3 and m["core_creator_clusters"]>=3
+                and m["dominant_share"]<=0.7 and m["semantic_similarity"]>=0.2
+                and m["independent_source_clusters"]>=6):
+            supporting=[by_id[i] for i in c["supporting_techniques"]]
+            shared=sorted(set.intersection(*[_mechanism_tokens(t) for t in supporting])) if supporting else []
+            label=" ".join(shared[:3]) or "shared mechanism"
+            name=f"Discovered: {label.title()} ({c['candidate_id']})"
+            principle=(f"Algorithmically discovered: {', '.join(c['technique_names'])} co-occur in "
+                       f"{m['core_reels']} core reels across {m['core_creator_clusters']} creator clusters, "
+                       f"sharing mechanism terms: {', '.join(shared[:6]) or 'none lexical'}.")
+            domain=collections.Counter(t["domain"] for t in supporting).most_common(1)[0][0]
+            prefix={"design-ux":"UX","3d-rendering":"3D","animation-motion":"ANIM","ai-coding":"AI",
+                    "ai-agents":"AG","marketing-content":"MK","other":"OT"}[domain]
+            out.append(pattern_record(reg,prefix,name,domain,principle,supporting,
+                ["Auto-accepted under strict v2.1 gates; human review still recommended"],
+                "algorithmic-discovery-auto-accepted",indep))
+            c["state"]="accepted"; c["reasons"]=["passed strict auto-acceptance gates"]
+    for c in candidates:
+        if c["state"]=="needs-review":
+            pending.append({"id":None,"candidate_id":c["candidate_id"],
+                "name":" + ".join(c["technique_names"][:3]),"status":"pending-review",
+                "review_state":"pending-review","evidence_status":"core-evidenced" if c["core_reels"] else "family-resemblance-only",
+                "reason":"algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+                "supporting_techniques":c["supporting_techniques"],"source_reels":c["source_reels"],
+                "core_reels":c["core_reels"],"metrics":c["metrics"]})
+        elif c["state"]=="rejected":
+            rejected.append(c)
     write_json(os.path.join(INTEL,"taxonomy/id-registry.json"),reg)
     out.sort(key=lambda p:p["id"])
-    write_json(os.path.join(INTEL,"taxonomy/patterns.json"),{"patterns":out,"rejected_candidates":rejected,"pending_review":pending})
+    write_json(os.path.join(INTEL,"taxonomy/patterns.json"),
+               {"patterns":out,"rejected_candidates":rejected,"pending_review":pending,"candidates":candidates})
     write_json(os.path.join(INTEL,"taxonomy/relationships.json"),
                {"technique_to_patterns":{t["id"]:sorted(p["id"] for p in out if t["id"] in p["supporting_techniques"]) for t in techs},
                 "pattern_to_techniques":{p["id"]:p["supporting_techniques"] for p in out}})
     expected=set()
     for p in out:
         d=PATTERN_DIR[p["domain"]]; fn=slug(p["name"])+".md"; expected.add((d,fn))
-        md=(f"# {p['id']} — {p['name']}\n\n{p['common_principle']}\n\n- **Status:** {p['status']} · **Confidence:** {p['confidence']} · **Evidence:** {p['evidence_type']}\n"
-            f"- **Independent source reels:** {len(p['source_reels'])} · **Core reels (≥2 techniques):** {len(p['core_reels'])} · **Dominant share:** {p['dominant_share']}\n"
-            f"- **Discovery:** {p['discovery_rationale']}\n\n## Supporting techniques\n\n"
-            +"\n".join(f"- {tid}" for tid in p["supporting_techniques"])
-            +"\n\n## Differences\n\n"+"\n".join(f"- {d}" for d in p["differences"])
-            +"\n\n## Source reels\n\n"+"\n".join(f"- [{rid}](../../../reels/{rid}/analysis.md)" for rid in p["source_reels"])+"\n")
+        proof_md="\n".join(f"- **{c['name']}** ({c['technique_id']}): {c['contribution']}" for c in p["proof"]["technique_contributions"])
+        ev_md=""
+        for g in p["evidence_by_reel"]:
+            ev_md+=f"\n### Core reel {g['reel_id']}\n\n"+"\n".join(
+                f"- {x['technique_id']} · {x['source_file']} · {x['evidence_type']} · matched `{x['matched_alias']}`: {x['context']}"
+                for x in g["excerpts"])+"\n"
+        md=(f"# {p['id']} — {p['name']}\n\n{p['common_principle']}\n\n"
+            f"- **Maturity:** {p['evidence_maturity']} · **Review state:** {p['review_state']} · **Confidence:** {p['confidence']} · **Evidence:** {p['evidence_type']} ({p['evidence_status']})\n"
+            f"- **Recurrence:** {p['recurrence']['unique_reels']} reels / {p['recurrence']['unique_creators']} creators / {p['recurrence']['independent_source_clusters']} independent clusters · **Core reels:** {len(p['core_reels'])} across {p['core_creator_clusters']} creator clusters · **Dominant share:** {p['dominant_share']}\n"
+            f"- **Discovery:** {p['discovery_rationale']}\n\n## Proof — shared mechanism\n\n{proof_md}\n\n"
+            f"Co-occurrence: {p['proof']['co_occurrence']}\n\n## Differences\n\n"
+            +"\n".join(f"- {d}" for d in p["differences"])
+            +"\n\n## Evidence grouped by core reel\n"+(ev_md or "\nNone.\n")
+            +"\n## Source reels\n\n"+"\n".join(f"- [{rid}](../../../reels/{rid}/analysis.md)" for rid in p["source_reels"])+"\n")
         write_text(os.path.join(INTEL,"patterns",d,fn),md)
     for d in set(PATTERN_DIR.values()):
         dpath=os.path.join(INTEL,"patterns",d)
         if os.path.isdir(dpath):
             for fn in os.listdir(dpath):
                 if fn.endswith(".md") and (d,fn) not in expected: os.remove(os.path.join(dpath,fn))
-    # discovery report
-    md=("# Pattern Discovery Report\n\n## Existing patterns reinforced (Process A)\n\n"
-        +"\n".join(f"- {p['id']} {p['name']}: {p['status']}, {len(p['source_reels'])} reels, core {len(p['core_reels'])}, conf {p['confidence']}" for p in out if p["discovery_method"]=="existing-pattern-matching")
-        +"\n\n## New patterns discovered (Process B, co-occurrence + review)\n\n"
-        +"\n".join(f"- {p['id']} {p['name']}: {p['status']}, {len(p['source_reels'])} reels, core {len(p['core_reels'])}, conf {p['confidence']}" for p in out if "discovery" in p["discovery_method"])
-        +f"\n\nCo-occurrence edges (∩≥3, lift≥3 or containment≥0.75): {len(edges)}; clusters: {len(clusters)}.\n"
-        +"\n## Pending review / rejected\n\n"
-        +"\n".join(f"- {p['name']}: {p['reason']}" for p in pending+rejected)+"\n")
+    # reports
+    md=("# Pattern Discovery Report (v2.1)\n\n## Process A — known patterns published\n\n"
+        +"\n".join(f"- {p['id']} {p['name']}: {p['evidence_maturity']}, {p['recurrence']['unique_reels']} reels/{p['recurrence']['independent_source_clusters']} clusters, core {len(p['core_reels'])}, conf {p['confidence']}" for p in out if p["discovery_method"]=="existing-pattern-matching")
+        +"\n\n## Process B — review-decision acceptances published\n\n"
+        +"\n".join(f"- {p['id']} {p['name']}: {p['evidence_maturity']}, core {len(p['core_reels'])}, conf {p['confidence']}" for p in out if p["discovery_method"]=="co-occurrence-discovery-reviewed")
+        +"\n\n## Process B — strict auto-accepted novel patterns\n\n"
+        +("\n".join(f"- {p['id']} {p['name']}" for p in out if p["discovery_method"]=="algorithmic-discovery-auto-accepted") or "- none met strict gates")
+        +f"\n\nCandidate generation: {len(pairs)} technique pairs (co-occurrence/Jaccard/lift/containment/semantic), {len(clusters)} clusters, {len(candidates)} evaluated candidates "
+        f"({collections.Counter(c['state'] for c in candidates)}).\n"
+        +"\n## Candidates\n\n"+"\n".join(f"- {c['candidate_id']} [{c['state']}] {' + '.join(c['technique_names'])} — core {c['metrics']['core_reels']}, clusters {c['metrics']['independent_source_clusters']}, dominant {c['metrics']['dominant_share']}; {'; '.join(c['reasons'])}" for c in candidates)
+        +"\n\n## Pending review (incl. zero-core downgrades)\n\n"
+        +"\n".join(f"- {p['name']}: {p['reason']}" for p in pending)+"\n")
     write_text(os.path.join(INTEL,"reports/pattern-detection/pattern-discovery-report.md"),md)
-    print(f"patterns: published={len(out)} pending={len(pending)} edges={len(edges)} clusters={len(clusters)}")
+    write_text(os.path.join(INTEL,"reports/pattern-detection/v2.1-discovery-report.md"),md)
+    ev_md=("# Pattern Evidence Audit (v2.1)\n\n"
+        +"\n".join(f"- {p['id']} {p['name']}: evidence={p['evidence_type']}, core={len(p['core_reels'])} reels/{p['core_creator_clusters']} creator clusters, grouped excerpts={sum(len(g['excerpts']) for g in p['evidence_by_reel'])}" for p in out)
+        +"\n\n## Downgraded to pending review (zero-core / gate failures)\n\n"
+        +"\n".join(f"- {p['name']}: {p['reason']}" for p in pending)
+        +"\n\nRule: a pattern is `demonstrated` only when a core reel demonstrates ≥2 supporting techniques together; "
+        "otherwise `inferred`. Zero-core patterns are family-resemblance-only and are not published.\n")
+    write_text(os.path.join(INTEL,"reports/pattern-detection/v2.1-evidence-audit.md"),ev_md)
+    print(f"patterns: published={len(out)} pending={len(pending)} rejected={len(rejected)} candidates={len(candidates)} pairs={len(pairs)}")
     return out,pending
+
 
 def by_id_sources(techs,tid):
     for t in techs:
@@ -627,6 +876,7 @@ def validate():
     passed.append("unique IDs/names checked")
     tech_ids={t["id"] for t in techs}
     for t in techs:
+        if "independence" not in t: hard.append(f"{t['id']} missing independence metrics")
         for rid in t["source_reels"]:
             if rid not in ids: hard.append(f"{t['id']} broken source {rid}")
         if not t["source_reels"] and t["status"]!="needs-review": hard.append(f"{t['id']} no source and not flagged")
@@ -642,7 +892,21 @@ def validate():
             if tid not in tech_ids: hard.append(f"{p['id']} broken technique ref {tid}")
         for rid in p["source_reels"]:
             if rid not in ids: hard.append(f"{p['id']} broken source {rid}")
-        if not p.get("core_reels"): warnings.append(f"{p['id']} {p['name']}: zero core reels (family-resemblance only)")
+        if not p.get("core_reels"): hard.append(f"{p['id']} {p['name']}: published with zero core reels (v2.1 core-evidence gate)")
+        if p.get("review_state")!="published": hard.append(f"{p['id']} published list contains non-published review_state {p.get('review_state')}")
+        for g in p.get("evidence_by_reel",[]):
+            if g["reel_id"] not in p["core_reels"]: hard.append(f"{p['id']} evidence reel {g['reel_id']} not in core_reels")
+            if len(set(g.get("techniques_evidenced",[])))<2: hard.append(f"{p['id']} core reel {g['reel_id']} evidences <2 techniques")
+            for x in g.get("excerpts",[]):
+                if x["technique_id"] not in p["supporting_techniques"]: hard.append(f"{p['id']} excerpt technique {x['technique_id']} not supporting")
+                if x["reel_id"]!=g["reel_id"]: hard.append(f"{p['id']} excerpt reel mismatch")
+                if not x.get("context"): hard.append(f"{p['id']} empty evidence context")
+                if not os.path.exists(os.path.join(ROOT,"reels",x["reel_id"],x["source_file"])) and x["source_file"]!="index.json":
+                    hard.append(f"{p['id']} evidence source file missing {x['reel_id']}/{x['source_file']}")
+        if p.get("evidence_type")=="demonstrated":
+            demo_together=any(len({x["technique_id"] for x in g.get("excerpts",[]) if x["evidence_type"]=="demonstrated"})>=2 for g in p.get("evidence_by_reel",[]))
+            if not demo_together: hard.append(f"{p['id']} labelled demonstrated without a core reel demonstrating ≥2 techniques together")
+        if "independence" not in p: hard.append(f"{p['id']} missing independence metrics")
         if p.get("dominant_share",0)>0.75: warnings.append(f"{p['id']} {p['name']}: dominant share {p['dominant_share']}")
     # relationships inverse
     for p in pats:
@@ -676,17 +940,25 @@ def validate():
     if zero: warnings.append(f"reels with zero techniques: {zero}")
     review_items+=[f"reel {r}: incomplete source" for r in needs]
     review_items+=[f"{r['type']}: {r.get('names',r.get('name',''))}" for r in review]
-    review_items+=[f"pattern pending: {p['name']}" for p in pending]
+    review_items+=[f"pattern pending: {p['name']} — {p.get('reason','')}" for p in pending]
+    cand=pat_data.get("candidates",[])
+    if cand and any(c.get("state") not in ("candidate","needs-review","accepted","rejected") for c in cand):
+        hard.append("candidate with invalid state")
+    if len({c.get("candidate_id") for c in cand})!=len(cand): hard.append("duplicate candidate IDs")
     report={"indexed_reels":len(reels),"processed":len(manifest),"incomplete_source":len(needs),
             "needs_review_reels":needs,"zero_technique_reels":zero,
             "raw_extractions":raw["count"],"consolidated_techniques":len(techs),
             "techniques_with_evidence":sum(1 for t in techs if t["source_reels"]),
             "patterns":len(pats),"patterns_by_status":dict(sorted(collections.Counter(p["status"] for p in pats).items())),
             "pending_review_patterns":len(pending),
+            "zero_core_published":sum(1 for p in pats if not p.get("core_reels")),
+            "candidates":len(pat_data.get("candidates",[])),
+            "candidates_by_state":dict(sorted(collections.Counter(c.get("state") for c in pat_data.get("candidates",[])).items())),
+            "rejected_candidates":len(pat_data.get("rejected_candidates",[])),
             "hard_failures":hard,"warnings":warnings,"human_review_items":review_items,"passed_checks":passed}
     write_json(os.path.join(INTEL,"reports/validation/validation-report.json"),report)
     write_json(os.path.join(INTEL,"reports/pattern-detection/validation-report.json"),report)
-    md=("# Intelligence Validation Report (v2)\n\n"
+    md=("# Intelligence Validation Report (v2.1)\n\n"
         f"- Indexed/processed reels: {len(reels)}/{len(manifest)}\n- Incomplete source: {len(needs)} {needs}\n"
         f"- Zero-technique reels: {zero}\n- Raw extractions: {raw['count']}\n"
         f"- Techniques: {len(techs)} ({report['techniques_with_evidence']} with evidence)\n"
@@ -696,6 +968,8 @@ def validate():
         +f"\n\n## Human review items ({len(review_items)})\n\n"+"\n".join(f"- {x}" for x in review_items or ["none"])
         +f"\n\n## Passed checks\n\n"+"\n".join(f"- {x}" for x in passed)+"\n")
     write_text(os.path.join(INTEL,"reports/validation/validation-report.md"),md)
+    write_text(os.path.join(INTEL,"reports/validation/v2.1-validation-report.md"),md)
+    write_json(os.path.join(INTEL,"reports/validation/v2.1-validation-report.json"),report)
     write_text(os.path.join(INTEL,"reports/pattern-detection/validation-report.md"),md)
     print(f"validate: hard={len(hard)} warnings={len(warnings)} review={len(review_items)}")
     for x in hard: print("HARD:",x)
@@ -729,13 +1003,44 @@ def rebuild_clean():
         if os.path.exists(p): os.remove(p)
     print("rebuild: derived intelligence files removed (registry + audit preserved)")
 
+def _require(path,stage,prereq):
+    if not os.path.exists(path):
+        raise SystemExit(f"{stage}: prerequisite missing ({prereq}); run the earlier pipeline stage first")
+def validate_cli(a):
+    """v2.1 safe CLI: reject unsafe/meaningless flag combinations before any work."""
+    if a.only and a.stage!="extract":
+        raise SystemExit(f"--only is only supported with 'extract' (got stage '{a.stage}'); "
+                         "incremental flow: extract --only REEL_ID, then normalise, patterns, validate")
+    if a.rebuild and a.stage not in ("all","extract"):
+        raise SystemExit(f"--rebuild is only supported with 'all' or 'extract' (got '{a.stage}')")
+    if a.rebuild and a.only:
+        raise SystemExit("--rebuild cannot be combined with --only (would delete derived data and regenerate one reel)")
+    if a.rebuild and not a.confirm_rebuild:
+        raise SystemExit("--rebuild deletes derived intelligence files; pass --confirm-rebuild to confirm (non-interactive override for automation)")
+    if a.confirm_rebuild and not a.rebuild:
+        raise SystemExit("--confirm-rebuild without --rebuild is meaningless")
+    if a.only:
+        ids={r["reel_id"] for r in load_index()}
+        if a.only not in ids: raise SystemExit(f"unknown reel id: {a.only}")
 def main(argv=None):
-    ap=argparse.ArgumentParser(description="Reel Intelligence pipeline v2")
+    ap=argparse.ArgumentParser(description="Reel Intelligence pipeline v2.1")
     ap.add_argument("stage",choices=["audit","extract","normalise","patterns","validate","reports","all"])
-    ap.add_argument("--rebuild",action="store_true",help="clean derived files then full regeneration")
-    ap.add_argument("--only",metavar="REEL_ID",help="incrementally reprocess one reel, preserving others")
+    ap.add_argument("--rebuild",action="store_true",help="clean derived files then full regeneration (requires --confirm-rebuild)")
+    ap.add_argument("--confirm-rebuild",action="store_true",help="explicit confirmation for destructive --rebuild")
+    ap.add_argument("--only",metavar="REEL_ID",help="extract only: reprocess one reel, preserving all others")
     a=ap.parse_args(argv)
-    if a.rebuild and a.stage in ("all","extract"): rebuild_clean()
+    validate_cli(a)
+    if a.stage=="normalise":
+        _require(os.path.join(INTEL,"reports/extraction/raw-extractions.json"),"normalise","raw extractions")
+        man=read_json(os.path.join(INTEL,"reports/extraction/processing-manifest.json"),{"reels":[]})["reels"]
+        if {m["reel_id"] for m in man}!={r["reel_id"] for r in load_index()}:
+            raise SystemExit("normalise: extraction manifest does not cover the full index (stale/partial); run extract first")
+    if a.stage=="patterns":
+        _require(os.path.join(INTEL,"taxonomy/techniques.json"),"patterns","normalised techniques")
+    if a.stage in ("validate","reports"):
+        _require(os.path.join(INTEL,"taxonomy/techniques.json"),a.stage,"normalised techniques")
+        _require(os.path.join(INTEL,"taxonomy/patterns.json"),a.stage,"patterns")
+    if a.rebuild: rebuild_clean()
     if a.stage=="audit": audit(); return 0
     if a.stage in ("extract","all"): extract(only=a.only)
     if a.stage in ("normalise","all"): normalise()

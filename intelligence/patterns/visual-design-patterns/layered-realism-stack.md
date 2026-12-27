@@ -2,23 +2,65 @@
 
 Visual realism is built in ordered layers: surface, lighting, atmosphere, motion, grade — named one by one.
 
-- **Status:** emerging · **Confidence:** 57 · **Evidence:** demonstrated
-- **Independent source reels:** 4 · **Core reels (≥2 techniques):** 4 · **Dominant share:** 1.0
-- **Discovery:** existing-pattern-matching: 6 techniques, 4 independent reels, 4 core reels evidencing ≥2 techniques, dominant share 1.0.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 47 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 4 reels / 4 creators / 4 independent clusters · **Core reels:** 4 across 4 creator clusters · **Dominant share:** 1.0
+- **Discovery:** existing-pattern-matching: 6 techniques, 4 reels / 4 creators / 4 independent clusters, 4 core reels, dominant share 1.0.
 
-## Supporting techniques
+## Proof — shared mechanism
 
-- TECH-3D-001
-- TECH-3D-002
-- TECH-3D-003
-- TECH-3D-004
-- TECH-3D-008
-- TECH-3D-010
+- **Physically Based Rendering** (TECH-3D-001): Material/lighting model using surface maps so light responds plausibly to roughness and micro-geometry. (trigger: scene render → realistic surface response)
+- **Procedural Texture & Geometry Generation** (TECH-3D-002): Generate surface detail or geometry from noise/functions instead of hand-made assets. (trigger: scene setup → varied detail without asset files)
+- **Ambient Occlusion** (TECH-3D-003): Darken crevices/contact areas to ground objects in the scene. (trigger: scene render → contact shading and depth)
+- **HDRI Environment Lighting** (TECH-3D-004): Light a scene from a high-dynamic-range environment image for coherent reflections and ambience. (trigger: scene render → coherent environmental light)
+- **Volumetric Lighting & Atmosphere** (TECH-3D-008): Visible light shafts/haze that give air depth. (trigger: scene render → atmospheric depth)
+- **Bloom & Post-Processing Grade** (TECH-3D-010): Glow on highlights plus filmic tone mapping/grade as a final image pass. (trigger: final render pass → cinematic finished image)
+
+Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Dha4nHfovpc, DhbFapateJF, QrL8yWt7HMM, RsUVvO-knGo
 
 ## Differences
 
 - Different renderers (three.js vs Blender)
 - Different layer subsets per scene
+
+## Evidence grouped by core reel
+
+### Core reel Dha4nHfovpc
+
+- TECH-3D-001 · analysis.md · demonstrated · matched `physically based`: - PBR textures: physically based rock, snow and scratched paint materials
+- TECH-3D-001 · analysis.md · inferred · matched `pbr`: - The six techniques, in order: procedural geometry, PBR textures,
+- TECH-3D-002 · analysis.md · inferred · matched `procedural geometry`: - The six techniques, in order: procedural geometry, PBR textures,
+- TECH-3D-008 · analysis.md · inferred · matched `atmosphere`: atmosphere/sky, volumetrics, effects, and finally motion/post-processing.
+- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: atmospheric scattering, volumetric clouds, GPU particles, and motion
+
+### Core reel DhbFapateJF
+
+- TECH-3D-001 · analysis.md · inferred · matched `normal map`: - The twelve techniques, in order: procedural noise, normal maps, roughness
+- TECH-3D-001 · analysis.md · demonstrated · matched `roughness map`: roughness maps (ice vs rubber specular response), ambient occlusion
+- TECH-3D-002 · analysis.md · inferred · matched `procedural noise`: - The twelve techniques, in order: procedural noise, normal maps, roughness
+- TECH-3D-003 · analysis.md · inferred · matched `ambient occlusion`: maps, ambient occlusion, HDRI sky, soft shadows, planar reflection,
+- TECH-3D-004 · analysis.md · inferred · matched `hdri`: maps, ambient occlusion, HDRI sky, soft shadows, planar reflection,
+- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: subsurface scattering, particles, volumetric light, motion blur, color grade.
+
+### Core reel QrL8yWt7HMM
+
+- TECH-3D-001 · analysis.md · demonstrated · matched `roughness map`: - Roughness map: per-area shininess — wet puddles vs dry wood.
+- TECH-3D-001 · index.json · inferred · matched `pbr`: Three.js ramen stand: 12 named rendering techniques (noise, PBR maps, AO, caustics, Fresnel, bloom, ACES) switched on one by one..
+- TECH-3D-002 · analysis.md · inferred · matched `procedural noise`: - The 12 techniques, in order: procedural noise, normal mapping, roughness
+- TECH-3D-003 · analysis.md · inferred · matched `ambient occlusion`: map, ambient occlusion, soft directional shadows, subsurface scattering,
+- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: planar reflection, water caustics, Fresnel rim light, volumetric fog,
+- TECH-3D-008 · analysis.md · inferred · matched `fog`: planar reflection, water caustics, Fresnel rim light, volumetric fog,
+- TECH-3D-010 · analysis.md · inferred · matched `bloom`: emissive bloom, ACES filmic tone mapping.
+- TECH-3D-010 · analysis.md · inferred · matched `aces`: emissive bloom, ACES filmic tone mapping.
+
+### Core reel RsUVvO-knGo
+
+- TECH-3D-001 · analysis.md · inferred · matched `normal map`: - The 12 terms, in order: procedural textures, normal map, roughness,
+- TECH-3D-002 · analysis.md · inferred · matched `procedural texture`: - The 12 terms, in order: procedural textures, normal map, roughness,
+- TECH-3D-003 · analysis.md · inferred · matched `ambient occlusion`: golden hour sun, soft shadows, ambient occlusion, subsurface scattering,
+- TECH-3D-008 · analysis.md · inferred · matched `volumetric`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
+- TECH-3D-008 · analysis.md · inferred · matched `fog`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
+- TECH-3D-010 · analysis.md · inferred · matched `bloom`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
+- TECH-3D-010 · analysis.md · inferred · matched `aces`: reflections, volumetric fog, bloom, motion blur, ACES tone mapping.
 
 ## Source reels
 

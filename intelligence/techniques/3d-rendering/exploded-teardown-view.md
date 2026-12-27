@@ -6,7 +6,7 @@ Separate a product/scene into parts along axes, then reassemble, to explain cons
 - **Mechanism:** trigger: user scroll/click → output: part-by-part understanding
 - **Technologies (evidence-passage level only):** canvas
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 5, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/5 sources demonstrated, 0 mentioned-only; 5 independent source reels (capped contribution))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 5, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/5 sources demonstrated, 0 mentioned-only; 5 independent source reels (capped contribution); independence: 5 reels / 5 creators / 5 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** exploded view, teardown, exploded teardown
 

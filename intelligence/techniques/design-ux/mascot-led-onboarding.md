@@ -6,7 +6,7 @@ Animated character with poses/speech bubbles guiding first-run experience.
 - **Mechanism:** trigger: first run → output: friendly guided onboarding
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 independent source reels (capped contribution); independence: 2 reels / 1 creators / 2 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** mascot, onboarding
 

@@ -6,7 +6,7 @@ Animation timed to narration via transcript/SRT timestamps.
 - **Mechanism:** trigger: narration track → output: synced explainer video
 - **Technologies (evidence-passage level only):** claude, elevenlabs, remotion
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 independent source reels (capped contribution); independence: 3 reels / 3 creators / 3 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** voiceover sync, voiceover-synced, srt, word-level transcript
 

@@ -2,19 +2,42 @@
 
 Grounding generation in real references (screens, frames, sites) prevents generic AI output.
 
-- **Status:** strong · **Confidence:** 75 · **Evidence:** demonstrated
-- **Independent source reels:** 24 · **Core reels (≥2 techniques):** 3 · **Dominant share:** 0.92
-- **Discovery:** existing-pattern-matching: 3 techniques, 24 independent reels, 3 core reels evidencing ≥2 techniques, dominant share 0.92.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 24 reels / 22 creators / 24 independent clusters · **Core reels:** 3 across 3 creator clusters · **Dominant share:** 0.92
+- **Discovery:** existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 24 independent clusters, 3 core reels, dominant share 0.92.
 
-## Supporting techniques
+## Proof — shared mechanism
 
-- TECH-UX-024
-- TECH-ANIM-006
-- TECH-AI-002
+- **Reference-Driven Design Generation** (TECH-UX-024): Ground AI design generation in shipped-app reference screens to avoid generic output. (trigger: design prompt → non-generic UI output)
+- **Reference-Frame Style Extraction** (TECH-ANIM-006): Measure reference videos frame-by-frame to extract a reusable style bible/skill. (trigger: reference set → reproducible style system)
+- **Skill Files as Reusable Workflows** (TECH-AI-002): Package instructions/design rules into reusable skill/style files the agent loads per task. (trigger: task start → consistent agent behaviour)
+
+Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: g9xoKm5DEeU, kEXtgrjOxlM, ol51oxOzOi4
 
 ## Differences
 
 - Design references vs motion references
+
+## Evidence grouped by core reel
+
+### Core reel g9xoKm5DEeU
+
+- TECH-AI-002 · analysis.md · demonstrated · matched `skill file`: Skill files are explicitly not shared in the video.
+- TECH-AI-002 · analysis.md · inferred · matched `claude skill`: The video teaches a repeatable method to turn a reference editing style into a Claude skill, then applies it to a real clip, emphasising that human edit planning and revision — not one-shot generation — produce the premium result.
+- TECH-AI-002 · transcript.md · mentioned · matched `skills`: And if you don't have any skill files, we give you the skills for the viral edits that you
+- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: - Train with both reference videos (animation logic/placement) and a categorised Figma board (design).
+- TECH-ANIM-006 · transcript.md · mentioned · matched `frame-by-frame`: Start by creating a word-by-word transcript and a frame-by-frame breakdown of every single
+
+### Core reel kEXtgrjOxlM
+
+- TECH-AI-002 · transcript.md · mentioned · matched `skills`: Many YouTubers are explaining this process by installing cloud code skills , which is entirely paid.
+- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: The workflow chains ChatGPT (story), ElevenLabs (voice) and Gemini Task Mode (code-rendered 2D animation synced to audio) using two master prompts and reference videos, producing a long mythology video segment by segment.
+
+### Core reel ol51oxOzOi4
+
+- TECH-AI-002 · analysis.md · inferred · matched `claude skill`: A promotional Short for Zelwa Style Kit, presented as a ready-made Claude skill/workflow for recreating viral (Disney/Pixar-evoking) animation styles from a story, without building each step from scratch.
+- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
+- TECH-ANIM-006 · analysis.md · inferred · matched `32,000 frames`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
 
 ## Source reels
 

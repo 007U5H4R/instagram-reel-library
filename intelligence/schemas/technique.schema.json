@@ -17,7 +17,8 @@
     "source_reels",
     "aliases",
     "status",
-    "evidence"
+    "evidence",
+    "independence"
   ],
   "additionalProperties": true,
   "properties": {
@@ -92,6 +93,9 @@
         "trigger",
         "output"
       ]
+    },
+    "independence": {
+      "type": "object"
     }
   }
 }

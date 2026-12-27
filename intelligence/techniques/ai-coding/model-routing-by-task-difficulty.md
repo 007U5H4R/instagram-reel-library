@@ -6,7 +6,7 @@ Route everyday work to cheaper/faster models, escalating hard calls to stronger 
 - **Mechanism:** trigger: task execution → output: lower cost, kept quality
 - **Technologies (evidence-passage level only):** claude code
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 independent source reels (capped contribution); independence: 2 reels / 2 creators / 2 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** model routing, advisor, opus as, sonnet as the main, haiku for
 

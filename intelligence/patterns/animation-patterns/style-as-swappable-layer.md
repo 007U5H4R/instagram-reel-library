@@ -2,19 +2,37 @@
 
 One scene/character, many named styles: style is a promptable layer independent of content.
 
-- **Status:** strong · **Confidence:** 64 · **Evidence:** demonstrated
-- **Independent source reels:** 15 · **Core reels (≥2 techniques):** 2 · **Dominant share:** 0.8
-- **Discovery:** existing-pattern-matching: 3 techniques, 15 independent reels, 2 core reels evidencing ≥2 techniques, dominant share 0.8.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 50 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 15 reels / 12 creators / 15 independent clusters · **Core reels:** 2 across 2 creator clusters · **Dominant share:** 0.8
+- **Discovery:** existing-pattern-matching: 3 techniques, 15 reels / 12 creators / 15 independent clusters, 2 core reels, dominant share 0.8.
 
-## Supporting techniques
+## Proof — shared mechanism
 
-- TECH-ANIM-002
-- TECH-ANIM-003
-- TECH-ANIM-006
+- **Style-Menu Specimen Grids** (TECH-ANIM-002): Present N named variants of one thing in a numbered grid so style becomes a selectable menu. (trigger: comparison → named, reusable style options)
+- **Frame-Rate as Style Identity** (TECH-ANIM-003): Deliberate frame rate (8/12/16/24fps) as part of an animation style's identity. (trigger: style selection → recognisable motion character)
+- **Reference-Frame Style Extraction** (TECH-ANIM-006): Measure reference videos frame-by-frame to extract a reusable style bible/skill. (trigger: reference set → reproducible style system)
+
+Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: DhQU2FijVt1, ol51oxOzOi4
 
 ## Differences
 
 - 2D styles vs folk-art styles vs 3D styles
+
+## Evidence grouped by core reel
+
+### Core reel DhQU2FijVt1
+
+- TECH-ANIM-002 · analysis.md · inferred · matched `animation styles`: A 7-slide carousel (5 video slides, 2 image slides) by @grafikcem testing four AI 2D animation styles in Higgsfield's Anime Studio: Dry Ink Print (12 fps), Neon Angular (24 fps), Layered Paper (8 fps) and Pixel Grid (16 fps), each with its own original character, world, camera/le
+- TECH-ANIM-003 · analysis.md · inferred · matched `frame rate`: A 7-slide carousel (5 video slides, 2 image slides) by @grafikcem testing four AI 2D animation styles in Higgsfield's Anime Studio: Dry Ink Print (12 fps), Neon Angular (24 fps), Layered Paper (8 fps) and Pixel Grid (16 fps), each with its own original character, world, camera/le
+- TECH-ANIM-003 · analysis.md · inferred · matched `fps`: A 7-slide carousel (5 video slides, 2 image slides) by @grafikcem testing four AI 2D animation styles in Higgsfield's Anime Studio: Dry Ink Print (12 fps), Neon Angular (24 fps), Layered Paper (8 fps) and Pixel Grid (16 fps), each with its own original character, world, camera/le
+- TECH-ANIM-003 · index.json · inferred · matched `12fps`: Seven-slide carousel testing four Higgsfield Anime Studio styles — Dry Ink Print (12fps), Neon Angular (24fps), Layered Paper (8fps), Pixel Grid (16fps) — each with own character, world, lens and palette: style identity beyond colour.
+- TECH-ANIM-003 · index.json · inferred · matched `8fps`: Seven-slide carousel testing four Higgsfield Anime Studio styles — Dry Ink Print (12fps), Neon Angular (24fps), Layered Paper (8fps), Pixel Grid (16fps) — each with own character, world, lens and palette: style identity beyond colour.
+
+### Core reel ol51oxOzOi4
+
+- TECH-ANIM-002 · analysis.md · inferred · matched `animation styles`: A promotional Short for Zelwa Style Kit, presented as a ready-made Claude skill/workflow for recreating viral (Disney/Pixar-evoking) animation styles from a story, without building each step from scratch.
+- TECH-ANIM-006 · analysis.md · inferred · matched `reference videos`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
+- TECH-ANIM-006 · analysis.md · inferred · matched `32,000 frames`: - Style-as-skill: package analysis of reference videos (claimed 14 videos, 32,000 frames) into a reusable Claude skill.
 
 ## Source reels
 

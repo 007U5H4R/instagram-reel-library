@@ -74,3 +74,35 @@ warnings and human-review items are always reported, never concealed.
 Limited-extraction / caption-only / no-caption reels are flagged needs-review
 in the manifest and processed only on evidence present. Zero-technique reels
 are reported as warnings. Original files under `reels/` are never modified.
+
+## v2.1 Evidence Integrity & Discovery Hardening
+- **Discovery:** Process A known-pattern matching; Process B algorithmic
+  candidate generation (co-occurrence, Jaccard, lift, containment, semantic
+  mechanism similarity) → evaluation → acceptance. No hardcoded accepted
+  list in code. Candidate states: candidate / needs-review / accepted /
+  rejected, all traceable in `taxonomy/patterns.json`. Human acceptances
+  live in `taxonomy/review-decisions.json` (candidate ID, decision, reviewer,
+  reason, date) and are re-validated against the gates every run. Strict
+  auto-acceptance requires ≥3 core reels, ≥3 core creator clusters,
+  dominant share ≤0.70, semantic similarity ≥0.20, ≥6 independent clusters.
+- **Core-evidence gate:** a core reel evidences ≥2 supporting techniques.
+  Zero-core patterns are family-resemblance-only: preserved with their IDs in
+  pending-review, never published, never deleted. Recurring requires core
+  evidence across ≥2 creator clusters; strong requires ≥15 independent
+  clusters, ≥3 core reels, ≥3 core creator clusters, dominant share ≤0.90.
+  Maturity, recurrence, confidence and review state are separate fields.
+- **Pattern proof:** evidence is grouped by core reel (technique, source
+  file, section, classification, matched alias, context). A pattern is
+  `demonstrated` only when a core reel demonstrates ≥2 supporting
+  techniques together; otherwise `inferred`.
+- **Source independence:** creator = normalised handle; content families
+  union only on same-creator title/summary similarity ≥0.50 or near-duplicate
+  ≥0.75. Recurrence/confidence use independent clusters with capped
+  per-family contribution; raw reel counts stay visible. States:
+  confirmed-independent / likely-related / unknown-independence.
+- **Safe CLI:** `--only` only with `extract`; `--rebuild` only with
+  `all|extract` plus `--confirm-rebuild`; rebuild+only rejected; unknown
+  reel IDs and missing/stale prerequisites fail non-zero before destructive
+  work. Incremental = `extract --only <id>` then `normalise`, `patterns`,
+  `validate` (downstream always from complete data). Outputs deterministic
+  and byte-idempotent.

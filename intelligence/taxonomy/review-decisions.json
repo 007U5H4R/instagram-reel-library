@@ -1,0 +1,85 @@
+{
+  "decisions": [
+    {
+      "candidate_id": "CAND-476B441A",
+      "pattern_name": "Audio as the Finishing Layer",
+      "prefix": "ANIM",
+      "domain": "animation-motion",
+      "common_principle": "Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.",
+      "technique_names": [
+        "Sound Design for Motion Graphics",
+        "Voiceover-Synced Animation",
+        "Storyboard-First Video Production",
+        "Faceless Documentary/Explainer Pipelines"
+      ],
+      "differences": [
+        "SFX sweetening vs narration timing vs pipeline assembly",
+        "Sound as polish vs sound as structural clock"
+      ],
+      "decision": "accepted",
+      "reviewer": "orchestrator (v2 review, migrated to persistent file in v2.1)",
+      "reason": "Accepted after co-occurrence cluster review in v2; v2.1 re-validates against core-evidence gate on every run and downgrades to pending-review if it fails.",
+      "date": "2026-12-27",
+      "previous_decision": null
+    },
+    {
+      "candidate_id": "CAND-B6AAE157",
+      "pattern_name": "Simulated Matter",
+      "prefix": "UX",
+      "domain": "design-ux",
+      "common_principle": "Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.",
+      "technique_names": [
+        "GPU Particle Systems",
+        "Physics-Based UI Motion",
+        "Motion Blur"
+      ],
+      "differences": [
+        "3D particle spectacle vs 2D UI springs vs blur as speed cue"
+      ],
+      "decision": "accepted",
+      "reviewer": "orchestrator (v2 review, migrated to persistent file in v2.1)",
+      "reason": "Accepted after co-occurrence cluster review in v2; v2.1 re-validates against core-evidence gate on every run and downgrades to pending-review if it fails.",
+      "date": "2026-12-27",
+      "previous_decision": null
+    },
+    {
+      "candidate_id": "CAND-7286CA11",
+      "pattern_name": "Character as Guide & Companion",
+      "prefix": "UX",
+      "domain": "design-ux",
+      "common_principle": "A persistent character guides onboarding or accompanies the user, turning instruction/presence into a relationship.",
+      "technique_names": [
+        "Mascot-Led Onboarding",
+        "Desktop Companion Characters"
+      ],
+      "differences": [
+        "First-run guidance vs ambient desktop presence"
+      ],
+      "decision": "accepted",
+      "reviewer": "orchestrator (v2 review, migrated to persistent file in v2.1)",
+      "reason": "Accepted after co-occurrence cluster review in v2; v2.1 re-validates against core-evidence gate on every run and downgrades to pending-review if it fails.",
+      "date": "2026-12-27",
+      "previous_decision": null
+    },
+    {
+      "candidate_id": "CAND-A2D1EF02",
+      "pattern_name": "Preview Before Commitment",
+      "prefix": "MK",
+      "domain": "marketing-content",
+      "common_principle": "Show the result/preview before asking for spend, signup or send, so commitment is informed by evidence.",
+      "technique_names": [
+        "Prompt Libraries With Previews",
+        "Before/After Comparison Divider",
+        "Interactive Proposal Flipbooks"
+      ],
+      "differences": [
+        "Prompt previews vs visual comparison vs proposal tracking"
+      ],
+      "decision": "accepted",
+      "reviewer": "orchestrator (v2 review, migrated to persistent file in v2.1)",
+      "reason": "Accepted after co-occurrence cluster review in v2; v2.1 re-validates against core-evidence gate on every run and downgrades to pending-review if it fails.",
+      "date": "2026-12-27",
+      "previous_decision": null
+    }
+  ]
+}

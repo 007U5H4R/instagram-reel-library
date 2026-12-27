@@ -6,7 +6,7 @@ Agent drafts/prepares; human approves before anything external happens.
 - **Mechanism:** trigger: external action → output: safe automation
 - **Technologies (evidence-passage level only):** claude, remotion
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 4, 'mentioned': 1, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/5 sources demonstrated, 1 mentioned-only; 5 independent source reels (capped contribution))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 4, 'mentioned': 1, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/5 sources demonstrated, 1 mentioned-only; 5 independent source reels (capped contribution); independence: 5 reels / 5 creators / 5 content families (capped per family))
 - **Status:** discovered
 - **Aliases:** human-approved, nothing posts without, you hit post, approval gate, human approval, approve before, storyboard approval, approval gates
 

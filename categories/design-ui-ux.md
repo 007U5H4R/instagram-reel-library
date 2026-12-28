@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-57 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+58 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhc4nBUJ1ny](../reels/Dhc4nBUJ1ny/)** — 56 micro-animations: light & dark seamless specimen loop · @fahimfaysal09 · 2026-12-27
+  - 56 labelled micro-animations in a 7x8 specimen grid (toggles, progress, feedback, weather, media, shapes, gestures), played light then dark in one seamless loop.
+  - Tags: micro-interactions, ui-design, motion-design, specimen-grid, dark-mode, icon-animation, interaction-design, seamless-loop
 - **[Dg_fx46zGXO](../reels/Dg_fx46zGXO/)** — Origami pop-up cities: Claude + Artlist MCP + Omni Flash fold workflow · @aiwithchad · 2026-12-15
   - Four cities (Tokyo, Paris, Rio, Cairo) as origami pop-up books: GPT Image 2 layered papercraft still via Claude + Artlist MCP, Omni Flash folds it flat and pops it back up; same fold prompt per city, return-to-original-scene anchor. Prompts gated behind comment ORIGAMI.
   - Tags: origami, papercraft, pop-up-book, ai-video, claude, artlist-mcp, gpt-image-2, omni-flash, image-to-video, comment-gate

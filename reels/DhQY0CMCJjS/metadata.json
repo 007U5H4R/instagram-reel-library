@@ -1,0 +1,47 @@
+{
+  "reel_id": "DhQY0CMCJjS",
+  "source_url": "https://www.instagram.com/p/DhQY0CMCJjS/",
+  "title": "5 anime styles that are illegally good (Higgsfield Anime Studio)",
+  "category": "design-ui-ux",
+  "summary": "8-slide carousel: five named anime styles (Chibi to 1990s Retro Cel) in Higgsfield Anime Studio, four-step tutorial, prompts+settings gated behind comment ANIME.",
+  "tags": [
+    "anime",
+    "higgsfield",
+    "anime-studio",
+    "style-menu",
+    "chibi",
+    "retro-sci-fi",
+    "shoujo",
+    "hand-drawn",
+    "retro-cel",
+    "prompt-book",
+    "comment-gate",
+    "ai-animation"
+  ],
+  "notes": "",
+  "creator_username": "socialbrandcreatives",
+  "caption": "Caption (summarised, not verbatim): Comment 'ANIME' to be sent all 5 prompts plus the link to try it. The animations were made with Anime Studio by Higgsfield, positioned as a place to create your own anime, build a cast and design a world. A free prompt book holds the 5 prompts and the settings for each animation so viewers can recreate them with their own characters. Hashtags flag Higgsfield creator content, AI anime and anime styles.",
+  "published_at": "2026-12-22 07:35:22 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Carousel post (8 slides, all 8 children video per connector); no audio or speech returned by connector, stored transcript null.",
+  "metrics": {
+    "comments": 220,
+    "likes": 480
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored narrative; on_screen_text empty in connector, slide/style labels from stored narrative/caption, summarised; per-child media-understanding returned empty)",
+  "transcription_provider": "none — carousel post, no speech, stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T13:15:48+00:00",
+  "provenance": {
+    "attribution": "posted by @socialbrandcreatives (Sara | Canva Templates & Content Tips, verified); caption hashtags flag Higgsfield creator content, so treat capability claims as promotional",
+    "caption": "summarised, not stored verbatim",
+    "duration": "not applicable (carousel); per-slide video durations not returned",
+    "extraction": "instagram-cli post --url + media-understanding (parent and all 8 children), 2026-12-28",
+    "format": "Instagram carousel post, 8 slides (all 8 children video per connector); shared URL had img_index=8, whole carousel captured",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, slide order as listed in narrative",
+    "prompts": "5 prompts plus per-animation settings are claimed in a gated prompt book behind comment 'ANIME'; their exact wording was not returned by the connector (on_screen_text empty, children empty) and is not reproduced or invented here",
+    "transcript": "no speech; stored transcript null, audio null"
+  },
+  "schema_version": 1
+}

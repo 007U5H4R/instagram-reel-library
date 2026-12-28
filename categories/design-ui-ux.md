@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-58 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+59 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhQY0CMCJjS](../reels/DhQY0CMCJjS/)** — 5 anime styles that are illegally good (Higgsfield Anime Studio) · @socialbrandcreatives · 2026-12-22
+  - 8-slide carousel: five named anime styles (Chibi to 1990s Retro Cel) in Higgsfield Anime Studio, four-step tutorial, prompts+settings gated behind comment ANIME.
+  - Tags: anime, higgsfield, anime-studio, style-menu, chibi, retro-sci-fi, shoujo, hand-drawn, retro-cel, prompt-book, comment-gate, ai-animation
 - **[Dhc4nBUJ1ny](../reels/Dhc4nBUJ1ny/)** — 56 micro-animations: light & dark seamless specimen loop · @fahimfaysal09 · 2026-12-27
   - 56 labelled micro-animations in a 7x8 specimen grid (toggles, progress, feedback, weather, media, shapes, gestures), played light then dark in one seamless loop.
   - Tags: micro-interactions, ui-design, motion-design, specimen-grid, dark-mode, icon-animation, interaction-design, seamless-loop

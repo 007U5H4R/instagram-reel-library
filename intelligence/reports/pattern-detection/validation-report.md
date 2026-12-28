@@ -1,9 +1,9 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 118/118
+- Indexed/processed reels: 119/119
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 312
+- Raw extractions: 314
 - Techniques: 70 (70 with evidence)
 - Patterns: 14 {'emerging': 2, 'recurring': 10, 'strong': 2}; pending review: 36
 
@@ -24,12 +24,12 @@
 - TECH-UX-024 mentioned-only evidence
 - TECH-UX-024 low confidence 40
 - PATTERN-3D-001 Layered Realism Stack: dominant share 1.0
-- PATTERN-AG-001 Agents With Real Tools: dominant share 0.9
+- PATTERN-AG-001 Agents With Real Tools: dominant share 0.91
 - PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92
 - PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.86
 - PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.8
-- PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.96
+- PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.97
 - PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.9
 - reels with zero techniques: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']

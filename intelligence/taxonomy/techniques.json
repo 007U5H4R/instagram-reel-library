@@ -4298,11 +4298,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 2/9 sources demonstrated, 2 mentioned-only; 8 source clusters (capped per source cluster); independence: 9 reels / 8 creators / 9 content families / 8 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 5})",
+      "confidence_reason": "best evidence demonstrated; 2/10 sources demonstrated, 3 mentioned-only; 9 source clusters (capped per source cluster); independence: 10 reels / 9 creators / 10 content families / 9 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 6})",
       "evidence_quality": {
         "demonstrated": 2,
         "inferred": 5,
-        "mentioned": 2,
+        "mentioned": 3,
         "unknown": 0
       },
       "source_reels": [
@@ -4310,6 +4310,7 @@
         "6yzYmd2aMVM",
         "DfFGLzcon-T",
         "Dg7h7ablNUd",
+        "Dg_fx46zGXO",
         "Meun2jweYZo",
         "ZFMkX0WAiC4",
         "cDb-wPq0Iyk",
@@ -4317,22 +4318,22 @@
         "t0-chnMIDQM"
       ],
       "independence": {
-        "unique_reels": 9,
-        "unique_creators": 8,
+        "unique_reels": 10,
+        "unique_creators": 9,
         "unknown_creator_reels": 0,
-        "unique_content_families": 9,
-        "source_clusters": 8,
+        "unique_content_families": 10,
+        "source_clusters": 9,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.11,
-        "creator_concentration": 0.22,
+        "repeated_content_share": 0.1,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 4,
-          "not-detected-as-related": 5
+          "not-detected-as-related": 6
         },
         "uncertainty_flags": [
           "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 9 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 10 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4422,6 +4423,28 @@
               "context": "- Tools as stated: Paper Studio (assembly/animation of paper pieces) and Codex; no model versions, settings, or the 16 prompt texts were returned by the connector — the prompts are the gated product, so this package records their structure, not their wording.",
               "technologies": [
                 "codex"
+              ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg_fx46zGXO",
+          "matched": [
+            "mcp"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "mcp",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The workflow is two model calls chained through an MCP: in Claude, via the Artlist MCP, GPT Image 2 builds a layered papercraft diorama of the city (Tokyo demo: Mount Fuji, Tokyo Tower, red pagoda, torii gate, cherry blossoms, origami clouds, paper sun, 9:16); that still goes to ",
+              "technologies": [
+                "claude"
               ]
             }
           ]
@@ -6568,10 +6591,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/55 sources demonstrated, 25 mentioned-only; 45 source clusters (capped per source cluster); independence: 55 reels / 45 creators / 55 content families / 45 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 35})",
+      "confidence_reason": "best evidence demonstrated; 5/56 sources demonstrated, 25 mentioned-only; 46 source clusters (capped per source cluster); independence: 56 reels / 46 creators / 56 content families / 46 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 36})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 25,
+        "inferred": 26,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6592,6 +6615,7 @@
         "Dg7h7ablNUd",
         "DgGaMp_DCp4",
         "DgKneS2s-pc",
+        "Dg_fx46zGXO",
         "Dg_mSjVsBZR",
         "DgdYBSSPhPP",
         "Dgq1SwyiTUR",
@@ -6633,22 +6657,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 55,
-        "unique_creators": 45,
+        "unique_reels": 56,
+        "unique_creators": 46,
         "unknown_creator_reels": 0,
-        "unique_content_families": 55,
-        "source_clusters": 45,
+        "unique_content_families": 56,
+        "source_clusters": 46,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.18,
         "creator_concentration": 0.07,
         "independence_states": {
           "likely-related": 20,
-          "not-detected-as-related": 35
+          "not-detected-as-related": 36
         },
         "uncertainty_flags": [
           "20 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 55 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 56 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7008,6 +7032,42 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Distribution is comment-gated lead generation aimed at real-estate agents,",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg_fx46zGXO",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated prompt pack (\"ORIGAMI\") plus save-this-workflow framing; the two core prompts are shown on screen (summarised in this package), the gated pack is the lead magnet.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated prompt pack (\"ORIGAMI\") plus save-this-workflow framing; the two core prompts are shown on screen (summarised in this package), the gated pack is the lead magnet.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated prompt pack (\"ORIGAMI\") plus save-this-workflow framing; the two core prompts are shown on screen (summarised in this package), the gated pack is the lead magnet.",
               "technologies": []
             }
           ]

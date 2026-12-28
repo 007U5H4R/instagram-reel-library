@@ -1,5 +1,5 @@
 {
-  "count": 312,
+  "count": 314,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1827,6 +1827,68 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Before/after comparison (unfurnished vs furnished, same room) is the",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dg_fx46zGXO",
+      "technique_id": "TECH-AI-008",
+      "technique_name": "MCP Tool Integration",
+      "matched_aliases": [
+        "mcp"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "mcp",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The workflow is two model calls chained through an MCP: in Claude, via the Artlist MCP, GPT Image 2 builds a layered papercraft diorama of the city (Tokyo demo: Mount Fuji, Tokyo Tower, red pagoda, torii gate, cherry blossoms, origami clouds, paper sun, 9:16); that still goes to ",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "Dg_fx46zGXO",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated prompt pack (\"ORIGAMI\") plus save-this-workflow framing; the two core prompts are shown on screen (summarised in this package), the gated pack is the lead magnet.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated prompt pack (\"ORIGAMI\") plus save-this-workflow framing; the two core prompts are shown on screen (summarised in this package), the gated pack is the lead magnet.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated prompt pack (\"ORIGAMI\") plus save-this-workflow framing; the two core prompts are shown on screen (summarised in this package), the gated pack is the lead magnet.",
           "technologies": []
         }
       ],

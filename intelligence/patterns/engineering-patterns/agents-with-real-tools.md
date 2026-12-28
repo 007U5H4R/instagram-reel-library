@@ -2,9 +2,9 @@
 
 Agents become useful when connected to browsers, scrapers, analytics and app APIs via MCP/connectors.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 44 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 10 reels / 9 creators / 9 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.9
-- **Discovery:** existing-pattern-matching: 3 techniques, 10 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.9.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 45 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 11 reels / 10 creators / 10 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.91
+- **Discovery:** existing-pattern-matching: 3 techniques, 11 reels / 10 creators / 10 source clusters, 2 core reels, dominant share 0.91.
 
 ## Proof — shared mechanism
 
@@ -40,6 +40,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Meun
 - [6yzYmd2aMVM](../../../reels/6yzYmd2aMVM/analysis.md)
 - [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)
 - [Dg7h7ablNUd](../../../reels/Dg7h7ablNUd/analysis.md)
+- [Dg_fx46zGXO](../../../reels/Dg_fx46zGXO/analysis.md)
 - [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
 - [ZFMkX0WAiC4](../../../reels/ZFMkX0WAiC4/analysis.md)
 - [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)

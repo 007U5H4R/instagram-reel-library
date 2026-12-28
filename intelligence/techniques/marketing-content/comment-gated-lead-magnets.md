@@ -6,11 +6,11 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - **Mechanism:** trigger: post publish → output: comments + lead capture
 - **Technologies (evidence-passage level only):** blender, claude, ffmpeg, framer motion, react, whisper
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 32, 'mentioned': 25, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 5/62 sources demonstrated, 25 mentioned-only; 51 source clusters (capped per source cluster); independence: 62 reels / 51 creators / 62 content families / 51 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 40}))
+- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 33, 'mentioned': 25, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 5/63 sources demonstrated, 25 mentioned-only; 52 source clusters (capped per source cluster); independence: 63 reels / 52 creators / 63 content families / 52 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 41}))
 - **Status:** discovered
 - **Aliases:** comment-gated, lead magnet, commenting, comment ', comment ", __comment_gate__
 
-## Source reels (62)
+## Source reels (63)
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
@@ -70,6 +70,7 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)
 - [oDaixpTfUHk](../../../reels/oDaixpTfUHk/analysis.md)
 - [ol51oxOzOi4](../../../reels/ol51oxOzOi4/analysis.md)
+- [rIWmppww07s](../../../reels/rIWmppww07s/analysis.md)
 - [uIiUlZZdinM](../../../reels/uIiUlZZdinM/analysis.md)
 - [vbNXhtxBNUc](../../../reels/vbNXhtxBNUc/analysis.md)
 - [wJmfPQi9IwE](../../../reels/wJmfPQi9IwE/analysis.md)

@@ -1,5 +1,5 @@
 {
-  "count": 332,
+  "count": 335,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -8690,6 +8690,84 @@
       "technologies": [
         "claude code"
       ]
+    },
+    {
+      "reel_id": "rIWmppww07s",
+      "technique_id": "TECH-3D-008",
+      "technique_name": "Volumetric Lighting & Atmosphere",
+      "matched_aliases": [
+        "volumetric"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "volumetric",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Voxel Tools (Godot): volumetric terrain players can dig/destroy, with caves, tunnels and chunk streaming as they explore.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "rIWmppww07s",
+      "technique_id": "TECH-3D-009",
+      "technique_name": "GPU Particle Systems",
+      "matched_aliases": [
+        "particles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "particles",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Don't generate the hard parts, import them: physics, terrain, particles, voxel destruction and navmesh/crowd simulation are exactly the subsystems where LLM-written-from-scratch code is weakest and mature open-source libraries are strongest.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "rIWmppww07s",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"GAME\") for the full list of ten; five named free, five withheld.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"GAME\") for the full list of ten; five named free, five withheld.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"GAME\") for the full list of ten; five named free, five withheld.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
     },
     {
       "reel_id": "t0-chnMIDQM",

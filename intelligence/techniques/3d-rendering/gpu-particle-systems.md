@@ -6,11 +6,11 @@ Thousands of small elements simulated/rendered for spray, sparks, dust or portra
 - **Mechanism:** trigger: scene/event → output: dense dynamic detail
 - **Technologies (evidence-passage level only):** canvas
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 3, 'mentioned': 1, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 3/7 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 3}))
+- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 4, 'mentioned': 1, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 3/8 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4}))
 - **Status:** discovered
 - **Aliases:** gpu particle, particles, particle portrait, particle system
 
-## Source reels (7)
+## Source reels (8)
 
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
 - [Dgq1SwyiTUR](../../../reels/Dgq1SwyiTUR/analysis.md)
@@ -19,3 +19,4 @@ Thousands of small elements simulated/rendered for spray, sparks, dust or portra
 - [Dha4nHfovpc](../../../reels/Dha4nHfovpc/analysis.md)
 - [Dha7VQXqbCS](../../../reels/Dha7VQXqbCS/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)
+- [rIWmppww07s](../../../reels/rIWmppww07s/analysis.md)

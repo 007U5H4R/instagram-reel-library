@@ -846,11 +846,11 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'not-detected-as-related': 5})",
+      "evidence_type": "demonstrated",
+      "confidence": 83,
+      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'not-detected-as-related': 6})",
       "evidence_quality": {
-        "demonstrated": 0,
+        "demonstrated": 1,
         "inferred": 5,
         "mentioned": 0,
         "unknown": 0
@@ -860,19 +860,20 @@
         "Dha7VQXqbCS",
         "DhbFapateJF",
         "QrL8yWt7HMM",
-        "RsUVvO-knGo"
+        "RsUVvO-knGo",
+        "rIWmppww07s"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
-          "not-detected-as-related": 5
+          "not-detected-as-related": 6
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -1019,6 +1020,24 @@
               "technologies": []
             }
           ]
+        },
+        {
+          "reel_id": "rIWmppww07s",
+          "matched": [
+            "volumetric"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "volumetric",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Voxel Tools (Godot): volumetric terrain players can dig/destroy, with caves, tunnels and chunk streaming as they explore.",
+              "technologies": []
+            }
+          ]
         }
       ]
     },
@@ -1039,10 +1058,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 3/7 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 3})",
+      "confidence_reason": "best evidence demonstrated; 3/8 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 3,
-        "inferred": 3,
+        "inferred": 4,
         "mentioned": 1,
         "unknown": 0
       },
@@ -1053,25 +1072,26 @@
         "DhUj0QZx38l",
         "Dha4nHfovpc",
         "Dha7VQXqbCS",
-        "iUY_UQDmDqA"
+        "iUY_UQDmDqA",
+        "rIWmppww07s"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 6,
+        "unique_reels": 8,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 6,
+        "unique_content_families": 8,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.14,
-        "creator_concentration": 0.29,
+        "repeated_content_share": 0.12,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 4,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 7 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -1217,6 +1237,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Effects span scroll (exploded view, liquid distortion, dither), hover (accordion, venom button) and media transforms (particle portrait, ASCII, depth-map parallax).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "rIWmppww07s",
+          "matched": [
+            "particles"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "particles",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Don't generate the hard parts, import them: physics, terrain, particles, voxel destruction and navmesh/crowd simulation are exactly the subsystems where LLM-written-from-scratch code is weakest and mature open-source libraries are strongest.",
               "technologies": []
             }
           ]
@@ -6723,10 +6761,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/62 sources demonstrated, 25 mentioned-only; 51 source clusters (capped per source cluster); independence: 62 reels / 51 creators / 62 content families / 51 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 40})",
+      "confidence_reason": "best evidence demonstrated; 5/63 sources demonstrated, 25 mentioned-only; 52 source clusters (capped per source cluster); independence: 63 reels / 52 creators / 63 content families / 52 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 41})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 32,
+        "inferred": 33,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6789,28 +6827,29 @@
         "RsUVvO-knGo",
         "oDaixpTfUHk",
         "ol51oxOzOi4",
+        "rIWmppww07s",
         "uIiUlZZdinM",
         "vbNXhtxBNUc",
         "wJmfPQi9IwE",
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 62,
-        "unique_creators": 51,
+        "unique_reels": 63,
+        "unique_creators": 52,
         "unknown_creator_reels": 0,
-        "unique_content_families": 62,
-        "source_clusters": 51,
+        "unique_content_families": 63,
+        "source_clusters": 52,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.18,
+        "repeated_content_share": 0.17,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 22,
-          "not-detected-as-related": 40
+          "not-detected-as-related": 41
         },
         "uncertainty_flags": [
           "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 62 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 63 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8205,6 +8244,42 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Lead magnet pattern: comment keyword ('DISNEY') for setup prompt + 'viral book'.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "rIWmppww07s",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"GAME\") for the full list of ten; five named free, five withheld.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"GAME\") for the full list of ten; five named free, five withheld.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"GAME\") for the full list of ten; five named free, five withheld.",
               "technologies": []
             }
           ]

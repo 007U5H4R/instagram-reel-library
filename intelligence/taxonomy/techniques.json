@@ -16,32 +16,33 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 88,
-      "confidence_reason": "best evidence demonstrated; 4/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'not-detected-as-related': 5})",
+      "confidence": 87,
+      "confidence_reason": "best evidence demonstrated; 4/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'not-detected-as-related': 6})",
       "evidence_quality": {
         "demonstrated": 4,
         "inferred": 1,
-        "mentioned": 0,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "Dha4nHfovpc",
         "Dha7VQXqbCS",
         "DhbFapateJF",
+        "Dhc2RgeoZrY",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
-          "not-detected-as-related": 5
+          "not-detected-as-related": 6
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -132,6 +133,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- The twelve techniques, in order: procedural noise, normal maps, roughness",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhc2RgeoZrY",
+          "matched": [
+            "pbr"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "pbr",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "wear, fracture, reverse physics, rigging — plus PBR materials, global",
               "technologies": []
             }
           ]
@@ -6506,11 +6525,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/52 sources demonstrated, 24 mentioned-only; 43 source clusters (capped per source cluster); independence: 52 reels / 43 creators / 52 content families / 43 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 33})",
+      "confidence_reason": "best evidence demonstrated; 5/53 sources demonstrated, 25 mentioned-only; 44 source clusters (capped per source cluster); independence: 53 reels / 44 creators / 53 content families / 44 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 34})",
       "evidence_quality": {
         "demonstrated": 5,
         "inferred": 23,
-        "mentioned": 24,
+        "mentioned": 25,
         "unknown": 0
       },
       "source_reels": [
@@ -6554,6 +6573,7 @@
         "Dha7VQXqbCS",
         "DhaBjAkBo-L",
         "DhbFapateJF",
+        "Dhc2RgeoZrY",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "GtUjxhVbmro",
@@ -6568,22 +6588,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 52,
-        "unique_creators": 43,
+        "unique_reels": 53,
+        "unique_creators": 44,
         "unknown_creator_reels": 0,
-        "unique_content_families": 52,
-        "source_clusters": 43,
+        "unique_content_families": 53,
+        "source_clusters": 44,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.17,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 19,
-          "not-detected-as-related": 33
+          "not-detected-as-related": 34
         },
         "uncertainty_flags": [
           "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 52 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 53 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7501,6 +7521,24 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "Comment RALLY for",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhc2RgeoZrY",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "mentioned",
+              "context": "- CTA: comment SUN for full 3D file + exact prompt; caption adds the",
               "technologies": []
             }
           ]

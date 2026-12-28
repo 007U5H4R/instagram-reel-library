@@ -1,5 +1,5 @@
 {
-  "count": 303,
+  "count": 305,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -4887,6 +4887,46 @@
           "section": "C",
           "evidence_type": "mentioned",
           "context": "Comment RALLY for",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhc2RgeoZrY",
+      "technique_id": "TECH-3D-001",
+      "technique_name": "Physically Based Rendering",
+      "matched_aliases": [
+        "pbr"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "pbr",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "wear, fracture, reverse physics, rigging — plus PBR materials, global",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhc2RgeoZrY",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "- CTA: comment SUN for full 3D file + exact prompt; caption adds the",
           "technologies": []
         }
       ],

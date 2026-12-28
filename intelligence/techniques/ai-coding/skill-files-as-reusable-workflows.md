@@ -6,11 +6,11 @@ Package instructions/design rules into reusable skill/style files the agent load
 - **Mechanism:** trigger: task start → output: consistent agent behaviour
 - **Technologies (evidence-passage level only):** blender, claude, claude code, codex, swift, swiftui
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 7, 'inferred': 10, 'mentioned': 6, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 7/23 sources demonstrated, 6 mentioned-only; 21 source clusters (capped per source cluster); independence: 23 reels / 21 creators / 23 content families / 21 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 16}))
+- **Evidence:** demonstrated {'demonstrated': 8, 'inferred': 10, 'mentioned': 6, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 8/24 sources demonstrated, 6 mentioned-only; 21 source clusters (capped per source cluster); independence: 24 reels / 21 creators / 24 content families / 21 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 16, 'unknown-independence': 1}))
 - **Status:** discovered
 - **Aliases:** skill file, claude skill, skills, skill.md, design.md, landing-page-design, agent skill
 
-## Source reels (23)
+## Source reels (24)
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [3Bqda-M-9mc](../../../reels/3Bqda-M-9mc/analysis.md)
@@ -24,6 +24,7 @@ Package instructions/design rules into reusable skill/style files the agent load
 - [GtUjxhVbmro](../../../reels/GtUjxhVbmro/analysis.md)
 - [KSRiO_MjPnM](../../../reels/KSRiO_MjPnM/analysis.md)
 - [MTeMFkdNVNE](../../../reels/MTeMFkdNVNE/analysis.md)
+- [UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i](../../../reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/analysis.md)
 - [aq-qxoXvpes](../../../reels/aq-qxoXvpes/analysis.md)
 - [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)
 - [eLbVFXri2JM](../../../reels/eLbVFXri2JM/analysis.md)

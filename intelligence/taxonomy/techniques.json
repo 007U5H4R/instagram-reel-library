@@ -2889,9 +2889,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 7/23 sources demonstrated, 6 mentioned-only; 21 source clusters (capped per source cluster); independence: 23 reels / 21 creators / 23 content families / 21 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 16})",
+      "confidence_reason": "best evidence demonstrated; 8/24 sources demonstrated, 6 mentioned-only; 21 source clusters (capped per source cluster); independence: 24 reels / 21 creators / 24 content families / 21 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 16, 'unknown-independence': 1})",
       "evidence_quality": {
-        "demonstrated": 7,
+        "demonstrated": 8,
         "inferred": 10,
         "mentioned": 6,
         "unknown": 0
@@ -2909,6 +2909,7 @@
         "GtUjxhVbmro",
         "KSRiO_MjPnM",
         "MTeMFkdNVNE",
+        "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
         "aq-qxoXvpes",
         "cDb-wPq0Iyk",
         "eLbVFXri2JM",
@@ -2922,22 +2923,24 @@
         "vbNXhtxBNUc"
       ],
       "independence": {
-        "unique_reels": 23,
+        "unique_reels": 24,
         "unique_creators": 21,
-        "unknown_creator_reels": 0,
-        "unique_content_families": 23,
+        "unknown_creator_reels": 1,
+        "unique_content_families": 24,
         "source_clusters": 21,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.09,
-        "creator_concentration": 0.09,
+        "repeated_content_share": 0.12,
+        "creator_concentration": 0.08,
         "independence_states": {
           "likely-related": 7,
-          "not-detected-as-related": 16
+          "not-detected-as-related": 16,
+          "unknown-independence": 1
         },
         "uncertainty_flags": [
+          "1 reel(s) unknown-independence: excluded from source clusters",
           "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 23 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 24 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -3333,6 +3336,50 @@
               "section": "transcript",
               "evidence_type": "mentioned",
               "context": "I just found seven niche Claude skills that can turn a single sentence into crazy 3D animations like these.",
+              "technologies": [
+                "claude"
+              ]
+            }
+          ]
+        },
+        {
+          "reel_id": "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
+          "matched": [
+            "claude skill",
+            "skill.md",
+            "skills"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "skill.md",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- A Claude skill, in the sense used by this content genre, is a packaged instruction/workflow bundle (typically a SKILL.md plus optional scripts/assets) that Claude loads for a task type — here claimed for poster design, website building, 3D modelling, cartoon generation and game",
+              "technologies": [
+                "claude"
+              ]
+            },
+            {
+              "alias": "claude skill",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "A YouTube community post (not a resolved video/Short) whose accessible text offers \"5 free Claude skills for posters, websites, 3D models, cartoons and games\" and gates a free guide to four more behind commenting \"SKILLS\" (hashtags #ai #claude #contentcreation).",
+              "technologies": [
+                "claude"
+              ]
+            },
+            {
+              "alias": "skills",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "A YouTube community post (not a resolved video/Short) whose accessible text offers \"5 free Claude skills for posters, websites, 3D models, cartoons and games\" and gates a free guide to four more behind commenting \"SKILLS\" (hashtags #ai #claude #contentcreation).",
               "technologies": [
                 "claude"
               ]
@@ -6761,10 +6808,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/63 sources demonstrated, 25 mentioned-only; 52 source clusters (capped per source cluster); independence: 63 reels / 52 creators / 63 content families / 52 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 41})",
+      "confidence_reason": "best evidence demonstrated; 5/64 sources demonstrated, 25 mentioned-only; 52 source clusters (capped per source cluster); independence: 64 reels / 52 creators / 64 content families / 52 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 41, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 33,
+        "inferred": 34,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6825,6 +6872,7 @@
         "Meun2jweYZo",
         "PQucl9LBAQ8",
         "RsUVvO-knGo",
+        "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
         "oDaixpTfUHk",
         "ol51oxOzOi4",
         "rIWmppww07s",
@@ -6834,22 +6882,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 63,
+        "unique_reels": 64,
         "unique_creators": 52,
-        "unknown_creator_reels": 0,
-        "unique_content_families": 63,
+        "unknown_creator_reels": 1,
+        "unique_content_families": 64,
         "source_clusters": 52,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.17,
+        "repeated_content_share": 0.19,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 22,
-          "not-detected-as-related": 41
+          "not-detected-as-related": 41,
+          "unknown-independence": 1
         },
         "uncertainty_flags": [
+          "1 reel(s) unknown-independence: excluded from source clusters",
           "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 63 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 64 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8190,6 +8240,33 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "- Call to action: comment anything to be sent all 12 prompts.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Five free + four gated: the post gives the category list free and withholds the guide to four more behind a comment gate — the same comment-gated lead-magnet structure seen across this library (comment ART / GAME / EXPLAINER / PROMPT in recent ingests).",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Five free + four gated: the post gives the category list free and withholds the guide to four more behind a comment gate — the same comment-gated lead-magnet structure seen across this library (comment ART / GAME / EXPLAINER / PROMPT in recent ingests).",
               "technologies": []
             }
           ]

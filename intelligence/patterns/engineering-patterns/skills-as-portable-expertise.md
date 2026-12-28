@@ -2,9 +2,9 @@
 
 Reusable skill/style files package expertise so agents behave consistently across tasks and tools.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 63 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 24 reels / 22 creators / 22 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 0.96
-- **Discovery:** existing-pattern-matching: 3 techniques, 24 reels / 22 creators / 22 source clusters, 4 core reels, dominant share 0.96.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 58 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 25 reels / 22 creators / 22 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 0.96
+- **Discovery:** existing-pattern-matching: 3 techniques, 25 reels / 22 creators / 22 source clusters, 4 core reels, dominant share 0.96.
 
 ## Proof — shared mechanism
 
@@ -62,6 +62,7 @@ Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: 2OCR
 - [KSRiO_MjPnM](../../../reels/KSRiO_MjPnM/analysis.md)
 - [MTeMFkdNVNE](../../../reels/MTeMFkdNVNE/analysis.md)
 - [OtbLL6OBNE4](../../../reels/OtbLL6OBNE4/analysis.md)
+- [UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i](../../../reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/analysis.md)
 - [aq-qxoXvpes](../../../reels/aq-qxoXvpes/analysis.md)
 - [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)
 - [eLbVFXri2JM](../../../reels/eLbVFXri2JM/analysis.md)

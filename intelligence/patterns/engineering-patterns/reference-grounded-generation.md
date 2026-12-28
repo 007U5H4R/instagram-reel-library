@@ -2,9 +2,9 @@
 
 Grounding generation in real references (screens, frames, sites) prevents generic AI output.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 25 reels / 23 creators / 23 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.92
-- **Discovery:** existing-pattern-matching: 3 techniques, 25 reels / 23 creators / 23 source clusters, 3 core reels, dominant share 0.92.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 54 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 26 reels / 23 creators / 23 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.92
+- **Discovery:** existing-pattern-matching: 3 techniques, 26 reels / 23 creators / 23 source clusters, 3 core reels, dominant share 0.92.
 
 ## Proof — shared mechanism
 
@@ -54,6 +54,7 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: g9xo
 - [KSRiO_MjPnM](../../../reels/KSRiO_MjPnM/analysis.md)
 - [MTeMFkdNVNE](../../../reels/MTeMFkdNVNE/analysis.md)
 - [OtbLL6OBNE4](../../../reels/OtbLL6OBNE4/analysis.md)
+- [UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i](../../../reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/analysis.md)
 - [ZFMkX0WAiC4](../../../reels/ZFMkX0WAiC4/analysis.md)
 - [aq-qxoXvpes](../../../reels/aq-qxoXvpes/analysis.md)
 - [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)

@@ -1,5 +1,5 @@
 {
-  "count": 335,
+  "count": 337,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6936,6 +6936,81 @@
           "section": "transcript",
           "evidence_type": "mentioned",
           "context": "Follow for more ways to make your AI writing sound human.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "claude skill",
+        "skill.md",
+        "skills"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "skill.md",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- A Claude skill, in the sense used by this content genre, is a packaged instruction/workflow bundle (typically a SKILL.md plus optional scripts/assets) that Claude loads for a task type — here claimed for poster design, website building, 3D modelling, cartoon generation and game",
+          "technologies": [
+            "claude"
+          ]
+        },
+        {
+          "alias": "claude skill",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A YouTube community post (not a resolved video/Short) whose accessible text offers \"5 free Claude skills for posters, websites, 3D models, cartoons and games\" and gates a free guide to four more behind commenting \"SKILLS\" (hashtags #ai #claude #contentcreation).",
+          "technologies": [
+            "claude"
+          ]
+        },
+        {
+          "alias": "skills",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A YouTube community post (not a resolved video/Short) whose accessible text offers \"5 free Claude skills for posters, websites, 3D models, cartoons and games\" and gates a free guide to four more behind commenting \"SKILLS\" (hashtags #ai #claude #contentcreation).",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Five free + four gated: the post gives the category list free and withholds the guide to four more behind a comment gate — the same comment-gated lead-magnet structure seen across this library (comment ART / GAME / EXPLAINER / PROMPT in recent ingests).",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Five free + four gated: the post gives the category list free and withholds the guide to four more behind a comment gate — the same comment-gated lead-magnet structure seen across this library (comment ART / GAME / EXPLAINER / PROMPT in recent ingests).",
           "technologies": []
         }
       ],

@@ -1,5 +1,5 @@
 {
-  "count": 321,
+  "count": 323,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2953,6 +2953,64 @@
           "section": "A",
           "evidence_type": "inferred",
           "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhND1kpkWpT",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style as a named menu / specimen grid: eight era/genre labels (90s Retro Cel, Shoujo, Dark Sakuga, Hatched Pose Opera, Hand-Drawn Anime Film, Dry Ink Print, Chibi, Duotone Opening) each carry proportions, linework, palette and motion language in two or three words; overview gri",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhND1kpkWpT",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"ANIME\") for the exact prompts and tool link — the carousel is the free preview, reproducibility is gated.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"ANIME\") for the exact prompts and tool link — the carousel is the free preview, reproducibility is gated.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"ANIME\") for the exact prompts and tool link — the carousel is the free preview, reproducibility is gated.",
           "technologies": []
         }
       ],

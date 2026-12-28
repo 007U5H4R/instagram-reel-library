@@ -5104,10 +5104,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/20 sources demonstrated, 2 mentioned-only; 14 source clusters (capped per source cluster); independence: 20 reels / 14 creators / 20 content families / 14 source clusters (capped per source cluster; states {'likely-related': 10, 'not-detected-as-related': 10})",
+      "confidence_reason": "best evidence demonstrated; 4/21 sources demonstrated, 2 mentioned-only; 15 source clusters (capped per source cluster); independence: 21 reels / 15 creators / 21 content families / 15 source clusters (capped per source cluster; states {'likely-related': 10, 'not-detected-as-related': 11})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 14,
+        "inferred": 15,
         "mentioned": 2,
         "unknown": 0
       },
@@ -5120,6 +5120,7 @@
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
         "DhKxel4ylwi",
+        "DhND1kpkWpT",
         "DhQU2FijVt1",
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
@@ -5134,22 +5135,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 20,
-        "unique_creators": 14,
+        "unique_reels": 21,
+        "unique_creators": 15,
         "unknown_creator_reels": 0,
-        "unique_content_families": 20,
-        "source_clusters": 14,
+        "unique_content_families": 21,
+        "source_clusters": 15,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.3,
-        "creator_concentration": 0.25,
+        "repeated_content_share": 0.29,
+        "creator_concentration": 0.24,
         "independence_states": {
           "likely-related": 10,
-          "not-detected-as-related": 10
+          "not-detected-as-related": 11
         },
         "uncertainty_flags": [
           "10 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 20 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 21 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5336,6 +5337,24 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhND1kpkWpT",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style as a named menu / specimen grid: eight era/genre labels (90s Retro Cel, Shoujo, Dark Sakuga, Hatched Pose Opera, Hand-Drawn Anime Film, Dry Ink Print, Chibi, Duotone Opening) each carry proportions, linework, palette and motion language in two or three words; overview gri",
+              "technologies": []
             }
           ]
         },
@@ -6629,10 +6648,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/58 sources demonstrated, 25 mentioned-only; 48 source clusters (capped per source cluster); independence: 58 reels / 48 creators / 58 content families / 48 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 38})",
+      "confidence_reason": "best evidence demonstrated; 5/59 sources demonstrated, 25 mentioned-only; 49 source clusters (capped per source cluster); independence: 59 reels / 49 creators / 59 content families / 49 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 39})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 28,
+        "inferred": 29,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6663,6 +6682,7 @@
         "DhGoJJCqIb_",
         "DhH2XMYCUnW",
         "DhKxel4ylwi",
+        "DhND1kpkWpT",
         "DhQBjUriP9D",
         "DhQU2FijVt1",
         "DhQY0CMCJjS",
@@ -6697,22 +6717,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 58,
-        "unique_creators": 48,
+        "unique_reels": 59,
+        "unique_creators": 49,
         "unknown_creator_reels": 0,
-        "unique_content_families": 58,
-        "source_clusters": 48,
+        "unique_content_families": 59,
+        "source_clusters": 49,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.17,
         "creator_concentration": 0.07,
         "independence_states": {
           "likely-related": 20,
-          "not-detected-as-related": 38
+          "not-detected-as-related": 39
         },
         "uncertainty_flags": [
           "20 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 58 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 59 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7319,6 +7339,42 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhND1kpkWpT",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"ANIME\") for the exact prompts and tool link — the carousel is the free preview, reproducibility is gated.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"ANIME\") for the exact prompts and tool link — the carousel is the free preview, reproducibility is gated.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"ANIME\") for the exact prompts and tool link — the carousel is the free preview, reproducibility is gated.",
               "technologies": []
             }
           ]

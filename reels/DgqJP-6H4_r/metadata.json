@@ -1,0 +1,48 @@
+{
+  "reel_id": "DgqJP-6H4_r",
+  "source_url": "https://www.instagram.com/p/DgqJP-6H4_r/",
+  "title": "One idea, six cartoon worlds: crochet to French caricature (prompt pack)",
+  "category": "design-ui-ux",
+  "summary": "7-slide carousel: six cartoon styles (crochet, toon-shaded, chalk pastel, 60s retro, furry puppets, French caricature), each sold as an image prompt + image-to-video prompt pair, gated behind comment PROMPT.",
+  "tags": [
+    "cartoon-styles",
+    "style-menu",
+    "specimen-carousel",
+    "crochet-amigurumi",
+    "toon-shaded",
+    "chalk-pastel",
+    "retro-cartoon",
+    "puppet-stop-motion",
+    "french-caricature",
+    "image-to-video",
+    "prompt-pack",
+    "comment-gate",
+    "ai-animation"
+  ],
+  "notes": "",
+  "creator_username": "prompts.soul",
+  "caption": "Caption (summarised, not verbatim): 'One idea, six cartoon worlds' — crochet dolls, toon-shaded office chaos, chalk pastel sunsets, 60s TV cartoons, furry puppets and French caricature. Each style is said to come with an image prompt and an image-to-video prompt (make the still, then bring it to life); asks which is the viewer's favourite and gates the prompts behind commenting 'PROMPT'. A long keyword/hashtag block lists the six styles plus tool-adjacent terms (Kling, Seedance, Nano Banana, GPT Image) — these read as discovery keywords, not a stated production chain.",
+  "published_at": "2026-12-07 11:08:14 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "7-slide carousel, all 7 children video; licensed music track attached ('Twinkling Lights (Reimagined)' by Auni), no speech, stored transcript null.",
+  "metrics": {
+    "comments": 910,
+    "likes": 496
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored narrative; on_screen_text empty in connector, slide labels/scenes from stored narrative, summarised; per-child media-understanding empty for all 7 children)",
+  "transcription_provider": "none — carousel with licensed music only, no speech, stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T16:02:25+00:00",
+  "provenance": {
+    "attribution": "posted by @prompts.soul (Gunjan Upadhyay, verified; bio positions the account as prompt-selling — fashion/campaign/photography/trends, 'HIGGSFIELD SOUL', comment-gated prompts — so treat as promotional prompt-pack content)",
+    "caption": "summarised, not stored verbatim; keyword block paraphrased",
+    "duration": "per-slide durations not returned by connector; left unstated rather than guessed",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored narrative, 2026-12-28; shared URL pointed at slide 7 (img_index=7), whole 7-slide carousel captured",
+    "format": "Instagram carousel post, 7 slides, all 7 children video (closing slide described in narrative as a static collage)",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, slide order as listed",
+    "prompts": "exact image / image-to-video prompt texts were not returned (connector on_screen_text empty, per-child media-understanding empty, prompts gated behind comment 'PROMPT'); package records style labels, scenes and prompt structure only, nothing invented",
+    "transcript": "no speech; stored transcript null; licensed music only"
+  },
+  "schema_version": 1
+}

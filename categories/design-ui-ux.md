@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-64 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+65 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DgqJP-6H4_r](../reels/DgqJP-6H4_r/)** — One idea, six cartoon worlds: crochet to French caricature (prompt pack) · @prompts.soul · 2026-12-07
+  - 7-slide carousel: six cartoon styles (crochet, toon-shaded, chalk pastel, 60s retro, furry puppets, French caricature), each sold as an image prompt + image-to-video prompt pair, gated behind comment PROMPT.
+  - Tags: cartoon-styles, style-menu, specimen-carousel, crochet-amigurumi, toon-shaded, chalk-pastel, retro-cartoon, puppet-stop-motion, french-caricature, image-to-video, prompt-pack, comment-gate, ai-animation
 - **[Dhehftsh1CG](../reels/Dhehftsh1CG/)** — 6 illustration styles, same scene: style changes brand personality · @gfx.om · 2026-12-27
   - Single-image infographic: identical desk scene in six illustration styles (Flat Vector to Clay Render) with palette held constant, plus quick tips on matching one consistent style to brand.
   - Tags: illustration, style-menu, specimen-grid, flat-vector, isometric, watercolor, line-art, clay-render, brand-identity, infographic

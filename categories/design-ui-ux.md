@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-67 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+68 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg4nQjHnSHT](../reels/Dg4nQjHnSHT/)** — 8 paper animations: 16 look + motion prompts (Paper Studio + Codex) · @finetoon.ai · 2026-12-13
+  - 10-slide carousel: eight looping paper characters (pilot, baker, origami sentinel, keeper, fox, inventor, scholar, hiker), each with a look prompt + motion prompt, exploded-view rig method, gated behind comment PAPER.
+  - Tags: paper-animation, paper-studio, codex, look-prompt, motion-prompt, prompt-pack, specimen-carousel, cut-paper, torn-paper, origami, ink-and-wash, exploded-view, character-rig, loop-animation, comment-gate, ai-animation
 - **[Dfrkv2Ch90q](../reels/Dfrkv2Ch90q/)** — 10 Claude animation styles: Madhubani to miniature painting (comment Claude) · @rahulaiwallah · 2026-11-13
   - One bird-over-temple scene rendered in 10 named styles (Madhubani, Ink Wash, Shadow Puppet, Paper Cut-out, Stained Glass, Anime, Warli, Blueprint, Ukiyo-e, Miniature Painting), closing grid, prompts gated behind comment Claude.
   - Tags: claude, animation-styles, style-menu, specimen-reel, same-scene-comparison, madhubani, ink-wash, shadow-puppet, paper-cutout, stained-glass, anime, warli, blueprint, ukiyo-e, miniature-painting, indian-folk-art, prompt-pack, comment-gate

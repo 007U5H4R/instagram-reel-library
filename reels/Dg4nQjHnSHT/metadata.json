@@ -1,0 +1,51 @@
+{
+  "reel_id": "Dg4nQjHnSHT",
+  "source_url": "https://www.instagram.com/p/Dg4nQjHnSHT/",
+  "title": "8 paper animations: 16 look + motion prompts (Paper Studio + Codex)",
+  "category": "design-ui-ux",
+  "summary": "10-slide carousel: eight looping paper characters (pilot, baker, origami sentinel, keeper, fox, inventor, scholar, hiker), each with a look prompt + motion prompt, exploded-view rig method, gated behind comment PAPER.",
+  "tags": [
+    "paper-animation",
+    "paper-studio",
+    "codex",
+    "look-prompt",
+    "motion-prompt",
+    "prompt-pack",
+    "specimen-carousel",
+    "cut-paper",
+    "torn-paper",
+    "origami",
+    "ink-and-wash",
+    "exploded-view",
+    "character-rig",
+    "loop-animation",
+    "comment-gate",
+    "ai-animation"
+  ],
+  "notes": "",
+  "creator_username": "finetoon.ai",
+  "caption": "Caption (summarised, not verbatim): comment 'PAPER' and the creator will send it; made with Paper Studio and Codex — eight paper characters, eight ways to move; save the carousel for 16 prompts, one look prompt and one motion prompt per slide. Stated method: start with a finished pose, use that image as the reference for an exploded view, then assemble the pieces and animate them in Paper Studio; two motion details are called out (the keeper's lantern follows his glove; the fox gathers all four paws before leaping). Closes asking which character should get a short film.",
+  "published_at": "2026-12-13 01:59:56 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "10-slide carousel, all 10 children video; no audio dialogue per stored narrative, stored transcript null, audio field null in connector.",
+  "metrics": {
+    "comments": 323,
+    "likes": 400
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored narrative; on_screen_text empty in connector, slide labels/scenes from stored narrative, summarised; per-child media-understanding empty for all 10 children)",
+  "transcription_provider": "none — carousel with no audio dialogue per stored narrative, stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T17:59:28+00:00",
+  "provenance": {
+    "attribution": "posted by @finetoon.ai (Finetoon, not verified; bio positions the account as AI animation that doesn't look AI, every video comes with its prompts, comment the word on any reel — treat as promotional prompt-pack content; same creator as Dg7h7ablNUd '8 more paper animations' already in library, this is the earlier/first set)",
+    "caption": "summarised, not stored verbatim",
+    "duration": "per-slide durations not returned by connector; left unstated rather than guessed",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored narrative, 2026-12-28; shared URL pointed at slide 7 (img_index=7), whole 10-slide carousel captured",
+    "format": "Instagram carousel post, 10 slides, all 10 children video",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, slide order as listed (narrative slide 0 = slide 1/10 here)",
+    "prompts": "exact look/motion prompt texts were not returned (connector on_screen_text empty, per-child media-understanding empty for all 10 children, prompts gated behind comment 'PAPER'); package records character labels, scenes and the look+motion prompt structure only, nothing invented",
+    "transcript": "no speech; stored transcript null; no audio dialogue per stored narrative"
+  },
+  "schema_version": 1
+}

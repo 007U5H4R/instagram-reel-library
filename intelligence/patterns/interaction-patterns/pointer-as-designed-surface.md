@@ -3,8 +3,8 @@
 The cursor/pointer is treated as a designed feedback surface, not a default arrow.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 54 · **Evidence:** demonstrated (core-evidenced)
-- **Recurrence:** 10 reels / 9 creators / 9 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.8
-- **Discovery:** existing-pattern-matching: 3 techniques, 10 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.8.
+- **Recurrence:** 11 reels / 9 creators / 9 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.82
+- **Discovery:** existing-pattern-matching: 3 techniques, 11 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.82.
 
 ## Proof — shared mechanism
 
@@ -50,3 +50,4 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Dgq1
 - [H98apzTjz9U](../../../reels/H98apzTjz9U/analysis.md)
 - [PQucl9LBAQ8](../../../reels/PQucl9LBAQ8/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)
+- [jjpwTEEsIEE](../../../reels/jjpwTEEsIEE/analysis.md)

@@ -6,11 +6,11 @@ Elements move with spring/gravity/fluid simulation so interfaces feel physical.
 - **Mechanism:** trigger: interaction → output: tactile, weighty motion
 - **Technologies (evidence-passage level only):** anime.js, canvas, css, svg
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 6, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 89 (best evidence demonstrated; 6/8 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 1}))
+- **Evidence:** demonstrated {'demonstrated': 7, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 89 (best evidence demonstrated; 7/9 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 9 reels / 7 creators / 9 content families / 7 source clusters (capped per source cluster; states {'likely-related': 8, 'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** spring physics, physics-based, spring, gravity, liquid distortion, gooey
 
-## Source reels (8)
+## Source reels (9)
 
 - [DfybnbITXu0](../../../reels/DfybnbITXu0/analysis.md)
 - [Dge0Yz6g7PZ](../../../reels/Dge0Yz6g7PZ/analysis.md)
@@ -20,3 +20,4 @@ Elements move with spring/gravity/fluid simulation so interfaces feel physical.
 - [Dhe3LcHRSDH](../../../reels/Dhe3LcHRSDH/analysis.md)
 - [H98apzTjz9U](../../../reels/H98apzTjz9U/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)
+- [jjpwTEEsIEE](../../../reels/jjpwTEEsIEE/analysis.md)

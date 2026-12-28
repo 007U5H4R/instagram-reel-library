@@ -1,5 +1,5 @@
 {
-  "count": 342,
+  "count": 345,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -8331,6 +8331,70 @@
         }
       ],
       "technologies": []
+    },
+    {
+      "reel_id": "jjpwTEEsIEE",
+      "technique_id": "TECH-UX-004",
+      "technique_name": "AI Thinking Indicators",
+      "matched_aliases": [
+        "ai thinking"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "ai thinking",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Each name encodes a motion spec: physics drag and drop (photo leans more the faster you drag — velocity-coupled rotation), hue rotation (word colours cycle the rainbow), flipping chevron (panel grows, arrow flips with it), morphing icons (menu icon turns into an X), reasoning s",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "jjpwTEEsIEE",
+      "technique_id": "TECH-UX-008",
+      "technique_name": "Physics-Based UI Motion",
+      "matched_aliases": [
+        "spring"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "spring",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Motion parameters implied by names/descriptions: velocity-coupled tilt (drag), continuous hue cycling, coupled panel-expand + chevron rotation, icon path morph, stepped two-line scroll with edge fade masks, spring overshoot-and-settle, stack scale-down + fade-behind, diagonal t",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "jjpwTEEsIEE",
+      "technique_id": "TECH-UX-013",
+      "technique_name": "Drag-and-Drop Planning",
+      "matched_aliases": [
+        "drag-and-drop"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "drag-and-drop",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "claude ui-motion micro-interactions transitions easing-curves overshoot physics-drag-and-drop hue-rotation flipping-chevron morphing-icons reasoning-scroll stacking-banners badge-pop ease-out dot-field-reveal prompt-vocabulary interaction-design",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
     },
     {
       "reel_id": "kEXtgrjOxlM",

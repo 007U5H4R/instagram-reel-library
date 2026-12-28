@@ -1,11 +1,11 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 122/122
+- Indexed/processed reels: 123/123
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 319
+- Raw extractions: 321
 - Techniques: 70 (70 with evidence)
-- Patterns: 14 {'emerging': 2, 'recurring': 10, 'strong': 2}; pending review: 36
+- Patterns: 14 {'emerging': 2, 'recurring': 11, 'strong': 1}; pending review: 35
 
 ## Hard failures (0)
 
@@ -27,14 +27,14 @@
 - PATTERN-AG-001 Agents With Real Tools: dominant share 0.91
 - PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92
-- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.86
+- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.87
 - PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.8
 - PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.97
 - PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8
-- PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.9
+- PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.91
 - reels with zero techniques: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
 
-## Human review items (48)
+## Human review items (47)
 
 - reel DhXnvnPBoR1: incomplete source
 - reel DfoKAmLO2Oj: incomplete source
@@ -72,7 +72,6 @@
 - pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Number Counters — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
-- pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Exploded Teardown View + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Procedural Texture & Geometry Generation + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance

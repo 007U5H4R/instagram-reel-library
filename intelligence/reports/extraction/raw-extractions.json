@@ -1,5 +1,5 @@
 {
-  "count": 319,
+  "count": 321,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5433,6 +5433,46 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhe0CjSpqeD",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "12 faces that never sit still\": a 3×4 specimen grid of soft, neumorphic/clay-style smartwatch faces, each built around one live-data widget — Timer, Noise, Breathe (4-7-8), Compass, Road trip, Spin, Wind, Voice, Humidity, Pills, Heating and Flight.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhe0CjSpqeD",
+      "technique_id": "TECH-UX-018",
+      "technique_name": "Accent Discipline (60-30-10)",
+      "matched_aliases": [
+        "one accent"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "one accent",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Design language: minimalist soft/neumorphic widgets (caption hashtags say soft UI / claymorphism), rounded tiles, one accent value per face, day/night theme pair.",
           "technologies": []
         }
       ],

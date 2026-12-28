@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 122,
-  "processed": 122,
+  "indexed_reels": 123,
+  "processed": 123,
   "incomplete_source": 6,
   "needs_review_reels": [
     "DhXnvnPBoR1",
@@ -20,24 +20,24 @@
     "MxwJXt3sjwM",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 319,
+  "raw_extractions": 321,
   "consolidated_techniques": 70,
   "techniques_with_evidence": 70,
   "patterns": 14,
   "patterns_by_status": {
     "emerging": 2,
-    "recurring": 10,
-    "strong": 2
+    "recurring": 11,
+    "strong": 1
   },
-  "pending_review_patterns": 36,
+  "pending_review_patterns": 35,
   "zero_core_published": 0,
   "candidates": 57,
   "candidates_by_state": {
     "accepted": 2,
-    "needs-review": 30,
-    "rejected": 25
+    "needs-review": 29,
+    "rejected": 26
   },
-  "rejected_candidates": 25,
+  "rejected_candidates": 26,
   "hard_failures": [],
   "warnings": [
     "TECH-AG-005 mentioned-only evidence",
@@ -54,11 +54,11 @@
     "PATTERN-AG-001 Agents With Real Tools: dominant share 0.91",
     "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96",
     "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92",
-    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.86",
+    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.87",
     "PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.8",
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.97",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8",
-    "PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.9",
+    "PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.91",
     "reels with zero techniques: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']"
   ],
   "human_review_items": [
@@ -98,7 +98,6 @@
     "pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Number Counters — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Exploded Teardown View + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Procedural Texture & Geometry Generation + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Voiceover-Synced Animation + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",

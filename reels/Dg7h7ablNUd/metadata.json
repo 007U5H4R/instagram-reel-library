@@ -1,0 +1,45 @@
+{
+  "reel_id": "Dg7h7ablNUd",
+  "source_url": "https://www.instagram.com/p/Dg7h7ablNUd/",
+  "title": "8 more paper animations: 16 look + motion prompts (Paper Studio + Codex)",
+  "category": "design-ui-ux",
+  "summary": "10-slide carousel: eight paper characters (clockmaker to kraft frog), each with a look prompt and a motion prompt; pose-first, exploded parts sheet, assemble in Paper Studio. Prompts gated behind comment PAPER.",
+  "tags": [
+    "paper-animation",
+    "cut-paper",
+    "origami",
+    "prompt-library",
+    "look-prompt",
+    "motion-prompt",
+    "paper-studio",
+    "codex",
+    "character-animation",
+    "comment-gate"
+  ],
+  "notes": "",
+  "creator_username": "finetoon.ai",
+  "caption": "Caption (summarised, not verbatim): Part 2 with Paper Studio and Codex — eight more paper characters, eight new ways to move; save the carousel for 16 prompts, one for the look and one for the motion on each slide. Workflow stated: lock a finished pose first, use it as reference for an exploded parts sheet, then assemble and animate the pieces in Paper Studio; highlights the diver's swinging jellyfish jar and the paper cheetah's full four-paw leap. CTA: comment 'PAPER' to be sent the prompts/link, and asks which V2 character should get a short film.",
+  "published_at": "2026-12-14 05:11:05 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Carousel post (10 slides, all 10 children video per connector); no audio or speech returned by connector, stored transcript null.",
+  "metrics": {
+    "comments": 42,
+    "likes": 61
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored narrative; on_screen_text empty in connector, slide/prompt labels from stored narrative/caption, summarised; per-child media-understanding returned empty)",
+  "transcription_provider": "none — carousel post, no speech, stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T09:34:30+00:00",
+  "provenance": {
+    "attribution": "posted by @finetoon.ai (Finetoon, not verified); bio positions the account as AI animation that doesn't look AI, prompts with every video",
+    "caption": "summarised, not stored verbatim",
+    "duration": "not applicable (carousel); per-slide video durations not returned",
+    "extraction": "instagram-cli post --url + media-understanding (parent and all 10 children), 2026-12-28",
+    "format": "Instagram carousel post, 10 slides (all 10 children video per connector); shared URL had img_index=10, whole carousel captured",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, character order as listed in narrative",
+    "prompts": "16 look/motion prompts are claimed on-slide and gated behind comment 'PAPER'; their exact wording was not returned by the connector (on_screen_text empty, children empty) and is not reproduced or invented here",
+    "transcript": "no speech; stored transcript null, audio null"
+  },
+  "schema_version": 1
+}

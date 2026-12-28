@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-55 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+56 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg7h7ablNUd](../reels/Dg7h7ablNUd/)** — 8 more paper animations: 16 look + motion prompts (Paper Studio + Codex) · @finetoon.ai · 2026-12-14
+  - 10-slide carousel: eight paper characters (clockmaker to kraft frog), each with a look prompt and a motion prompt; pose-first, exploded parts sheet, assemble in Paper Studio. Prompts gated behind comment PAPER.
+  - Tags: paper-animation, cut-paper, origami, prompt-library, look-prompt, motion-prompt, paper-studio, codex, character-animation, comment-gate
 - **[Dhe3LcHRSDH](../reels/Dhe3LcHRSDH/)** — 36 ways to press a button: micro-interaction specimen grid · @builtbyzeroth · 2026-12-27
   - One button, 36 reactions: 6x6 specimen grid of named button micro-interactions (press, ripple, jelly, magnetic, hold-to-confirm, confetti) demoed by cursor, resources gated behind comment BUTTON.
   - Tags: micro-interactions, buttons, ui-design, motion-design, creative-coding, specimen-grid, comment-gate

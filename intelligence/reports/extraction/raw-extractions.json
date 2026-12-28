@@ -1,5 +1,5 @@
 {
-  "count": 327,
+  "count": 330,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2457,6 +2457,93 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "- **00:05** — Exploded view product layers on scroll, then drag-divider before/after hero ('Slow mornings' vs 'Fast nights') (approximate)",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgqJP-6H4_r",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "named styles",
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style-menu specimen carousel: six named styles (crochet amigurumi, toon-shaded 3D, chalk pastel, 1960s retro cartoon, furry puppet stop-motion, French caricature) presented as a selectable menu, one looping specimen per slide — the same named-menu specimen grid pattern as the a",
+          "technologies": []
+        },
+        {
+          "alias": "named styles",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style-menu specimen carousel: six named styles (crochet amigurumi, toon-shaded 3D, chalk pastel, 1960s retro cartoon, furry puppet stop-motion, French caricature) presented as a selectable menu, one looping specimen per slide — the same named-menu specimen grid pattern as the a",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgqJP-6H4_r",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnets: \"PROMPT INSIDE\" on every slide plus a closing comment-\"PROMPT\" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnets: \"PROMPT INSIDE\" on every slide plus a closing comment-\"PROMPT\" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnets: \"PROMPT INSIDE\" on every slide plus a closing comment-\"PROMPT\" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgqJP-6H4_r",
+      "technique_id": "TECH-MK-005",
+      "technique_name": "Prompt Libraries With Previews",
+      "matched_aliases": [
+        "prompt library"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "prompt library",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The caption's stated offer is a prompt library with previews: per style, one image prompt to make the still and one image-to-video prompt to bring it to life.",
           "technologies": []
         }
       ],

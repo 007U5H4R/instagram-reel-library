@@ -5104,10 +5104,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/23 sources demonstrated, 2 mentioned-only; 16 source clusters (capped per source cluster); independence: 23 reels / 16 creators / 23 content families / 16 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 11})",
+      "confidence_reason": "best evidence demonstrated; 4/24 sources demonstrated, 2 mentioned-only; 17 source clusters (capped per source cluster); independence: 24 reels / 17 creators / 24 content families / 17 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 12})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 17,
+        "inferred": 18,
         "mentioned": 2,
         "unknown": 0
       },
@@ -5117,6 +5117,7 @@
         "Dg1V4wevdvG",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
+        "DgqJP-6H4_r",
         "DhDBLu5SsVq",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
@@ -5137,22 +5138,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 23,
-        "unique_creators": 16,
+        "unique_reels": 24,
+        "unique_creators": 17,
         "unknown_creator_reels": 0,
-        "unique_content_families": 23,
-        "source_clusters": 16,
+        "unique_content_families": 24,
+        "source_clusters": 17,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.3,
-        "creator_concentration": 0.22,
+        "repeated_content_share": 0.29,
+        "creator_concentration": 0.21,
         "independence_states": {
           "likely-related": 12,
-          "not-detected-as-related": 11
+          "not-detected-as-related": 12
         },
         "uncertainty_flags": [
           "12 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 23 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 24 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5280,6 +5281,33 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DgqJP-6H4_r",
+          "matched": [
+            "named styles",
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style-menu specimen carousel: six named styles (crochet amigurumi, toon-shaded 3D, chalk pastel, 1960s retro cartoon, furry puppet stop-motion, French caricature) presented as a selectable menu, one looping specimen per slide — the same named-menu specimen grid pattern as the a",
+              "technologies": []
+            },
+            {
+              "alias": "named styles",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style-menu specimen carousel: six named styles (crochet amigurumi, toon-shaded 3D, chalk pastel, 1960s retro cartoon, furry puppet stop-motion, French caricature) presented as a selectable menu, one looping specimen per slide — the same named-menu specimen grid pattern as the a",
               "technologies": []
             }
           ]
@@ -6695,10 +6723,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/60 sources demonstrated, 25 mentioned-only; 49 source clusters (capped per source cluster); independence: 60 reels / 49 creators / 60 content families / 49 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 38})",
+      "confidence_reason": "best evidence demonstrated; 5/61 sources demonstrated, 25 mentioned-only; 50 source clusters (capped per source cluster); independence: 61 reels / 50 creators / 61 content families / 50 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 39})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 30,
+        "inferred": 31,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6723,6 +6751,7 @@
         "Dg_mSjVsBZR",
         "DgdYBSSPhPP",
         "Dgq1SwyiTUR",
+        "DgqJP-6H4_r",
         "DgsY_L_yGjK",
         "Dgtu1cRyLXi",
         "DhDBLu5SsVq",
@@ -6765,22 +6794,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 60,
-        "unique_creators": 49,
+        "unique_reels": 61,
+        "unique_creators": 50,
         "unknown_creator_reels": 0,
-        "unique_content_families": 60,
-        "source_clusters": 49,
+        "unique_content_families": 61,
+        "source_clusters": 50,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.18,
         "creator_concentration": 0.07,
         "independence_states": {
           "likely-related": 22,
-          "not-detected-as-related": 38
+          "not-detected-as-related": 39
         },
         "uncertainty_flags": [
           "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 60 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 61 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7234,6 +7263,42 @@
               "section": "C",
               "evidence_type": "inferred",
               "context": "Numbered list hook, nine rapid demos with narration, comment CTA.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DgqJP-6H4_r",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnets: \"PROMPT INSIDE\" on every slide plus a closing comment-\"PROMPT\" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnets: \"PROMPT INSIDE\" on every slide plus a closing comment-\"PROMPT\" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnets: \"PROMPT INSIDE\" on every slide plus a closing comment-\"PROMPT\" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.",
               "technologies": []
             }
           ]
@@ -8518,32 +8583,33 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 62,
-      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3})",
+      "confidence": 61,
+      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 2 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 3,
-        "mentioned": 1,
+        "mentioned": 2,
         "unknown": 0
       },
       "source_reels": [
         "0phrAAtpfiY",
         "DfLKZF7usQe",
         "Dg7h7ablNUd",
+        "DgqJP-6H4_r",
         "RaGn-CAHCPo"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -8639,6 +8705,24 @@
               "technologies": [
                 "codex"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DgqJP-6H4_r",
+          "matched": [
+            "prompt library"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "prompt library",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The caption's stated offer is a prompt library with previews: per style, one image prompt to make the still and one image-to-video prompt to bring it to life.",
+              "technologies": []
             }
           ]
         },

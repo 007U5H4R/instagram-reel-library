@@ -2,22 +2,22 @@
 
 Keyword comments gate resources, converting content views into engagement and leads.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 55 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 62 reels / 51 creators / 51 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.97
-- **Discovery:** existing-pattern-matching: 2 techniques, 62 reels / 51 creators / 51 source clusters, 2 core reels, dominant share 0.97.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 63 reels / 52 creators / 52 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.97
+- **Discovery:** existing-pattern-matching: 2 techniques, 63 reels / 52 creators / 52 source clusters, 3 core reels, dominant share 0.97.
 
 ## Proof — shared mechanism
 
 - **Comment-Gated Lead Magnets** (TECH-MK-001): Gate prompts/resources behind a keyword comment to drive engagement and capture leads. (trigger: post publish → comments + lead capture)
 - **Prompt Libraries With Previews** (TECH-MK-005): Curated prompt galleries organised by use case with result previews before spending tokens. (trigger: browsing → faster style selection)
 
-Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: DfLKZF7usQe, Dg7h7ablNUd
+Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: DfLKZF7usQe, Dg7h7ablNUd, DgqJP-6H4_r
 
 ## Differences
 
 - Gated prompts vs gated tools/guides
 
-## Evidence grouped by core reel (complete in JSON: 5 excerpts across 2 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 9 excerpts across 3 core reels; Markdown may sample per reel)
 
 ### Core reel DfLKZF7usQe
 
@@ -29,6 +29,13 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: DfLK
 - TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `__comment_gate__`: - Distribution: comment-gated prompt pack ("PAPER") plus a save-worthy carousel format and a "which one gets a short film?" engagement question; Part 2 framing implies a repeatable series.
 - TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `comment-gated`: - Distribution: comment-gated prompt pack ("PAPER") plus a save-worthy carousel format and a "which one gets a short film?" engagement question; Part 2 framing implies a repeatable series.
 - TECH-MK-005 · index.json · metadata · mentioned · matched `prompt motion`: paper-animation cut-paper origami prompt-library look-prompt motion-prompt paper-studio codex character-animation comment-gate
+
+### Core reel DgqJP-6H4_r
+
+- TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `__comment_gate__`: - Comment-gated lead magnets: "PROMPT INSIDE" on every slide plus a closing comment-"PROMPT" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.
+- TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `comment-gated`: - Comment-gated lead magnets: "PROMPT INSIDE" on every slide plus a closing comment-"PROMPT" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.
+- TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `lead magnet`: - Comment-gated lead magnets: "PROMPT INSIDE" on every slide plus a closing comment-"PROMPT" collage; the carousel is a prompt-pack advertisement, and the creator bio (prompt-selling, Higgsfield Soul) confirms the commercial frame.
+- TECH-MK-005 · analysis.md · A · mentioned · matched `prompt library`: The caption's stated offer is a prompt library with previews: per style, one image prompt to make the still and one image-to-video prompt to bring it to life.
 
 ## Source reels
 
@@ -53,6 +60,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: DfLK
 - [Dg_mSjVsBZR](../../../reels/Dg_mSjVsBZR/analysis.md)
 - [DgdYBSSPhPP](../../../reels/DgdYBSSPhPP/analysis.md)
 - [Dgq1SwyiTUR](../../../reels/Dgq1SwyiTUR/analysis.md)
+- [DgqJP-6H4_r](../../../reels/DgqJP-6H4_r/analysis.md)
 - [DgsY_L_yGjK](../../../reels/DgsY_L_yGjK/analysis.md)
 - [Dgtu1cRyLXi](../../../reels/Dgtu1cRyLXi/analysis.md)
 - [DhDBLu5SsVq](../../../reels/DhDBLu5SsVq/analysis.md)

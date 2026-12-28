@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-65 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+66 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[De1g24PjT0-](../reels/De1g24PjT0-/)** — 20 graphic design styles: minimalism to handwritten (comment ART) · @sebintel · 2026-10-23
+  - 20 named graphic design styles as numbered poster specimens (Minimalism to Handwritten), creator recites the list and gates more AI design styles behind comment ART.
+  - Tags: graphic-design, style-menu, specimen-grid, minimalism, maximalism, cyberpunk, glassmorphism, y2k, surreal, swiss-design, poster-design, prompt-vocabulary, comment-gate, ai-design
 - **[DgqJP-6H4_r](../reels/DgqJP-6H4_r/)** — One idea, six cartoon worlds: crochet to French caricature (prompt pack) · @prompts.soul · 2026-12-07
   - 7-slide carousel: six cartoon styles (crochet, toon-shaded, chalk pastel, 60s retro, furry puppets, French caricature), each sold as an image prompt + image-to-video prompt pair, gated behind comment PROMPT.
   - Tags: cartoon-styles, style-menu, specimen-carousel, crochet-amigurumi, toon-shaded, chalk-pastel, retro-cartoon, puppet-stop-motion, french-caricature, image-to-video, prompt-pack, comment-gate, ai-animation

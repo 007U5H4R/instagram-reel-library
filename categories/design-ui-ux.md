@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-54 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+55 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhe3LcHRSDH](../reels/Dhe3LcHRSDH/)** — 36 ways to press a button: micro-interaction specimen grid · @builtbyzeroth · 2026-12-27
+  - One button, 36 reactions: 6x6 specimen grid of named button micro-interactions (press, ripple, jelly, magnetic, hold-to-confirm, confetti) demoed by cursor, resources gated behind comment BUTTON.
+  - Tags: micro-interactions, buttons, ui-design, motion-design, creative-coding, specimen-grid, comment-gate
 - **[DhKxel4ylwi](../reels/DhKxel4ylwi/)** — 10 Claude animation styles: one raincoat girl, ten treatments · @tonistelk · 2026-12-20
   - One raincoat-girl scene cycled through ten named animation styles (soft clay to brick town), prompts gated behind comment RAINCOAT.
   - Tags: animation-styles, style-menu, specimen-grid, character-design, comment-gate, claude

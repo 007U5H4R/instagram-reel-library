@@ -1,5 +1,5 @@
 {
-  "count": 326,
+  "count": 327,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5716,6 +5716,26 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "04 / @AWEO_IO', 'one button, 36 reactions', 'Press Down', 'Ripple', 'Jelly', 'Magnetic', '3D Tilt', 'Echo Ring', 'Fill Sweep', 'Border Draw', 'Shine', 'Pixel Fill', 'Spotlight', 'Liquid Fill', 'Text Roll', 'Arrow Slide', 'Flip', 'Peel', 'Tooltip', 'Gooey Split', 'Load to Check', ",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhehftsh1CG",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style as a named menu / specimen grid: six labels (Flat Vector, Isometric, Hand-Drawn, Watercolor, Line Art, Clay Render) each bundle outline treatment, dimensionality, texture and detail level; the 2-column grid is the selection interface.",
           "technologies": []
         }
       ],

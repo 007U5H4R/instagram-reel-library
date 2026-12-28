@@ -5104,10 +5104,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/22 sources demonstrated, 2 mentioned-only; 15 source clusters (capped per source cluster); independence: 22 reels / 15 creators / 22 content families / 15 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 10})",
+      "confidence_reason": "best evidence demonstrated; 4/23 sources demonstrated, 2 mentioned-only; 16 source clusters (capped per source cluster); independence: 23 reels / 16 creators / 23 content families / 16 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 11})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 16,
+        "inferred": 17,
         "mentioned": 2,
         "unknown": 0
       },
@@ -5133,25 +5133,26 @@
         "DhcSMF-xDhd",
         "Dhe0CjSpqeD",
         "Dhe3LcHRSDH",
+        "Dhehftsh1CG",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 22,
-        "unique_creators": 15,
+        "unique_reels": 23,
+        "unique_creators": 16,
         "unknown_creator_reels": 0,
-        "unique_content_families": 22,
-        "source_clusters": 15,
+        "unique_content_families": 23,
+        "source_clusters": 16,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.32,
-        "creator_concentration": 0.23,
+        "repeated_content_share": 0.3,
+        "creator_concentration": 0.22,
         "independence_states": {
           "likely-related": 12,
-          "not-detected-as-related": 10
+          "not-detected-as-related": 11
         },
         "uncertainty_flags": [
           "12 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 22 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 23 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5615,6 +5616,24 @@
               "section": "metadata",
               "evidence_type": "inferred",
               "context": "36 ways to press a button: micro-interaction specimen grid.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhehftsh1CG",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style as a named menu / specimen grid: six labels (Flat Vector, Isometric, Hand-Drawn, Watercolor, Line Art, Clay Render) each bundle outline treatment, dimensionality, texture and detail level; the 2-column grid is the selection interface.",
               "technologies": []
             }
           ]

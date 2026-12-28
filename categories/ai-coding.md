@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-12 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+13 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhYsjx5P5zY](../reels/DhYsjx5P5zY/)** — Explainer Video: Claude Code writes animation as code, 132 styles · @thinkingsolo · 2026-12-25
+  - Explainer Video skill for Claude Code: pick one of 132 claimed channel styles plus a topic, get a finished code-drawn explainer with voice/captions/sound and zero hand-animated frames.
+  - Tags: explainer-video, claude-code, animation-as-code, motion-graphics, three-js, canvas, skills, comment-gate
 - **[DhaBjAkBo-L](../reels/DhaBjAkBo-L/)** — 6 sounds in 1 hit: procedural bell audio, no recordings · @radthtechnology · 2026-12-26
   - One coded temple-bell strike decomposed into six synthesised sound layers (chain, swing, bell, boom, stone, leaves), prompts gated behind comment BELL.
   - Tags: procedural-audio, sound-design, audio-synthesis, comment-gate, claude, 3d-animation, game-audio

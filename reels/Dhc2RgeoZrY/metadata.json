@@ -1,0 +1,51 @@
+{
+  "reel_id": "Dhc2RgeoZrY",
+  "source_url": "https://www.instagram.com/reel/Dhc2RgeoZrY/",
+  "title": "Konark Sun Temple in Blender: six keywords from grey boxes to reconstruction",
+  "category": "3d-rendering",
+  "summary": "Same Claude/Blender Konark Sun Temple twice: grey boxes vs six keywords (point cloud, meshing, stone wear, fracture, reverse physics, rigging) rebuilding the lost tower, file gated behind comment SUN.",
+  "tags": [
+    "blender",
+    "claude-code",
+    "point-cloud",
+    "meshing",
+    "stone-wear",
+    "fracture",
+    "reverse-physics",
+    "rigging",
+    "konark",
+    "heritage-reconstruction",
+    "comment-gate"
+  ],
+  "notes": "",
+  "creator_username": "suyash.tldr",
+  "caption": "Summary (not verbatim): creator offers the full 3D file, exact prompt and all 6 keywords to viewers who comment SUN, states Claude Code wrote the Blender code for both versions and the lost tower is a 3D reconstruction, and asks which keyword changed it most (1 to 6).",
+  "published_at": "2026-12-27 03:44:42 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 53.0,
+  "audio_info": {
+    "type": "original_sounds",
+    "artist": "suyash.tldr",
+    "title": "Original audio",
+    "note": "original-audio duration 53000ms used as reel duration"
+  },
+  "metrics": {
+    "comments": 104,
+    "creator_followers_at_extraction": 867,
+    "likes": 121,
+    "views_play_count": 5754
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (instagram-cli post + media-understanding)",
+  "transcription_provider": "instagram-stored-transcript (no timing; segment times distributed across 53s duration by word count, approximate)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T02:04:09+00:00",
+  "provenance": {
+    "caption": "summarized, not stored verbatim",
+    "duration": "original-audio duration_in_ms 53000 from post record",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative",
+    "frames": "none — no authorized video bytes or thumbnail retrieved; visual observations from stored narrative/on_screen_text, exact timestamps unavailable",
+    "metrics": "point-in-time at extraction 2026-12-28",
+    "transcript": "stored transcript, no timing; segment times approximate, distributed by word count"
+  },
+  "schema_version": 1
+}

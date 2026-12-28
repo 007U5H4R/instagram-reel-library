@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-14 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+15 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i](../reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/)** — 5 free Claude skills for posters, websites, 3D models, cartoons and games (comment SKILLS) · @unknown · 2026-12-28
+  - YouTube community post (limited extraction): five free Claude skills spanning posters, websites, 3D models, cartoons and games, with a free guide to four more gated behind comment SKILLS; creator and attachment not returned by accessible routes.
+  - Tags: claude, claude-skills, skill-files, posters, websites, 3d-models, cartoons, games, comment-gate, content-creation, limited-extraction
 - **[rIWmppww07s](../reels/rIWmppww07s/)** — 10 free GitHub repos that let Claude Code build AAA-style games · @soltaneyousfi · 2026-12-07
   - Five named open-source game-dev repos for Claude Code (Jolt Physics, Terrain3D, Effekseer, Voxel Tools, Recast Navigation) plus five gated behind comment GAME.
   - Tags: claude-code, github-repos, gamedev, godot, jolt-physics, terrain3d, effekseer, voxel-tools, recast-navigation, open-source, comment-gate, ai-coding

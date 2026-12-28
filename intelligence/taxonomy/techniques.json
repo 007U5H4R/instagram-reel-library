@@ -6609,11 +6609,11 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/57 sources demonstrated, 25 mentioned-only; 47 source clusters (capped per source cluster); independence: 57 reels / 47 creators / 57 content families / 47 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 37})",
+      "confidence": 81,
+      "confidence_reason": "best evidence demonstrated; 5/58 sources demonstrated, 25 mentioned-only; 48 source clusters (capped per source cluster); independence: 58 reels / 48 creators / 58 content families / 48 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 38})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 27,
+        "inferred": 28,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6644,6 +6644,7 @@
         "DhGoJJCqIb_",
         "DhH2XMYCUnW",
         "DhKxel4ylwi",
+        "DhQBjUriP9D",
         "DhQU2FijVt1",
         "DhQY0CMCJjS",
         "DhSZ8pizkZl",
@@ -6677,22 +6678,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 57,
-        "unique_creators": 47,
+        "unique_reels": 58,
+        "unique_creators": 48,
         "unknown_creator_reels": 0,
-        "unique_content_families": 57,
-        "source_clusters": 47,
+        "unique_content_families": 58,
+        "source_clusters": 48,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.18,
+        "repeated_content_share": 0.17,
         "creator_concentration": 0.07,
         "independence_states": {
           "likely-related": 20,
-          "not-detected-as-related": 37
+          "not-detected-as-related": 38
         },
         "uncertainty_flags": [
           "20 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 57 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 58 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7299,6 +7300,33 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "grid with comment-gated lead magnets distribution: comment \"RAINCOAT\" for",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhQBjUriP9D",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated full guide (\"POWER\") with every prompt, while the caption already gives the recipe away — the gate sells the exact wording, not the method.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated full guide (\"POWER\") with every prompt, while the caption already gives the recipe away — the gate sells the exact wording, not the method.",
               "technologies": []
             }
           ]

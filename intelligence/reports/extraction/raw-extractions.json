@@ -1,5 +1,5 @@
 {
-  "count": 318,
+  "count": 319,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3012,6 +3012,35 @@
       "technologies": [
         "claude"
       ]
+    },
+    {
+      "reel_id": "DhQBjUriP9D",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated full guide (\"POWER\") with every prompt, while the caption already gives the recipe away — the gate sells the exact wording, not the method.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated full guide (\"POWER\") with every prompt, while the caption already gives the recipe away — the gate sells the exact wording, not the method.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
     },
     {
       "reel_id": "DhQU2FijVt1",

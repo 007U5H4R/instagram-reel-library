@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-59 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+60 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhQBjUriP9D](../reels/DhQBjUriP9D/)** — Six tiny heroes, one long arm: 2D superpowers with 1 prompt (Happy Wan) · @tudormorari.ai · 2026-12-22
+  - 8-slide carousel: six tiny 2D heroes on a real arm, one prompt and 6s each in Happy Wan, same still as start/end frame for a seamless loop; prompts gated behind comment POWER.
+  - Tags: ai-animation, 2d-animation, happy-wan, superpowers, seamless-loop, start-end-frame, mixed-media, specimen, comment-gate, prompt-guide
 - **[DhQY0CMCJjS](../reels/DhQY0CMCJjS/)** — 5 anime styles that are illegally good (Higgsfield Anime Studio) · @socialbrandcreatives · 2026-12-22
   - 8-slide carousel: five named anime styles (Chibi to 1990s Retro Cel) in Higgsfield Anime Studio, four-step tutorial, prompts+settings gated behind comment ANIME.
   - Tags: anime, higgsfield, anime-studio, style-menu, chibi, retro-sci-fi, shoujo, hand-drawn, retro-cel, prompt-book, comment-gate, ai-animation

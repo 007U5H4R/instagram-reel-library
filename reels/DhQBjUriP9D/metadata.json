@@ -1,0 +1,45 @@
+{
+  "reel_id": "DhQBjUriP9D",
+  "source_url": "https://www.instagram.com/p/DhQBjUriP9D/",
+  "title": "Six tiny heroes, one long arm: 2D superpowers with 1 prompt (Happy Wan)",
+  "category": "design-ui-ux",
+  "summary": "8-slide carousel: six tiny 2D heroes on a real arm, one prompt and 6s each in Happy Wan, same still as start/end frame for a seamless loop; prompts gated behind comment POWER.",
+  "tags": [
+    "ai-animation",
+    "2d-animation",
+    "happy-wan",
+    "superpowers",
+    "seamless-loop",
+    "start-end-frame",
+    "mixed-media",
+    "specimen",
+    "comment-gate",
+    "prompt-guide"
+  ],
+  "notes": "",
+  "creator_username": "tudormorari.ai",
+  "caption": "Caption (summarised, not verbatim): Comment 'POWER' for the full guide with every prompt. Six tiny heroes were placed on one very long arm, each given a single prompt and six seconds to show off; the cover kid gets squeezed and is fine. Recipe in four steps: (1) make a start frame — a real hand or arm on a white background with a small painted 2D hero standing on it; (2) in Happy Wan use that picture as both start frame and end frame so the clip loops by itself; (3) write one prompt for the power — what the hero does, the effect several times bigger than him, and the arm told to stay exactly where it is; (4) generate 6 seconds at 1080p with sound off. Closes by asking which wins: fire, ice, lightning, levitation, super speed or clones.",
+  "published_at": "2026-12-22 04:12:07 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Carousel post (8 slides, all 8 children video per connector); licensed music track returned (Powerpuff Girls theme remix), no speech, stored transcript null. Caption recipe says generate with sound off.",
+  "metrics": {
+    "comments": 479,
+    "likes": null
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored narrative; on_screen_text empty in connector, slide/power labels from stored narrative/caption, summarised; per-child media-understanding returned empty)",
+  "transcription_provider": "none — carousel post, no speech, stored transcript null, licensed music only",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T13:19:57+00:00",
+  "provenance": {
+    "attribution": "posted by @tudormorari.ai (Morari Tudor, AI animations and creative workflows, verified); bio promotes an AI Animation Lab, so treat workflow claims as creator marketing/education",
+    "caption": "summarised, not stored verbatim; the four-step recipe is paraphrased in order",
+    "duration": "not applicable (carousel); caption recipe specifies 6-second generations, per-slide durations not returned",
+    "extraction": "instagram-cli post --url + media-understanding (parent and all 8 children), 2026-12-28",
+    "format": "Instagram carousel post, 8 slides (all 8 children video per connector); shared URL had img_index=8, whole carousel captured",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, slide order as listed in narrative",
+    "prompts": "one prompt per hero is claimed, with the full guide gated behind comment 'POWER'; exact prompt wording was not returned by the connector (on_screen_text empty, children empty) and is not reproduced or invented here — only the caption's prompt structure is recorded",
+    "transcript": "no speech; stored transcript null, licensed music track only"
+  },
+  "schema_version": 1
+}

@@ -2,9 +2,9 @@
 
 Animation is written as deterministic code and rendered, replacing video-model generation.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 65 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 11 reels / 11 creators / 11 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.64
-- **Discovery:** existing-pattern-matching: 3 techniques, 11 reels / 11 creators / 11 source clusters, 3 core reels, dominant share 0.64.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 66 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 12 reels / 12 creators / 12 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.67
+- **Discovery:** existing-pattern-matching: 3 techniques, 12 reels / 12 creators / 12 source clusters, 3 core reels, dominant share 0.67.
 
 ## Proof — shared mechanism
 
@@ -45,6 +45,7 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: 6_Mr
 - [DhR-3qwxFGy](../../../reels/DhR-3qwxFGy/analysis.md)
 - [DhXg4LbQBCe](../../../reels/DhXg4LbQBCe/analysis.md)
 - [DhXnZ0qgwlm](../../../reels/DhXnZ0qgwlm/analysis.md)
+- [DhYsjx5P5zY](../../../reels/DhYsjx5P5zY/analysis.md)
 - [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)
 - [ZxaMmG71g8c](../../../reels/ZxaMmG71g8c/analysis.md)
 - [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)

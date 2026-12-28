@@ -1,5 +1,5 @@
 {
-  "count": 298,
+  "count": 303,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -4037,6 +4037,143 @@
           "section": "metadata",
           "evidence_type": "mentioned",
           "context": "Cozy 2027 Life Planner: Habits, Water, Sleep, Books, Goals, Money (Caption Only).",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhYsjx5P5zY",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "skills"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "skills",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- A Claude Code skill (install via `npx skills add doorlessai/explainer-video`",
+          "technologies": [
+            "claude code"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude code"
+      ]
+    },
+    {
+      "reel_id": "DhYsjx5P5zY",
+      "technique_id": "TECH-ANIM-001",
+      "technique_name": "Code-Rendered Animation (No Video Model)",
+      "matched_aliases": [
+        "code animation",
+        "code-drawn"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "code-drawn",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "Explainer Video skill for Claude Code: pick one of 132 claimed channel styles plus a topic, get a finished code-drawn explainer with voice/captions/sound and zero hand-animated frames..",
+          "technologies": []
+        },
+        {
+          "alias": "code animation",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "explainer-video claude-code animation-as-code motion-graphics three-js canvas skills comment-gate",
+          "technologies": [
+            "canvas",
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "canvas",
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "DhYsjx5P5zY",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "named styles"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "named styles",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Style layer: 132 named styles claimed, each encoding a channel-like visual",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "the animation styles of 100+ viral YouTube explainer channels (Vox, Kurzgesagt,",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhYsjx5P5zY",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "screen and a comment-gated offer in the caption (comment LINK for setup/prompt).",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "screen and a comment-gated offer in the caption (comment LINK for setup/prompt).",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhYsjx5P5zY",
+      "technique_id": "TECH-MK-006",
+      "technique_name": "Faceless Documentary/Explainer Pipelines",
+      "matched_aliases": [
+        "explainer video"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "explainer video",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A ~49-second promotional Reel by @thinkingsolo (Ahad) for \"Explainer Video\",",
           "technologies": []
         }
       ],

@@ -2832,9 +2832,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 6/22 sources demonstrated, 6 mentioned-only; 20 source clusters (capped per source cluster); independence: 22 reels / 20 creators / 22 content families / 20 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 15})",
+      "confidence_reason": "best evidence demonstrated; 7/23 sources demonstrated, 6 mentioned-only; 21 source clusters (capped per source cluster); independence: 23 reels / 21 creators / 23 content families / 21 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 16})",
       "evidence_quality": {
-        "demonstrated": 6,
+        "demonstrated": 7,
         "inferred": 10,
         "mentioned": 6,
         "unknown": 0
@@ -2848,6 +2848,7 @@
         "Dg_mSjVsBZR",
         "DgsY_L_yGjK",
         "DhVayFsq9ly",
+        "DhYsjx5P5zY",
         "GtUjxhVbmro",
         "KSRiO_MjPnM",
         "MTeMFkdNVNE",
@@ -2864,22 +2865,22 @@
         "vbNXhtxBNUc"
       ],
       "independence": {
-        "unique_reels": 22,
-        "unique_creators": 20,
+        "unique_reels": 23,
+        "unique_creators": 21,
         "unknown_creator_reels": 0,
-        "unique_content_families": 22,
-        "source_clusters": 20,
+        "unique_content_families": 23,
+        "source_clusters": 21,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.09,
         "creator_concentration": 0.09,
         "independence_states": {
           "likely-related": 7,
-          "not-detected-as-related": 15
+          "not-detected-as-related": 16
         },
         "uncertainty_flags": [
           "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 22 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 23 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -3147,6 +3148,28 @@
               "context": "Claimed skill commands: prompt-audit (scans CLAUDE.md, skills, system prompts) and harness-audit (flags dead hooks, loops, forced sub-agents), with auto-clean diff removing lines.",
               "technologies": [
                 "claude"
+              ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhYsjx5P5zY",
+          "matched": [
+            "skills"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [
+            "claude code"
+          ],
+          "provenance": [
+            {
+              "alias": "skills",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- A Claude Code skill (install via `npx skills add doorlessai/explainer-video`",
+              "technologies": [
+                "claude code"
               ]
             }
           ]
@@ -4749,12 +4772,12 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 79,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 3 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 6})",
+      "confidence": 78,
+      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 4 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 7})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 3,
-        "mentioned": 3,
+        "mentioned": 4,
         "unknown": 0
       },
       "source_reels": [
@@ -4764,20 +4787,21 @@
         "DhR-3qwxFGy",
         "DhXg4LbQBCe",
         "DhXnZ0qgwlm",
+        "DhYsjx5P5zY",
         "DhcFn48gVcJ"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 7,
+        "unique_reels": 8,
+        "unique_creators": 8,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 7,
+        "unique_content_families": 8,
+        "source_clusters": 8,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.14,
+        "creator_concentration": 0.12,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 6
+          "not-detected-as-related": 7
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -4939,6 +4963,39 @@
           ]
         },
         {
+          "reel_id": "DhYsjx5P5zY",
+          "matched": [
+            "code animation",
+            "code-drawn"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "canvas",
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "code-drawn",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "mentioned",
+              "context": "Explainer Video skill for Claude Code: pick one of 132 claimed channel styles plus a topic, get a finished code-drawn explainer with voice/captions/sound and zero hand-animated frames..",
+              "technologies": []
+            },
+            {
+              "alias": "code animation",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "mentioned",
+              "context": "explainer-video claude-code animation-as-code motion-graphics three-js canvas skills comment-gate",
+              "technologies": [
+                "canvas",
+                "claude"
+              ]
+            }
+          ]
+        },
+        {
           "reel_id": "DhcFn48gVcJ",
           "matched": [
             "code-drawn"
@@ -4981,9 +5038,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 3/16 sources demonstrated, 2 mentioned-only; 12 source clusters (capped per source cluster); independence: 16 reels / 12 creators / 16 content families / 12 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 9})",
+      "confidence_reason": "best evidence demonstrated; 4/17 sources demonstrated, 2 mentioned-only; 13 source clusters (capped per source cluster); independence: 17 reels / 13 creators / 17 content families / 13 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 10})",
       "evidence_quality": {
-        "demonstrated": 3,
+        "demonstrated": 4,
         "inferred": 11,
         "mentioned": 2,
         "unknown": 0
@@ -5001,28 +5058,29 @@
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
         "DhXnZ0qgwlm",
+        "DhYsjx5P5zY",
         "DhZwbMQxax0",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 16,
-        "unique_creators": 12,
+        "unique_reels": 17,
+        "unique_creators": 13,
         "unknown_creator_reels": 0,
-        "unique_content_families": 16,
-        "source_clusters": 12,
+        "unique_content_families": 17,
+        "source_clusters": 13,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.25,
-        "creator_concentration": 0.25,
+        "repeated_content_share": 0.24,
+        "creator_concentration": 0.24,
         "independence_states": {
           "likely-related": 7,
-          "not-detected-as-related": 9
+          "not-detected-as-related": 10
         },
         "uncertainty_flags": [
           "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 16 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 17 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5307,6 +5365,33 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhYsjx5P5zY",
+          "matched": [
+            "animation styles",
+            "named styles"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "named styles",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Style layer: 132 named styles claimed, each encoding a channel-like visual",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "the animation styles of 100+ viral YouTube explainer channels (Vox, Kurzgesagt,",
+              "technologies": []
             }
           ]
         },
@@ -6421,11 +6506,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/51 sources demonstrated, 23 mentioned-only; 42 source clusters (capped per source cluster); independence: 51 reels / 42 creators / 51 content families / 42 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 32})",
+      "confidence_reason": "best evidence demonstrated; 5/52 sources demonstrated, 24 mentioned-only; 43 source clusters (capped per source cluster); independence: 52 reels / 43 creators / 52 content families / 43 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 33})",
       "evidence_quality": {
         "demonstrated": 5,
         "inferred": 23,
-        "mentioned": 23,
+        "mentioned": 24,
         "unknown": 0
       },
       "source_reels": [
@@ -6463,6 +6548,7 @@
         "DhVayFsq9ly",
         "DhXnZ0qgwlm",
         "DhXnvnPBoR1",
+        "DhYsjx5P5zY",
         "DhZwbMQxax0",
         "Dha4nHfovpc",
         "Dha7VQXqbCS",
@@ -6482,22 +6568,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 51,
-        "unique_creators": 42,
+        "unique_reels": 52,
+        "unique_creators": 43,
         "unknown_creator_reels": 0,
-        "unique_content_families": 51,
-        "source_clusters": 42,
+        "unique_content_families": 52,
+        "source_clusters": 43,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.18,
+        "repeated_content_share": 0.17,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 19,
-          "not-detected-as-related": 32
+          "not-detected-as-related": 33
         },
         "uncertainty_flags": [
           "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 51 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 3 of 52 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7262,6 +7348,33 @@
               "section": "metadata",
               "evidence_type": "mentioned",
               "context": "Zeitgeist-only record (no media understanding/transcript): codewithimrannn caption promotes tracking habits, water, sleep, books, goals and money in 2027 on 'one cozy screen' with 5 themes, link via commenting PLANNER..",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhYsjx5P5zY",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "screen and a comment-gated offer in the caption (comment LINK for setup/prompt).",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "screen and a comment-gated offer in the caption (comment LINK for setup/prompt).",
               "technologies": []
             }
           ]
@@ -8118,32 +8231,33 @@
       "complexity": "high",
       "reusability": "context-dependent",
       "evidence_type": "inferred",
-      "confidence": 60,
-      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 2 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
+      "confidence": 59,
+      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 3 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 2,
-        "mentioned": 2,
+        "mentioned": 3,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
+        "DhYsjx5P5zY",
         "kEXtgrjOxlM",
         "vbNXhtxBNUc",
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -8177,6 +8291,24 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhYsjx5P5zY",
+          "matched": [
+            "explainer video"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "explainer video",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "A ~49-second promotional Reel by @thinkingsolo (Ahad) for \"Explainer Video\",",
+              "technologies": []
             }
           ]
         },

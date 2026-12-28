@@ -1,0 +1,53 @@
+{
+  "reel_id": "Dfrkv2Ch90q",
+  "source_url": "https://www.instagram.com/reel/Dfrkv2Ch90q/",
+  "title": "10 Claude animation styles: Madhubani to miniature painting (comment Claude)",
+  "category": "design-ui-ux",
+  "summary": "One bird-over-temple scene rendered in 10 named styles (Madhubani, Ink Wash, Shadow Puppet, Paper Cut-out, Stained Glass, Anime, Warli, Blueprint, Ukiyo-e, Miniature Painting), closing grid, prompts gated behind comment Claude.",
+  "tags": [
+    "claude",
+    "animation-styles",
+    "style-menu",
+    "specimen-reel",
+    "same-scene-comparison",
+    "madhubani",
+    "ink-wash",
+    "shadow-puppet",
+    "paper-cutout",
+    "stained-glass",
+    "anime",
+    "warli",
+    "blueprint",
+    "ukiyo-e",
+    "miniature-painting",
+    "indian-folk-art",
+    "prompt-pack",
+    "comment-gate"
+  ],
+  "notes": "",
+  "creator_username": "rahulaiwallah",
+  "caption": "Caption (summarised, not verbatim): short hook calling these viral Claude animation styles, with hashtags around reels, Claude, Instagram, Claude Code and viral reels. No style list, tool chain or prompt text in the caption; prompts are gated behind commenting 'Claude' per the on-screen text.",
+  "published_at": "2026-11-13 03:57:21 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Original audio by @rahulaiwallah, 19s original-audio length; narration naming each style plus CTA (stored transcript has two near-identical passes, no timing). Reel duration inferred ~19s from original-audio length, labelled inferred.",
+  "metrics": {
+    "comments": 10344,
+    "likes": null
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored transcript/on_screen_text/narrative, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; two near-identical passes preserved as returned, 00:00 placeholders)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T17:37:18+00:00",
+  "provenance": {
+    "attribution": "posted by @rahulaiwallah (Rahul Singh, not verified; bio 'I play with AI and call it work')",
+    "caption": "summarised, not stored verbatim",
+    "duration": "~19s inferred from original-audio length (19000ms); duration_seconds left null rather than asserted",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative, 2026-12-28",
+    "format": "Instagram Reel, single video, original audio with narration",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative/on-screen text",
+    "prompts": "exact prompt texts were not returned (prompts gated behind comment 'Claude'); package records style labels, the held-constant scene and structure only, nothing invented",
+    "transcript": "stored transcript, no timing; two near-identical passes (S1/S2) preserved as returned with 00:00 placeholders"
+  },
+  "schema_version": 1
+}

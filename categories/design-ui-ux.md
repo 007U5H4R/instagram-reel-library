@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-66 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+67 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dfrkv2Ch90q](../reels/Dfrkv2Ch90q/)** — 10 Claude animation styles: Madhubani to miniature painting (comment Claude) · @rahulaiwallah · 2026-11-13
+  - One bird-over-temple scene rendered in 10 named styles (Madhubani, Ink Wash, Shadow Puppet, Paper Cut-out, Stained Glass, Anime, Warli, Blueprint, Ukiyo-e, Miniature Painting), closing grid, prompts gated behind comment Claude.
+  - Tags: claude, animation-styles, style-menu, specimen-reel, same-scene-comparison, madhubani, ink-wash, shadow-puppet, paper-cutout, stained-glass, anime, warli, blueprint, ukiyo-e, miniature-painting, indian-folk-art, prompt-pack, comment-gate
 - **[De1g24PjT0-](../reels/De1g24PjT0-/)** — 20 graphic design styles: minimalism to handwritten (comment ART) · @sebintel · 2026-10-23
   - 20 named graphic design styles as numbered poster specimens (Minimalism to Handwritten), creator recites the list and gates more AI design styles behind comment ART.
   - Tags: graphic-design, style-menu, specimen-grid, minimalism, maximalism, cyberpunk, glassmorphism, y2k, surreal, swiss-design, poster-design, prompt-vocabulary, comment-gate, ai-design

@@ -5104,10 +5104,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/21 sources demonstrated, 2 mentioned-only; 15 source clusters (capped per source cluster); independence: 21 reels / 15 creators / 21 content families / 15 source clusters (capped per source cluster; states {'likely-related': 10, 'not-detected-as-related': 11})",
+      "confidence_reason": "best evidence demonstrated; 4/22 sources demonstrated, 2 mentioned-only; 15 source clusters (capped per source cluster); independence: 22 reels / 15 creators / 22 content families / 15 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 10})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 15,
+        "inferred": 16,
         "mentioned": 2,
         "unknown": 0
       },
@@ -5117,6 +5117,7 @@
         "Dg1V4wevdvG",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
+        "DhDBLu5SsVq",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
         "DhKxel4ylwi",
@@ -5135,22 +5136,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 21,
+        "unique_reels": 22,
         "unique_creators": 15,
         "unknown_creator_reels": 0,
-        "unique_content_families": 21,
+        "unique_content_families": 22,
         "source_clusters": 15,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.29,
-        "creator_concentration": 0.24,
+        "repeated_content_share": 0.32,
+        "creator_concentration": 0.23,
         "independence_states": {
-          "likely-related": 10,
-          "not-detected-as-related": 11
+          "likely-related": 12,
+          "not-detected-as-related": 10
         },
         "uncertainty_flags": [
-          "10 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "12 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 21 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 22 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5278,6 +5279,33 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhDBLu5SsVq",
+          "matched": [
+            "specimen grid",
+            "style menu"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style as a named menu / specimen grid: ten two-word labels each bundle a whole explainer look — rendering medium, palette, texture, composition — so a style can be selected by name instead of re-described per video.",
+              "technologies": []
+            },
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Explainer-specific taxonomy: unlike generic animation-style menus, several labels name an explanatory device, not just a look — Engineering Cutaway (show internals), City Scale (show relative size), 3D Globe (show geography/network), Isometric Room (show a system in cross-secti",
               "technologies": []
             }
           ]
@@ -6648,10 +6676,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/59 sources demonstrated, 25 mentioned-only; 49 source clusters (capped per source cluster); independence: 59 reels / 49 creators / 59 content families / 49 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 39})",
+      "confidence_reason": "best evidence demonstrated; 5/60 sources demonstrated, 25 mentioned-only; 49 source clusters (capped per source cluster); independence: 60 reels / 49 creators / 60 content families / 49 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 38})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 29,
+        "inferred": 30,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6678,6 +6706,7 @@
         "Dgq1SwyiTUR",
         "DgsY_L_yGjK",
         "Dgtu1cRyLXi",
+        "DhDBLu5SsVq",
         "DhESFFfhT0P",
         "DhGoJJCqIb_",
         "DhH2XMYCUnW",
@@ -6717,22 +6746,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 59,
+        "unique_reels": 60,
         "unique_creators": 49,
         "unknown_creator_reels": 0,
-        "unique_content_families": 59,
+        "unique_content_families": 60,
         "source_clusters": 49,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.17,
+        "repeated_content_share": 0.18,
         "creator_concentration": 0.07,
         "independence_states": {
-          "likely-related": 20,
-          "not-detected-as-related": 39
+          "likely-related": 22,
+          "not-detected-as-related": 38
         },
         "uncertainty_flags": [
-          "20 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 59 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 60 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7231,6 +7260,42 @@
               "section": "transcript",
               "evidence_type": "mentioned",
               "context": "S1: Comment NAV and I'll send you all ten.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhDBLu5SsVq",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"EXPLAINER\") for the tutorial and prompts; the Reel is the free preview, reproducibility is gated.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"EXPLAINER\") for the tutorial and prompts; the Reel is the free preview, reproducibility is gated.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"EXPLAINER\") for the tutorial and prompts; the Reel is the free preview, reproducibility is gated.",
               "technologies": []
             }
           ]
@@ -10865,10 +10930,10 @@
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
+      "confidence_reason": "best evidence demonstrated; 1/5 sources demonstrated, 1 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 2,
+        "inferred": 3,
         "mentioned": 1,
         "unknown": 0
       },
@@ -10876,23 +10941,24 @@
         "6_MrVEXM06E",
         "Dg2GAkOh_MM",
         "DgC6ruhT2NZ",
-        "DgiB6tJs5LE"
+        "DgiB6tJs5LE",
+        "DhDBLu5SsVq"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
-          "likely-related": 2,
+          "likely-related": 3,
           "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -10980,6 +11046,24 @@
               "section": "other",
               "evidence_type": "inferred",
               "context": "Users shake the window to stir it, grab digits, and tweak aqua controls (waves, bubbles, water level, gravity) via Liquid Glass UI, with 'Take me home' as the recovery path.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhDBLu5SsVq",
+          "matched": [
+            "liquid glass"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "liquid glass",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A Reel by @tonistelk, \"10 Claude Explainer styles\" (credited on screen to Claude + Nano Banana): ten named explainer-video illustration styles presented one at a time in a central card against a dark starry background, with a numbered list below that fills in as it progresses — F",
               "technologies": []
             }
           ]

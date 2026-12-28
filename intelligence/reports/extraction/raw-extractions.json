@@ -1,5 +1,5 @@
 {
-  "count": 323,
+  "count": 326,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2648,6 +2648,93 @@
           "section": "other",
           "evidence_type": "inferred",
           "context": "Ten precisely named UI transitions: theme spreading from the toggle like ink, digits rolling odometer-style, letters scrambling then resolving, dragged card lifting with growing shadow as the list parts, stacked avatars fanning on hover, toasts compressing then expanding, swipe r",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhDBLu5SsVq",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style as a named menu / specimen grid: ten two-word labels each bundle a whole explainer look — rendering medium, palette, texture, composition — so a style can be selected by name instead of re-described per video.",
+          "technologies": []
+        },
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Explainer-specific taxonomy: unlike generic animation-style menus, several labels name an explanatory device, not just a look — Engineering Cutaway (show internals), City Scale (show relative size), 3D Globe (show geography/network), Isometric Room (show a system in cross-secti",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhDBLu5SsVq",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"EXPLAINER\") for the tutorial and prompts; the Reel is the free preview, reproducibility is gated.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"EXPLAINER\") for the tutorial and prompts; the Reel is the free preview, reproducibility is gated.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"EXPLAINER\") for the tutorial and prompts; the Reel is the free preview, reproducibility is gated.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhDBLu5SsVq",
+      "technique_id": "TECH-UX-012",
+      "technique_name": "Glassmorphism Navigation",
+      "matched_aliases": [
+        "liquid glass"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "liquid glass",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A Reel by @tonistelk, \"10 Claude Explainer styles\" (credited on screen to Claude + Nano Banana): ten named explainer-video illustration styles presented one at a time in a central card against a dark starry background, with a numbered list below that fills in as it progresses — F",
           "technologies": []
         }
       ],

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-62 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+63 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhDBLu5SsVq](../reels/DhDBLu5SsVq/)** — 10 Claude explainer styles: flat cosmos to liquid glass · @tonistelk · 2026-12-17
+  - Ten named Claude explainer-video styles (Flat Cosmos to Liquid Glass) as a filling numbered specimen menu, credited Claude + Nano Banana; tutorial/prompts gated behind comment EXPLAINER.
+  - Tags: explainer-video, claude, nano-banana, style-menu, specimen-grid, illustration, prompt-library, comment-gate, ai-animation
 - **[DhND1kpkWpT](../reels/DhND1kpkWpT/)** — 8 AI anime styles that don't look like slop (Higgsfield Anime Studio) · @andyhan.ai · 2026-12-21
   - 11-slide carousel: eight named anime styles in Higgsfield Anime Studio, thesis that describing line/shadow/colour/movement beats a bare 'anime style' label; exact prompts gated behind comment ANIME.
   - Tags: anime, higgsfield, anime-studio, style-menu, retro-cel, shoujo, sakuga, chibi, duotone, prompt-library, comment-gate, ai-animation

@@ -1,0 +1,47 @@
+{
+  "reel_id": "DhND1kpkWpT",
+  "source_url": "https://www.instagram.com/p/DhND1kpkWpT/",
+  "title": "8 AI anime styles that don't look like slop (Higgsfield Anime Studio)",
+  "category": "design-ui-ux",
+  "summary": "11-slide carousel: eight named anime styles in Higgsfield Anime Studio, thesis that describing line/shadow/colour/movement beats a bare 'anime style' label; exact prompts gated behind comment ANIME.",
+  "tags": [
+    "anime",
+    "higgsfield",
+    "anime-studio",
+    "style-menu",
+    "retro-cel",
+    "shoujo",
+    "sakuga",
+    "chibi",
+    "duotone",
+    "prompt-library",
+    "comment-gate",
+    "ai-animation"
+  ],
+  "notes": "",
+  "creator_username": "andyhan.ai",
+  "caption": "Caption (summarised, not verbatim): Comment 'ANIME' and he will send all the exact prompts. Thesis: AI anime does not have to look like AI anime — the trick is describing how it is drawn (line, shadow, colour, movement), not just what happens, because 'anime style' alone tells the model almost nothing. Eight styles listed with one-line glosses: 1. 90s Retro Cel (worn-out VHS look); 2. Shoujo (big eyes, bigger feelings); 3. Dark Sakuga (speed, shadow and rim light); 4. Hatched Pose Opera (every frame is a pose); 5. Hand-Drawn Anime Film (warm feature-film look); 6. Dry Ink Print (brush, paper, impact); 7. Chibi (tiny body, huge reaction); 8. Duotone Opening (cut like an opening sequence). Closes by offering all 8 exact prompts plus a link to the tool for comment 'ANIME'; created in Higgsfield Anime Studio, with Higgsfield creator/partner hashtags.",
+  "published_at": "2026-12-21 00:34:21 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Carousel post (11 slides, all 11 children video per connector); audio returned as a silence track ('1 Minute of Silence'), no speech, stored transcript null.",
+  "metrics": {
+    "comments": 1802,
+    "likes": 2773
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored narrative; on_screen_text empty in connector, style labels/scenes from stored narrative/caption, summarised; per-child media-understanding returned empty)",
+  "transcription_provider": "none — carousel post, no speech, stored transcript null, silence track only",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T15:15:06+00:00",
+  "provenance": {
+    "attribution": "posted by @andyhan.ai (Andy Han, verified; bio: AI videos simplified, for creators/brands/hustlers); Higgsfield creator/partner hashtags, so treat workflow and quality claims as promotional",
+    "caption": "summarised, not stored verbatim; style list and thesis paraphrased in order",
+    "duration": "not applicable (carousel); per-slide durations not returned",
+    "extraction": "instagram-cli post --url + media-understanding (parent and all 11 children), 2026-12-28",
+    "format": "Instagram carousel post, 11 slides (all 11 children video per connector); shared URL had img_index=11, whole carousel captured",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, slide order as listed in narrative",
+    "prompts": "eight exact prompts claimed, gated behind comment 'ANIME'; exact prompt wording was not returned by the connector (on_screen_text empty, children empty) and is not reproduced or invented here — only style labels and the line/shadow/colour/movement prompt structure are recorded",
+    "transcript": "no speech; stored transcript null, silence track only"
+  },
+  "schema_version": 1
+}

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-61 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+62 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhND1kpkWpT](../reels/DhND1kpkWpT/)** — 8 AI anime styles that don't look like slop (Higgsfield Anime Studio) · @andyhan.ai · 2026-12-21
+  - 11-slide carousel: eight named anime styles in Higgsfield Anime Studio, thesis that describing line/shadow/colour/movement beats a bare 'anime style' label; exact prompts gated behind comment ANIME.
+  - Tags: anime, higgsfield, anime-studio, style-menu, retro-cel, shoujo, sakuga, chibi, duotone, prompt-library, comment-gate, ai-animation
 - **[Dhe0CjSpqeD](../reels/Dhe0CjSpqeD/)** — 12 soft watch faces that never sit still: day to night specimen grid · @fahimfaysal09 · 2026-12-27
   - 12 soft/neumorphic smartwatch faces in a 3x4 specimen grid (timer, noise, breathe, compass, road, spin, wind, voice, humidity, pills, heating, flight), values updating in place, flipping DAY to NIGHT.
   - Tags: watch-face, smartwatch, wearables, soft-ui, claymorphism, micro-interactions, specimen-grid, dark-mode, motion-design

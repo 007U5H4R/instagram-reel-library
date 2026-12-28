@@ -6,11 +6,11 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - **Mechanism:** trigger: post publish → output: comments + lead capture
 - **Technologies (evidence-passage level only):** blender, claude, ffmpeg, framer motion, react, whisper
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 35, 'mentioned': 25, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 5/65 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 65 reels / 53 creators / 65 content families / 53 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 42, 'unknown-independence': 1}))
+- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 36, 'mentioned': 25, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 5/66 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 66 reels / 53 creators / 66 content families / 53 source clusters (capped per source cluster; states {'likely-related': 24, 'not-detected-as-related': 41, 'unknown-independence': 1}))
 - **Status:** discovered
 - **Aliases:** comment-gated, lead magnet, commenting, comment ', comment ", __comment_gate__
 
-## Source reels (65)
+## Source reels (66)
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
@@ -26,6 +26,7 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - [Dg-OFQPIRVm](../../../reels/Dg-OFQPIRVm/analysis.md)
 - [Dg1V4wevdvG](../../../reels/Dg1V4wevdvG/analysis.md)
 - [Dg2GAkOh_MM](../../../reels/Dg2GAkOh_MM/analysis.md)
+- [Dg4nQjHnSHT](../../../reels/Dg4nQjHnSHT/analysis.md)
 - [Dg5ep0Sxod9](../../../reels/Dg5ep0Sxod9/analysis.md)
 - [Dg7h7ablNUd](../../../reels/Dg7h7ablNUd/analysis.md)
 - [DgGaMp_DCp4](../../../reels/DgGaMp_DCp4/analysis.md)

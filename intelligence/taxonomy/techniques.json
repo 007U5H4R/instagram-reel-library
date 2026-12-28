@@ -1712,16 +1712,17 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 4})",
+      "confidence": 81,
+      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 6,
-        "mentioned": 0,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "DfLKZF7usQe",
+        "Dg4nQjHnSHT",
         "DgGaMp_DCp4",
         "DgKneS2s-pc",
         "Dgq1SwyiTUR",
@@ -1730,20 +1731,20 @@
         "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 7,
+        "unique_reels": 8,
+        "unique_creators": 8,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 7,
+        "unique_content_families": 8,
+        "source_clusters": 8,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.14,
+        "creator_concentration": 0.12,
         "independence_states": {
-          "likely-related": 3,
+          "likely-related": 4,
           "not-detected-as-related": 4
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -1773,6 +1774,24 @@
               "technologies": [
                 "canvas"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg4nQjHnSHT",
+          "matched": [
+            "exploded view"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "exploded view",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The caption states the method: start with a finished pose, use that image as the reference for an exploded view, assemble the pieces, and animate them in Paper Studio.",
+              "technologies": []
             }
           ]
         },
@@ -4383,7 +4402,7 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 2/10 sources demonstrated, 3 mentioned-only; 9 source clusters (capped per source cluster); independence: 10 reels / 9 creators / 10 content families / 9 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 6})",
+      "confidence_reason": "best evidence demonstrated; 2/10 sources demonstrated, 3 mentioned-only; 9 source clusters (capped per source cluster); independence: 10 reels / 9 creators / 10 content families / 9 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 5})",
       "evidence_quality": {
         "demonstrated": 2,
         "inferred": 5,
@@ -4412,11 +4431,11 @@
         "repeated_content_share": 0.1,
         "creator_concentration": 0.2,
         "independence_states": {
-          "likely-related": 4,
-          "not-detected-as-related": 6
+          "likely-related": 5,
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
           "creator concentration: top creator contributes 2 of 10 reels, counted once per source cluster"
         ]
@@ -6849,10 +6868,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/65 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 65 reels / 53 creators / 65 content families / 53 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 42, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/66 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 66 reels / 53 creators / 66 content families / 53 source clusters (capped per source cluster; states {'likely-related': 24, 'not-detected-as-related': 41, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 35,
+        "inferred": 36,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6871,6 +6890,7 @@
         "Dg-OFQPIRVm",
         "Dg1V4wevdvG",
         "Dg2GAkOh_MM",
+        "Dg4nQjHnSHT",
         "Dg5ep0Sxod9",
         "Dg7h7ablNUd",
         "DgGaMp_DCp4",
@@ -6924,24 +6944,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 65,
+        "unique_reels": 66,
         "unique_creators": 53,
         "unknown_creator_reels": 1,
-        "unique_content_families": 65,
+        "unique_content_families": 66,
         "source_clusters": 53,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.18,
+        "repeated_content_share": 0.2,
         "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 22,
-          "not-detected-as-related": 42,
+          "likely-related": 24,
+          "not-detected-as-related": 41,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "24 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 65 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 66 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7293,6 +7313,42 @@
               "section": "other",
               "evidence_type": "inferred",
               "context": "The thesis is that AI coding tools can build these but default to conventional layouts unless explicitly prompted; the prompt for all ten is gated behind a comment keyword.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg4nQjHnSHT",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet plus save-bait: comment \"PAPER\" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet plus save-bait: comment \"PAPER\" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet plus save-bait: comment \"PAPER\" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.",
               "technologies": []
             }
           ]
@@ -8869,37 +8925,39 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 61,
-      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 2 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
+      "confidence": 60,
+      "confidence_reason": "best evidence inferred; 0/6 sources demonstrated, 3 mentioned-only; 5 source clusters (capped per source cluster); independence: 6 reels / 5 creators / 6 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 3,
-        "mentioned": 2,
+        "mentioned": 3,
         "unknown": 0
       },
       "source_reels": [
         "0phrAAtpfiY",
         "DfLKZF7usQe",
+        "Dg4nQjHnSHT",
         "Dg7h7ablNUd",
         "DgqJP-6H4_r",
         "RaGn-CAHCPo"
       ],
       "independence": {
-        "unique_reels": 5,
+        "unique_reels": 6,
         "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
+        "unique_content_families": 6,
         "source_clusters": 5,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "repeated_content_share": 0.17,
+        "creator_concentration": 0.33,
         "independence_states": {
-          "likely-related": 1,
-          "not-detected-as-related": 4
+          "likely-related": 3,
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)"
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 6 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8969,6 +9027,28 @@
               "evidence_type": "inferred",
               "context": "- Slash naming makes the set memorable and reusable as a personal prompt library.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg4nQjHnSHT",
+          "matched": [
+            "prompt motion"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "codex"
+          ],
+          "provenance": [
+            {
+              "alias": "prompt motion",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "mentioned",
+              "context": "paper-animation paper-studio codex look-prompt motion-prompt prompt-pack specimen-carousel cut-paper torn-paper origami ink-and-wash exploded-view character-rig loop-animation comment-gate ai-animation",
+              "technologies": [
+                "codex"
+              ]
             }
           ]
         },

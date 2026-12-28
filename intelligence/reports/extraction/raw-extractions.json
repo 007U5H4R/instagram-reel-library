@@ -1,5 +1,5 @@
 {
-  "count": 339,
+  "count": 342,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1647,6 +1647,88 @@
         }
       ],
       "technologies": []
+    },
+    {
+      "reel_id": "Dg4nQjHnSHT",
+      "technique_id": "TECH-3D-014",
+      "technique_name": "Exploded Teardown View",
+      "matched_aliases": [
+        "exploded view"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "exploded view",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The caption states the method: start with a finished pose, use that image as the reference for an exploded view, assemble the pieces, and animate them in Paper Studio.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dg4nQjHnSHT",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet plus save-bait: comment \"PAPER\" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet plus save-bait: comment \"PAPER\" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet plus save-bait: comment \"PAPER\" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dg4nQjHnSHT",
+      "technique_id": "TECH-MK-005",
+      "technique_name": "Prompt Libraries With Previews",
+      "matched_aliases": [
+        "prompt motion"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "prompt motion",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "paper-animation paper-studio codex look-prompt motion-prompt prompt-pack specimen-carousel cut-paper torn-paper origami ink-and-wash exploded-view character-rig loop-animation comment-gate ai-animation",
+          "technologies": [
+            "codex"
+          ]
+        }
+      ],
+      "technologies": [
+        "codex"
+      ]
     },
     {
       "reel_id": "Dg5ep0Sxod9",

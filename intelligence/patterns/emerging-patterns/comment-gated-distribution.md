@@ -2,27 +2,34 @@
 
 Keyword comments gate resources, converting content views into engagement and leads.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 54 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 67 reels / 55 creators / 55 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.97
-- **Discovery:** existing-pattern-matching: 2 techniques, 67 reels / 55 creators / 55 source clusters, 3 core reels, dominant share 0.97.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 56 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 68 reels / 55 creators / 55 source clusters · **Core reels:** 4 across 3 source clusters · **Dominant share:** 0.97
+- **Discovery:** existing-pattern-matching: 2 techniques, 68 reels / 55 creators / 55 source clusters, 4 core reels, dominant share 0.97.
 
 ## Proof — shared mechanism
 
 - **Comment-Gated Lead Magnets** (TECH-MK-001): Gate prompts/resources behind a keyword comment to drive engagement and capture leads. (trigger: post publish → comments + lead capture)
 - **Prompt Libraries With Previews** (TECH-MK-005): Curated prompt galleries organised by use case with result previews before spending tokens. (trigger: browsing → faster style selection)
 
-Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: DfLKZF7usQe, Dg7h7ablNUd, DgqJP-6H4_r
+Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: DfLKZF7usQe, Dg4nQjHnSHT, Dg7h7ablNUd, DgqJP-6H4_r
 
 ## Differences
 
 - Gated prompts vs gated tools/guides
 
-## Evidence grouped by core reel (complete in JSON: 9 excerpts across 3 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 13 excerpts across 4 core reels; Markdown may sample per reel)
 
 ### Core reel DfLKZF7usQe
 
 - TECH-MK-001 · analysis.md · other · inferred · matched `__comment_gate__`: The transcript simply lists the fifteen codes and the comment call to action.
 - TECH-MK-005 · analysis.md · B-takeaways · inferred · matched `prompt library`: - Slash naming makes the set memorable and reusable as a personal prompt library.
+
+### Core reel Dg4nQjHnSHT
+
+- TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `__comment_gate__`: - Comment-gated lead magnet plus save-bait: comment "PAPER" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.
+- TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `comment-gated`: - Comment-gated lead magnet plus save-bait: comment "PAPER" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.
+- TECH-MK-001 · analysis.md · B-takeaways · inferred · matched `lead magnet`: - Comment-gated lead magnet plus save-bait: comment "PAPER" to receive it, save the carousel for the 16 prompts, and a closing question (which character should get a short film?) to drive comments.
+- TECH-MK-005 · index.json · metadata · mentioned · matched `prompt motion`: paper-animation paper-studio codex look-prompt motion-prompt prompt-pack specimen-carousel cut-paper torn-paper origami ink-and-wash exploded-view character-rig loop-animation comment-gate ai-animation
 
 ### Core reel Dg7h7ablNUd
 
@@ -54,6 +61,7 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: DfLK
 - [Dg-OFQPIRVm](../../../reels/Dg-OFQPIRVm/analysis.md)
 - [Dg1V4wevdvG](../../../reels/Dg1V4wevdvG/analysis.md)
 - [Dg2GAkOh_MM](../../../reels/Dg2GAkOh_MM/analysis.md)
+- [Dg4nQjHnSHT](../../../reels/Dg4nQjHnSHT/analysis.md)
 - [Dg5ep0Sxod9](../../../reels/Dg5ep0Sxod9/analysis.md)
 - [Dg7h7ablNUd](../../../reels/Dg7h7ablNUd/analysis.md)
 - [DgGaMp_DCp4](../../../reels/DgGaMp_DCp4/analysis.md)

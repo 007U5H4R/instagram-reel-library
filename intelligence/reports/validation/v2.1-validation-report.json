@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 131,
-  "processed": 131,
+  "indexed_reels": 132,
+  "processed": 132,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -21,7 +21,7 @@
     "MxwJXt3sjwM",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 339,
+  "raw_extractions": 342,
   "consolidated_techniques": 70,
   "techniques_with_evidence": 70,
   "patterns": 14,
@@ -30,12 +30,12 @@
     "recurring": 11,
     "strong": 1
   },
-  "pending_review_patterns": 38,
+  "pending_review_patterns": 40,
   "zero_core_published": 0,
-  "candidates": 58,
+  "candidates": 60,
   "candidates_by_state": {
     "accepted": 2,
-    "needs-review": 32,
+    "needs-review": 34,
     "rejected": 24
   },
   "rejected_candidates": 24,
@@ -92,7 +92,9 @@
     "pattern pending: Code-Rendered Animation (No Video Model) + Animated Loading States + Animated Number Counters — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Maker/Checker Agent Patterns — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: Exploded Teardown View + Prompt Libraries With Previews — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: GPU Particle Systems + Exploded Teardown View + Prompt Libraries With Previews — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Code-Rendered Animation (No Video Model) + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: GPU Particle Systems + Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",

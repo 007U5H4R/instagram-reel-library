@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-68 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+69 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[jjpwTEEsIEE](../reels/jjpwTEEsIEE/)** — 10 UI transitions to ask Claude for by name: overshoot toggle to dot field reveal · @charles.unemployed · 2026-12-27
+  - 52s Short naming 10 micro-transitions to request from Claude by name (physics drag, hue rotation, flipping chevron, morphing icons, reasoning scroll, overshoot toggle, stacking banners, diagonal badge pop, ease-out resize, dot field reveal).
+  - Tags: claude, ui-motion, micro-interactions, transitions, easing-curves, overshoot, physics-drag-and-drop, hue-rotation, flipping-chevron, morphing-icons, reasoning-scroll, stacking-banners, badge-pop, ease-out, dot-field-reveal, prompt-vocabulary, interaction-design
 - **[Dg4nQjHnSHT](../reels/Dg4nQjHnSHT/)** — 8 paper animations: 16 look + motion prompts (Paper Studio + Codex) · @finetoon.ai · 2026-12-13
   - 10-slide carousel: eight looping paper characters (pilot, baker, origami sentinel, keeper, fox, inventor, scholar, hiker), each with a look prompt + motion prompt, exploded-view rig method, gated behind comment PAPER.
   - Tags: paper-animation, paper-studio, codex, look-prompt, motion-prompt, prompt-pack, specimen-carousel, cut-paper, torn-paper, origami, ink-and-wash, exploded-view, character-rig, loop-animation, comment-gate, ai-animation

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-60 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+61 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhe0CjSpqeD](../reels/Dhe0CjSpqeD/)** — 12 soft watch faces that never sit still: day to night specimen grid · @fahimfaysal09 · 2026-12-27
+  - 12 soft/neumorphic smartwatch faces in a 3x4 specimen grid (timer, noise, breathe, compass, road, spin, wind, voice, humidity, pills, heating, flight), values updating in place, flipping DAY to NIGHT.
+  - Tags: watch-face, smartwatch, wearables, soft-ui, claymorphism, micro-interactions, specimen-grid, dark-mode, motion-design
 - **[DhQBjUriP9D](../reels/DhQBjUriP9D/)** — Six tiny heroes, one long arm: 2D superpowers with 1 prompt (Happy Wan) · @tudormorari.ai · 2026-12-22
   - 8-slide carousel: six tiny 2D heroes on a real arm, one prompt and 6s each in Happy Wan, same still as start/end frame for a seamless loop; prompts gated behind comment POWER.
   - Tags: ai-animation, 2d-animation, happy-wan, superpowers, seamless-loop, start-end-frame, mixed-media, specimen, comment-gate, prompt-guide

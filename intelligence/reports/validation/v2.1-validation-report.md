@@ -1,9 +1,9 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 119/119
+- Indexed/processed reels: 120/120
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 314
+- Raw extractions: 317
 - Techniques: 70 (70 with evidence)
 - Patterns: 14 {'emerging': 2, 'recurring': 10, 'strong': 2}; pending review: 36
 

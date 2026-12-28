@@ -2,9 +2,9 @@
 
 Real-world object metaphors (receipts, seatbelts, toggles, water) make digital actions tactile and shareable.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 64 · **Evidence:** demonstrated (core-evidenced)
-- **Recurrence:** 9 reels / 8 creators / 8 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.44
-- **Discovery:** existing-pattern-matching: 4 techniques, 9 reels / 8 creators / 8 source clusters, 1 core reels, dominant share 0.44.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 65 · **Evidence:** demonstrated (core-evidenced)
+- **Recurrence:** 10 reels / 9 creators / 9 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.5
+- **Discovery:** existing-pattern-matching: 4 techniques, 10 reels / 9 creators / 9 source clusters, 1 core reels, dominant share 0.5.
 
 ## Proof — shared mechanism
 
@@ -36,5 +36,6 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DgdY
 - [DhQghd8CJpE](../../../reels/DhQghd8CJpE/analysis.md)
 - [DhSZ8pizkZl](../../../reels/DhSZ8pizkZl/analysis.md)
 - [DhX6N4coHyk](../../../reels/DhX6N4coHyk/analysis.md)
+- [Dhc4nBUJ1ny](../../../reels/Dhc4nBUJ1ny/analysis.md)
 - [Duv4RQZVtSo](../../../reels/Duv4RQZVtSo/analysis.md)
 - [ag5ziGt4NR8](../../../reels/ag5ziGt4NR8/analysis.md)

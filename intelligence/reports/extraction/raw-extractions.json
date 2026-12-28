@@ -1,5 +1,5 @@
 {
-  "count": 314,
+  "count": 317,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5066,6 +5066,66 @@
           "section": "C",
           "evidence_type": "mentioned",
           "context": "- CTA: comment SUN for full 3D file + exact prompt; caption adds the",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhc4nBUJ1ny",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhc4nBUJ1ny",
+      "technique_id": "TECH-OT-001",
+      "technique_name": "Gesture & Edge Controls",
+      "matched_aliases": [
+        "gesture"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "gesture",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhc4nBUJ1ny",
+      "technique_id": "TECH-UX-007",
+      "technique_name": "Themed Toggle Switches",
+      "matched_aliases": [
+        "toggles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "toggles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
           "technologies": []
         }
       ],

@@ -6,13 +6,14 @@ Binary control rendered as a tiny themed world with a state-change story.
 - **Mechanism:** trigger: tap toggle → output: expressive on/off feedback
 - **Technologies (evidence-passage level only):** claude
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 3/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3}))
+- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 86 (best evidence demonstrated; 3/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4}))
 - **Status:** discovered
 - **Aliases:** toggle switch, toggle squash, themed toggle, toggle switches, toggles
 
-## Source reels (4)
+## Source reels (5)
 
 - [DfybnbITXu0](../../../reels/DfybnbITXu0/analysis.md)
 - [DgdYBSSPhPP](../../../reels/DgdYBSSPhPP/analysis.md)
 - [Dge0Yz6g7PZ](../../../reels/Dge0Yz6g7PZ/analysis.md)
 - [DhQghd8CJpE](../../../reels/DhQghd8CJpE/analysis.md)
+- [Dhc4nBUJ1ny](../../../reels/Dhc4nBUJ1ny/analysis.md)

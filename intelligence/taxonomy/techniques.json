@@ -5104,10 +5104,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/18 sources demonstrated, 2 mentioned-only; 13 source clusters (capped per source cluster); independence: 18 reels / 13 creators / 18 content families / 13 source clusters (capped per source cluster; states {'likely-related': 8, 'not-detected-as-related': 10})",
+      "confidence_reason": "best evidence demonstrated; 4/19 sources demonstrated, 2 mentioned-only; 14 source clusters (capped per source cluster); independence: 19 reels / 14 creators / 19 content families / 14 source clusters (capped per source cluster; states {'likely-related': 8, 'not-detected-as-related': 11})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 12,
+        "inferred": 13,
         "mentioned": 2,
         "unknown": 0
       },
@@ -5126,28 +5126,29 @@
         "DhXnZ0qgwlm",
         "DhYsjx5P5zY",
         "DhZwbMQxax0",
+        "Dhc4nBUJ1ny",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "Dhe3LcHRSDH",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 18,
-        "unique_creators": 13,
+        "unique_reels": 19,
+        "unique_creators": 14,
         "unknown_creator_reels": 0,
-        "unique_content_families": 18,
-        "source_clusters": 13,
+        "unique_content_families": 19,
+        "source_clusters": 14,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.28,
-        "creator_concentration": 0.28,
+        "repeated_content_share": 0.26,
+        "creator_concentration": 0.26,
         "independence_states": {
           "likely-related": 8,
-          "not-detected-as-related": 10
+          "not-detected-as-related": 11
         },
         "uncertainty_flags": [
           "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 18 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 19 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5476,6 +5477,24 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A 6×6 type-style specimen grid showing the same word (\"LOOK\") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhc4nBUJ1ny",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
               "technologies": []
             }
           ]
@@ -8649,10 +8668,10 @@
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 3})",
+      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 5,
+        "inferred": 6,
         "mentioned": 1,
         "unknown": 0
       },
@@ -8662,26 +8681,27 @@
         "DgsJZzqsIVx",
         "Dgtu1cRyLXi",
         "DhSZ8pizkZl",
+        "Dhc4nBUJ1ny",
         "Dhe3LcHRSDH",
         "Duv4RQZVtSo"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 6,
+        "unique_reels": 8,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 6,
+        "unique_content_families": 8,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.14,
-        "creator_concentration": 0.29,
+        "repeated_content_share": 0.12,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 4,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 7 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8815,6 +8835,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Metaphor must match the domain action, not just look cute: pull gesture maps to a real pull.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhc4nBUJ1ny",
+          "matched": [
+            "gesture"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "gesture",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
               "technologies": []
             }
           ]
@@ -9850,11 +9888,11 @@
       "complexity": "medium",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 88,
-      "confidence_reason": "best evidence demonstrated; 3/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3})",
+      "confidence": 86,
+      "confidence_reason": "best evidence demonstrated; 3/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 3,
-        "inferred": 1,
+        "inferred": 2,
         "mentioned": 0,
         "unknown": 0
       },
@@ -9862,20 +9900,21 @@
         "DfybnbITXu0",
         "DgdYBSSPhPP",
         "Dge0Yz6g7PZ",
-        "DhQghd8CJpE"
+        "DhQghd8CJpE",
+        "Dhc4nBUJ1ny"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -9990,6 +10029,24 @@
               "section": "visual",
               "evidence_type": "demonstrated",
               "context": "10 High Craft Transitions AI Won't Do Unless You Ask; 1) Toggle squash; 2) Hold to confirm — Hold to delete; 3) Magnetic button — Get started; 4) Tab pill glide — Day Week Month Year; 5) Skeleton handoff; 6) Button to progress — Upload; 7) Origin aware menu — Rename/Duplicate/Sha",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhc4nBUJ1ny",
+          "matched": [
+            "toggles"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "toggles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
               "technologies": []
             }
           ]

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-56 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+57 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg_fx46zGXO](../reels/Dg_fx46zGXO/)** — Origami pop-up cities: Claude + Artlist MCP + Omni Flash fold workflow · @aiwithchad · 2026-12-15
+  - Four cities (Tokyo, Paris, Rio, Cairo) as origami pop-up books: GPT Image 2 layered papercraft still via Claude + Artlist MCP, Omni Flash folds it flat and pops it back up; same fold prompt per city, return-to-original-scene anchor. Prompts gated behind comment ORIGAMI.
+  - Tags: origami, papercraft, pop-up-book, ai-video, claude, artlist-mcp, gpt-image-2, omni-flash, image-to-video, comment-gate
 - **[Dg7h7ablNUd](../reels/Dg7h7ablNUd/)** — 8 more paper animations: 16 look + motion prompts (Paper Studio + Codex) · @finetoon.ai · 2026-12-14
   - 10-slide carousel: eight paper characters (clockmaker to kraft frog), each with a look prompt and a motion prompt; pose-first, exploded parts sheet, assemble in Paper Studio. Prompts gated behind comment PAPER.
   - Tags: paper-animation, cut-paper, origami, prompt-library, look-prompt, motion-prompt, paper-studio, codex, character-animation, comment-gate

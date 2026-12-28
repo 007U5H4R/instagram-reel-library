@@ -1,0 +1,49 @@
+{
+  "reel_id": "rIWmppww07s",
+  "video_id": "rIWmppww07s",
+  "platform": "youtube",
+  "format": "shorts",
+  "source_url": "https://youtube.com/shorts/rIWmppww07s",
+  "title": "10 free GitHub repos that let Claude Code build AAA-style games",
+  "category": "ai-coding",
+  "summary": "Five named open-source game-dev repos for Claude Code (Jolt Physics, Terrain3D, Effekseer, Voxel Tools, Recast Navigation) plus five gated behind comment GAME.",
+  "tags": [
+    "claude-code",
+    "github-repos",
+    "gamedev",
+    "godot",
+    "jolt-physics",
+    "terrain3d",
+    "effekseer",
+    "voxel-tools",
+    "recast-navigation",
+    "open-source",
+    "comment-gate",
+    "ai-coding"
+  ],
+  "notes": "",
+  "creator_username": "soltaneyousfi",
+  "creator_name": "Soltane Yousfi",
+  "caption": "Summary (not verbatim): Claude Code can build AAA-style games with 10 free GitHub repos; point it at them and it stops writing the hard parts from scratch. Named: Jolt Physics (Horizon Forbidden West / Death Stranding 2 physics), Terrain3D (Godot 4 landscapes), Effekseer (particles for Unity/Unreal/Godot), Voxel Tools (diggable terrain, caves, tunnels), Recast Navigation (pathfinding and crowds). Five more for textures, animation, faster models, procedural terrain and a custom engine, all stated free and open source; follow @scalingwithsoltane. Hashtags: #claudecode #claude #gamedev #indiegame #godot #ai #vibecoding",
+  "published_at": "2026-12-07T00:00:00Z (upload_date 20261207 as returned by yt-dlp; timestamp 1796650242)",
+  "duration_seconds": 72,
+  "audio_info": null,
+  "metrics": {
+    "views": 109160,
+    "likes": 3968,
+    "comments": 621
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded); public page description; thumbnail inspected not committed",
+  "transcription_provider": "youtube-auto-captions en-orig (caption event timings grouped into sentences; Effexor normalized to Effekseer, Terrain 3D to Terrain3D per description)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-28T17:20:31+00:00",
+  "provenance": {
+    "description": "summarized, not stored verbatim beyond short quotes",
+    "extraction": "public YouTube Short; yt-dlp --skip-download metadata and en-orig auto-captions, 2026-12-28",
+    "frames": "none committed; visual observations from inspected thumbnail + description/narration, inferred beats labelled",
+    "transcript_timestamps": "caption event timings grouped into sentences, boundaries approximated to nearest caption event",
+    "gate": "five of ten repos withheld behind comment GAME; package records the five named repos and the five withheld categories only, nothing invented"
+  },
+  "schema_version": 1
+}

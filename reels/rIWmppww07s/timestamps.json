@@ -1,0 +1,79 @@
+{
+  "reel_id": "rIWmppww07s",
+  "video_id": "rIWmppww07s",
+  "platform": "youtube",
+  "duration_seconds": 72,
+  "transcript_segments": [
+    {
+      "start": 0,
+      "end": 5,
+      "speaker": "S1",
+      "text": "Claude Code can now build AAA-style games if you give it these 10 GitHub repos.",
+      "uncertain": false
+    },
+    {
+      "start": 5,
+      "end": 16,
+      "speaker": "S1",
+      "text": "The first is Jolt Physics. It's the same physics engine used in Horizon Forbidden West and Death Stranding 2, so everything in your game will collide and move like it would in real life.",
+      "uncertain": false
+    },
+    {
+      "start": 16,
+      "end": 26,
+      "speaker": "S1",
+      "text": "The second is Terrain3D, which builds massive landscapes in Godot, so you can sculpt mountains, paint the terrain, and add trees and grass however you like.",
+      "uncertain": false
+    },
+    {
+      "start": 26,
+      "end": 36,
+      "speaker": "S1",
+      "text": "The third is Effekseer for particle effects. This will give you explosions, magic spells, and even combat effects right inside of your engine.",
+      "uncertain": false
+    },
+    {
+      "start": 36,
+      "end": 46,
+      "speaker": "S1",
+      "text": "The fourth is Voxel Tools for Godot. It lets you build worlds that players can dig through and destroy, with caves, tunnels, and terrain that loads as they explore.",
+      "uncertain": false
+    },
+    {
+      "start": 46,
+      "end": 57,
+      "speaker": "S1",
+      "text": "And finally, there's Recast Navigation, which helps your enemies and NPCs find their way around your levels. It can even simulate whole crowds that avoid bumping into each other.",
+      "uncertain": false
+    },
+    {
+      "start": 57,
+      "end": 67,
+      "speaker": "S1",
+      "text": "The other five will cover textures, character animation, faster 3D models, procedural terrain, and even building a custom engine.",
+      "uncertain": false
+    },
+    {
+      "start": 67,
+      "end": 72,
+      "speaker": "S1",
+      "text": "So if you want all 10 for yourself, just comment game below and I'll send them to you.",
+      "uncertain": false
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "thumbnail",
+      "observation": "Cream vertical layout: 'AAA-style games / 10 GitHub repos' title, gameplay inset of a twig-and-bone creature in a tropical scene labelled REPO 3 with progress segments, 'build AAA-style' highlighted caption, presenter in sage-green blazer below."
+    },
+    {
+      "timestamp": "~00:05-00:57 (inferred)",
+      "observation": "Five repos presented in narration order (Jolt Physics, Terrain3D, Effekseer, Voxel Tools, Recast Navigation), presumably with demo insets and REPO n progress indicator; inferred from narration/thumbnail, not frame-inspected."
+    },
+    {
+      "timestamp": "~00:57-01:12 (inferred)",
+      "observation": "Tease of five withheld categories and comment-GAME CTA."
+    }
+  ]
+}

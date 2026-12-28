@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-13 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+14 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[rIWmppww07s](../reels/rIWmppww07s/)** — 10 free GitHub repos that let Claude Code build AAA-style games · @soltaneyousfi · 2026-12-07
+  - Five named open-source game-dev repos for Claude Code (Jolt Physics, Terrain3D, Effekseer, Voxel Tools, Recast Navigation) plus five gated behind comment GAME.
+  - Tags: claude-code, github-repos, gamedev, godot, jolt-physics, terrain3d, effekseer, voxel-tools, recast-navigation, open-source, comment-gate, ai-coding
 - **[DhYsjx5P5zY](../reels/DhYsjx5P5zY/)** — Explainer Video: Claude Code writes animation as code, 132 styles · @thinkingsolo · 2026-12-25
   - Explainer Video skill for Claude Code: pick one of 132 claimed channel styles plus a topic, get a finished code-drawn explainer with voice/captions/sound and zero hand-animated frames.
   - Tags: explainer-video, claude-code, animation-as-code, motion-graphics, three-js, canvas, skills, comment-gate

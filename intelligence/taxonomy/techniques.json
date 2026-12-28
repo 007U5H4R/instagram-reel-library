@@ -5057,10 +5057,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/17 sources demonstrated, 2 mentioned-only; 13 source clusters (capped per source cluster); independence: 17 reels / 13 creators / 17 content families / 13 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 10})",
+      "confidence_reason": "best evidence demonstrated; 4/18 sources demonstrated, 2 mentioned-only; 13 source clusters (capped per source cluster); independence: 18 reels / 13 creators / 18 content families / 13 source clusters (capped per source cluster; states {'likely-related': 8, 'not-detected-as-related': 10})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 11,
+        "inferred": 12,
         "mentioned": 2,
         "unknown": 0
       },
@@ -5081,25 +5081,26 @@
         "DhZwbMQxax0",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
+        "Dhe3LcHRSDH",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 17,
+        "unique_reels": 18,
         "unique_creators": 13,
         "unknown_creator_reels": 0,
-        "unique_content_families": 17,
+        "unique_content_families": 18,
         "source_clusters": 13,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.24,
-        "creator_concentration": 0.24,
+        "repeated_content_share": 0.28,
+        "creator_concentration": 0.28,
         "independence_states": {
-          "likely-related": 7,
+          "likely-related": 8,
           "not-detected-as-related": 10
         },
         "uncertainty_flags": [
-          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 17 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 18 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5464,6 +5465,24 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A no-dialogue screen-recorded showcase posted by creative developer @builtbyzeroth (Calvin Moses), presenting 36 ways to animate a changing numeric value in a numbered 6x6 specimen grid (on-screen credit: \"NUMBER MOTION SPECIMEN / VOL.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhe3LcHRSDH",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "inferred",
+              "context": "36 ways to press a button: micro-interaction specimen grid.",
               "technologies": []
             }
           ]
@@ -6525,10 +6544,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/53 sources demonstrated, 25 mentioned-only; 44 source clusters (capped per source cluster); independence: 53 reels / 44 creators / 53 content families / 44 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 34})",
+      "confidence_reason": "best evidence demonstrated; 5/54 sources demonstrated, 25 mentioned-only; 44 source clusters (capped per source cluster); independence: 54 reels / 44 creators / 54 content families / 44 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 34})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 23,
+        "inferred": 24,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6576,6 +6595,7 @@
         "Dhc2RgeoZrY",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
+        "Dhe3LcHRSDH",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "PQucl9LBAQ8",
@@ -6588,22 +6608,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 53,
+        "unique_reels": 54,
         "unique_creators": 44,
         "unknown_creator_reels": 0,
-        "unique_content_families": 53,
+        "unique_content_families": 54,
         "source_clusters": 44,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.17,
-        "creator_concentration": 0.06,
+        "repeated_content_share": 0.19,
+        "creator_concentration": 0.07,
         "independence_states": {
-          "likely-related": 19,
+          "likely-related": 20,
           "not-detected-as-related": 34
         },
         "uncertainty_flags": [
-          "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "20 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 3 of 53 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 54 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7580,6 +7600,42 @@
           ]
         },
         {
+          "reel_id": "Dhe3LcHRSDH",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is comment-gated (\"BUTTON\") with a save-for-later prompt;",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "the named 36-item list is itself the lead magnet's table of contents.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is comment-gated (\"BUTTON\") with a save-for-later prompt;",
+              "technologies": []
+            }
+          ]
+        },
+        {
           "reel_id": "GtUjxhVbmro",
           "matched": [
             "__comment_gate__"
@@ -8456,12 +8512,12 @@
       "complexity": "medium",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 6 reels / 5 creators / 6 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
+      "confidence": 81,
+      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 5,
-        "mentioned": 0,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
@@ -8470,25 +8526,26 @@
         "DgsJZzqsIVx",
         "Dgtu1cRyLXi",
         "DhSZ8pizkZl",
+        "Dhe3LcHRSDH",
         "Duv4RQZVtSo"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 5,
+        "unique_reels": 7,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 5,
+        "unique_content_families": 7,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.17,
-        "creator_concentration": 0.33,
+        "repeated_content_share": 0.14,
+        "creator_concentration": 0.29,
         "independence_states": {
-          "likely-related": 3,
+          "likely-related": 4,
           "not-detected-as-related": 3
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 6 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 7 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8622,6 +8679,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Metaphor must match the domain action, not just look cute: pull gesture maps to a real pull.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhe3LcHRSDH",
+          "matched": [
+            "shake"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "shake",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "hold-to-confirm, error shake, confetti, day/night, search expand).",
               "technologies": []
             }
           ]
@@ -9804,10 +9879,10 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 88,
-      "confidence_reason": "best evidence demonstrated; 5/7 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 1})",
+      "confidence": 89,
+      "confidence_reason": "best evidence demonstrated; 6/8 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 5,
+        "demonstrated": 6,
         "inferred": 2,
         "mentioned": 0,
         "unknown": 0
@@ -9818,25 +9893,27 @@
         "DgiB6tJs5LE",
         "Dgq1SwyiTUR",
         "DhUj0QZx38l",
+        "Dhe3LcHRSDH",
         "H98apzTjz9U",
         "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 7,
+        "unique_reels": 8,
         "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
+        "unique_content_families": 8,
         "source_clusters": 7,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 0.14,
+        "repeated_content_share": 0.12,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 6,
+          "likely-related": 7,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "6 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)"
+          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)",
+          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -9979,6 +10056,24 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhe3LcHRSDH",
+          "matched": [
+            "gooey"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "gooey",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "04 / @AWEO_IO', 'one button, 36 reactions', 'Press Down', 'Ripple', 'Jelly', 'Magnetic', '3D Tilt', 'Echo Ring', 'Fill Sweep', 'Border Draw', 'Shine', 'Pixel Fill', 'Spotlight', 'Liquid Fill', 'Text Roll', 'Arrow Slide', 'Flip', 'Peel', 'Tooltip', 'Gooey Split', 'Load to Check', ",
               "technologies": []
             }
           ]

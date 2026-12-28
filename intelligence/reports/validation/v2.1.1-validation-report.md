@@ -1,11 +1,11 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 116/116
+- Indexed/processed reels: 117/117
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 305
+- Raw extractions: 309
 - Techniques: 70 (70 with evidence)
-- Patterns: 14 {'emerging': 3, 'recurring': 9, 'strong': 2}; pending review: 35
+- Patterns: 14 {'emerging': 3, 'recurring': 9, 'strong': 2}; pending review: 36
 
 ## Hard failures (0)
 
@@ -27,14 +27,14 @@
 - PATTERN-AG-001 Agents With Real Tools: dominant share 0.89
 - PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92
-- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.85
+- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.86
 - PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.8
 - PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.96
-- PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.78
-- PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.89
+- PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8
+- PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.9
 - reels with zero techniques: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
 
-## Human review items (47)
+## Human review items (48)
 
 - reel DhXnvnPBoR1: incomplete source
 - reel DfoKAmLO2Oj: incomplete source
@@ -54,6 +54,7 @@
 - pattern pending: Speculative Pattern: Desktop Companions Everywhere — fewer than two supporting techniques; zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged, not published, not deleted
 - pattern pending: Character as Guide & Companion — review-accepted in v2 but fails v2.1 core-evidence gate: zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged
 - pattern pending: Preview Before Commitment — review-accepted in v2 but fails v2.1 core-evidence gate: zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged
+- pattern pending: Gesture & Edge Controls + Physics-Based UI Motion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Procedural Texture & Geometry Generation + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Skill Files as Reusable Workflows + Reference-Frame Style Extraction + Sound Design for Motion Graphics — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
@@ -65,6 +66,7 @@
 - pattern pending: Human-in-the-Loop Approval Gates + Code-Rendered Animation (No Video Model) + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: GPU Particle Systems + Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- pattern pending: GPU Particle Systems + Exploded Teardown View + Gesture & Edge Controls — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Volumetric Lighting & Atmosphere + Named-Technique Prompting — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Volumetric Lighting & Atmosphere + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
@@ -80,7 +82,6 @@
 - pattern pending: Themed Toggle Switches + Physics-Based UI Motion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Skill Files as Reusable Workflows + Code-Rendered Animation (No Video Model) + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Style-Menu Specimen Grids + Animated Loading States + Animated Number Counters — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
-- pattern pending: GPU Particle Systems + Exploded Teardown View + Magnetic Cursor Interaction — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Volumetric Lighting & Atmosphere + GPU Particle Systems — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Human-in-the-Loop Approval Gates + Storyboard-First Video Production — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 

@@ -1,5 +1,5 @@
 {
-  "count": 305,
+  "count": 309,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5176,6 +5176,104 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhe3LcHRSDH",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "inferred",
+          "context": "36 ways to press a button: micro-interaction specimen grid.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhe3LcHRSDH",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is comment-gated (\"BUTTON\") with a save-for-later prompt;",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "the named 36-item list is itself the lead magnet's table of contents.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is comment-gated (\"BUTTON\") with a save-for-later prompt;",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhe3LcHRSDH",
+      "technique_id": "TECH-OT-001",
+      "technique_name": "Gesture & Edge Controls",
+      "matched_aliases": [
+        "shake"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "shake",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "hold-to-confirm, error shake, confetti, day/night, search expand).",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhe3LcHRSDH",
+      "technique_id": "TECH-UX-008",
+      "technique_name": "Physics-Based UI Motion",
+      "matched_aliases": [
+        "gooey"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "gooey",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "04 / @AWEO_IO', 'one button, 36 reactions', 'Press Down', 'Ripple', 'Jelly', 'Magnetic', '3D Tilt', 'Echo Ring', 'Fill Sweep', 'Border Draw', 'Shine', 'Pixel Fill', 'Spotlight', 'Liquid Fill', 'Text Roll', 'Arrow Slide', 'Flip', 'Peel', 'Tooltip', 'Gooey Split', 'Load to Check', ",
           "technologies": []
         }
       ],

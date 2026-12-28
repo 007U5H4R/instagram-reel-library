@@ -3,8 +3,8 @@
 The cursor/pointer is treated as a designed feedback surface, not a default arrow.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 54 · **Evidence:** demonstrated (core-evidenced)
-- **Recurrence:** 9 reels / 9 creators / 9 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.78
-- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.78.
+- **Recurrence:** 10 reels / 9 creators / 9 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.8
+- **Discovery:** existing-pattern-matching: 3 techniques, 10 reels / 9 creators / 9 source clusters, 2 core reels, dominant share 0.8.
 
 ## Proof — shared mechanism
 
@@ -46,6 +46,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Dgq1
 - [Dgq1SwyiTUR](../../../reels/Dgq1SwyiTUR/analysis.md)
 - [DhQghd8CJpE](../../../reels/DhQghd8CJpE/analysis.md)
 - [DhUj0QZx38l](../../../reels/DhUj0QZx38l/analysis.md)
+- [Dhe3LcHRSDH](../../../reels/Dhe3LcHRSDH/analysis.md)
 - [H98apzTjz9U](../../../reels/H98apzTjz9U/analysis.md)
 - [PQucl9LBAQ8](../../../reels/PQucl9LBAQ8/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)

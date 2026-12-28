@@ -6723,16 +6723,17 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/61 sources demonstrated, 25 mentioned-only; 50 source clusters (capped per source cluster); independence: 61 reels / 50 creators / 61 content families / 50 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 39})",
+      "confidence_reason": "best evidence demonstrated; 5/62 sources demonstrated, 25 mentioned-only; 51 source clusters (capped per source cluster); independence: 62 reels / 51 creators / 62 content families / 51 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 40})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 31,
+        "inferred": 32,
         "mentioned": 25,
         "unknown": 0
       },
       "source_reels": [
         "2OCR_Cxlq_4",
         "4IYe3bZytgs",
+        "De1g24PjT0-",
         "Df3BsGshhwq",
         "DfFGLzcon-T",
         "DfLKZF7usQe",
@@ -6794,22 +6795,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 61,
-        "unique_creators": 50,
+        "unique_reels": 62,
+        "unique_creators": 51,
         "unknown_creator_reels": 0,
-        "unique_content_families": 61,
-        "source_clusters": 50,
+        "unique_content_families": 62,
+        "source_clusters": 51,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.18,
-        "creator_concentration": 0.07,
+        "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 22,
-          "not-detected-as-related": 39
+          "not-detected-as-related": 40
         },
         "uncertainty_flags": [
           "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 61 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 62 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6854,6 +6855,42 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "Hook (0-3s), then ~7s per plugin in order Astryx, Hallmark, 21st.dev, Hairline, Unslop, pinned-comment CTA (38-41s).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "De1g24PjT0-",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"ART\") for more AI design styles; the 20 labels are the free preview, the extended set/prompts are gated.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"ART\") for more AI design styles; the 20 labels are the free preview, the extended set/prompts are gated.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"ART\") for more AI design styles; the 20 labels are the free preview, the extended set/prompts are gated.",
               "technologies": []
             }
           ]
@@ -11032,33 +11069,34 @@
       "complexity": "low",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/5 sources demonstrated, 1 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 2})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 3,
+        "inferred": 4,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
+        "De1g24PjT0-",
         "Dg2GAkOh_MM",
         "DgC6ruhT2NZ",
         "DgiB6tJs5LE",
         "DhDBLu5SsVq"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 3,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
           "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -11086,6 +11124,24 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "Intro (0-22s), how it works (22s-1:41), style library (1:41-2:28), example 1 AI agents + Sonnet comparison (2:28-3:42), example 2 liquid glass + vertical flat-vector (3:42-5:20), example 3 voiceover (5:20-7:45), conclusion (7:45-end) - per description timestamps.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "De1g24PjT0-",
+          "matched": [
+            "glassmorphism"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "glassmorphism",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A Reel by @sebintel (Seb Intel), \"Graphic Design Styles\": 20 named graphic-design styles shown one at a time as numbered poster specimens — Minimalism, Maximalism, Futuristic, Vector Art, Collage Art, Retro, Cyberpunk, Pop Art, Glassmorphism, Clay Style, Pixel Art, Editorial, Y2K",
               "technologies": []
             }
           ]

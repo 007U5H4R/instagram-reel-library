@@ -2480,6 +2480,7 @@
         "0phrAAtpfiY",
         "2OCR_Cxlq_4",
         "4IYe3bZytgs",
+        "De1g24PjT0-",
         "Df3BsGshhwq",
         "DfFGLzcon-T",
         "DfLKZF7usQe",
@@ -2548,22 +2549,22 @@
       ],
       "dominant_share": 0.97,
       "independence": {
-        "unique_reels": 63,
-        "unique_creators": 52,
+        "unique_reels": 64,
+        "unique_creators": 53,
         "unknown_creator_reels": 0,
-        "unique_content_families": 63,
-        "source_clusters": 52,
+        "unique_content_families": 64,
+        "source_clusters": 53,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.17,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 23,
-          "not-detected-as-related": 40
+          "not-detected-as-related": 41
         },
         "uncertainty_flags": [
           "23 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 63 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 64 reels, counted once per source cluster"
         ]
       },
       "core_source_clusters": 3,
@@ -2730,22 +2731,22 @@
       "status": "recurring",
       "evidence_maturity": "recurring",
       "recurrence": {
-        "unique_reels": 63,
-        "unique_creators": 52,
+        "unique_reels": 64,
+        "unique_creators": 53,
         "unknown_creator_reels": 0,
-        "unique_content_families": 63,
-        "source_clusters": 52,
+        "unique_content_families": 64,
+        "source_clusters": 53,
         "core_reels": 3,
         "core_source_clusters": 3,
         "core_content_families": 3,
         "independence_states": {
           "likely-related": 23,
-          "not-detected-as-related": 40
+          "not-detected-as-related": 41
         },
         "uncertainty_flags": [
           "23 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 63 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 64 reels, counted once per source cluster"
         ],
         "maturity_caps": [
           "capped at recurring: dominant share >0.90 (single-technique dominance)"
@@ -2754,7 +2755,7 @@
       "review_state": "published",
       "evidence_status": "core-evidenced",
       "discovery_method": "existing-pattern-matching",
-      "discovery_rationale": "existing-pattern-matching: 2 techniques, 63 reels / 52 creators / 52 source clusters, 3 core reels, dominant share 0.97."
+      "discovery_rationale": "existing-pattern-matching: 2 techniques, 64 reels / 53 creators / 53 source clusters, 3 core reels, dominant share 0.97."
     },
     {
       "id": "PATTERN-UX-001",
@@ -4112,7 +4113,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -4182,7 +4183,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -4234,7 +4235,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 5.52,
+            "lift": 5.57,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -4301,7 +4302,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -4350,7 +4351,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -4400,7 +4401,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.143,
             "same_domain": true
@@ -4412,7 +4413,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -4424,7 +4425,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.174,
             "same_domain": true
@@ -4477,7 +4478,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -4527,7 +4528,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -4577,7 +4578,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -4647,7 +4648,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 12.7,
+            "lift": 12.8,
             "containment": 1.0,
             "semantic_similarity": 0.062,
             "same_domain": false
@@ -4701,7 +4702,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -4759,7 +4760,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -4771,7 +4772,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -4783,7 +4784,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -4795,7 +4796,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -4807,7 +4808,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -4819,7 +4820,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -4831,7 +4832,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -4843,7 +4844,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -4855,7 +4856,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -4867,7 +4868,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -4879,7 +4880,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -4891,7 +4892,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -4903,7 +4904,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -4915,7 +4916,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.074,
             "same_domain": true
@@ -4927,7 +4928,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -4980,7 +4981,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -5037,7 +5038,7 @@
             ],
             "co_occurrence": 6,
             "jaccard": 0.231,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -5111,7 +5112,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -5169,7 +5170,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -5181,7 +5182,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -5193,7 +5194,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -5205,7 +5206,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5217,7 +5218,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5229,7 +5230,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -5241,7 +5242,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -5253,7 +5254,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -5265,7 +5266,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -5277,7 +5278,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -5289,7 +5290,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -5301,7 +5302,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -5313,7 +5314,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -5325,7 +5326,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -5337,7 +5338,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -5390,7 +5391,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -5441,7 +5442,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5494,7 +5495,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -5563,7 +5564,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -5626,7 +5627,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 9.07,
+            "lift": 9.14,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -5638,7 +5639,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 18.14,
+            "lift": 18.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -5650,7 +5651,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 6.8,
+            "lift": 6.86,
             "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -5662,7 +5663,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -5674,7 +5675,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 7.94,
+            "lift": 8.0,
             "containment": 0.5,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -5686,7 +5687,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 15.88,
+            "lift": 16.0,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -5745,7 +5746,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -5797,7 +5798,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 1.0,
             "semantic_similarity": 0.1,
             "same_domain": false
@@ -5865,7 +5866,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -5916,7 +5917,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -5975,7 +5976,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6213,7 +6214,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.143,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.25,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6261,7 +6262,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 23.81,
+            "lift": 24.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -6317,7 +6318,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -6329,7 +6330,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -6341,7 +6342,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 14.11,
+            "lift": 14.22,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -6353,7 +6354,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -6365,7 +6366,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -6377,7 +6378,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -6389,7 +6390,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -6401,7 +6402,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -6413,7 +6414,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -6425,7 +6426,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -6437,7 +6438,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -6449,7 +6450,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -6461,7 +6462,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -6473,7 +6474,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -6485,7 +6486,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -6563,7 +6564,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -6575,7 +6576,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.143,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -6625,7 +6626,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.88,
+            "lift": 16.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6683,7 +6684,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -6695,7 +6696,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 12.1,
+            "lift": 12.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -6779,7 +6780,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -6791,7 +6792,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 5.52,
+            "lift": 5.57,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -6803,7 +6804,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -6815,7 +6816,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -6827,7 +6828,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.12,
-            "lift": 3.31,
+            "lift": 3.34,
             "containment": 0.6,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -6883,7 +6884,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -6895,7 +6896,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -6907,7 +6908,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.143,
             "same_domain": true
@@ -6919,7 +6920,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 14.11,
+            "lift": 14.22,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -6931,7 +6932,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -6943,7 +6944,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -6955,7 +6956,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -6967,7 +6968,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -6979,7 +6980,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -6991,7 +6992,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -7076,7 +7077,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -7088,7 +7089,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7100,7 +7101,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -7112,7 +7113,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7124,7 +7125,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7136,7 +7137,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 3.68,
+            "lift": 3.71,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7148,7 +7149,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -7160,7 +7161,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7172,7 +7173,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -7184,7 +7185,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7196,7 +7197,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 7.06,
+            "lift": 7.11,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -7270,7 +7271,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7282,7 +7283,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -7294,7 +7295,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7306,7 +7307,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -7318,7 +7319,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.103,
             "same_domain": false
@@ -7330,7 +7331,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -7342,7 +7343,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7354,7 +7355,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -7366,7 +7367,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -7378,7 +7379,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.214,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.6,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -7472,7 +7473,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -7484,7 +7485,7 @@
             ],
             "co_occurrence": 6,
             "jaccard": 0.231,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7496,7 +7497,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -7508,7 +7509,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.103,
             "same_domain": false
@@ -7520,7 +7521,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -7532,7 +7533,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -7615,7 +7616,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -7627,7 +7628,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -7639,7 +7640,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7651,7 +7652,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7663,7 +7664,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 3.68,
+            "lift": 3.71,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7675,7 +7676,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -7687,7 +7688,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7699,7 +7700,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 7.06,
+            "lift": 7.11,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -7773,7 +7774,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 5.18,
+            "lift": 5.22,
             "containment": 0.29,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -7785,7 +7786,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 9.07,
+            "lift": 9.14,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7797,7 +7798,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 18.14,
+            "lift": 18.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7809,7 +7810,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -7858,7 +7859,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 19.05,
+            "lift": 19.2,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -7907,7 +7908,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 19.05,
+            "lift": 19.2,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -7958,7 +7959,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8027,7 +8028,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8039,7 +8040,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -8051,7 +8052,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8063,7 +8064,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -8075,7 +8076,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8087,7 +8088,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -8099,7 +8100,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -8111,7 +8112,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.143,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8123,7 +8124,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.214,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.6,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -8201,7 +8202,7 @@
             ],
             "co_occurrence": 6,
             "jaccard": 0.231,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8213,7 +8214,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.08,
-            "lift": 3.53,
+            "lift": 3.56,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8225,7 +8226,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 1.0,
             "semantic_similarity": 0.1,
             "same_domain": false
@@ -8276,7 +8277,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8324,7 +8325,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 23.81,
+            "lift": 24.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8386,7 +8387,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8398,7 +8399,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -8410,7 +8411,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8422,7 +8423,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -8434,7 +8435,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8446,7 +8447,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -8496,7 +8497,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.88,
+            "lift": 16.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8560,7 +8561,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 5.18,
+            "lift": 5.22,
             "containment": 0.29,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -8572,7 +8573,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 6.8,
+            "lift": 6.86,
             "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -8584,7 +8585,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8596,7 +8597,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8608,7 +8609,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8620,7 +8621,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 7.94,
+            "lift": 8.0,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8675,7 +8676,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -8687,7 +8688,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -8699,7 +8700,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 14.11,
+            "lift": 14.22,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -8711,7 +8712,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -8723,7 +8724,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -8735,7 +8736,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -8747,7 +8748,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -8759,7 +8760,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -8771,7 +8772,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -8783,7 +8784,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -8795,7 +8796,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -8807,7 +8808,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -8819,7 +8820,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -8831,7 +8832,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -8884,7 +8885,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -8973,7 +8974,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.12,
-            "lift": 3.31,
+            "lift": 3.34,
             "containment": 0.6,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -8985,7 +8986,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -8997,7 +8998,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.103,
             "same_domain": false
@@ -9009,7 +9010,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -9021,7 +9022,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -9033,7 +9034,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.214,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.6,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -9106,7 +9107,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.08,
-            "lift": 3.53,
+            "lift": 3.56,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9118,7 +9119,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 12.1,
+            "lift": 12.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -9196,7 +9197,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -9208,7 +9209,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.05,
+            "lift": 6.1,
             "containment": 0.33,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -9220,7 +9221,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 7.26,
+            "lift": 7.31,
             "containment": 0.4,
             "semantic_similarity": 0.034,
             "same_domain": true
@@ -9232,7 +9233,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 5.18,
+            "lift": 5.22,
             "containment": 0.29,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -9244,7 +9245,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -9256,7 +9257,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 9.07,
+            "lift": 9.14,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9306,7 +9307,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -9346,7 +9347,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.143,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.25,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9404,7 +9405,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 23.81,
+            "lift": 24.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -9454,7 +9455,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -9524,7 +9525,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -9576,7 +9577,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 5.52,
+            "lift": 5.57,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -9643,7 +9644,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -9692,7 +9693,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -9742,7 +9743,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.143,
             "same_domain": true
@@ -9754,7 +9755,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -9766,7 +9767,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.174,
             "same_domain": true
@@ -9827,7 +9828,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -9839,7 +9840,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -9851,7 +9852,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 14.11,
+            "lift": 14.22,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -9863,7 +9864,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -9875,7 +9876,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -9887,7 +9888,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -9899,7 +9900,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -9911,7 +9912,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -9923,7 +9924,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -9935,7 +9936,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -9947,7 +9948,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -9959,7 +9960,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -9971,7 +9972,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -9983,7 +9984,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -9995,7 +9996,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -10051,7 +10052,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -10063,7 +10064,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.143,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -10142,7 +10143,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -10192,7 +10193,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.88,
+            "lift": 16.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10244,7 +10245,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 6.8,
+            "lift": 6.86,
             "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -10303,7 +10304,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -10315,7 +10316,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 12.1,
+            "lift": 12.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -10374,7 +10375,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -10431,7 +10432,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -10443,7 +10444,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.087,
-            "lift": 5.52,
+            "lift": 5.57,
             "containment": 1.0,
             "semantic_similarity": 0.031,
             "same_domain": true
@@ -10455,7 +10456,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -10467,7 +10468,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -10479,7 +10480,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.12,
-            "lift": 3.31,
+            "lift": 3.34,
             "containment": 0.6,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10562,7 +10563,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.115,
             "same_domain": false
@@ -10639,7 +10640,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -10651,7 +10652,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -10663,7 +10664,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.143,
             "same_domain": true
@@ -10675,7 +10676,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 14.11,
+            "lift": 14.22,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -10687,7 +10688,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -10699,7 +10700,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -10711,7 +10712,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -10723,7 +10724,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -10735,7 +10736,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -10747,7 +10748,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -10809,7 +10810,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -10821,7 +10822,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10833,7 +10834,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -10845,7 +10846,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10857,7 +10858,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10869,7 +10870,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 3.68,
+            "lift": 3.71,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10881,7 +10882,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -10893,7 +10894,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -10905,7 +10906,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -10917,7 +10918,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -10929,7 +10930,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 7.06,
+            "lift": 7.11,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -11012,7 +11013,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.214,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.6,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -11079,7 +11080,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11091,7 +11092,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -11103,7 +11104,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11115,7 +11116,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -11127,7 +11128,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.103,
             "same_domain": false
@@ -11139,7 +11140,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -11151,7 +11152,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11163,7 +11164,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -11175,7 +11176,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -11187,7 +11188,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.214,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.6,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -11267,7 +11268,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -11279,7 +11280,7 @@
             ],
             "co_occurrence": 6,
             "jaccard": 0.231,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11291,7 +11292,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -11303,7 +11304,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.103,
             "same_domain": false
@@ -11315,7 +11316,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.069,
             "same_domain": false
@@ -11327,7 +11328,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -11425,7 +11426,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.167,
-            "lift": 4.42,
+            "lift": 4.45,
             "containment": 0.8,
             "semantic_similarity": 0.033,
             "same_domain": false
@@ -11437,7 +11438,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -11449,7 +11450,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11461,7 +11462,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11473,7 +11474,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 3.68,
+            "lift": 3.71,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11485,7 +11486,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -11497,7 +11498,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11509,7 +11510,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 7.06,
+            "lift": 7.11,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -11592,7 +11593,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 12.7,
+            "lift": 12.8,
             "containment": 1.0,
             "semantic_similarity": 0.062,
             "same_domain": false
@@ -11654,7 +11655,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 5.18,
+            "lift": 5.22,
             "containment": 0.29,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -11666,7 +11667,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 9.07,
+            "lift": 9.14,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11678,7 +11679,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 18.14,
+            "lift": 18.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11690,7 +11691,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -11762,7 +11763,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -11811,7 +11812,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 19.05,
+            "lift": 19.2,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -11862,7 +11863,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 19.05,
+            "lift": 19.2,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -11922,7 +11923,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -11934,7 +11935,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -11946,7 +11947,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -11958,7 +11959,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -11970,7 +11971,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -11982,7 +11983,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -11994,7 +11995,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -12006,7 +12007,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -12018,7 +12019,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12030,7 +12031,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -12042,7 +12043,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -12054,7 +12055,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -12066,7 +12067,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -12078,7 +12079,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.074,
             "same_domain": true
@@ -12090,7 +12091,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -12143,7 +12144,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12196,7 +12197,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12261,7 +12262,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12273,7 +12274,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -12285,7 +12286,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12297,7 +12298,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -12309,7 +12310,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12321,7 +12322,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -12333,7 +12334,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -12345,7 +12346,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.143,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12357,7 +12358,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.214,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.6,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -12428,7 +12429,7 @@
             ],
             "co_occurrence": 6,
             "jaccard": 0.231,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12440,7 +12441,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.08,
-            "lift": 3.53,
+            "lift": 3.56,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12452,7 +12453,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 1.0,
             "semantic_similarity": 0.1,
             "same_domain": false
@@ -12530,7 +12531,7 @@
             ],
             "co_occurrence": 6,
             "jaccard": 0.231,
-            "lift": 3.97,
+            "lift": 4.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12604,7 +12605,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12657,7 +12658,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 23.81,
+            "lift": 24.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12707,7 +12708,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -12761,7 +12762,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12773,7 +12774,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -12785,7 +12786,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -12797,7 +12798,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 16.93,
+            "lift": 17.07,
             "containment": 0.67,
             "semantic_similarity": 0.036,
             "same_domain": true
@@ -12809,7 +12810,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 10.58,
+            "lift": 10.67,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -12821,7 +12822,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -12891,7 +12892,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -12903,7 +12904,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -12915,7 +12916,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -12927,7 +12928,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -12939,7 +12940,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -12951,7 +12952,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -12963,7 +12964,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -12975,7 +12976,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -12987,7 +12988,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -12999,7 +13000,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -13011,7 +13012,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -13023,7 +13024,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -13035,7 +13036,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -13047,7 +13048,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -13059,7 +13060,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.6,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.13,
             "same_domain": true
@@ -13112,7 +13113,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.8,
-            "lift": 25.4,
+            "lift": 25.6,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -13163,7 +13164,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -13216,7 +13217,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.125,
-            "lift": 4.14,
+            "lift": 4.17,
             "containment": 0.75,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -13285,7 +13286,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.88,
+            "lift": 16.0,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -13337,7 +13338,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -13400,7 +13401,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 5.18,
+            "lift": 5.22,
             "containment": 0.29,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -13412,7 +13413,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 6.8,
+            "lift": 6.86,
             "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -13424,7 +13425,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -13436,7 +13437,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -13448,7 +13449,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.375,
-            "lift": 13.61,
+            "lift": 13.71,
             "containment": 0.75,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -13460,7 +13461,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 7.94,
+            "lift": 8.0,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -13528,7 +13529,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 9.07,
+            "lift": 9.14,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -13540,7 +13541,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 18.14,
+            "lift": 18.29,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -13552,7 +13553,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.25,
-            "lift": 6.8,
+            "lift": 6.86,
             "containment": 0.43,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -13564,7 +13565,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.067,
             "same_domain": true
@@ -13576,7 +13577,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 7.94,
+            "lift": 8.0,
             "containment": 0.5,
             "semantic_similarity": 0.037,
             "same_domain": true
@@ -13588,7 +13589,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 15.88,
+            "lift": 16.0,
             "containment": 1.0,
             "semantic_similarity": 0.03,
             "same_domain": true
@@ -13647,7 +13648,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -13706,7 +13707,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.667,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.088,
             "same_domain": true
@@ -13718,7 +13719,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.071,
             "same_domain": true
@@ -13730,7 +13731,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.286,
-            "lift": 14.11,
+            "lift": 14.22,
             "containment": 0.67,
             "semantic_similarity": 0.111,
             "same_domain": true
@@ -13742,7 +13743,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.333,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.103,
             "same_domain": true
@@ -13754,7 +13755,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -13766,7 +13767,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -13778,7 +13779,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.4,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 0.67,
             "semantic_similarity": 0.033,
             "same_domain": true
@@ -13790,7 +13791,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.065,
             "same_domain": true
@@ -13802,7 +13803,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -13814,7 +13815,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.091,
             "same_domain": true
@@ -13826,7 +13827,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.083,
             "same_domain": true
@@ -13838,7 +13839,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 1.0,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.087,
             "same_domain": true
@@ -13850,7 +13851,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.5,
-            "lift": 28.22,
+            "lift": 28.44,
             "containment": 0.67,
             "semantic_similarity": 0.136,
             "same_domain": true
@@ -13862,7 +13863,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.667,
-            "lift": 42.33,
+            "lift": 42.67,
             "containment": 1.0,
             "semantic_similarity": 0.08,
             "same_domain": true
@@ -13916,7 +13917,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.083,
-            "lift": 5.29,
+            "lift": 5.33,
             "containment": 1.0,
             "semantic_similarity": 0.1,
             "same_domain": false
@@ -13984,7 +13985,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.5,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -14035,7 +14036,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -14094,7 +14095,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.0,
             "same_domain": true
@@ -14155,7 +14156,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.12,
-            "lift": 3.31,
+            "lift": 3.34,
             "containment": 0.6,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -14167,7 +14168,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.032,
             "same_domain": true
@@ -14179,7 +14180,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.4,
             "semantic_similarity": 0.103,
             "same_domain": false
@@ -14191,7 +14192,7 @@
             ],
             "co_occurrence": 4,
             "jaccard": 0.308,
-            "lift": 8.47,
+            "lift": 8.53,
             "containment": 0.8,
             "semantic_similarity": 0.061,
             "same_domain": true
@@ -14203,7 +14204,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 10.16,
+            "lift": 10.24,
             "containment": 0.4,
             "semantic_similarity": 0.03,
             "same_domain": false
@@ -14215,7 +14216,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.214,
-            "lift": 6.35,
+            "lift": 6.4,
             "containment": 0.6,
             "semantic_similarity": 0.029,
             "same_domain": false
@@ -14305,7 +14306,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.08,
-            "lift": 3.53,
+            "lift": 3.56,
             "containment": 0.67,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -14317,7 +14318,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.25,
-            "lift": 12.1,
+            "lift": 12.19,
             "containment": 0.67,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -14399,7 +14400,7 @@
             ],
             "co_occurrence": 5,
             "jaccard": 0.833,
-            "lift": 21.17,
+            "lift": 21.33,
             "containment": 1.0,
             "semantic_similarity": 0.148,
             "same_domain": true
@@ -14411,7 +14412,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.182,
-            "lift": 6.05,
+            "lift": 6.1,
             "containment": 0.33,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -14423,7 +14424,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.2,
-            "lift": 7.26,
+            "lift": 7.31,
             "containment": 0.4,
             "semantic_similarity": 0.034,
             "same_domain": true
@@ -14435,7 +14436,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.167,
-            "lift": 5.18,
+            "lift": 5.22,
             "containment": 0.29,
             "semantic_similarity": 0.029,
             "same_domain": true
@@ -14447,7 +14448,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.154,
-            "lift": 4.54,
+            "lift": 4.57,
             "containment": 0.29,
             "semantic_similarity": 0.032,
             "same_domain": false
@@ -14459,7 +14460,7 @@
             ],
             "co_occurrence": 2,
             "jaccard": 0.222,
-            "lift": 9.07,
+            "lift": 9.14,
             "containment": 0.5,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -14535,7 +14536,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.75,
-            "lift": 31.75,
+            "lift": 32.0,
             "containment": 1.0,
             "semantic_similarity": 0.0,
             "same_domain": false
@@ -14584,7 +14585,7 @@
             ],
             "co_occurrence": 3,
             "jaccard": 0.429,
-            "lift": 15.24,
+            "lift": 15.36,
             "containment": 0.6,
             "semantic_similarity": 0.032,
             "same_domain": false

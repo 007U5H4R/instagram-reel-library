@@ -9,7 +9,7 @@
 - PATTERN-AI-004 Reference-Grounded Generation: recurring, 25 reels/23 clusters, core 3, conf 59
 - PATTERN-ANIM-001 Code as Animation Medium: recurring, 12 reels/12 clusters, core 3, conf 66
 - PATTERN-ANIM-002 Style as Swappable Layer: recurring, 27 reels/20 clusters, core 2, conf 55
-- PATTERN-MK-001 Comment-Gated Distribution: recurring, 63 reels/52 clusters, core 3, conf 59
+- PATTERN-MK-001 Comment-Gated Distribution: recurring, 64 reels/53 clusters, core 3, conf 59
 - PATTERN-UX-001 Stateful Interaction Design: recurring, 14 reels/12 clusters, core 3, conf 64
 - PATTERN-UX-002 Pointer as Designed Surface: recurring, 10 reels/9 clusters, core 2, conf 54
 - PATTERN-UX-003 Named-Menu Specimen Design: recurring, 26 reels/19 clusters, core 3, conf 58

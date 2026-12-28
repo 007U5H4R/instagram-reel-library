@@ -1,5 +1,5 @@
 {
-  "count": 330,
+  "count": 332,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -767,6 +767,64 @@
       "technologies": [
         "claude"
       ]
+    },
+    {
+      "reel_id": "De1g24PjT0-",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"ART\") for more AI design styles; the 20 labels are the free preview, the extended set/prompts are gated.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"ART\") for more AI design styles; the 20 labels are the free preview, the extended set/prompts are gated.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"ART\") for more AI design styles; the 20 labels are the free preview, the extended set/prompts are gated.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "De1g24PjT0-",
+      "technique_id": "TECH-UX-012",
+      "technique_name": "Glassmorphism Navigation",
+      "matched_aliases": [
+        "glassmorphism"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "glassmorphism",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A Reel by @sebintel (Seb Intel), \"Graphic Design Styles\": 20 named graphic-design styles shown one at a time as numbered poster specimens — Minimalism, Maximalism, Futuristic, Vector Art, Collage Art, Retro, Cyberpunk, Pop Art, Glassmorphism, Clay Style, Pixel Art, Editorial, Y2K",
+          "technologies": []
+        }
+      ],
+      "technologies": []
     },
     {
       "reel_id": "Df3BsGshhwq",

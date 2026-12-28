@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-63 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+64 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhehftsh1CG](../reels/Dhehftsh1CG/)** — 6 illustration styles, same scene: style changes brand personality · @gfx.om · 2026-12-27
+  - Single-image infographic: identical desk scene in six illustration styles (Flat Vector to Clay Render) with palette held constant, plus quick tips on matching one consistent style to brand.
+  - Tags: illustration, style-menu, specimen-grid, flat-vector, isometric, watercolor, line-art, clay-render, brand-identity, infographic
 - **[DhDBLu5SsVq](../reels/DhDBLu5SsVq/)** — 10 Claude explainer styles: flat cosmos to liquid glass · @tonistelk · 2026-12-17
   - Ten named Claude explainer-video styles (Flat Cosmos to Liquid Glass) as a filling numbered specimen menu, credited Claude + Nano Banana; tutorial/prompts gated behind comment EXPLAINER.
   - Tags: explainer-video, claude, nano-banana, style-menu, specimen-grid, illustration, prompt-library, comment-gate, ai-animation

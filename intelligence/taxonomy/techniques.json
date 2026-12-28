@@ -4284,6 +4284,7 @@
       "technologies": [
         "apify",
         "claude",
+        "codex",
         "composio",
         "figma",
         "firecrawl",
@@ -4296,10 +4297,10 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 2 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4})",
+      "confidence": 81,
+      "confidence_reason": "best evidence demonstrated; 2/9 sources demonstrated, 2 mentioned-only; 8 source clusters (capped per source cluster); independence: 9 reels / 8 creators / 9 content families / 8 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 5})",
       "evidence_quality": {
-        "demonstrated": 1,
+        "demonstrated": 2,
         "inferred": 5,
         "mentioned": 2,
         "unknown": 0
@@ -4308,6 +4309,7 @@
         "4IYe3bZytgs",
         "6yzYmd2aMVM",
         "DfFGLzcon-T",
+        "Dg7h7ablNUd",
         "Meun2jweYZo",
         "ZFMkX0WAiC4",
         "cDb-wPq0Iyk",
@@ -4315,22 +4317,22 @@
         "t0-chnMIDQM"
       ],
       "independence": {
-        "unique_reels": 8,
-        "unique_creators": 7,
+        "unique_reels": 9,
+        "unique_creators": 8,
         "unknown_creator_reels": 0,
-        "unique_content_families": 8,
-        "source_clusters": 7,
+        "unique_content_families": 9,
+        "source_clusters": 8,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.12,
-        "creator_concentration": 0.25,
+        "repeated_content_share": 0.11,
+        "creator_concentration": 0.22,
         "independence_states": {
           "likely-related": 4,
-          "not-detected-as-related": 4
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
           "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 9 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4398,6 +4400,28 @@
               "context": "How Claude is wired to the renderer — skill, MCP, local scripts or a custom studio product — is not explained in the extraction.",
               "technologies": [
                 "claude"
+              ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg7h7ablNUd",
+          "matched": [
+            "connector"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [
+            "codex"
+          ],
+          "provenance": [
+            {
+              "alias": "connector",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Tools as stated: Paper Studio (assembly/animation of paper pieces) and Codex; no model versions, settings, or the 16 prompt texts were returned by the connector — the prompts are the gated product, so this package records their structure, not their wording.",
+              "technologies": [
+                "codex"
               ]
             }
           ]
@@ -6544,10 +6568,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 5/54 sources demonstrated, 25 mentioned-only; 44 source clusters (capped per source cluster); independence: 54 reels / 44 creators / 54 content families / 44 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 34})",
+      "confidence_reason": "best evidence demonstrated; 5/55 sources demonstrated, 25 mentioned-only; 45 source clusters (capped per source cluster); independence: 55 reels / 45 creators / 55 content families / 45 source clusters (capped per source cluster; states {'likely-related': 20, 'not-detected-as-related': 35})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 24,
+        "inferred": 25,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6565,6 +6589,7 @@
         "Dg1V4wevdvG",
         "Dg2GAkOh_MM",
         "Dg5ep0Sxod9",
+        "Dg7h7ablNUd",
         "DgGaMp_DCp4",
         "DgKneS2s-pc",
         "Dg_mSjVsBZR",
@@ -6608,22 +6633,22 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 54,
-        "unique_creators": 44,
+        "unique_reels": 55,
+        "unique_creators": 45,
         "unknown_creator_reels": 0,
-        "unique_content_families": 54,
-        "source_clusters": 44,
+        "unique_content_families": 55,
+        "source_clusters": 45,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.19,
+        "repeated_content_share": 0.18,
         "creator_concentration": 0.07,
         "independence_states": {
           "likely-related": 20,
-          "not-detected-as-related": 34
+          "not-detected-as-related": 35
         },
         "uncertainty_flags": [
           "20 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 54 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 55 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6902,6 +6927,33 @@
               "section": "C",
               "evidence_type": "inferred",
               "context": "Title card, ten sequential style vignettes in numbered order, closing grid of six styles, comment-keyword CTA.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg7h7ablNUd",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated prompt pack (\"PAPER\") plus a save-worthy carousel format and a \"which one gets a short film?\" engagement question; Part 2 framing implies a repeatable series.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated prompt pack (\"PAPER\") plus a save-worthy carousel format and a \"which one gets a short film?\" engagement question; Part 2 framing implies a repeatable series.",
               "technologies": []
             }
           ]
@@ -8166,36 +8218,38 @@
         "output": "faster style selection"
       },
       "technologies": [
-        "claude"
+        "claude",
+        "codex"
       ],
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
+      "confidence": 62,
+      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 3,
-        "mentioned": 0,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "0phrAAtpfiY",
         "DfLKZF7usQe",
+        "Dg7h7ablNUd",
         "RaGn-CAHCPo"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -8269,6 +8323,28 @@
               "evidence_type": "inferred",
               "context": "- Slash naming makes the set memorable and reusable as a personal prompt library.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg7h7ablNUd",
+          "matched": [
+            "prompt motion"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "codex"
+          ],
+          "provenance": [
+            {
+              "alias": "prompt motion",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "mentioned",
+              "context": "paper-animation cut-paper origami prompt-library look-prompt motion-prompt paper-studio codex character-animation comment-gate",
+              "technologies": [
+                "codex"
+              ]
             }
           ]
         },

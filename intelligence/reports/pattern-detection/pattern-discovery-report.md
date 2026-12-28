@@ -3,13 +3,13 @@
 ## Process A — known patterns published
 
 - PATTERN-3D-001 Layered Realism Stack: recurring, 6 reels/6 clusters, core 5, conf 51
-- PATTERN-AG-001 Agents With Real Tools: recurring, 9 reels/8 clusters, core 2, conf 43
+- PATTERN-AG-001 Agents With Real Tools: recurring, 10 reels/9 clusters, core 2, conf 44
 - PATTERN-AI-002 Skills as Portable Expertise: recurring, 24 reels/22 clusters, core 4, conf 63
 - PATTERN-AI-003 Checked Autonomy: emerging, 10 reels/10 clusters, core 1, conf 56
 - PATTERN-AI-004 Reference-Grounded Generation: recurring, 25 reels/23 clusters, core 3, conf 59
 - PATTERN-ANIM-001 Code as Animation Medium: recurring, 12 reels/12 clusters, core 3, conf 66
 - PATTERN-ANIM-002 Style as Swappable Layer: recurring, 21 reels/16 clusters, core 2, conf 51
-- PATTERN-MK-001 Comment-Gated Distribution: emerging, 56 reels/46 clusters, core 1, conf 51
+- PATTERN-MK-001 Comment-Gated Distribution: recurring, 57 reels/47 clusters, core 2, conf 55
 - PATTERN-UX-001 Stateful Interaction Design: recurring, 13 reels/11 clusters, core 3, conf 63
 - PATTERN-UX-002 Pointer as Designed Surface: recurring, 10 reels/9 clusters, core 2, conf 54
 - PATTERN-UX-003 Named-Menu Specimen Design: strong, 20 reels/15 clusters, core 3, conf 54
@@ -51,7 +51,7 @@ Candidate generation: 84 technique pairs (co-occurrence/Jaccard/lift/containment
 - CAND-5D6C170E [needs-review] Human-in-the-Loop Approval Gates + Code-Rendered Animation (No Video Model) + Voiceover-Synced Animation + Storyboard-First Video Production + Sound Design for Motion Graphics + Faceless Documentary/Explainer Pipelines — core 9, clusters 21, dominant 0.57; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-62CD2C89 [needs-review] GPU Particle Systems + Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Storyboard-First Video Production + Faceless Documentary/Explainer Pipelines + Animated Loading States — core 11, clusters 27, dominant 0.55; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-65705502 [needs-review] Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Storyboard-First Video Production + Sound Design for Motion Graphics + Dynamic Typography Transitions — core 7, clusters 31, dominant 0.7; passes evidence gates; awaiting human review or strict auto-acceptance
-- CAND-65C32993 [rejected] Browser-Using Agents + MCP Tool Integration — core 2, clusters 7, dominant 1.0; duplicate/semantically equivalent to an existing pattern technique set; dominant share >0.90: single-technique dominance
+- CAND-65C32993 [rejected] Browser-Using Agents + MCP Tool Integration — core 2, clusters 8, dominant 1.0; duplicate/semantically equivalent to an existing pattern technique set; dominant share >0.90: single-technique dominance
 - CAND-660CF800 [needs-review] GPU Particle Systems + Exploded Teardown View + Gesture & Edge Controls + Magnetic Cursor Interaction + Cursor Trail & Pointer Effects + Themed Toggle Switches — core 4, clusters 20, dominant 0.29; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-6F7DD9C4 [rejected] Procedural Texture & Geometry Generation + Subsurface Scattering — core 3, clusters 4, dominant 1.0; dominant share >0.90: single-technique dominance
 - CAND-78A0758E [needs-review] Volumetric Lighting & Atmosphere + Named-Technique Prompting — core 3, clusters 6, dominant 0.83; passes evidence gates; awaiting human review or strict auto-acceptance

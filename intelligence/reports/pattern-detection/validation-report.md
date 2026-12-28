@@ -1,11 +1,11 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 117/117
+- Indexed/processed reels: 118/118
 - Incomplete source: 6 ['DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['eQEkqBqFF6s', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'MxwJXt3sjwM', 'DgaprhGxfsr']
-- Raw extractions: 309
+- Raw extractions: 312
 - Techniques: 70 (70 with evidence)
-- Patterns: 14 {'emerging': 3, 'recurring': 9, 'strong': 2}; pending review: 36
+- Patterns: 14 {'emerging': 2, 'recurring': 10, 'strong': 2}; pending review: 36
 
 ## Hard failures (0)
 
@@ -24,7 +24,7 @@
 - TECH-UX-024 mentioned-only evidence
 - TECH-UX-024 low confidence 40
 - PATTERN-3D-001 Layered Realism Stack: dominant share 1.0
-- PATTERN-AG-001 Agents With Real Tools: dominant share 0.89
+- PATTERN-AG-001 Agents With Real Tools: dominant share 0.9
 - PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92
 - PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.86

@@ -1,5 +1,5 @@
 {
-  "count": 309,
+  "count": 312,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1536,6 +1536,83 @@
         }
       ],
       "technologies": []
+    },
+    {
+      "reel_id": "Dg7h7ablNUd",
+      "technique_id": "TECH-AI-008",
+      "technique_name": "MCP Tool Integration",
+      "matched_aliases": [
+        "connector"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "connector",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Tools as stated: Paper Studio (assembly/animation of paper pieces) and Codex; no model versions, settings, or the 16 prompt texts were returned by the connector — the prompts are the gated product, so this package records their structure, not their wording.",
+          "technologies": [
+            "codex"
+          ]
+        }
+      ],
+      "technologies": [
+        "codex"
+      ]
+    },
+    {
+      "reel_id": "Dg7h7ablNUd",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated prompt pack (\"PAPER\") plus a save-worthy carousel format and a \"which one gets a short film?\" engagement question; Part 2 framing implies a repeatable series.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated prompt pack (\"PAPER\") plus a save-worthy carousel format and a \"which one gets a short film?\" engagement question; Part 2 framing implies a repeatable series.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dg7h7ablNUd",
+      "technique_id": "TECH-MK-005",
+      "technique_name": "Prompt Libraries With Previews",
+      "matched_aliases": [
+        "prompt motion"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "prompt motion",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "paper-animation cut-paper origami prompt-library look-prompt motion-prompt paper-studio codex character-animation comment-gate",
+          "technologies": [
+            "codex"
+          ]
+        }
+      ],
+      "technologies": [
+        "codex"
+      ]
     },
     {
       "reel_id": "DgC6ruhT2NZ",

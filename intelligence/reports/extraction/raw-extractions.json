@@ -1,5 +1,5 @@
 {
-  "count": 317,
+  "count": 318,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3114,6 +3114,35 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Distribution: comment-gated DM (\"ANIME\") for up-to-14-days unlimited access — lead-gen, disclosed as an ad.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhQY0CMCJjS",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated prompt book (\"ANIME\") containing prompts AND settings, plus a time-boxed unlimited-use offer on the closing slide; the carousel itself is the free preview, the reproducibility is gated.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated prompt book (\"ANIME\") containing prompts AND settings, plus a time-boxed unlimited-use offer on the closing slide; the carousel itself is the free preview, the reproducibility is gated.",
           "technologies": []
         }
       ],

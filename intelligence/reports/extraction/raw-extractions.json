@@ -1,5 +1,5 @@
 {
-  "count": 337,
+  "count": 339,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1185,6 +1185,105 @@
         }
       ],
       "technologies": []
+    },
+    {
+      "reel_id": "Dfrkv2Ch90q",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "named styles",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Controlled same-scene comparison: unlike style menus that cast a flattering scene per style, the bird/temple/water scene is fixed so only the rendering treatment changes — the cleanest way to read what each style label actually does to line, palette, texture and motion.",
+          "technologies": []
+        },
+        {
+          "alias": "named styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A short Reel by @rahulaiwallah (Rahul Singh), \"10 Claude Animation styles.\" One scene — a large bird flying above a temple-like structure on water — is held constant and rendered in ten named styles in sequence: Madhubani, Ink Wash, Shadow Puppet, Paper Cut-out, Stained Glass, An",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A short Reel by @rahulaiwallah (Rahul Singh), \"10 Claude Animation styles.\" One scene — a large bird flying above a temple-like structure on water — is held constant and rendered in ten named styles in sequence: Madhubani, Ink Wash, Shadow Puppet, Paper Cut-out, Stained Glass, An",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "Dfrkv2Ch90q",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "commenting",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+          "technologies": [
+            "claude"
+          ]
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+          "technologies": [
+            "claude"
+          ]
+        },
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+          "technologies": [
+            "claude"
+          ]
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
     },
     {
       "reel_id": "Dfvask1IEgM",

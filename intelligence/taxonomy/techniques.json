@@ -5189,15 +5189,16 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/24 sources demonstrated, 2 mentioned-only; 17 source clusters (capped per source cluster); independence: 24 reels / 17 creators / 24 content families / 17 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 12})",
+      "confidence_reason": "best evidence demonstrated; 4/25 sources demonstrated, 2 mentioned-only; 18 source clusters (capped per source cluster); independence: 25 reels / 18 creators / 25 content families / 18 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 13})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 18,
+        "inferred": 19,
         "mentioned": 2,
         "unknown": 0
       },
       "source_reels": [
         "Df3BsGshhwq",
+        "Dfrkv2Ch90q",
         "Dfym_jPRnH7",
         "Dg1V4wevdvG",
         "Dg5ep0Sxod9",
@@ -5223,22 +5224,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 24,
-        "unique_creators": 17,
+        "unique_reels": 25,
+        "unique_creators": 18,
         "unknown_creator_reels": 0,
-        "unique_content_families": 24,
-        "source_clusters": 17,
+        "unique_content_families": 25,
+        "source_clusters": 18,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.29,
-        "creator_concentration": 0.21,
+        "repeated_content_share": 0.28,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 12,
-          "not-detected-as-related": 12
+          "not-detected-as-related": 13
         },
         "uncertainty_flags": [
           "12 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 24 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 25 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5276,6 +5277,46 @@
               "evidence_type": "inferred",
               "context": "A fast-paced, music-only specimen Reel by @crownzdesigns demonstrating 20 named text-animation styles in sequence inside a simulated browser window, ending with all 20 running in a grid.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dfrkv2Ch90q",
+          "matched": [
+            "animation styles",
+            "named styles",
+            "style menu"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Controlled same-scene comparison: unlike style menus that cast a flattering scene per style, the bird/temple/water scene is fixed so only the rendering treatment changes — the cleanest way to read what each style label actually does to line, palette, texture and motion.",
+              "technologies": []
+            },
+            {
+              "alias": "named styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A short Reel by @rahulaiwallah (Rahul Singh), \"10 Claude Animation styles.\" One scene — a large bird flying above a temple-like structure on water — is held constant and rendered in ten named styles in sequence: Madhubani, Ink Wash, Shadow Puppet, Paper Cut-out, Stained Glass, An",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A short Reel by @rahulaiwallah (Rahul Singh), \"10 Claude Animation styles.\" One scene — a large bird flying above a temple-like structure on water — is held constant and rendered in ten named styles in sequence: Madhubani, Ink Wash, Shadow Puppet, Paper Cut-out, Stained Glass, An",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },
@@ -6808,10 +6849,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/64 sources demonstrated, 25 mentioned-only; 52 source clusters (capped per source cluster); independence: 64 reels / 52 creators / 64 content families / 52 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 41, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/65 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 65 reels / 53 creators / 65 content families / 53 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 42, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 34,
+        "inferred": 35,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6823,6 +6864,7 @@
         "DfFGLzcon-T",
         "DfLKZF7usQe",
         "DfYJGHxKsL2",
+        "Dfrkv2Ch90q",
         "Dfvask1IEgM",
         "DfybnbITXu0",
         "Dfym_jPRnH7",
@@ -6882,24 +6924,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 64,
-        "unique_creators": 52,
+        "unique_reels": 65,
+        "unique_creators": 53,
         "unknown_creator_reels": 1,
-        "unique_content_families": 64,
-        "source_clusters": 52,
+        "unique_content_families": 65,
+        "source_clusters": 53,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.19,
+        "repeated_content_share": 0.18,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 22,
-          "not-detected-as-related": 41,
+          "not-detected-as-related": 42,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 64 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 65 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7053,6 +7095,61 @@
               "evidence_type": "demonstrated",
               "context": "- **00:22** — Prompt shown instructing the AI to follow the file, build a site for the business and ask questions first; AI replies asking what is sold, for whom, and the desired visitor action; comment call to action follows (approximate)",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dfrkv2Ch90q",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "commenting",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+              "technologies": [
+                "claude"
+              ]
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+              "technologies": [
+                "claude"
+              ]
+            },
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+              "technologies": [
+                "claude"
+              ]
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Claude\" is the gate.",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },

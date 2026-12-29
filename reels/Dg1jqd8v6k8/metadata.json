@@ -1,0 +1,53 @@
+{
+  "reel_id": "Dg1jqd8v6k8",
+  "source_url": "https://www.instagram.com/reel/Dg1jqd8v6k8/",
+  "title": "10 Claude animation styles: cinematic realism to storybook watercolour (comment Animation)",
+  "category": "design-ui-ux",
+  "summary": "One dragon-over-mountains scene rendered in 10 named styles (Cinematic Realism, Stained Glass, Illuminated Manuscript, Celtic Knotwork, Tarot Card, Chinese Ink, Shadow Theatre, Low-Poly, Medieval Tapestry, Storybook Watercolour), closing six-style grid, prompts gated behind comment Animation.",
+  "tags": [
+    "claude",
+    "animation-styles",
+    "style-menu",
+    "specimen-reel",
+    "same-scene-comparison",
+    "cinematic-realism",
+    "stained-glass",
+    "illuminated-manuscript",
+    "celtic-knotwork",
+    "tarot-card",
+    "chinese-ink",
+    "shadow-theatre",
+    "low-poly",
+    "medieval-tapestry",
+    "storybook-watercolour",
+    "prompt-pack",
+    "comment-gate"
+  ],
+  "notes": "",
+  "creator_username": "aisenseii",
+  "caption": "Caption (summarised, not verbatim): creator claims Claude made all 10 animation styles with no drawing and no editing app, just the right prompt, and says 50+ animation styles are ready for viewers. No style list, prompt text or tool chain in the caption; prompts are gated behind commenting 'Animation' per the on-screen text.",
+  "published_at": "2026-12-11 21:30:06 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Licensed music 'STRUCT (Tiktok Version)' by UdieNnx (54.266s licensed-audio length; not asserted as Reel duration) plus narration naming each style (stored transcript, no timing). Reel duration not returned.",
+  "metrics": {
+    "likes": 846,
+    "comments": 224,
+    "views": 44277
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored transcript/on_screen_text/narrative, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; 00:00 placeholders)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T00:52:31+00:00",
+  "provenance": {
+    "attribution": "posted by @aisenseii (AI Sensei, verified; bio says they test Claude and AI tools)",
+    "caption": "summarised, not stored verbatim",
+    "duration": "not returned; licensed-audio length 54266ms is not asserted as Reel duration, duration_seconds left null",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative, 2026-12-29",
+    "format": "Instagram Reel, single video, licensed music plus narration",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative/on-screen text",
+    "prompts": "exact prompt texts were not returned (prompts gated behind comment 'Animation'); package records style labels, the held-constant scene and structure only, nothing invented",
+    "transcript": "stored transcript, no timing; 00:00 placeholders"
+  },
+  "schema_version": 1
+}

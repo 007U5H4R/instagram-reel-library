@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-69 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+70 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg1jqd8v6k8](../reels/Dg1jqd8v6k8/)** — 10 Claude animation styles: cinematic realism to storybook watercolour (comment Animation) · @aisenseii · 2026-12-11
+  - One dragon-over-mountains scene rendered in 10 named styles (Cinematic Realism, Stained Glass, Illuminated Manuscript, Celtic Knotwork, Tarot Card, Chinese Ink, Shadow Theatre, Low-Poly, Medieval Tapestry, Storybook Watercolour), closing six-style grid, prompts gated behind comment Animation.
+  - Tags: claude, animation-styles, style-menu, specimen-reel, same-scene-comparison, cinematic-realism, stained-glass, illuminated-manuscript, celtic-knotwork, tarot-card, chinese-ink, shadow-theatre, low-poly, medieval-tapestry, storybook-watercolour, prompt-pack, comment-gate
 - **[jjpwTEEsIEE](../reels/jjpwTEEsIEE/)** — 10 UI transitions to ask Claude for by name: overshoot toggle to dot field reveal · @charles.unemployed · 2026-12-27
   - 52s Short naming 10 micro-transitions to request from Claude by name (physics drag, hue rotation, flipping chevron, morphing icons, reasoning scroll, overshoot toggle, stacking banners, diagonal badge pop, ease-out resize, dot field reveal).
   - Tags: claude, ui-motion, micro-interactions, transitions, easing-curves, overshoot, physics-drag-and-drop, hue-rotation, flipping-chevron, morphing-icons, reasoning-scroll, stacking-banners, badge-pop, ease-out, dot-field-reveal, prompt-vocabulary, interaction-design

@@ -5226,10 +5226,10 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 5/30 sources demonstrated, 3 mentioned-only; 22 source clusters (capped per source cluster); independence: 30 reels / 22 creators / 30 content families / 22 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 16})",
+      "confidence": 84,
+      "confidence_reason": "best evidence demonstrated; 6/31 sources demonstrated, 3 mentioned-only; 23 source clusters (capped per source cluster); independence: 31 reels / 23 creators / 31 content families / 23 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 16})",
       "evidence_quality": {
-        "demonstrated": 5,
+        "demonstrated": 6,
         "inferred": 22,
         "mentioned": 3,
         "unknown": 0
@@ -5248,6 +5248,7 @@
         "DhDBLu5SsVq",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
+        "DhF2nXYCF1b",
         "DhKxel4ylwi",
         "DhND1kpkWpT",
         "DhQU2FijVt1",
@@ -5267,22 +5268,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 30,
-        "unique_creators": 22,
+        "unique_reels": 31,
+        "unique_creators": 23,
         "unknown_creator_reels": 0,
-        "unique_content_families": 30,
-        "source_clusters": 22,
+        "unique_content_families": 31,
+        "source_clusters": 23,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.27,
-        "creator_concentration": 0.17,
+        "repeated_content_share": 0.26,
+        "creator_concentration": 0.16,
         "independence_states": {
-          "likely-related": 14,
+          "likely-related": 15,
           "not-detected-as-related": 16
         },
         "uncertainty_flags": [
-          "14 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "15 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 30 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 31 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5629,6 +5630,51 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Style-menu specimen grids: twenty numbered, named hero treatments make",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhF2nXYCF1b",
+          "matched": [
+            "animation styles",
+            "named styles",
+            "specimen grid",
+            "style menu"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "named styles",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "- **slide 1/8 (intro)** — Cartoon man waking to an alarm clock, fluid animation — introductory specimen before the six named styles.",
+              "technologies": []
+            },
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style menu specimen grid, carousel edition: six named 2D looks, each proven by a tiny complete scene rather than a still — the specimen is a 15-second clip, so motion character (squash and stretch, cel-shadow hardness) is part of the evidence.",
+              "technologies": []
+            },
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style menu specimen grid, carousel edition: six named 2D looks, each proven by a tiny complete scene rather than a still — the specimen is a 15-second clip, so motion character (squash and stretch, cel-shadow hardness) is part of the evidence.",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "An 8-slide carousel by @tudormorari.ai (Morari Tudor) demonstrating six 2D animation styles he attributes to Kling 4.5 (as stated), one prompt per style, 15 seconds per clip: Flat cut-out (restaurant dumpling scene), Manga ink (black line art, one spot colour, scooter hero vs pin",
               "technologies": []
             }
           ]
@@ -7049,10 +7095,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/72 sources demonstrated, 25 mentioned-only; 58 source clusters (capped per source cluster); independence: 72 reels / 58 creators / 72 content families / 58 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 45, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/73 sources demonstrated, 25 mentioned-only; 58 source clusters (capped per source cluster); independence: 73 reels / 58 creators / 73 content families / 58 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 44, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 42,
+        "inferred": 43,
         "mentioned": 25,
         "unknown": 0
       },
@@ -7088,6 +7134,7 @@
         "Dgtu1cRyLXi",
         "DhDBLu5SsVq",
         "DhESFFfhT0P",
+        "DhF2nXYCF1b",
         "DhGoJJCqIb_",
         "DhH2XMYCUnW",
         "DhKxel4ylwi",
@@ -7131,24 +7178,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 72,
+        "unique_reels": 73,
         "unique_creators": 58,
         "unknown_creator_reels": 1,
-        "unique_content_families": 72,
+        "unique_content_families": 73,
         "source_clusters": 58,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.19,
-        "creator_concentration": 0.06,
+        "repeated_content_share": 0.21,
+        "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 26,
-          "not-detected-as-related": 45,
+          "likely-related": 28,
+          "not-detected-as-related": 44,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "28 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 72 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 73 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7981,6 +8028,42 @@
               "section": "A",
               "evidence_type": "mentioned",
               "context": "Distribution is comment-gated lead",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhF2nXYCF1b",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
               "technologies": []
             }
           ]

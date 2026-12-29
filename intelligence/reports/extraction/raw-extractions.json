@@ -1,5 +1,5 @@
 {
-  "count": 359,
+  "count": 361,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3412,6 +3412,91 @@
           "section": "A",
           "evidence_type": "mentioned",
           "context": "Distribution is comment-gated lead",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhF2nXYCF1b",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "named styles",
+        "specimen grid",
+        "style menu"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "named styles",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "- **slide 1/8 (intro)** — Cartoon man waking to an alarm clock, fluid animation — introductory specimen before the six named styles.",
+          "technologies": []
+        },
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, carousel edition: six named 2D looks, each proven by a tiny complete scene rather than a still — the specimen is a 15-second clip, so motion character (squash and stretch, cel-shadow hardness) is part of the evidence.",
+          "technologies": []
+        },
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, carousel edition: six named 2D looks, each proven by a tiny complete scene rather than a still — the specimen is a 15-second clip, so motion character (squash and stretch, cel-shadow hardness) is part of the evidence.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "An 8-slide carousel by @tudormorari.ai (Morari Tudor) demonstrating six 2D animation styles he attributes to Kling 4.5 (as stated), one prompt per style, 15 seconds per clip: Flat cut-out (restaurant dumpling scene), Manga ink (black line art, one spot colour, scooter hero vs pin",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhF2nXYCF1b",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
           "technologies": []
         }
       ],

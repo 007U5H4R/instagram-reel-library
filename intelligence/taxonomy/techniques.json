@@ -5998,10 +5998,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 6/74 sources demonstrated, 25 mentioned-only; 59 source clusters (capped per source cluster); independence: 74 reels / 59 creators / 74 content families / 59 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 45, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 6/76 sources demonstrated, 25 mentioned-only; 61 source clusters (capped per source cluster); independence: 76 reels / 61 creators / 76 content families / 61 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 47, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 6,
-        "inferred": 43,
+        "inferred": 45,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6062,6 +6062,7 @@
         "DhaBjAkBo-L",
         "DhbFapateJF",
         "Dhc2RgeoZrY",
+        "DhcEqD5o-Bl",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "DhciChNFEeB",
@@ -6069,6 +6070,7 @@
         "DheqiA8s40g",
         "Dhf06tMuef9",
         "Dhg-qB0MXNS",
+        "DhhGTdOE-yP",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "RsUVvO-knGo",
@@ -6082,24 +6084,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 74,
-        "unique_creators": 59,
+        "unique_reels": 76,
+        "unique_creators": 61,
         "unknown_creator_reels": 1,
-        "unique_content_families": 74,
-        "source_clusters": 59,
+        "unique_content_families": 76,
+        "source_clusters": 61,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.2,
         "creator_concentration": 0.05,
         "independence_states": {
           "likely-related": 28,
-          "not-detected-as-related": 45,
+          "not-detected-as-related": 47,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "28 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 74 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 76 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7554,6 +7556,33 @@
           ]
         },
         {
+          "reel_id": "DhcEqD5o-Bl",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- **Distribution is comment-gated:** comment \"PROMPT\" for the link, with a save-for-later nudge; the gate is doing heavy lifting (6,534 comments at extraction).",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- **Distribution is comment-gated:** comment \"PROMPT\" for the link, with a save-for-later nudge; the gate is doing heavy lifting (6,534 comments at extraction).",
+              "technologies": []
+            }
+          ]
+        },
+        {
           "reel_id": "DhcFn48gVcJ",
           "matched": [
             "__comment_gate__"
@@ -7752,6 +7781,33 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhhGTdOE-yP",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- **Distribution is comment-gated:** prompt displayed on-slide *and* offered via comment \"PROMPT\" DM/download, with a follow CTA — the visible prompt builds trust, the gate builds the funnel (308 comments at extraction).",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- **Distribution is comment-gated:** prompt displayed on-slide *and* offered via comment \"PROMPT\" DM/download, with a follow CTA — the visible prompt builds trust, the gate builds the funnel (308 comments at extraction).",
+              "technologies": []
             }
           ]
         },

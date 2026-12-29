@@ -1,5 +1,5 @@
 {
-  "count": 268,
+  "count": 270,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5074,6 +5074,36 @@
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
+      "reel_id": "DhcEqD5o-Bl",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- **Distribution is comment-gated:** comment \"PROMPT\" for the link, with a save-for-later nudge; the gate is doing heavy lifting (6,534 comments at extraction).",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- **Distribution is comment-gated:** comment \"PROMPT\" for the link, with a save-for-later nudge; the gate is doing heavy lifting (6,534 comments at extraction).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
       "reel_id": "DhcFn48gVcJ",
       "technique_id": "TECH-ANIM-001",
       "technique_name": "Code-Rendered Animation (No Video Model)",
@@ -5647,6 +5677,36 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhhGTdOE-yP",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- **Distribution is comment-gated:** prompt displayed on-slide *and* offered via comment \"PROMPT\" DM/download, with a follow CTA — the visible prompt builds trust, the gate builds the funnel (308 comments at extraction).",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- **Distribution is comment-gated:** prompt displayed on-slide *and* offered via comment \"PROMPT\" DM/download, with a follow CTA — the visible prompt builds trust, the gate builds the funnel (308 comments at extraction).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "canonical single-token identifier"
     },
     {

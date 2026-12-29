@@ -1,0 +1,51 @@
+{
+  "reel_id": "DheqiA8s40g",
+  "source_url": "https://www.instagram.com/reel/DheqiA8s40g/",
+  "title": "17 video effects Claude can create: orbit to glass type (comment CODE)",
+  "category": "ai-coding",
+  "summary": "17 named Claude-built video effects (orbit, couch wall, ui world, frame break, digital zoom, phone mockup, checklist, headline wall, zoom-through cut, chart grow, pull-back reveal, green screen, paper cut, doodle boll, vertigo, cover story, glass type) demoed in a phone inset; build gated behind comment CODE.",
+  "tags": [
+    "claude",
+    "video-effects",
+    "video-editing",
+    "effects-menu",
+    "specimen-reel",
+    "orbit",
+    "frame-break",
+    "digital-zoom",
+    "phone-mockup",
+    "zoom-through-cut",
+    "green-screen",
+    "paper-cut",
+    "vertigo",
+    "glass-type",
+    "comment-gate"
+  ],
+  "notes": "",
+  "creator_username": "charliecumming_",
+  "caption": "Caption (summarised, not verbatim): creator (18) says Claude is his video editor and lists 17 things it can do; tutorial said to be live on his page; the build is gated behind commenting 'CODE'. No effect definitions, code or workflow in the caption.",
+  "published_at": "2026-12-27 20:40:35 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Original audio by @charliecumming_, 20.7s original-audio length; narration naming each effect plus closing claim (stored transcript, no timing). Reel duration inferred ~21s from original-audio length, labelled inferred.",
+  "metrics": {
+    "likes": 204,
+    "comments": 63,
+    "views": 18813
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored transcript/on_screen_text/narrative, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; 00:00 placeholders)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T01:08:54+00:00",
+  "provenance": {
+    "attribution": "posted by @charliecumming_ (Charlie Cumming, not verified; bio positions AI tools for creators and businesses)",
+    "caption": "summarised, not stored verbatim",
+    "duration": "~21s inferred from original-audio length (20700ms); duration_seconds left null rather than asserted",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative, 2026-12-29",
+    "format": "Instagram Reel, single video, talking head plus inset phone-screen demos, original audio with narration",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative/on-screen text",
+    "prompts": "exact code/prompts were not returned (build gated behind comment 'CODE', tutorial on creator's page); package records effect names and structure only, nothing invented",
+    "transcript": "stored transcript, no timing; naming discrepancies preserved (transcript 'catch roll' vs on-screen 'couch wall'; transcript 'doodle ball' vs on-screen 'doodle boll')"
+  },
+  "schema_version": 1
+}

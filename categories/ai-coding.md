@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-15 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+16 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DheqiA8s40g](../reels/DheqiA8s40g/)** — 17 video effects Claude can create: orbit to glass type (comment CODE) · @charliecumming_ · 2026-12-27
+  - 17 named Claude-built video effects (orbit, couch wall, ui world, frame break, digital zoom, phone mockup, checklist, headline wall, zoom-through cut, chart grow, pull-back reveal, green screen, paper cut, doodle boll, vertigo, cover story, glass type) demoed in a phone inset; build gated behind comment CODE.
+  - Tags: claude, video-effects, video-editing, effects-menu, specimen-reel, orbit, frame-break, digital-zoom, phone-mockup, zoom-through-cut, green-screen, paper-cut, vertigo, glass-type, comment-gate
 - **[UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i](../reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/)** — 5 free Claude skills for posters, websites, 3D models, cartoons and games (comment SKILLS) · @unknown · 2026-12-28
   - YouTube community post (limited extraction): five free Claude skills spanning posters, websites, 3D models, cartoons and games, with a free guide to four more gated behind comment SKILLS; creator and attachment not returned by accessible routes.
   - Tags: claude, claude-skills, skill-files, posters, websites, 3d-models, cartoons, games, comment-gate, content-creation, limited-extraction

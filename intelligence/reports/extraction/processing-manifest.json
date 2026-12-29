@@ -1,6 +1,34 @@
 {
   "reels": [
     {
+      "reel_id": "Dhg-qB0MXNS",
+      "category": "ai-coding",
+      "status": "extracted",
+      "techniques": [
+        "TECH-ANIM-002",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
+        "TECH-UX-018"
+      ],
+      "saturated_formula": true,
+      "incomplete_source": false
+    },
+    {
+      "reel_id": "OpiCVDQjotc",
+      "category": "design-ui-ux",
+      "status": "extracted",
+      "techniques": [
+        "TECH-3D-011",
+        "TECH-UX-003"
+      ],
+      "pending_review_techniques": [
+        "TECH-UX-006"
+      ],
+      "saturated_formula": false,
+      "incomplete_source": false
+    },
+    {
       "reel_id": "DhhcQmERW7L",
       "category": "design-ui-ux",
       "status": "extracted",
@@ -1827,20 +1855,6 @@
       ],
       "pending_review_techniques": [
         "TECH-3D-008"
-      ],
-      "saturated_formula": false,
-      "incomplete_source": false
-    },
-    {
-      "reel_id": "OpiCVDQjotc",
-      "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
-        "TECH-3D-011",
-        "TECH-UX-003"
-      ],
-      "pending_review_techniques": [
-        "TECH-UX-006"
       ],
       "saturated_formula": false,
       "incomplete_source": false

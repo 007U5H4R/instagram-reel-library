@@ -4280,9 +4280,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 6/32 sources demonstrated, 1 mentioned-only; 25 source clusters (capped per source cluster); independence: 32 reels / 25 creators / 32 content families / 25 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 18})",
+      "confidence_reason": "best evidence demonstrated; 7/33 sources demonstrated, 1 mentioned-only; 26 source clusters (capped per source cluster); independence: 33 reels / 26 creators / 33 content families / 26 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 19})",
       "evidence_quality": {
-        "demonstrated": 6,
+        "demonstrated": 7,
         "inferred": 25,
         "mentioned": 1,
         "unknown": 0
@@ -4318,26 +4318,27 @@
         "Dhehftsh1CG",
         "Dhf06tMuef9",
         "DhfXTfvhJf_",
+        "Dhg-qB0MXNS",
         "DhhcQmERW7L",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 32,
-        "unique_creators": 25,
+        "unique_reels": 33,
+        "unique_creators": 26,
         "unknown_creator_reels": 0,
-        "unique_content_families": 32,
-        "source_clusters": 25,
+        "unique_content_families": 33,
+        "source_clusters": 26,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.22,
-        "creator_concentration": 0.19,
+        "repeated_content_share": 0.21,
+        "creator_concentration": 0.18,
         "independence_states": {
           "likely-related": 14,
-          "not-detected-as-related": 18
+          "not-detected-as-related": 19
         },
         "uncertainty_flags": [
           "14 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 6 of 32 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 6 of 33 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5083,6 +5084,24 @@
               "section": "D-technical",
               "evidence_type": "demonstrated",
               "context": "- Layout: persistent 6x7 specimen grid with a roving focus state (enlarge + blue glow) and a caption strip for name/definition — the grid never leaves frame, so context is never lost during the tour.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhg-qB0MXNS",
+          "matched": [
+            "style menu"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- /claude-drawing: illustrations painted with code in about 83 styles (ink wash, stained glass shown) — largest style menu of the five.",
               "technologies": []
             }
           ]
@@ -5979,9 +5998,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/73 sources demonstrated, 25 mentioned-only; 58 source clusters (capped per source cluster); independence: 73 reels / 58 creators / 73 content families / 58 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 44, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 6/74 sources demonstrated, 25 mentioned-only; 59 source clusters (capped per source cluster); independence: 74 reels / 59 creators / 74 content families / 59 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 45, 'unknown-independence': 1})",
       "evidence_quality": {
-        "demonstrated": 5,
+        "demonstrated": 6,
         "inferred": 43,
         "mentioned": 25,
         "unknown": 0
@@ -6049,6 +6068,7 @@
         "Dhe3LcHRSDH",
         "DheqiA8s40g",
         "Dhf06tMuef9",
+        "Dhg-qB0MXNS",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "RsUVvO-knGo",
@@ -6062,24 +6082,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 73,
-        "unique_creators": 58,
+        "unique_reels": 74,
+        "unique_creators": 59,
         "unknown_creator_reels": 1,
-        "unique_content_families": 73,
-        "source_clusters": 58,
+        "unique_content_families": 74,
+        "source_clusters": 59,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.21,
+        "repeated_content_share": 0.2,
         "creator_concentration": 0.05,
         "independence_states": {
           "likely-related": 28,
-          "not-detected-as-related": 44,
+          "not-detected-as-related": 45,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "28 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 73 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 74 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7710,6 +7730,28 @@
               "evidence_type": "inferred",
               "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhg-qB0MXNS",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "['Turn Claude into an animation Studio', '5 free GitHub repos', '- 1/5 - /anidoodle pencil + watercolour', 'It gives you 32 styles of hand-drawn illustrations, drawing timelapse and loops', 'watercolour for that nice warm feel.', '- 2/5 - /anatomy', 'For making detailed isometric",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },

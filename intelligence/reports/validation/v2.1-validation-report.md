@@ -1,10 +1,10 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 144/144
+- Indexed/processed reels: 145/145
 - Incomplete source: 7 ['UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
-- Raw extractions: 266 (+96 pending-review below alias floor, not counted)
-- Saturated-formula reels: 20
+- Raw extractions: 268 (+97 pending-review below alias floor, not counted)
+- Saturated-formula reels: 21
 - Techniques: 70 (63 with evidence)
 - Patterns: 12 {'emerging': 5, 'recurring': 7}; pending review: 14
 
@@ -25,7 +25,7 @@
 - PATTERN-3D-001 Layered Realism Stack: dominant share 1.0
 - PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.88
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.88
-- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.91
+- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.92
 - PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.97
 - PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.97
@@ -73,7 +73,7 @@
 - pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
-- alias-floor pending-review extractions: 96 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
+- alias-floor pending-review extractions: 97 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
 
 ## Passed checks
 

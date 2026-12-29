@@ -1,5 +1,5 @@
 {
-  "count": 96,
+  "count": 97,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1227,6 +1227,28 @@
           "section": "C",
           "evidence_type": "mentioned",
           "context": "- Caption: 42-in-55-seconds framing, toggles/loaders/buttons/swipes summary, save prompt, comment-a-number-1-to-42, follow for Part 02, design hashtags.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhg-qB0MXNS",
+      "technique_id": "TECH-UX-018",
+      "technique_name": "Accent Discipline (60-30-10)",
+      "matched_aliases": [
+        "one accent"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "one accent",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "@theadnaankhan (Adnaan Khan) presents five free GitHub repositories that, given to Claude, generate illustrations in distinct house styles: /anidoodle (pencil + watercolour, 32 styles, drawing timelapse and loops), /anatomy (isometric technical illustration of machines/systems), ",
           "technologies": []
         }
       ],

@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 144,
-  "processed": 144,
+  "indexed_reels": 145,
+  "processed": 145,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -33,9 +33,10 @@
     "3Bqda-M-9mc",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 266,
-  "pending_review_extractions": 96,
+  "raw_extractions": 268,
+  "pending_review_extractions": 97,
   "saturated_formula_reels": [
+    "Dhg-qB0MXNS",
     "DhciChNFEeB",
     "Dgve4ZjCj-L",
     "DhF2nXYCF1b",
@@ -85,7 +86,7 @@
     "PATTERN-3D-001 Layered Realism Stack: dominant share 1.0",
     "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.88",
     "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.88",
-    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.91",
+    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.92",
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.97",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8",
     "PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.97",
@@ -132,7 +133,7 @@
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 96 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 97 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

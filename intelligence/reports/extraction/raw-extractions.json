@@ -1,5 +1,5 @@
 {
-  "count": 266,
+  "count": 268,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5602,6 +5602,52 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhg-qB0MXNS",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "style menu"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- /claude-drawing: illustrations painted with code in about 83 styles (ink wash, stained glass shown) — largest style menu of the five.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhg-qB0MXNS",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "['Turn Claude into an animation Studio', '5 free GitHub repos', '- 1/5 - /anidoodle pencil + watercolour', 'It gives you 32 styles of hand-drawn illustrations, drawing timelapse and loops', 'watercolour for that nice warm feel.', '- 2/5 - /anatomy', 'For making detailed isometric",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "DhhcQmERW7L",

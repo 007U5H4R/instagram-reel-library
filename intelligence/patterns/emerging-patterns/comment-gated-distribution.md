@@ -3,8 +3,8 @@
 Keyword comments gate resources, converting content views into engagement and leads.
 
 - **Maturity:** emerging · **Review state:** published · **Confidence:** 46 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 75 reels / 60 creators / 60 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.97
-- **Discovery:** existing-pattern-matching: 2 techniques, 75 reels / 60 creators / 60 source clusters, 1 core reels, dominant share 0.97.
+- **Recurrence:** 76 reels / 61 creators / 61 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.97
+- **Discovery:** existing-pattern-matching: 2 techniques, 76 reels / 61 creators / 61 source clusters, 1 core reels, dominant share 0.97.
 
 ## Proof — shared mechanism
 
@@ -89,6 +89,7 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DfLK
 - [Dhe3LcHRSDH](../../../reels/Dhe3LcHRSDH/analysis.md)
 - [DheqiA8s40g](../../../reels/DheqiA8s40g/analysis.md)
 - [Dhf06tMuef9](../../../reels/Dhf06tMuef9/analysis.md)
+- [Dhg-qB0MXNS](../../../reels/Dhg-qB0MXNS/analysis.md)
 - [GtUjxhVbmro](../../../reels/GtUjxhVbmro/analysis.md)
 - [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
 - [RaGn-CAHCPo](../../../reels/RaGn-CAHCPo/analysis.md)

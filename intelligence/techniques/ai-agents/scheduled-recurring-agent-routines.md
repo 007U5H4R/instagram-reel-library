@@ -4,14 +4,12 @@ Agent re-runs a task on a schedule and resubmits/reports changes.
 
 - **Domain:** ai-agents
 - **Mechanism:** trigger: schedule → output: maintained outcome over time
-- **Technologies (evidence-passage level only):** claude, claude code
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 87 (best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1}))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 88 (best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** weekly, routine, recheck, scheduled
 
-## Source reels (3)
+## Source reels (1)
 
 - [gaWJ7JPYFk4](../../../reels/gaWJ7JPYFk4/analysis.md)
-- [i9fcB987iH0](../../../reels/i9fcB987iH0/analysis.md)
-- [oDaixpTfUHk](../../../reels/oDaixpTfUHk/analysis.md)

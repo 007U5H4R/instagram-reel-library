@@ -6,11 +6,11 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - **Mechanism:** trigger: post publish → output: comments + lead capture
 - **Technologies (evidence-passage level only):** blender, claude, ffmpeg, framer motion, react, whisper
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 44, 'mentioned': 26, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 5/75 sources demonstrated, 26 mentioned-only; 60 source clusters (capped per source cluster); independence: 75 reels / 60 creators / 75 content families / 60 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 46, 'unknown-independence': 1}))
+- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 43, 'mentioned': 25, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 5/73 sources demonstrated, 25 mentioned-only; 58 source clusters (capped per source cluster); independence: 73 reels / 58 creators / 73 content families / 58 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 44, 'unknown-independence': 1}))
 - **Status:** discovered
 - **Aliases:** comment-gated, lead magnet, commenting, comment ', comment ", __comment_gate__
 
-## Source reels (75)
+## Source reels (73)
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
@@ -74,10 +74,8 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - [Dhe3LcHRSDH](../../../reels/Dhe3LcHRSDH/analysis.md)
 - [DheqiA8s40g](../../../reels/DheqiA8s40g/analysis.md)
 - [Dhf06tMuef9](../../../reels/Dhf06tMuef9/analysis.md)
-- [DhfXTfvhJf_](../../../reels/DhfXTfvhJf_/analysis.md)
 - [GtUjxhVbmro](../../../reels/GtUjxhVbmro/analysis.md)
 - [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
-- [PQucl9LBAQ8](../../../reels/PQucl9LBAQ8/analysis.md)
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)
 - [UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i](../../../reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/analysis.md)
 - [oDaixpTfUHk](../../../reels/oDaixpTfUHk/analysis.md)

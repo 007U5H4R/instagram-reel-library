@@ -81,7 +81,7 @@ class TestKnowledgeBase(unittest.TestCase):
     def test_validate_report(self):
         v = json.load(open(ROOT/"intelligence/reports/validation/validation-report.json"))
         self.assertEqual(v["hard_failures"], [])
-        self.assertEqual(v["indexed_reels"], 106)
+        self.assertEqual(v["indexed_reels"], len(self.index))
         self.assertTrue(v["warnings"])  # warnings not concealed
 
 if __name__ == "__main__":

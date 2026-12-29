@@ -158,3 +158,32 @@ are reported as warnings. Original files under `reels/` are never modified.
   only reels it still grants (no double/out-of-scope revocation, no
   overlapping active grants, chain dates non-decreasing). Invalid records
   grant and revoke nothing.
+
+## v2.2 Alias Confidence Floor & Saturation Flag (2026-12-29 saturation audit)
+- **Confidence floor:** an extraction enters raw only on an exact technique
+  name, OR ≥2 distinct aliases evidenced in ≥2 distinct contexts
+  (independent hits), OR one specific multiword/hyphenated alias with
+  demonstrated/inferred evidence, OR one canonical single-token identifier
+  (`mcp`, `hdri`, `pbr`, structured comment-gate signal). Generic
+  single-word alias hits and mentioned-only phrases are demoted to
+  `reports/extraction/pending-review-extractions.json`: preserved with
+  provenance, flagged, never counted in techniques/patterns until a human
+  promotes them. Validation hard-fails if pending overlaps raw or is
+  counted in technique evidence.
+- **Semantic guards tightened** for the audit's false positives:
+  glassmorphism/liquid-glass require navigation context in the same clause
+  (a style label is not navigation); `one accent` requires palette/
+  interactive context; drag-and-drop requires planning context;
+  `volumetric`/`fog` require lighting/atmosphere context (terrain and
+  style labels do not count); analyst-meta `connector` references
+  ("returned by the connector") are not MCP integration; contrastive
+  negation ("rather than comment-gated…") is rejected.
+- **Saturation flag:** a reel whose raw techniques are only
+  Style-Menu Specimen Grids (+ Comment-Gated Lead Magnets) is tagged
+  `saturated_formula` in the processing manifest, printed by `extract`,
+  and listed in the validation report — library coverage, not new
+  intelligence.
+- Retro-clean effect at introduction (139 reels): raw 359 → 256,
+  93 pending-review extractions, techniques with evidence 70 → 63
+  (7 preserved as needs-review, IDs unchanged), published patterns
+  14 → 12. Downgrades are the point: evidence quality over counts.

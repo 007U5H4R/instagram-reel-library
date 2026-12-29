@@ -2,9 +2,9 @@
 
 Reusable skill/style files package expertise so agents behave consistently across tasks and tools.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 58 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 25 reels / 22 creators / 22 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 0.96
-- **Discovery:** existing-pattern-matching: 3 techniques, 25 reels / 22 creators / 22 source clusters, 4 core reels, dominant share 0.96.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 48 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 17 reels / 14 creators / 14 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.88
+- **Discovery:** existing-pattern-matching: 3 techniques, 17 reels / 14 creators / 14 source clusters, 3 core reels, dominant share 0.88.
 
 ## Proof — shared mechanism
 
@@ -12,13 +12,13 @@ Reusable skill/style files package expertise so agents behave consistently acros
 - **Knowledge Extraction Into Skills** (TECH-AG-005): Convert source material (videos/docs) into step-by-step, self-checking agent skills. (trigger: source material → repeatable agent workflow)
 - **Reference-Frame Style Extraction** (TECH-ANIM-006): Measure reference videos frame-by-frame to extract a reusable style bible/skill. (trigger: reference set → reproducible style system)
 
-Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: 2OCR_Cxlq_4, g9xoKm5DEeU, kEXtgrjOxlM, ol51oxOzOi4
+Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: 2OCR_Cxlq_4, g9xoKm5DEeU, ol51oxOzOi4
 
 ## Differences
 
 - Hand-written rules vs extracted-from-examples skills
 
-## Evidence grouped by core reel (complete in JSON: 15 excerpts across 4 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 13 excerpts across 3 core reels; Markdown may sample per reel)
 
 ### Core reel 2OCR_Cxlq_4
 
@@ -36,11 +36,6 @@ Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: 2OCR
 - TECH-ANIM-006 · analysis.md · B-takeaways · inferred · matched `reference videos`: - Train with both reference videos (animation logic/placement) and a categorised Figma board (design).
 - TECH-ANIM-006 · transcript.md · transcript · mentioned · matched `frame-by-frame`: Start by creating a word-by-word transcript and a frame-by-frame breakdown of every single
 
-### Core reel kEXtgrjOxlM
-
-- TECH-AI-002 · transcript.md · transcript · mentioned · matched `skills`: Many YouTubers are explaining this process by installing cloud code skills , which is entirely paid.
-- TECH-ANIM-006 · analysis.md · other · inferred · matched `reference videos`: The workflow chains ChatGPT (story), ElevenLabs (voice) and Gemini Task Mode (code-rendered 2D animation synced to audio) using two master prompts and reference videos, producing a long mythology video segment by segment.
-
 ### Core reel ol51oxOzOi4
 
 - TECH-AI-002 · analysis.md · other · inferred · matched `claude skill`: A promotional Short for Zelwa Style Kit, presented as a ready-made Claude skill/workflow for recreating viral (Disney/Pixar-evoking) animation styles from a story, without building each step from scratch.
@@ -50,27 +45,19 @@ Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: 2OCR
 ## Source reels
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
-- [3Bqda-M-9mc](../../../reels/3Bqda-M-9mc/analysis.md)
-- [5f6LW1V72Do](../../../reels/5f6LW1V72Do/analysis.md)
 - [9289-uJnAwQ](../../../reels/9289-uJnAwQ/analysis.md)
 - [DfYJGHxKsL2](../../../reels/DfYJGHxKsL2/analysis.md)
 - [Dg_mSjVsBZR](../../../reels/Dg_mSjVsBZR/analysis.md)
 - [DgsY_L_yGjK](../../../reels/DgsY_L_yGjK/analysis.md)
-- [DhVayFsq9ly](../../../reels/DhVayFsq9ly/analysis.md)
-- [DhYsjx5P5zY](../../../reels/DhYsjx5P5zY/analysis.md)
 - [GtUjxhVbmro](../../../reels/GtUjxhVbmro/analysis.md)
 - [KSRiO_MjPnM](../../../reels/KSRiO_MjPnM/analysis.md)
-- [MTeMFkdNVNE](../../../reels/MTeMFkdNVNE/analysis.md)
 - [OtbLL6OBNE4](../../../reels/OtbLL6OBNE4/analysis.md)
 - [UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i](../../../reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/analysis.md)
 - [aq-qxoXvpes](../../../reels/aq-qxoXvpes/analysis.md)
-- [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)
 - [eLbVFXri2JM](../../../reels/eLbVFXri2JM/analysis.md)
 - [g9xoKm5DEeU](../../../reels/g9xoKm5DEeU/analysis.md)
 - [gN6wl-OX8-Q](../../../reels/gN6wl-OX8-Q/analysis.md)
 - [kEXtgrjOxlM](../../../reels/kEXtgrjOxlM/analysis.md)
 - [oDaixpTfUHk](../../../reels/oDaixpTfUHk/analysis.md)
 - [ol51oxOzOi4](../../../reels/ol51oxOzOi4/analysis.md)
-- [qzQT1K8Z0yM](../../../reels/qzQT1K8Z0yM/analysis.md)
-- [uIiUlZZdinM](../../../reels/uIiUlZZdinM/analysis.md)
 - [vbNXhtxBNUc](../../../reels/vbNXhtxBNUc/analysis.md)

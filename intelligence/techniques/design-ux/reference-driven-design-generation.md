@@ -4,12 +4,12 @@ Ground AI design generation in shipped-app reference screens to avoid generic ou
 
 - **Domain:** design-ux
 - **Mechanism:** trigger: design prompt → output: non-generic UI output
-- **Technologies (evidence-passage level only):** mobbin
+- **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** mentioned {'demonstrated': 0, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 40 (best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1}))
-- **Status:** discovered
+- **Evidence:** unknown {'demonstrated': 0, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 0 (no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {}))
+- **Status:** needs-review
 - **Aliases:** mobbin, design references, reference screens, screen design
 
-## Source reels (1)
+## Source reels (0)
 
-- [ZFMkX0WAiC4](../../../reels/ZFMkX0WAiC4/analysis.md)
+

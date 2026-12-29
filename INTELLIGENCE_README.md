@@ -1,4 +1,4 @@
-# Reel Intelligence Engine (v2.1.1)
+# Reel Intelligence Engine (v2.2)
 
 Structured technique + pattern knowledge extracted from every reel in this
 library. Original reel packages in `reels/` are untouched; this layer is
@@ -25,3 +25,6 @@ then `normalise`, `patterns`, `validate`; commit derived files with the reel
 package. Full regeneration (destructive to derived files only):
 `python3 scripts/intelligence.py all --rebuild --confirm-rebuild`.
 Unsafe flag combinations are rejected before any work happens.
+Below-floor alias hits land in `intelligence/reports/extraction/pending-review-extractions.json`
+(preserved, not counted); saturated style-menu+gate reels are flagged
+`saturated_formula` in the processing manifest (see INTELLIGENCE_RULES.md v2.2).

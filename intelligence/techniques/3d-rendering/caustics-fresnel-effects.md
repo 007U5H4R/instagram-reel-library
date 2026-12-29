@@ -6,10 +6,10 @@ Light patterns through refractive surfaces and view-angle reflectivity.
 - **Mechanism:** trigger: scene render → output: water/glass realism
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** context-dependent
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1}))
-- **Status:** discovered
+- **Evidence:** unknown {'demonstrated': 0, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 0 (no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {}))
+- **Status:** needs-review
 - **Aliases:** caustics, fresnel
 
-## Source reels (1)
+## Source reels (0)
 
-- [QrL8yWt7HMM](../../../reels/QrL8yWt7HMM/analysis.md)
+

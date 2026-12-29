@@ -6,12 +6,10 @@ Explicit limits, permission checks and default-off risky capabilities for autono
 - **Mechanism:** trigger: agent setup → output: bounded autonomy
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/3 sources demonstrated, 1 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'not-detected-as-related': 3}))
+- **Evidence:** mentioned {'demonstrated': 0, 'inferred': 0, 'mentioned': 1, 'unknown': 0} · **Confidence:** 40 (best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** guardrail, safety, permissions, guardrails
 
-## Source reels (3)
+## Source reels (1)
 
-- [DhOjdVPDbxu](../../../reels/DhOjdVPDbxu/analysis.md)
 - [coR_heX82LI](../../../reels/coR_heX82LI/analysis.md)
-- [qzQT1K8Z0yM](../../../reels/qzQT1K8Z0yM/analysis.md)

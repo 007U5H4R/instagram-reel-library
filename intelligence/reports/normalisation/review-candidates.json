@@ -1,22 +1,46 @@
 {
   "review_candidates": [
     {
-      "type": "technique-mentioned-only",
+      "type": "technique-no-evidence",
+      "id": "TECH-3D-010",
+      "name": "Bloom & Post-Processing Grade",
+      "reason": "no evidence survived v2 context guards; record preserved, not deleted"
+    },
+    {
+      "type": "technique-no-evidence",
+      "id": "TECH-3D-012",
+      "name": "Caustics & Fresnel Effects",
+      "reason": "no evidence survived v2 context guards; record preserved, not deleted"
+    },
+    {
+      "type": "technique-no-evidence",
       "id": "TECH-UX-005",
       "name": "Pull-to-Refresh Microinteraction",
-      "reason": "all surviving evidence is mention-level"
+      "reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "type": "technique-mentioned-only",
+      "id": "TECH-UX-013",
+      "name": "Drag-and-Drop Planning",
+      "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "technique-no-evidence",
       "id": "TECH-UX-014",
       "name": "Visual Product Builder With Live Price",
-      "reason": "all surviving evidence is mention-level"
+      "reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
-      "type": "technique-mentioned-only",
+      "type": "technique-no-evidence",
+      "id": "TECH-UX-023",
+      "name": "Mascot-Led Onboarding",
+      "reason": "no evidence survived v2 context guards; record preserved, not deleted"
+    },
+    {
+      "type": "technique-no-evidence",
       "id": "TECH-UX-024",
       "name": "Reference-Driven Design Generation",
-      "reason": "all surviving evidence is mention-level"
+      "reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "type": "technique-mentioned-only",
@@ -29,6 +53,18 @@
       "id": "TECH-AG-005",
       "name": "Knowledge Extraction Into Skills",
       "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "technique-mentioned-only",
+      "id": "TECH-AG-006",
+      "name": "Guardrails & Safety Limits for Agents",
+      "reason": "all surviving evidence is mention-level"
+    },
+    {
+      "type": "technique-no-evidence",
+      "id": "TECH-MK-004",
+      "name": "Interactive Proposal Flipbooks",
+      "reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "type": "possible-overlap",

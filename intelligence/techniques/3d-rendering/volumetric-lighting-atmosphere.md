@@ -6,16 +6,11 @@ Visible light shafts/haze that give air depth.
 - **Mechanism:** trigger: scene render → output: atmospheric depth
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 1, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 1/7 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'not-detected-as-related': 7}))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2}))
 - **Status:** discovered
-- **Aliases:** volumetric, atmosphere, fog
+- **Aliases:** volumetric lighting, volumetric, atmosphere, fog
 
-## Source reels (7)
+## Source reels (2)
 
-- [DgkCXJVCNOF](../../../reels/DgkCXJVCNOF/analysis.md)
 - [Dha4nHfovpc](../../../reels/Dha4nHfovpc/analysis.md)
 - [Dha7VQXqbCS](../../../reels/Dha7VQXqbCS/analysis.md)
-- [DhbFapateJF](../../../reels/DhbFapateJF/analysis.md)
-- [QrL8yWt7HMM](../../../reels/QrL8yWt7HMM/analysis.md)
-- [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)
-- [rIWmppww07s](../../../reels/rIWmppww07s/analysis.md)

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-76 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+77 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhciChNFEeB](../reels/DhciChNFEeB/)** — 7 cartoon styles worth trying: painterly to vintage puppet (comment CARTOON) · @syntx_global · 2026-12-27
+  - Seven festive cartoon styles (painterly, 1980s Disney-style, embroidery, watercolor storybook, papercraft, gouache, vintage puppet) as holiday specimens in an 8-slide carousel; prompts gated behind comment CARTOON.
+  - Tags: cartoon-styles, animation-styles, style-menu, specimen-grid, carousel, painterly, embroidery, watercolor, papercraft, gouache, vintage-puppet, christmas, comment-gate, prompt-pack
 - **[Dgve4ZjCj-L](../reels/Dgve4ZjCj-L/)** — 19 editing styles every video editor should know (comment Style) · @mykyta.videoediting · 2026-12-09
   - 19 named editing styles in split-screen list-plus-example format, regrouped in caption into Pace/Story/Design/Content/Brand families; master one, then mix for a signature look.
   - Tags: video-editing, editing-styles, style-menu, specimen-reel, short-form, fast-paced, storytelling, cinematic, motion-graphics, kinetic-typography, faceless-content, talking-head, documentary, explainer, minimalist, collage, comment-gate

@@ -1,0 +1,49 @@
+{
+  "reel_id": "DhhGTdOE-yP",
+  "source_url": "https://www.instagram.com/p/DhhGTdOE-yP/",
+  "title": "Photo to premium minimalist poster: one ChatGPT prompt, rooted-beauty edition (comment PROMPT)",
+  "category": "design-ui-ux",
+  "summary": "One ChatGPT prompt turns everyday photos (child feeding a dog, rice farmer) into premium minimalist ivory posters — preserve silhouette/pose, geometric shapes, frosted-glass layers, elegant type; prompt shown on-slide and gated behind comment PROMPT.",
+  "tags": [
+    "chatgpt-prompt",
+    "poster-design",
+    "minimalist-poster",
+    "photo-to-poster",
+    "before-after",
+    "carousel",
+    "silhouette",
+    "geometric-shapes",
+    "frosted-glass",
+    "ivory-background",
+    "typography",
+    "rooted-beauty",
+    "comment-gate",
+    "prompt-pack"
+  ],
+  "notes": "",
+  "creator_username": "design.deb",
+  "caption": "Caption (summarised, not verbatim): comment 'PROMPT' to receive it by DM; hashtags around prompt, creative, design, freelancer. No prompt text or instructions in the caption. Creator bio positions a graphic designer who has worked with 260+ startups/businesses and teaches designers (Adobe Express ambassador); co-author @skilll.india's bio promotes a website/graphic-design course batch — promotional context, contact details omitted.",
+  "published_at": "2026-12-28 19:20:43 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "7-slide image carousel with background music ('Chadariya Jhini' by Kabir Cafe, as returned); stored transcript null, per-child media-understanding empty. No speech evidenced in the accessible record.",
+  "metrics": {
+    "likes": 587,
+    "comments": 308
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding parent narrative; per-child understanding empty, summarised)",
+  "transcription_provider": "none (stored transcript null; music only, no speech evidenced)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T12:03:36+00:00",
+  "provenance": {
+    "attribution": "posted by @design.deb (Deb | Graphic Designer, not verified), co-authored/tagged @skilll.india (Skilll.in, design-course account)",
+    "caption": "summarised, not stored verbatim; likes/comments point-in-time at extraction; creator contact details from bio deliberately omitted",
+    "duration": "image carousel, no duration; background music credited in audio_info",
+    "extraction": "instagram-cli post --url (public, visibility_verified, carousel, 7 image children) + media-understanding parent narrative 2026-12-29; per-child media-understanding empty for all 7 children; whole carousel captured despite img_index=5",
+    "format": "Instagram carousel post, 7 image slides: cover, two before/after photo-to-poster pairs, prompt slide, CTA slide",
+    "frames": "none — no authorised media bytes; visual observations from stored parent narrative",
+    "prompts": "prompt text is displayed on slide 6 and also gated behind comment 'PROMPT' (DM/download), but exact wording was not returned by the connector; package records only its summarised ingredients (silhouette/pose preservation, geometric shapes, frosted-glass layers, ivory background, elegant typography), nothing invented",
+    "transcript": "stored transcript null; music only — transcript.md states no speech plainly"
+  },
+  "schema_version": 1
+}

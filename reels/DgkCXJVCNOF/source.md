@@ -1,7 +1,7 @@
 # Source — 100 years of animation from one still: 8 historical styles, Picsart Flow + Seedance 2.5 (comment CARTOON)
 
 - **Reel ID:** `DgkCXJVCNOF`
-- **Original URL:** https://www.instagram.com/reel/DgkCXJVCNOF/
+- **Original URL:** https://www.instagram.com/p/DgkCXJVCNOF/
 - **Creator:** @ai.withphil
 - **Published:** 2026-12-05 02:12:36 (as returned by Instagram; timezone not specified in source)
 - **Duration (seconds):** _not available_

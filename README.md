@@ -8,6 +8,7 @@ GitHub without relying on the Instagram URL.
 
 ```
 index.json                 # catalogue, newest first — start here
+LINKS.md                   # every original Reel/Short/post URL, grouped by category
 categories/README.md       # category index with counts — start here for topics
 categories/{category}.md   # one page per used category, newest first
 reels/{reel_id}/
@@ -60,7 +61,9 @@ demonstrated in this Reel."
 
 One primary category per Reel, assigned at ingest (auto-classified from
 title/tags/analysis, overridable); finer topics live in `tags`. Category
-pages are generated from `index.json` — never edit them by hand.
+pages and `LINKS.md` (every original source URL, grouped by category) are
+generated from `index.json` — never edit them by hand; both regenerate on
+every ingest (`python -m pipeline.cli links --root .` for LINKS.md alone).
 
 `3d-rendering` · `ai-coding` · `ai-agents` · `ai-models-tools` ·
 `product-management` · `design-ui-ux` · `marketing-content` ·

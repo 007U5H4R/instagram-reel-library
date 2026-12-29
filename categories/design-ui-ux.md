@@ -2,7 +2,7 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-78 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+79 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 - **[DhhcQmERW7L](../reels/DhhcQmERW7L/)** — 36 ways to enter 2027: one digit, 36 changes (comment 2027) · @builtbyzeroth · 2026-12-28
   - 6x6 specimen grid animating 2026 into 2027 36 named ways (Drop to Type); 8 open-source libraries claimed, gated behind comment 2027.
@@ -238,3 +238,6 @@ Product/website/UI/UX design, design systems, Figma, visual design.
 - **[DhcFn48gVcJ](../reels/DhcFn48gVcJ/)** — 16 Ways to Make Waiting Feel Good: code-drawn loader specimen · @uiximran · 2026-12-26
   - Sixteen code-drawn loading animations (rings, skeleton sweep, button/check morphs, Newton's cradle) as a numbered specimen grid — waiting states as designed microinteractions.
   - Tags: ui-design, ux-design, microinteractions, loading-states, motion-design, creative-coding, design-system
+- **[OpiCVDQjotc](../reels/OpiCVDQjotc/)** — 10 high-craft transitions AI won't do unless you ask: edge glow to ring-to-checkbox · @charles.unemployed · 2026-12-28
+  - 43s Short naming 10 micro-transitions (edge glow, arc paths, squash and stretch, text morph, stagger, genie effect, icon swap, odometer, icon-to-search-bar, ring-to-checkbox); squash-and-stretch traced to Disney's 1930s animators.
+  - Tags: ui-motion, micro-interactions, transitions, edge-glow, arc-paths, squash-and-stretch, text-morph, stagger, genie-effect, icon-swap, odometer, search-bar-morph, ring-to-checkbox, prompt-vocabulary, interaction-design, disney-animation

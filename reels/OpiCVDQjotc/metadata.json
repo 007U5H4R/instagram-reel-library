@@ -1,0 +1,53 @@
+{
+  "reel_id": "OpiCVDQjotc",
+  "video_id": "OpiCVDQjotc",
+  "platform": "youtube",
+  "format": "shorts",
+  "source_url": "https://youtube.com/shorts/OpiCVDQjotc",
+  "title": "10 high-craft transitions AI won't do unless you ask: edge glow to ring-to-checkbox",
+  "category": "design-ui-ux",
+  "summary": "43s Short naming 10 micro-transitions (edge glow, arc paths, squash and stretch, text morph, stagger, genie effect, icon swap, odometer, icon-to-search-bar, ring-to-checkbox); squash-and-stretch traced to Disney's 1930s animators.",
+  "tags": [
+    "ui-motion",
+    "micro-interactions",
+    "transitions",
+    "edge-glow",
+    "arc-paths",
+    "squash-and-stretch",
+    "text-morph",
+    "stagger",
+    "genie-effect",
+    "icon-swap",
+    "odometer",
+    "search-bar-morph",
+    "ring-to-checkbox",
+    "prompt-vocabulary",
+    "interaction-design",
+    "disney-animation"
+  ],
+  "notes": "",
+  "creator_username": "charles.unemployed",
+  "creator_name": "Charles Liu",
+  "caption": "Description (summarised, not verbatim): title line notes the squash and stretch on that toggle comes from Disney, whose animators were doing it in the 1930s; inspiration credits to David Feldman, Josh Puckett, Marijana Pavlinić, Jakub Antalik and Emil Kowalski; hashtags transitiondesign/microanimations/motiondetails/interactiveui/craftedui. No code, prompts or comment gate.",
+  "published_at": "2026-12-28T00:00:00Z (upload_date 20261228 as returned by yt-dlp)",
+  "duration_seconds": 43,
+  "audio_info": "Presenter narration over music (auto-captions mark [music] between items).",
+  "metrics": {
+    "views": 5405,
+    "likes": 452,
+    "comments": 4
+  },
+  "thumbnail": null,
+  "extraction_provider": "yt-dlp metadata + auto-captions only (no media downloaded); thumbnail inspected not committed",
+  "transcription_provider": "youtube-auto-captions en-orig (caption event timings grouped into sentences; 'Dizzy' normalized to 'Disney', 'Autodometer' to 'Odometer', 'postcard' as captioned)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T07:51:04+00:00",
+  "provenance": {
+    "description": "summarized, not stored verbatim beyond short quotes",
+    "extraction": "public YouTube Short; yt-dlp --skip-download metadata and en-orig auto-captions, 2026-12-29",
+    "frames": "none committed; visual observations from inspected thumbnail + narration, inferred beats labelled",
+    "transcript_timestamps": "caption event timings grouped into sentences, boundaries approximated to nearest caption event; item 5 start corroborated by thumbnail timer 17.20",
+    "creator": "Charles Liu (@charles.unemployed) per yt-dlp channel/uploader fields"
+  },
+  "schema_version": 1
+}

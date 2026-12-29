@@ -3,8 +3,8 @@
 Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 61 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 8 reels / 7 creators / 7 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.5
-- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 8 reels / 7 creators / 7 source clusters, 3 core reels, dominant share 0.5.
+- **Recurrence:** 9 reels / 7 creators / 7 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.56
+- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 9 reels / 7 creators / 7 source clusters, 3 core reels, dominant share 0.56.
 
 ## Proof — shared mechanism
 
@@ -45,5 +45,6 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Dgq1
 - [Dha4nHfovpc](../../../reels/Dha4nHfovpc/analysis.md)
 - [DhbFapateJF](../../../reels/DhbFapateJF/analysis.md)
 - [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
+- [OpiCVDQjotc](../../../reels/OpiCVDQjotc/analysis.md)
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)

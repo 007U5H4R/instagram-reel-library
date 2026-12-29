@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 142,
-  "processed": 142,
+  "indexed_reels": 144,
+  "processed": 144,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -33,8 +33,8 @@
     "3Bqda-M-9mc",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 262,
-  "pending_review_extractions": 94,
+  "raw_extractions": 266,
+  "pending_review_extractions": 96,
   "saturated_formula_reels": [
     "DhciChNFEeB",
     "Dgve4ZjCj-L",
@@ -132,7 +132,7 @@
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 94 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 96 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

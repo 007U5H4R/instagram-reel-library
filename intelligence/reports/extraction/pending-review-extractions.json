@@ -1,5 +1,5 @@
 {
-  "count": 94,
+  "count": 96,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1235,6 +1235,28 @@
       "status": "pending-review"
     },
     {
+      "reel_id": "DhhcQmERW7L",
+      "technique_id": "TECH-UX-010",
+      "technique_name": "Dynamic Typography Transitions",
+      "matched_aliases": [
+        "typewriter"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "typewriter",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "- **00:00** — Techniques evidenced in narrative: dropping digits, shattering, melting, confetti, curtain reveals, typewriter effects; transformations loop; no human subjects.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
       "reel_id": "Duv4RQZVtSo",
       "technique_id": "TECH-ANIM-007",
       "technique_name": "Sound Design for Motion Graphics",
@@ -1414,6 +1436,28 @@
         "playwright",
         "posthog"
       ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "OpiCVDQjotc",
+      "technique_id": "TECH-UX-006",
+      "technique_name": "Animated Number Counters",
+      "matched_aliases": [
+        "odometer"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "odometer",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Charles Liu (@charles.unemployed) names 10 high-craft UI transitions \"AI won't do unless you ask\", each demoed in a card beside the presenter with a numbered list filling in: edge glow, arc paths, squash and stretch, text morph, stagger, genie effect, icon swap, odometer, icon-to",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

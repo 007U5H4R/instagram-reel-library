@@ -1,5 +1,5 @@
 {
-  "count": 262,
+  "count": 266,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5604,6 +5604,48 @@
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
+      "reel_id": "DhhcQmERW7L",
+      "technique_id": "TECH-AI-001",
+      "technique_name": "Named-Technique Prompting",
+      "matched_aliases": [
+        "named technique"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "named technique",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Named techniques span easing/physics (Drop, Jump, Topple), particle/material simulation (Shatter, Dust, Confetti, Melt), masking/reveals (Curtain, Lift Doors, Peel, Spotlight), and mechanical counters (Countdown, Slot Machine, Split-Flap, Clock Digits, Dial).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhhcQmERW7L",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@builtbyzeroth shares a 6x6 specimen grid, \"36 Ways to Enter 2027\" (New Year Specimen Vol.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
       "reel_id": "GtUjxhVbmro",
       "technique_id": "TECH-AI-002",
       "technique_name": "Skill Files as Reusable Workflows",
@@ -5841,6 +5883,48 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "OpiCVDQjotc",
+      "technique_id": "TECH-3D-011",
+      "technique_name": "Motion Blur",
+      "matched_aliases": [
+        "motion blur"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "motion blur",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Odometer: per-digit roll with motion blur.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "OpiCVDQjotc",
+      "technique_id": "TECH-UX-003",
+      "technique_name": "Animated Loading States",
+      "matched_aliases": [
+        "loading state"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "loading state",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Loading states as motion opportunities: edge glow (Siri-style) and ring-to-checkbox turn waiting into feedback.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "OtbLL6OBNE4",

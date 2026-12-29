@@ -6,11 +6,11 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - **Mechanism:** trigger: comparison → output: named, reusable style options
 - **Technologies (evidence-passage level only):** chatgpt, claude, higgsfield
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 4, 'inferred': 20, 'mentioned': 3, 'unknown': 0} · **Confidence:** 82 (best evidence demonstrated; 4/27 sources demonstrated, 3 mentioned-only; 19 source clusters (capped per source cluster); independence: 27 reels / 19 creators / 27 content families / 19 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 13}))
+- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 20, 'mentioned': 3, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 5/28 sources demonstrated, 3 mentioned-only; 20 source clusters (capped per source cluster); independence: 28 reels / 20 creators / 28 content families / 20 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 14}))
 - **Status:** discovered
 - **Aliases:** specimen grid, style menu, named styles, animation styles, style sampler, numbered grid, named variants
 
-## Source reels (27)
+## Source reels (28)
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [Dfrkv2Ch90q](../../../reels/Dfrkv2Ch90q/analysis.md)
@@ -38,4 +38,5 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - [Dhe3LcHRSDH](../../../reels/Dhe3LcHRSDH/analysis.md)
 - [Dhehftsh1CG](../../../reels/Dhehftsh1CG/analysis.md)
 - [Dhf06tMuef9](../../../reels/Dhf06tMuef9/analysis.md)
+- [DhfXTfvhJf_](../../../reels/DhfXTfvhJf_/analysis.md)
 - [ol51oxOzOi4](../../../reels/ol51oxOzOi4/analysis.md)

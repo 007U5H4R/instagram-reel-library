@@ -1,5 +1,5 @@
 {
-  "count": 349,
+  "count": 352,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6222,6 +6222,75 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhfXTfvhJf_",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Layout: persistent 6x7 specimen grid with a roving focus state (enlarge + blue glow) and a caption strip for name/definition — the grid never leaves frame, so context is never lost during the tour.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhfXTfvhJf_",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Save-and-series distribution: \"Save this for your next project\", comment-a-number engagement, and a Part 02 follow hook — utility content engineered for saves rather than comment-gated prompts.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Save-and-series distribution: \"Save this for your next project\", comment-a-number engagement, and a Part 02 follow hook — utility content engineered for saves rather than comment-gated prompts.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhfXTfvhJf_",
+      "technique_id": "TECH-UX-007",
+      "technique_name": "Themed Toggle Switches",
+      "matched_aliases": [
+        "toggles"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "toggles",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "- Caption: 42-in-55-seconds framing, toggles/loaders/buttons/swipes summary, save prompt, comment-a-number-1-to-42, follow for Part 02, design hashtags.",
           "technologies": []
         }
       ],

@@ -5227,10 +5227,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 6/32 sources demonstrated, 3 mentioned-only; 24 source clusters (capped per source cluster); independence: 32 reels / 24 creators / 32 content families / 24 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 17})",
+      "confidence_reason": "best evidence demonstrated; 6/33 sources demonstrated, 3 mentioned-only; 25 source clusters (capped per source cluster); independence: 33 reels / 25 creators / 33 content families / 25 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 18})",
       "evidence_quality": {
         "demonstrated": 6,
-        "inferred": 23,
+        "inferred": 24,
         "mentioned": 3,
         "unknown": 0
       },
@@ -5261,6 +5261,7 @@
         "Dhc4nBUJ1ny",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
+        "DhciChNFEeB",
         "Dhe0CjSpqeD",
         "Dhe3LcHRSDH",
         "Dhehftsh1CG",
@@ -5269,22 +5270,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 32,
-        "unique_creators": 24,
+        "unique_reels": 33,
+        "unique_creators": 25,
         "unknown_creator_reels": 0,
-        "unique_content_families": 32,
-        "source_clusters": 24,
+        "unique_content_families": 33,
+        "source_clusters": 25,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.25,
-        "creator_concentration": 0.16,
+        "repeated_content_share": 0.24,
+        "creator_concentration": 0.15,
         "independence_states": {
           "likely-related": 15,
-          "not-detected-as-related": 17
+          "not-detected-as-related": 18
         },
         "uncertainty_flags": [
           "15 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 32 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 33 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5931,6 +5932,42 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A no-dialogue screen-recorded showcase posted by creative developer @builtbyzeroth (Calvin Moses), presenting 36 ways to animate a changing numeric value in a numbered 6x6 specimen grid (on-screen credit: \"NUMBER MOTION SPECIMEN / VOL.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhciChNFEeB",
+          "matched": [
+            "animation styles",
+            "specimen grid",
+            "style menu"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style menu specimen grid, festive edition: seven named cartoon treatments, each proven by a wholesome holiday micro-scene; the Christmas-tree motif recurs across styles, loosely holding subject constant.",
+              "technologies": []
+            },
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style menu specimen grid, festive edition: seven named cartoon treatments, each proven by a wholesome holiday micro-scene; the Christmas-tree motif recurs across styles, loosely holding subject constant.",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "An 8-slide carousel by @syntx_global (SYNTX.AI) showcasing seven AI cartoon animation styles as short festive clips, plus a static closing CTA slide: painterly (teddy bear in striped pajamas placing a golden star on a Christmas tree), 1980s Disney-style (blonde woman in a fur coa",
               "technologies": []
             }
           ]
@@ -7114,10 +7151,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/74 sources demonstrated, 26 mentioned-only; 59 source clusters (capped per source cluster); independence: 74 reels / 59 creators / 74 content families / 59 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 45, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/75 sources demonstrated, 26 mentioned-only; 60 source clusters (capped per source cluster); independence: 75 reels / 60 creators / 75 content families / 60 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 46, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 43,
+        "inferred": 44,
         "mentioned": 26,
         "unknown": 0
       },
@@ -7180,6 +7217,7 @@
         "Dhc2RgeoZrY",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
+        "DhciChNFEeB",
         "Dhe3LcHRSDH",
         "DheqiA8s40g",
         "Dhf06tMuef9",
@@ -7198,24 +7236,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 74,
-        "unique_creators": 59,
+        "unique_reels": 75,
+        "unique_creators": 60,
         "unknown_creator_reels": 1,
-        "unique_content_families": 74,
-        "source_clusters": 59,
+        "unique_content_families": 75,
+        "source_clusters": 60,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.2,
         "creator_concentration": 0.05,
         "independence_states": {
           "likely-related": 28,
-          "not-detected-as-related": 45,
+          "not-detected-as-related": 46,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "28 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 74 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 75 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8701,6 +8739,51 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Caption mentions 8 open-source libraries to implement these (not named in extracted content; offered via comment keyword).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhciChNFEeB",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "commenting",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+              "technologies": []
+            },
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The caption offers the prompts by DM for commenting \"CARTOON\".",
               "technologies": []
             }
           ]

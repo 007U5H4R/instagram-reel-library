@@ -1,5 +1,5 @@
 {
-  "count": 364,
+  "count": 366,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6307,6 +6307,91 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhciChNFEeB",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "specimen grid",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, festive edition: seven named cartoon treatments, each proven by a wholesome holiday micro-scene; the Christmas-tree motif recurs across styles, loosely holding subject constant.",
+          "technologies": []
+        },
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, festive edition: seven named cartoon treatments, each proven by a wholesome holiday micro-scene; the Christmas-tree motif recurs across styles, loosely holding subject constant.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "An 8-slide carousel by @syntx_global (SYNTX.AI) showcasing seven AI cartoon animation styles as short festive clips, plus a static closing CTA slide: painterly (teddy bear in striped pajamas placing a golden star on a Christmas tree), 1980s Disney-style (blonde woman in a fur coa",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhciChNFEeB",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "commenting",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+          "technologies": []
+        },
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The caption offers the prompts by DM for commenting \"CARTOON\".",
           "technologies": []
         }
       ],

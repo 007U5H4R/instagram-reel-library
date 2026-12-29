@@ -1,5 +1,5 @@
 {
-  "count": 357,
+  "count": 359,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2146,6 +2146,68 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Before/after comparison (unfurnished vs furnished, same room) is the",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dg_baJ5BTxf",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Constant-scene style menu: subject, composition and weather stay fixed so the only variable is rendering style — the cleanest possible A/B for style vocabulary, and the library's recurring specimen-grid formula in a rain-themed edition.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A short Reel by @aakaash_sharmaa (Akash Sharma), \"10 Claude Animation Styles — Rain edition.\" One scene — a person in a long coat holding a red umbrella walking down a wet, lantern-lit street at night, rain falling — is held constant and restyled ten ways, each labelled on screen",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "Dg_baJ5BTxf",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Gate mechanics: on-screen text specifies comment \"RAIN\" for \"All 10 prompts - sent to your inbox\", while the caption says comment anything — two different instructions for the same lead magnet, preserved as a discrepancy.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The caption instead says comment anything to get the animations free (spelling it \"cloud animations\", apparently meaning Claude).",
           "technologies": []
         }
       ],

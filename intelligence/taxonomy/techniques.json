@@ -5227,10 +5227,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 5/29 sources demonstrated, 3 mentioned-only; 21 source clusters (capped per source cluster); independence: 29 reels / 21 creators / 29 content families / 21 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 15})",
+      "confidence_reason": "best evidence demonstrated; 5/30 sources demonstrated, 3 mentioned-only; 22 source clusters (capped per source cluster); independence: 30 reels / 22 creators / 30 content families / 22 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 16})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 21,
+        "inferred": 22,
         "mentioned": 3,
         "unknown": 0
       },
@@ -5242,6 +5242,7 @@
         "Dg1jqd8v6k8",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
+        "Dg_baJ5BTxf",
         "DgkCXJVCNOF",
         "DgqJP-6H4_r",
         "DhDBLu5SsVq",
@@ -5266,22 +5267,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 29,
-        "unique_creators": 21,
+        "unique_reels": 30,
+        "unique_creators": 22,
         "unknown_creator_reels": 0,
-        "unique_content_families": 29,
-        "source_clusters": 21,
+        "unique_content_families": 30,
+        "source_clusters": 22,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.28,
+        "repeated_content_share": 0.27,
         "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 14,
-          "not-detected-as-related": 15
+          "not-detected-as-related": 16
         },
         "uncertainty_flags": [
           "14 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 29 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 30 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5481,6 +5482,37 @@
               "evidence_type": "inferred",
               "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg_baJ5BTxf",
+          "matched": [
+            "animation styles",
+            "style menu"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Constant-scene style menu: subject, composition and weather stay fixed so the only variable is rendering style — the cleanest possible A/B for style vocabulary, and the library's recurring specimen-grid formula in a rain-themed edition.",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A short Reel by @aakaash_sharmaa (Akash Sharma), \"10 Claude Animation Styles — Rain edition.\" One scene — a person in a long coat holding a red umbrella walking down a wet, lantern-lit street at night, rain falling — is held constant and restyled ten ways, each labelled on screen",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },
@@ -7017,10 +7049,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/71 sources demonstrated, 25 mentioned-only; 57 source clusters (capped per source cluster); independence: 71 reels / 57 creators / 71 content families / 57 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 44, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/72 sources demonstrated, 25 mentioned-only; 58 source clusters (capped per source cluster); independence: 72 reels / 58 creators / 72 content families / 58 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 45, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 41,
+        "inferred": 42,
         "mentioned": 25,
         "unknown": 0
       },
@@ -7045,6 +7077,7 @@
         "Dg7h7ablNUd",
         "DgGaMp_DCp4",
         "DgKneS2s-pc",
+        "Dg_baJ5BTxf",
         "Dg_fx46zGXO",
         "Dg_mSjVsBZR",
         "DgdYBSSPhPP",
@@ -7098,24 +7131,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 71,
-        "unique_creators": 57,
+        "unique_reels": 72,
+        "unique_creators": 58,
         "unknown_creator_reels": 1,
-        "unique_content_families": 71,
-        "source_clusters": 57,
+        "unique_content_families": 72,
+        "source_clusters": 58,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.2,
+        "repeated_content_share": 0.19,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 26,
-          "not-detected-as-related": 44,
+          "not-detected-as-related": 45,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 71 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 72 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7647,6 +7680,33 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Distribution is comment-gated lead generation aimed at real-estate agents,",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg_baJ5BTxf",
+          "matched": [
+            "__comment_gate__",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Gate mechanics: on-screen text specifies comment \"RAIN\" for \"All 10 prompts - sent to your inbox\", while the caption says comment anything — two different instructions for the same lead magnet, preserved as a discrepancy.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The caption instead says comment anything to get the animations free (spelling it \"cloud animations\", apparently meaning Claude).",
               "technologies": []
             }
           ]

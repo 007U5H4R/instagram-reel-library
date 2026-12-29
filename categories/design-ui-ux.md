@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-70 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+71 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhf06tMuef9](../reels/Dhf06tMuef9/)** — 10 Claude animation styles: same walk, 10 worlds — Claude prompts, Kling animation (comment ANIMATION) · @_thecodingdiva_ · 2026-12-28
+  - Same girl, same walk with a coffee cup restyled in 10 named worlds (comic book, toy bricks, anime, storybook, cartoon, claymation, retro low-poly, pixel art, 3D animation, flat vector); caption states prompts written with Claude, animated in Kling, gated behind comment ANIMATION.
+  - Tags: claude, kling, animation-styles, style-menu, specimen-reel, same-scene-comparison, comic-book, toy-bricks, anime, storybook, cartoon, claymation, retro-low-poly, pixel-art, 3d-animation, flat-vector, prompt-pack, comment-gate
 - **[Dg1jqd8v6k8](../reels/Dg1jqd8v6k8/)** — 10 Claude animation styles: cinematic realism to storybook watercolour (comment Animation) · @aisenseii · 2026-12-11
   - One dragon-over-mountains scene rendered in 10 named styles (Cinematic Realism, Stained Glass, Illuminated Manuscript, Celtic Knotwork, Tarot Card, Chinese Ink, Shadow Theatre, Low-Poly, Medieval Tapestry, Storybook Watercolour), closing six-style grid, prompts gated behind comment Animation.
   - Tags: claude, animation-styles, style-menu, specimen-reel, same-scene-comparison, cinematic-realism, stained-glass, illuminated-manuscript, celtic-knotwork, tarot-card, chinese-ink, shadow-theatre, low-poly, medieval-tapestry, storybook-watercolour, prompt-pack, comment-gate

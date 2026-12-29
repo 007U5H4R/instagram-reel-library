@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-77 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+78 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhhcQmERW7L](../reels/DhhcQmERW7L/)** — 36 ways to enter 2027: one digit, 36 changes (comment 2027) · @builtbyzeroth · 2026-12-28
+  - 6x6 specimen grid animating 2026 into 2027 36 named ways (Drop to Type); 8 open-source libraries claimed, gated behind comment 2027.
+  - Tags: animation-styles, specimen-grid, style-menu, typography, new-year, motion-design, micro-interactions, comment-gate, open-source-libraries
 - **[DhciChNFEeB](../reels/DhciChNFEeB/)** — 7 cartoon styles worth trying: painterly to vintage puppet (comment CARTOON) · @syntx_global · 2026-12-27
   - Seven festive cartoon styles (painterly, 1980s Disney-style, embroidery, watercolor storybook, papercraft, gouache, vintage puppet) as holiday specimens in an 8-slide carousel; prompts gated behind comment CARTOON.
   - Tags: cartoon-styles, animation-styles, style-menu, specimen-grid, carousel, painterly, embroidery, watercolor, papercraft, gouache, vintage-puppet, christmas, comment-gate, prompt-pack

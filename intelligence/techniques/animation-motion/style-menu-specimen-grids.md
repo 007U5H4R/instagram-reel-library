@@ -6,16 +6,15 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - **Mechanism:** trigger: comparison → output: named, reusable style options
 - **Technologies (evidence-passage level only):** chatgpt, claude, higgsfield
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 22, 'mentioned': 3, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 5/30 sources demonstrated, 3 mentioned-only; 22 source clusters (capped per source cluster); independence: 30 reels / 22 creators / 30 content families / 22 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 16}))
+- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 22, 'mentioned': 1, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 5/28 sources demonstrated, 1 mentioned-only; 22 source clusters (capped per source cluster); independence: 28 reels / 22 creators / 28 content families / 22 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 16}))
 - **Status:** discovered
 - **Aliases:** specimen grid, style menu, named styles, animation styles, style sampler, numbered grid, named variants
 
-## Source reels (30)
+## Source reels (28)
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [Dfrkv2Ch90q](../../../reels/Dfrkv2Ch90q/analysis.md)
 - [Dfym_jPRnH7](../../../reels/Dfym_jPRnH7/analysis.md)
-- [Dg1V4wevdvG](../../../reels/Dg1V4wevdvG/analysis.md)
 - [Dg1jqd8v6k8](../../../reels/Dg1jqd8v6k8/analysis.md)
 - [Dg5ep0Sxod9](../../../reels/Dg5ep0Sxod9/analysis.md)
 - [DgGaMp_DCp4](../../../reels/DgGaMp_DCp4/analysis.md)
@@ -25,7 +24,6 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - [DhDBLu5SsVq](../../../reels/DhDBLu5SsVq/analysis.md)
 - [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)
 - [DhESFFfhT0P](../../../reels/DhESFFfhT0P/analysis.md)
-- [DhKxel4ylwi](../../../reels/DhKxel4ylwi/analysis.md)
 - [DhND1kpkWpT](../../../reels/DhND1kpkWpT/analysis.md)
 - [DhQU2FijVt1](../../../reels/DhQU2FijVt1/analysis.md)
 - [DhR-3qwxFGy](../../../reels/DhR-3qwxFGy/analysis.md)

@@ -4,13 +4,12 @@ Agent operates a real browser to complete multi-step web tasks (forms, opt-outs)
 
 - **Domain:** ai-agents
 - **Mechanism:** trigger: task instruction → output: completed web workflow
-- **Technologies (evidence-passage level only):** claude, composio, firecrawl, playwright, posthog
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** high · **Reusability:** context-dependent
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1}))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** browser agent, chrome connector, submit requests, playwright
 
-## Source reels (2)
+## Source reels (1)
 
-- [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
 - [gaWJ7JPYFk4](../../../reels/gaWJ7JPYFk4/analysis.md)

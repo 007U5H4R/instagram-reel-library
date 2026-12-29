@@ -8,6 +8,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -17,6 +19,8 @@
       "techniques": [
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -24,11 +28,13 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-3D-008",
         "TECH-ANIM-002",
-        "TECH-ANIM-007",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-ANIM-007"
+      ],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -36,10 +42,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-ANIM-002",
-        "TECH-MK-001",
+        "TECH-ANIM-002"
+      ],
+      "pending_review_techniques": [
         "TECH-UX-007"
       ],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -50,6 +58,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -60,6 +70,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -67,10 +79,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-UX-004",
-        "TECH-UX-008",
-        "TECH-UX-013"
+        "TECH-UX-004"
       ],
+      "pending_review_techniques": [
+        "TECH-UX-008"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -78,10 +92,13 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-3D-014",
-        "TECH-MK-001",
         "TECH-MK-005"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -92,6 +109,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -102,6 +121,8 @@
         "TECH-AI-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": true
     },
     {
@@ -109,10 +130,12 @@
       "category": "ai-coding",
       "status": "extracted",
       "techniques": [
-        "TECH-3D-008",
-        "TECH-3D-009",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-009"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -120,9 +143,10 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-MK-001",
-        "TECH-UX-012"
+        "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -131,9 +155,12 @@
       "status": "extracted",
       "techniques": [
         "TECH-ANIM-002",
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-MK-005"
       ],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -143,6 +170,8 @@
       "techniques": [
         "TECH-ANIM-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -151,9 +180,10 @@
       "status": "extracted",
       "techniques": [
         "TECH-ANIM-002",
-        "TECH-MK-001",
-        "TECH-UX-012"
+        "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -164,6 +194,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -171,9 +203,10 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-ANIM-002",
-        "TECH-UX-018"
+        "TECH-ANIM-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -183,6 +216,8 @@
       "techniques": [
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -192,6 +227,8 @@
       "techniques": [
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -199,10 +236,13 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-ANIM-002",
+        "TECH-ANIM-002"
+      ],
+      "pending_review_techniques": [
         "TECH-OT-001",
         "TECH-UX-007"
       ],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -213,6 +253,8 @@
         "TECH-AI-008",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -220,10 +262,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-008",
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-MK-005"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -232,10 +276,13 @@
       "status": "extracted",
       "techniques": [
         "TECH-ANIM-002",
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-OT-001",
         "TECH-UX-008"
       ],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -246,6 +293,8 @@
         "TECH-3D-001",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -253,12 +302,15 @@
       "category": "ai-coding",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-002",
         "TECH-ANIM-001",
         "TECH-ANIM-002",
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
+        "TECH-AI-002",
         "TECH-MK-006"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -266,9 +318,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-ANIM-002"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -276,10 +331,13 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-ANIM-002",
-        "TECH-MK-001",
         "TECH-UX-011"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -290,6 +348,8 @@
         "TECH-ANIM-007",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -300,6 +360,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -307,21 +369,26 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-3D-014",
         "TECH-ANIM-001",
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-014"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "DhXg4LbQBCe",
       "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-ANIM-001",
         "TECH-ANIM-005"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -333,6 +400,8 @@
         "TECH-MK-001",
         "TECH-UX-019"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -343,9 +412,12 @@
         "TECH-3D-001",
         "TECH-3D-004",
         "TECH-3D-008",
-        "TECH-3D-009",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-009"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -353,6 +425,8 @@
       "category": "design-ui-ux",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -360,11 +434,14 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-OT-001",
         "TECH-UX-003",
         "TECH-UX-005"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -375,6 +452,8 @@
         "TECH-MK-001",
         "TECH-OT-003"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -385,6 +464,8 @@
         "TECH-MK-001",
         "TECH-UX-022"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -395,15 +476,19 @@
         "TECH-MK-001",
         "TECH-UX-015"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "DhUgonLgdmj",
       "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-UX-014"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -413,6 +498,8 @@
       "techniques": [
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -420,10 +507,13 @@
       "category": "ai-agents",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-002",
         "TECH-AI-004",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-AI-002"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -433,6 +523,8 @@
       "techniques": [
         "TECH-UX-013"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -442,6 +534,8 @@
       "techniques": [
         "TECH-UX-016"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -452,6 +546,8 @@
         "TECH-MK-001",
         "TECH-UX-022"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": true
     },
     {
@@ -462,6 +558,8 @@
         "TECH-ANIM-007",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -469,6 +567,8 @@
       "category": "design-ui-ux",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -476,6 +576,8 @@
       "category": "marketing-content",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -483,16 +585,20 @@
       "category": "design-ui-ux",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "DhOjdVPDbxu",
       "category": "ai-models-tools",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-AG-006",
         "TECH-AI-001"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -503,6 +609,8 @@
         "TECH-UX-001",
         "TECH-UX-007"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -510,18 +618,23 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-OT-001"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "DhB18uut7Kn",
       "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-UX-006"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -532,6 +645,8 @@
         "TECH-ANIM-001",
         "TECH-ANIM-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -542,6 +657,8 @@
         "TECH-AI-010",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -549,6 +666,8 @@
       "category": "design-ui-ux",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -559,6 +678,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -568,6 +689,8 @@
       "techniques": [
         "TECH-UX-012"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -579,6 +702,8 @@
         "TECH-MK-001",
         "TECH-MK-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -587,9 +712,12 @@
       "status": "extracted",
       "techniques": [
         "TECH-MK-001",
-        "TECH-UX-007",
         "TECH-UX-016"
       ],
+      "pending_review_techniques": [
+        "TECH-UX-007"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -597,9 +725,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-UX-003",
         "TECH-UX-021"
       ],
+      "pending_review_techniques": [
+        "TECH-UX-003"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -607,11 +738,14 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-OT-001",
-        "TECH-UX-008",
         "TECH-UX-012",
         "TECH-UX-020"
       ],
+      "pending_review_techniques": [
+        "TECH-OT-001",
+        "TECH-UX-008"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -627,6 +761,8 @@
         "TECH-UX-008",
         "TECH-UX-019"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -636,6 +772,8 @@
       "techniques": [
         "TECH-OT-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -647,6 +785,8 @@
         "TECH-MK-001",
         "TECH-MK-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -656,6 +796,8 @@
       "techniques": [
         "TECH-UX-021"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -664,9 +806,12 @@
       "status": "extracted",
       "techniques": [
         "TECH-AI-008",
-        "TECH-ANIM-007",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-ANIM-007"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -678,6 +823,8 @@
         "TECH-MK-001",
         "TECH-MK-005"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -688,6 +835,8 @@
         "TECH-AI-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -695,6 +844,8 @@
       "category": "design-ui-ux",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -704,6 +855,8 @@
       "techniques": [
         "TECH-OT-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": true
     },
     {
@@ -714,6 +867,8 @@
         "TECH-MK-001",
         "TECH-OT-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -723,6 +878,8 @@
       "techniques": [
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": true
     },
     {
@@ -730,6 +887,8 @@
       "category": "design-ui-ux",
       "status": "needs-review",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": true
     },
     {
@@ -738,9 +897,10 @@
       "status": "extracted",
       "techniques": [
         "TECH-MK-001",
-        "TECH-UX-009",
-        "TECH-UX-012"
+        "TECH-UX-009"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -753,6 +913,8 @@
         "TECH-ANIM-006",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -761,10 +923,13 @@
       "status": "extracted",
       "techniques": [
         "TECH-AG-004",
-        "TECH-AG-006",
-        "TECH-AI-002",
         "TECH-UX-017"
       ],
+      "pending_review_techniques": [
+        "TECH-AG-006",
+        "TECH-AI-002"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -772,9 +937,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-008",
+        "TECH-AI-008"
+      ],
+      "pending_review_techniques": [
         "TECH-UX-023"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -782,11 +950,14 @@
       "category": "ai-coding",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-002",
         "TECH-AI-003",
         "TECH-AI-006",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-AI-002"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -794,6 +965,8 @@
       "category": "ai-agents",
       "status": "needs-review",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": true
     },
     {
@@ -801,10 +974,13 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
+        "TECH-UX-017"
+      ],
+      "pending_review_techniques": [
         "TECH-UX-003",
-        "TECH-UX-017",
         "TECH-UX-023"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -813,9 +989,12 @@
       "status": "needs-review",
       "techniques": [
         "TECH-AI-002",
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
         "TECH-MK-006"
       ],
+      "saturated_formula": false,
       "incomplete_source": true
     },
     {
@@ -826,6 +1005,8 @@
         "TECH-3D-013",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -833,11 +1014,14 @@
       "category": "marketing-content",
       "status": "extracted",
       "techniques": [
-        "TECH-ANIM-005",
         "TECH-ANIM-007",
         "TECH-MK-001",
         "TECH-MK-006"
       ],
+      "pending_review_techniques": [
+        "TECH-ANIM-005"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -847,6 +1031,8 @@
       "techniques": [
         "TECH-AI-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -858,10 +1044,13 @@
         "TECH-AI-002",
         "TECH-ANIM-004",
         "TECH-ANIM-005",
-        "TECH-ANIM-006",
+        "TECH-ANIM-006"
+      ],
+      "pending_review_techniques": [
         "TECH-ANIM-007",
         "TECH-UX-010"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -871,6 +1060,8 @@
       "techniques": [
         "TECH-AI-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -879,9 +1070,12 @@
       "status": "extracted",
       "techniques": [
         "TECH-AG-001",
-        "TECH-AG-002",
+        "TECH-AG-002"
+      ],
+      "pending_review_techniques": [
         "TECH-AI-008"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -889,9 +1083,12 @@
       "category": "ai-models-tools",
       "status": "extracted",
       "techniques": [
-        "TECH-AG-002",
         "TECH-AI-005"
       ],
+      "pending_review_techniques": [
+        "TECH-AG-002"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -902,9 +1099,12 @@
         "TECH-3D-009",
         "TECH-3D-014",
         "TECH-UX-008",
-        "TECH-UX-009",
         "TECH-UX-019"
       ],
+      "pending_review_techniques": [
+        "TECH-UX-009"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -912,20 +1112,25 @@
       "category": "marketing-content",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-002",
         "TECH-ANIM-006",
-        "TECH-ANIM-007",
         "TECH-MK-006"
       ],
+      "pending_review_techniques": [
+        "TECH-AI-002",
+        "TECH-ANIM-007"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "lI1MSx8LlLM",
       "category": "marketing-content",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-MK-004"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -933,10 +1138,13 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-3D-005",
         "TECH-UX-009",
         "TECH-UX-018"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-005"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -944,12 +1152,15 @@
       "category": "ai-agents",
       "status": "extracted",
       "techniques": [
-        "TECH-AG-002",
         "TECH-AG-003",
         "TECH-AI-002",
-        "TECH-MK-001",
+        "TECH-MK-001"
+      ],
+      "pending_review_techniques": [
+        "TECH-AG-002",
         "TECH-MK-002"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -960,17 +1171,21 @@
         "TECH-ANIM-006",
         "TECH-MK-003"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "PQucl9LBAQ8",
       "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-MK-001",
         "TECH-UX-001",
         "TECH-UX-021"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -980,15 +1195,19 @@
       "techniques": [
         "TECH-MK-005"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "UUVVz6AmLn4",
       "category": "ai-models-tools",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-MK-002"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -996,9 +1215,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-008",
+        "TECH-AI-008"
+      ],
+      "pending_review_techniques": [
         "TECH-UX-024"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1009,15 +1231,19 @@
         "TECH-ANIM-004",
         "TECH-ANIM-007"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "ag5ziGt4NR8",
       "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-UX-020"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1031,6 +1257,8 @@
         "TECH-AI-002",
         "TECH-ANIM-007"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1038,13 +1266,16 @@
       "category": "marketing-content",
       "status": "extracted",
       "techniques": [
-        "TECH-AG-003",
-        "TECH-AI-002",
-        "TECH-AI-008",
         "TECH-ANIM-005",
         "TECH-ANIM-007",
         "TECH-UX-010"
       ],
+      "pending_review_techniques": [
+        "TECH-AG-003",
+        "TECH-AI-002",
+        "TECH-AI-008"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1055,6 +1286,8 @@
         "TECH-AG-006",
         "TECH-AI-007"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1064,6 +1297,8 @@
       "techniques": [
         "TECH-AI-002"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1073,6 +1308,8 @@
       "techniques": [
         "TECH-UX-009"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1082,17 +1319,21 @@
       "techniques": [
         "TECH-AI-003"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "Duv4RQZVtSo",
       "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-ANIM-007",
         "TECH-OT-001",
         "TECH-UX-016"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1103,6 +1344,8 @@
         "TECH-AI-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1110,9 +1353,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-UX-008",
         "TECH-UX-021"
       ],
+      "pending_review_techniques": [
+        "TECH-UX-008"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1123,16 +1369,20 @@
         "TECH-AI-002",
         "TECH-AI-003"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "MTeMFkdNVNE",
       "category": "3d-rendering",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-3D-014",
         "TECH-AI-002"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1140,10 +1390,13 @@
       "category": "ai-agents",
       "status": "extracted",
       "techniques": [
-        "TECH-AG-001",
         "TECH-AI-008",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-AG-001"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1151,6 +1404,8 @@
       "category": "marketing-content",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1160,15 +1415,19 @@
       "techniques": [
         "TECH-MK-005"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "1x38WvVdvO8",
       "category": "ai-coding",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-ANIM-007"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1180,15 +1439,19 @@
         "TECH-AI-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
       "reel_id": "3Bqda-M-9mc",
       "category": "design-ui-ux",
-      "status": "extracted",
-      "techniques": [
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
         "TECH-AI-002"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1200,6 +1463,8 @@
         "TECH-AI-008",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1207,9 +1472,12 @@
       "category": "ai-agents",
       "status": "extracted",
       "techniques": [
-        "TECH-AI-002",
         "TECH-AI-006"
       ],
+      "pending_review_techniques": [
+        "TECH-AI-002"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1217,16 +1485,18 @@
       "category": "marketing-content",
       "status": "extracted",
       "techniques": [
-        "TECH-3D-009",
         "TECH-AG-003",
+        "TECH-ANIM-004"
+      ],
+      "pending_review_techniques": [
+        "TECH-3D-009",
         "TECH-AI-005",
         "TECH-ANIM-001",
-        "TECH-ANIM-004",
         "TECH-ANIM-005",
         "TECH-ANIM-007",
-        "TECH-MK-006",
-        "TECH-UX-012"
+        "TECH-MK-006"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1236,6 +1506,8 @@
       "techniques": [
         "TECH-OT-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1245,6 +1517,8 @@
       "techniques": [
         "TECH-AI-008"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1255,6 +1529,8 @@
         "TECH-AI-009",
         "TECH-UX-003"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1262,6 +1538,8 @@
       "category": "design-ui-ux",
       "status": "no-techniques",
       "techniques": [],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1273,6 +1551,8 @@
         "TECH-ANIM-003",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1283,6 +1563,8 @@
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -1291,9 +1573,12 @@
       "status": "extracted",
       "techniques": [
         "TECH-MK-001",
-        "TECH-UX-007",
+        "TECH-UX-007"
+      ],
+      "pending_review_techniques": [
         "TECH-UX-008"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1301,9 +1586,12 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-UX-007",
         "TECH-UX-008"
       ],
+      "pending_review_techniques": [
+        "TECH-UX-007"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1311,13 +1599,16 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-3D-009",
         "TECH-ANIM-002",
         "TECH-MK-001",
         "TECH-UX-001",
         "TECH-UX-002",
         "TECH-UX-008"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-009"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1325,12 +1616,15 @@
       "category": "design-ui-ux",
       "status": "extracted",
       "techniques": [
-        "TECH-3D-009",
         "TECH-ANIM-001",
         "TECH-ANIM-002",
         "TECH-UX-003",
         "TECH-UX-004"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-009"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1342,6 +1636,8 @@
         "TECH-MK-001",
         "TECH-UX-010"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1353,6 +1649,8 @@
         "TECH-MK-001",
         "TECH-UX-011"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1363,9 +1661,12 @@
         "TECH-3D-011",
         "TECH-ANIM-002",
         "TECH-MK-001",
-        "TECH-UX-003",
         "TECH-UX-006"
       ],
+      "pending_review_techniques": [
+        "TECH-UX-003"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1376,9 +1677,12 @@
         "TECH-ANIM-001",
         "TECH-ANIM-002",
         "TECH-MK-001",
-        "TECH-UX-003",
+        "TECH-UX-003"
+      ],
+      "pending_review_techniques": [
         "TECH-UX-006"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1386,10 +1690,13 @@
       "category": "ai-coding",
       "status": "extracted",
       "techniques": [
-        "TECH-ANIM-001",
         "TECH-ANIM-002",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-ANIM-001"
+      ],
+      "saturated_formula": true,
       "incomplete_source": false
     },
     {
@@ -1402,12 +1709,15 @@
         "TECH-3D-003",
         "TECH-3D-005",
         "TECH-3D-007",
-        "TECH-3D-008",
-        "TECH-3D-010",
         "TECH-3D-011",
         "TECH-AI-001",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-008",
+        "TECH-3D-010"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1419,12 +1729,15 @@
         "TECH-3D-002",
         "TECH-3D-003",
         "TECH-3D-006",
-        "TECH-3D-007",
+        "TECH-3D-007"
+      ],
+      "pending_review_techniques": [
         "TECH-3D-008",
         "TECH-3D-010",
         "TECH-3D-012",
         "TECH-AI-001"
       ],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1440,6 +1753,8 @@
         "TECH-MK-001",
         "TECH-UX-019"
       ],
+      "pending_review_techniques": [],
+      "saturated_formula": false,
       "incomplete_source": false
     },
     {
@@ -1454,11 +1769,14 @@
         "TECH-3D-005",
         "TECH-3D-006",
         "TECH-3D-007",
-        "TECH-3D-008",
         "TECH-3D-011",
         "TECH-AI-001",
         "TECH-MK-001"
       ],
+      "pending_review_techniques": [
+        "TECH-3D-008"
+      ],
+      "saturated_formula": false,
       "incomplete_source": false
     }
   ]

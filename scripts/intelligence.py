@@ -14,7 +14,7 @@ TECHNIQUES = [
  ("3D","3d-rendering","Soft Shadows",["soft shadow"],"Feathered shadow edges that read as natural light falloff.","scene render","natural grounding shadows","low","high"),
  ("3D","3d-rendering","Planar Reflections",["planar reflection"],"Mirror-like reflection of the scene across a flat surface such as water or glass.","scene render","mirrored surface reflection","medium","context-dependent"),
  ("3D","3d-rendering","Subsurface Scattering",["subsurface scattering"],"Light penetrating and scattering inside translucent material (snow, skin, wax).","scene render","translucent material glow","medium","context-dependent"),
- ("3D","3d-rendering","Volumetric Lighting & Atmosphere",["volumetric","atmosphere","fog"],"Visible light shafts/haze that give air depth.","scene render","atmospheric depth","medium","high"),
+ ("3D","3d-rendering","Volumetric Lighting & Atmosphere",["volumetric lighting","volumetric","atmosphere","fog"],"Visible light shafts/haze that give air depth.","scene render","atmospheric depth","medium","high"),
  ("3D","3d-rendering","GPU Particle Systems",["gpu particle","particles","particle portrait","particle system"],"Thousands of small elements simulated/rendered for spray, sparks, dust or portraits.","scene/event","dense dynamic detail","medium","high"),
  ("3D","3d-rendering","Bloom & Post-Processing Grade",["bloom","aces"],"Glow on highlights plus filmic tone mapping/grade as a final image pass.","final render pass","cinematic finished image","low","high"),
  ("3D","3d-rendering","Motion Blur",["motion blur"],"Directional blur on fast movement to sell speed.","fast motion","perceived velocity","low","high"),
@@ -136,7 +136,12 @@ ALIAS_ADD = {
 # Generic aliases require a domain term in the same sentence (context guard).
 ALIAS_GUARDS = {
  "spring":r"physics|easing|animation|motion|ui|parameters|bounce|elastic",
- "fog":r"volumetric|light|haze|atmospher|depth|render|scene",
+ "fog":r"volumetric|haze|atmospher|depth|render",
+ "volumetric":r"light|fog|atmospher|haze|shaft|render",
+ "glassmorphism":r"sidebar|panel|chrome|navigation|interface|\bui\b|\bnav\b",
+ "one accent":r"60-30-10|highlighter|interactive|click|palette|accent col",
+ "drag-and-drop":r"planning|calendar|schedule|leave|task|planner|kanban|board",
+ "drag-and-drop leave":r"planning|calendar|schedule|leave|task|planner|kanban|board",
  "atmosphere":r"volumetric|fog|haze|light|render|scene|depth",
  "particles":r"system|gpu|simulat|render|spray|sparks|portrait|effect|canvas|generative|orbiting|trail",
  "skills":r"claude|agent|skill file|\.md|install|repo|workflow|pack",
@@ -145,7 +150,7 @@ ALIAS_GUARDS = {
  "scheduled":r"agent|routine|recheck|task|run|cron",
  "safety":r"agent|tool|guardrail|limit|destructive|scope|approval|permission",
  "permissions":r"agent|tool|gate|scope|approval|destructive|auto-mode",
- "connector":r"mcp|server|mobbin|higgsfield|apify|composio|tool|chrome|elevenlabs",
+ "connector":r"mcp|server|mobbin|higgsfield|apify|composio|chrome|elevenlabs",
  "connectors":r"mcp|server|tool|agent",
  "harness":r"audit|claude\.md|prompt|hooks|config",
  "advisor":r"opus|sonnet|haiku|model|routing|cheaper|stronger",
@@ -161,7 +166,7 @@ ALIAS_GUARDS = {
  "teardown":r"exploded|3d|parts|assembly|product|animated teardown",
  "gravity":r"physics|ui|switch|simulation|fall|motion|interface",
  "gooey":r"cursor|follow|ui|motion|distortion|blob",
- "liquid glass":r"nav|sidebar|menu|chrome|panel|interface|ui",
+ "liquid glass":r"sidebar|panel|chrome|navigation|interface|\bui\b|\bnav\b",
  "halftone":r"type|typograph|word|font|letter",
  "blackletter":r"type|typograph|word|font|letter",
  "reeded glass":r"type|typograph|word|font|letter",
@@ -182,7 +187,7 @@ ALIAS_GUARDS = {
  "ways to":r"specimen|named|grid|styles",
  "compliance":r"checklist|legal|policies|consent|pre-launch",
 }
-NEGATORS = re.compile(r"\b(no|not|never|without|unknown|isn't|doesn't|does not|do not|is not|are not|no longer|absence of|missing)\b[^.;:]{0,60}$")
+NEGATORS = re.compile(r"\b(no|not|never|without|unknown|isn't|doesn't|does not|do not|is not|are not|no longer|absence of|missing|rather than|instead of)\b[^.;:]{0,60}$")
 CAVEAT = re.compile(r"no frame|not returned by the connector|connector-returned|cannot be determined|limited extraction|caption[- ]only|no captions|not frame-by-frame|inferred from caption", re.I)
 TECH_ALIASES = {"threejs":"three.js","claude-code":"claude code","framer-motion":"framer motion","nextjs":"next.js","react-three-fiber":"react three fiber"}
 EXTRA_TECH = ["codex","mobbin","python","svg","swift","motion.dev","claude"]
@@ -298,7 +303,17 @@ def find_evidence(rid,entry,defs):
                 m=pat.search(low)
                 if not m: continue
                 if NEGATORS.search(low[:m.start()]): continue
-                if guard and not re.search(guard,low): continue
+                if alias in ("connector","connectors") and re.search(r"(returned by|per|via) the connectors?|connectors?[- ]returned|connectors? on_screen|by connectors?\b",low): continue  # analyst-meta reference to the extraction connector, not MCP integration
+                if guard:
+                    # glass-style aliases need navigation context near the hit,
+                    # not anywhere in a long style-list sentence
+                    if alias in ("glassmorphism","liquid glass"):
+                        # same clause only: a nav/UI word in a neighbouring
+                        # style-list item does not make this navigation
+                        hay=low[low.rfind(";",0,m.start())+1:low.find(";",m.end()) if ";" in low[m.end():] else len(low)]
+                    else:
+                        hay=low
+                    if not re.search(guard,hay): continue
                 ev_type=base_ev
                 if ev_type=="mentioned" and re.search(r"\b(show|shows|demonstrat|toggle|render|built|uses|using|implement|named|list|grid|menu)\b",low):
                     ev_type="inferred"
@@ -319,37 +334,80 @@ def find_evidence(rid,entry,defs):
                 "technologies":sorted({t for e in ev for t in e["technologies"]})}
     return results
 
+# ---- v2.2: alias confidence floor + saturation flag (2026-12-29 audit) ----
+# An extraction enters raw only on: exact technique name, OR >=2 distinct
+# aliases evidenced in >=2 distinct contexts (independent hits), OR one
+# specific multiword/hyphenated alias with demonstrated/inferred evidence,
+# OR one canonical single-token identifier (acronym / structured signal).
+# Everything else (generic single-word alias hits, mentioned-only phrases)
+# is demoted to pending-review extractions: preserved with provenance,
+# never counted in techniques/patterns until a human promotes it.
+CANONICAL_SINGLE_ALIASES={"mcp","hdri","pbr","__comment_gate__"}
+SATURATED_TECHNIQUES={"Style-Menu Specimen Grids","Comment-Gated Lead Magnets"}
+def alias_floor(name,evidence):
+    """Return (passes, reason) for one candidate extraction."""
+    if any(name.lower() in e["context"].lower() for e in evidence):
+        return True,"exact technique name"
+    aliases={e["alias"] for e in evidence}
+    contexts={e["context"] for e in evidence}
+    if len(aliases)>=2 and len(contexts)>=2:
+        return True,"two independent alias hits"
+    if aliases & CANONICAL_SINGLE_ALIASES:
+        return True,"canonical single-token identifier"
+    for e in evidence:
+        if (" " in e["alias"] or "-" in e["alias"]) and e["evidence_type"] in ("demonstrated","inferred"):
+            return True,"specific multiword alias with demonstrated/inferred evidence"
+    return False,"below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review"
+def is_saturated(technique_names):
+    names=set(technique_names)
+    return "Style-Menu Specimen Grids" in names and names<=SATURATED_TECHNIQUES
+
 def extract(only=None):
     reels=load_index(); defs=technique_defs(); reg=id_registry()
     raw_path=os.path.join(INTEL,"reports/extraction/raw-extractions.json")
     man_path=os.path.join(INTEL,"reports/extraction/processing-manifest.json")
+    pend_path=os.path.join(INTEL,"reports/extraction/pending-review-extractions.json")
     existing_raw=read_json(raw_path,{"raw_extractions":[]})["raw_extractions"] if only else []
+    existing_pend=read_json(pend_path,{"pending_review_extractions":[]})["pending_review_extractions"] if only else []
     existing_man=read_json(man_path,{"reels":[]})["reels"] if only else []
     raw=[r for r in existing_raw if r["reel_id"]!=only] if only else []
+    pending_ex=[r for r in existing_pend if r["reel_id"]!=only] if only else []
     manifest=[m for m in existing_man if m["reel_id"]!=only] if only else []
     targets=[r for r in reels if not only or r["reel_id"]==only]
     if only and not targets: raise SystemExit(f"unknown reel id: {only}")
     for r in targets:
-        rid=r["reel_id"]; found=find_evidence(rid,r,defs); tids=[]
+        rid=r["reel_id"]; found=find_evidence(rid,r,defs); tids=[]; pend_tids=[]; raw_names=[]
         for name,res in sorted(found.items()):
-            tid=reg["techniques"][name]; tids.append(tid)
-            raw.append({"reel_id":rid,"technique_id":tid,"technique_name":name,
+            tid=reg["techniques"][name]
+            passes,reason=alias_floor(name,res["evidence"])
+            rec={"reel_id":rid,"technique_id":tid,"technique_name":name,
                         "matched_aliases":sorted({e["alias"] for e in res["evidence"]}),
                         "evidence_type":res["best_evidence"],"evidence":res["evidence"],
-                        "technologies":res["technologies"]})
+                        "technologies":res["technologies"],"alias_floor":reason}
+            if passes:
+                tids.append(tid); raw_names.append(name); raw.append(rec)
+            else:
+                pend_tids.append(tid)
+                pending_ex.append({**rec,"status":"pending-review"})
         analysis=""
         ap=os.path.join(ROOT,"reels",rid,"analysis.md")
         if os.path.exists(ap): analysis=open(ap,errors="replace").read()
         incomplete=bool(not analysis or re.search(r"limited extraction|caption[- ]only|no captions",r.get("summary","")+" "+analysis,re.I))
         manifest.append({"reel_id":rid,"category":r["category"],
                          "status":"needs-review" if incomplete else ("extracted" if tids else "no-techniques"),
-                         "techniques":sorted(tids),"incomplete_source":incomplete})
+                         "techniques":sorted(tids),"pending_review_techniques":sorted(pend_tids),
+                         "saturated_formula":is_saturated(raw_names),
+                         "incomplete_source":incomplete})
     raw.sort(key=lambda x:(x["reel_id"],x["technique_id"]))
+    pending_ex.sort(key=lambda x:(x["reel_id"],x["technique_id"]))
     order={r["reel_id"]:i for i,r in enumerate(reels)}
     manifest.sort(key=lambda m:order.get(m["reel_id"],9999))
     write_json(raw_path,{"count":len(raw),"raw_extractions":raw})
+    write_json(pend_path,{"count":len(pending_ex),"pending_review_extractions":pending_ex})
     write_json(man_path,{"reels":manifest})
-    print(f"extract: reels={len(targets)} raw_total={len(raw)}")
+    saturated=[m["reel_id"] for m in manifest if m.get("saturated_formula") and (not only or m["reel_id"]==only)]
+    print(f"extract: reels={len(targets)} raw_total={len(raw)} pending_review_extractions={len(pending_ex)}"
+          + (f" saturated-formula={saturated}" if saturated else ""))
     return raw,manifest
 
 def confidence_for(evidence_types,source_count):
@@ -1144,6 +1202,7 @@ def validate():
     rel=read_json(os.path.join(INTEL,"taxonomy/relationships.json"),{})
     manifest=read_json(os.path.join(INTEL,"reports/extraction/processing-manifest.json"),{"reels":[]})["reels"]
     raw=read_json(os.path.join(INTEL,"reports/extraction/raw-extractions.json"),{"count":0,"raw_extractions":[]})
+    pend_ex=read_json(os.path.join(INTEL,"reports/extraction/pending-review-extractions.json"),{"count":0,"pending_review_extractions":[]})
     review=read_json(os.path.join(INTEL,"reports/normalisation/review-candidates.json"),{"review_candidates":[]})["review_candidates"]
     tschema=read_json(os.path.join(INTEL,"schemas/technique.schema.json"),{})
     pschema=read_json(os.path.join(INTEL,"schemas/pattern.schema.json"),{})
@@ -1284,6 +1343,13 @@ def validate():
     tech_pairs={(rid,t["id"]) for t in techs for rid in t["source_reels"]}
     if raw_pairs!=tech_pairs: hard.append(f"raw/technique pair mismatch: {len(raw_pairs^tech_pairs)} differing")
     else: passed.append("manifest/raw/technique reconciliation")
+    pend_pairs={(r["reel_id"],r["technique_id"]) for r in pend_ex.get("pending_review_extractions",[])}
+    if pend_ex.get("count")!=len(pend_ex.get("pending_review_extractions",[])): hard.append("pending-review extraction count mismatch")
+    if pend_pairs & raw_pairs: hard.append(f"pending-review extractions overlap raw: {sorted(pend_pairs & raw_pairs)}")
+    if pend_pairs & tech_pairs: hard.append("pending-review extractions counted in technique evidence (must not count until promoted)")
+    for rid,_tid in pend_pairs:
+        if rid not in ids: hard.append(f"pending-review extraction for unknown reel {rid}")
+    if not (pend_pairs & raw_pairs): passed.append("alias-floor pending-review separation checked")
     # markdown orphans
     expected_t={(t["domain"],slug(t["name"])+".md") for t in techs}
     for domain in DOMAIN_DIR:
@@ -1304,13 +1370,19 @@ def validate():
     review_items+=[f"reel {r}: incomplete source" for r in needs]
     review_items+=[f"{r['type']}: {r.get('names',r.get('name',''))}" for r in review]
     review_items+=[f"pattern pending: {p['name']} — {p.get('reason','')}" for p in pending]
+    if pend_ex.get("count"):
+        review_items.append(f"alias-floor pending-review extractions: {pend_ex['count']} demoted below confidence floor "
+                            "(see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)")
     cand=pat_data.get("candidates",[])
     if cand and any(c.get("state") not in ("candidate","needs-review","accepted","rejected") for c in cand):
         hard.append("candidate with invalid state")
     if len({c.get("candidate_id") for c in cand})!=len(cand): hard.append("duplicate candidate IDs")
     report={"indexed_reels":len(reels),"processed":len(manifest),"incomplete_source":len(needs),
             "needs_review_reels":needs,"zero_technique_reels":zero,
-            "raw_extractions":raw["count"],"consolidated_techniques":len(techs),
+            "raw_extractions":raw["count"],
+            "pending_review_extractions":pend_ex.get("count",0),
+            "saturated_formula_reels":[m["reel_id"] for m in manifest if m.get("saturated_formula")],
+            "consolidated_techniques":len(techs),
             "techniques_with_evidence":sum(1 for t in techs if t["source_reels"]),
             "patterns":len(pats),"patterns_by_status":dict(sorted(collections.Counter(p["status"] for p in pats).items())),
             "pending_review_patterns":len(pending),
@@ -1323,7 +1395,9 @@ def validate():
     write_json(os.path.join(INTEL,"reports/pattern-detection/validation-report.json"),report)
     md=("# Intelligence Validation Report (v2.1.1)\n\n"
         f"- Indexed/processed reels: {len(reels)}/{len(manifest)}\n- Incomplete source: {len(needs)} {needs}\n"
-        f"- Zero-technique reels: {zero}\n- Raw extractions: {raw['count']}\n"
+        f"- Zero-technique reels: {zero}\n- Raw extractions: {raw['count']} "
+        f"(+{report['pending_review_extractions']} pending-review below alias floor, not counted)\n"
+        f"- Saturated-formula reels: {len(report['saturated_formula_reels'])}\n"
         f"- Techniques: {len(techs)} ({report['techniques_with_evidence']} with evidence)\n"
         f"- Patterns: {len(pats)} {report['patterns_by_status']}; pending review: {len(pending)}\n\n"
         f"## Hard failures ({len(hard)})\n\n"+"\n".join(f"- {x}" for x in hard or ["none"])
@@ -1384,7 +1458,8 @@ def rebuild_clean():
         p=os.path.join(INTEL,"taxonomy",fn)
         if os.path.exists(p): os.remove(p)
     for p in [os.path.join(INTEL,"reports/extraction/raw-extractions.json"),
-              os.path.join(INTEL,"reports/extraction/processing-manifest.json")]:
+              os.path.join(INTEL,"reports/extraction/processing-manifest.json"),
+              os.path.join(INTEL,"reports/extraction/pending-review-extractions.json")]:
         if os.path.exists(p): os.remove(p)
     print("rebuild: derived intelligence files removed (registry, review decisions + audit preserved)")
 

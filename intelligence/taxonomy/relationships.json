@@ -21,25 +21,19 @@
     "TECH-3D-009": [
       "PATTERN-UX-006"
     ],
-    "TECH-3D-010": [
-      "PATTERN-3D-001"
-    ],
+    "TECH-3D-010": [],
     "TECH-3D-011": [
       "PATTERN-UX-006"
     ],
     "TECH-3D-012": [],
     "TECH-3D-013": [],
     "TECH-3D-014": [],
-    "TECH-AG-001": [
-      "PATTERN-AG-001"
-    ],
+    "TECH-AG-001": [],
     "TECH-AG-002": [],
     "TECH-AG-003": [
       "PATTERN-AI-003"
     ],
-    "TECH-AG-004": [
-      "PATTERN-AG-001"
-    ],
+    "TECH-AG-004": [],
     "TECH-AG-005": [
       "PATTERN-AI-002"
     ],
@@ -60,9 +54,7 @@
     "TECH-AI-007": [
       "PATTERN-AI-003"
     ],
-    "TECH-AI-008": [
-      "PATTERN-AG-001"
-    ],
+    "TECH-AI-008": [],
     "TECH-AI-009": [],
     "TECH-AI-010": [],
     "TECH-ANIM-001": [
@@ -118,15 +110,12 @@
     "TECH-UX-004": [
       "PATTERN-UX-001"
     ],
-    "TECH-UX-005": [
-      "PATTERN-UX-004"
-    ],
+    "TECH-UX-005": [],
     "TECH-UX-006": [
       "PATTERN-UX-001"
     ],
     "TECH-UX-007": [
-      "PATTERN-UX-001",
-      "PATTERN-UX-004"
+      "PATTERN-UX-001"
     ],
     "TECH-UX-008": [
       "PATTERN-UX-002",
@@ -145,21 +134,15 @@
     "TECH-UX-015": [
       "PATTERN-UX-001"
     ],
-    "TECH-UX-016": [
-      "PATTERN-UX-004"
-    ],
+    "TECH-UX-016": [],
     "TECH-UX-017": [],
     "TECH-UX-018": [],
     "TECH-UX-019": [],
-    "TECH-UX-020": [
-      "PATTERN-UX-004"
-    ],
+    "TECH-UX-020": [],
     "TECH-UX-021": [],
     "TECH-UX-022": [],
     "TECH-UX-023": [],
-    "TECH-UX-024": [
-      "PATTERN-AI-004"
-    ]
+    "TECH-UX-024": []
   },
   "pattern_to_techniques": {
     "PATTERN-3D-001": [
@@ -167,13 +150,7 @@
       "TECH-3D-002",
       "TECH-3D-003",
       "TECH-3D-004",
-      "TECH-3D-008",
-      "TECH-3D-010"
-    ],
-    "PATTERN-AG-001": [
-      "TECH-AI-008",
-      "TECH-AG-001",
-      "TECH-AG-004"
+      "TECH-3D-008"
     ],
     "PATTERN-AI-002": [
       "TECH-AI-002",
@@ -187,7 +164,6 @@
       "TECH-AI-007"
     ],
     "PATTERN-AI-004": [
-      "TECH-UX-024",
       "TECH-ANIM-006",
       "TECH-AI-002"
     ],
@@ -227,12 +203,6 @@
       "TECH-ANIM-002",
       "TECH-UX-011",
       "TECH-UX-010"
-    ],
-    "PATTERN-UX-004": [
-      "TECH-UX-016",
-      "TECH-UX-005",
-      "TECH-UX-007",
-      "TECH-UX-020"
     ],
     "PATTERN-UX-006": [
       "TECH-3D-009",

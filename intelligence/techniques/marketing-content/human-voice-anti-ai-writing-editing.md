@@ -6,13 +6,11 @@ Remove AI-writing tells using documented style signals so text reads human.
 - **Mechanism:** trigger: draft text → output: natural-sounding copy
 - **Technologies (evidence-passage level only):** claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 2, 'mentioned': 1, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 1}))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** humanizer, human-voice, ai writing, writing tells, watermark
 
-## Source reels (4)
+## Source reels (2)
 
 - [Dg_mSjVsBZR](../../../reels/Dg_mSjVsBZR/analysis.md)
 - [DgsY_L_yGjK](../../../reels/DgsY_L_yGjK/analysis.md)
-- [UUVVz6AmLn4](../../../reels/UUVVz6AmLn4/analysis.md)
-- [oDaixpTfUHk](../../../reels/oDaixpTfUHk/analysis.md)

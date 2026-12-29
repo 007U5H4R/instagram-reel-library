@@ -6,11 +6,10 @@ Glow on highlights plus filmic tone mapping/grade as a final image pass.
 - **Mechanism:** trigger: final render pass → output: cinematic finished image
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2}))
-- **Status:** discovered
+- **Evidence:** unknown {'demonstrated': 0, 'inferred': 0, 'mentioned': 0, 'unknown': 0} · **Confidence:** 0 (no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {}))
+- **Status:** needs-review
 - **Aliases:** bloom, aces
 
-## Source reels (2)
+## Source reels (0)
 
-- [QrL8yWt7HMM](../../../reels/QrL8yWt7HMM/analysis.md)
-- [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)
+

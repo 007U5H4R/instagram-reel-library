@@ -535,30 +535,29 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 61,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 1 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'not-detected-as-related': 3})",
+      "confidence": 63,
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 2,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DhbFapateJF",
-        "RsUVvO-knGo",
-        "mImbbszCjCI"
+        "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "not-detected-as-related": 3
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -620,24 +619,6 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "golden hour sun, soft shadows, ambient occlusion, subsurface scattering,",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "mImbbszCjCI",
-          "matched": [
-            "soft shadow"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "soft shadow",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "your main button or your main card a soft shadow so it sits in front of everything else and it actually has different layers.",
               "technologies": []
             }
           ]
@@ -846,65 +827,43 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "demonstrated",
-      "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'not-detected-as-related': 7})",
+      "evidence_type": "inferred",
+      "confidence": 63,
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 1,
-        "inferred": 5,
-        "mentioned": 1,
+        "demonstrated": 0,
+        "inferred": 2,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "DgkCXJVCNOF",
         "Dha4nHfovpc",
-        "Dha7VQXqbCS",
-        "DhbFapateJF",
-        "QrL8yWt7HMM",
-        "RsUVvO-knGo",
-        "rIWmppww07s"
+        "Dha7VQXqbCS"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 7,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 7,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.14,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "not-detected-as-related": 7
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
       "aliases": [
+        "volumetric lighting",
         "volumetric",
         "atmosphere",
         "fog"
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "DgkCXJVCNOF",
-          "matched": [
-            "fog"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "fog",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "A 9-slide carousel by @ai.withphil (Phil Franco, verified), \"100 years of animation, from ONE still image.\" Eight historical animation styles are recreated as short video specimens, each a tiny self-contained story: 01 Screwball Cartoon (1940s wolf-chef pie gag), 02 Painted Light",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "Dha4nHfovpc",
           "matched": [
@@ -967,96 +926,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "DhbFapateJF",
-          "matched": [
-            "volumetric"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "volumetric",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "subsurface scattering, particles, volumetric light, motion blur, color grade.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "QrL8yWt7HMM",
-          "matched": [
-            "fog",
-            "volumetric"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "volumetric",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "planar reflection, water caustics, Fresnel rim light, volumetric fog,",
-              "technologies": []
-            },
-            {
-              "alias": "fog",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "planar reflection, water caustics, Fresnel rim light, volumetric fog,",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "RsUVvO-knGo",
-          "matched": [
-            "fog",
-            "volumetric"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "volumetric",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping.",
-              "technologies": []
-            },
-            {
-              "alias": "fog",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "rIWmppww07s",
-          "matched": [
-            "volumetric"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "volumetric",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- Voxel Tools (Godot): volumetric terrain players can dig/destroy, with caves, tunnels and chunk streaming as they explore.",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -1070,47 +939,39 @@
         "trigger": "scene/event",
         "output": "dense dynamic detail"
       },
-      "technologies": [
-        "canvas"
-      ],
+      "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "demonstrated",
-      "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 3/8 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4})",
+      "evidence_type": "inferred",
+      "confidence": 64,
+      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 3,
-        "inferred": 4,
-        "mentioned": 1,
+        "demonstrated": 0,
+        "inferred": 3,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "6_MrVEXM06E",
         "Dgq1SwyiTUR",
-        "DhR-3qwxFGy",
-        "DhUj0QZx38l",
         "Dha4nHfovpc",
-        "Dha7VQXqbCS",
-        "iUY_UQDmDqA",
-        "rIWmppww07s"
+        "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 8,
-        "unique_creators": 7,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 8,
-        "source_clusters": 7,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.12,
-        "creator_concentration": 0.25,
+        "repeated_content_share": 0.0,
+        "creator_concentration": 0.33,
         "independence_states": {
-          "likely-related": 4,
-          "not-detected-as-related": 4
+          "likely-related": 2,
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
       "aliases": [
@@ -1121,24 +982,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "6_MrVEXM06E",
-          "matched": [
-            "particles"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "particles",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "And for this example, let's pick generative particles.",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "Dgq1SwyiTUR",
           "matched": [
@@ -1154,46 +997,6 @@
               "evidence_type": "inferred",
               "context": "A catalogue of high-end marketing-site effects, each demonstrated in a few seconds: scroll-driven exploded product view, wipe hero, liquid melt transitions, 3D particle portrait, dither burst, magnetic typography, cursor spotlight, physics headline, and airport-board split-flap t",
               "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhR-3qwxFGy",
-          "matched": [
-            "particles"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "particles",
-              "source_file": "visual_analysis.md",
-              "section": "visual",
-              "evidence_type": "demonstrated",
-              "context": "- **throughout** — Each cell: small looping orange-and-white animation with numbered label beneath — pulsing cores, token streams, scanning lines, orbiting particles, typing cursor, morphing shapes, hourglass, radar sweep.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhUj0QZx38l",
-          "matched": [
-            "particles"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [
-            "canvas"
-          ],
-          "provenance": [
-            {
-              "alias": "particles",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come",
-              "technologies": [
-                "canvas"
-              ]
             }
           ]
         },
@@ -1225,24 +1028,6 @@
           ]
         },
         {
-          "reel_id": "Dha7VQXqbCS",
-          "matched": [
-            "particles"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "particles",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- Wet shaders + rain particles: soaked-trail specular/wetness plus falling rain.",
-              "technologies": []
-            }
-          ]
-        },
-        {
           "reel_id": "iUY_UQDmDqA",
           "matched": [
             "particle portrait"
@@ -1256,24 +1041,6 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Effects span scroll (exploded view, liquid distortion, dither), hover (accordion, venom button) and media transforms (particle portrait, ASCII, depth-map parallax).",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "rIWmppww07s",
-          "matched": [
-            "particles"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "particles",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Don't generate the hard parts, import them: physics, terrain, particles, voxel destruction and navmesh/crowd simulation are exactly the subsystems where LLM-written-from-scratch code is weakest and mature open-source libraries are strongest.",
               "technologies": []
             }
           ]
@@ -1293,96 +1060,35 @@
       "technologies": [],
       "complexity": "low",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 63,
-      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
+      "evidence_type": "unknown",
+      "confidence": 0,
+      "confidence_reason": "no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 2,
+        "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
-      "source_reels": [
-        "QrL8yWt7HMM",
-        "RsUVvO-knGo"
-      ],
+      "source_reels": [],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 0,
+        "unique_creators": 0,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 0,
+        "source_clusters": 0,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
-        "independence_states": {
-          "not-detected-as-related": 2
-        },
-        "uncertainty_flags": [
-          "independence not established for not-detected-as-related reels (no positive evidence)"
-        ]
+        "repeated_content_share": 1.0,
+        "creator_concentration": 0.0,
+        "independence_states": {},
+        "uncertainty_flags": []
       },
       "aliases": [
         "bloom",
         "aces"
       ],
-      "status": "discovered",
-      "evidence": [
-        {
-          "reel_id": "QrL8yWt7HMM",
-          "matched": [
-            "aces",
-            "bloom"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "bloom",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "emissive bloom, ACES filmic tone mapping.",
-              "technologies": []
-            },
-            {
-              "alias": "aces",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "emissive bloom, ACES filmic tone mapping.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "RsUVvO-knGo",
-          "matched": [
-            "aces",
-            "bloom"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "bloom",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping.",
-              "technologies": []
-            },
-            {
-              "alias": "aces",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "reflections, volumetric fog, bloom, motion blur, ACES tone mapping.",
-              "technologies": []
-            }
-          ]
-        }
-      ]
+      "status": "needs-review",
+      "evidence": [],
+      "review_reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "id": "TECH-3D-011",
@@ -1522,68 +1228,35 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "context-dependent",
-      "evidence_type": "inferred",
-      "confidence": 62,
-      "confidence_reason": "best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
+      "evidence_type": "unknown",
+      "confidence": 0,
+      "confidence_reason": "no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 1,
+        "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
-      "source_reels": [
-        "QrL8yWt7HMM"
-      ],
+      "source_reels": [],
       "independence": {
-        "unique_reels": 1,
-        "unique_creators": 1,
+        "unique_reels": 0,
+        "unique_creators": 0,
         "unknown_creator_reels": 0,
-        "unique_content_families": 1,
-        "source_clusters": 1,
+        "unique_content_families": 0,
+        "source_clusters": 0,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 1.0,
-        "independence_states": {
-          "not-detected-as-related": 1
-        },
-        "uncertainty_flags": [
-          "independence not established for not-detected-as-related reels (no positive evidence)"
-        ]
+        "repeated_content_share": 1.0,
+        "creator_concentration": 0.0,
+        "independence_states": {},
+        "uncertainty_flags": []
       },
       "aliases": [
         "caustics",
         "fresnel"
       ],
-      "status": "discovered",
-      "evidence": [
-        {
-          "reel_id": "QrL8yWt7HMM",
-          "matched": [
-            "caustics",
-            "fresnel"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "caustics",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "planar reflection, water caustics, Fresnel rim light, volumetric fog,",
-              "technologies": []
-            },
-            {
-              "alias": "fresnel",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "planar reflection, water caustics, Fresnel rim light, volumetric fog,",
-              "technologies": []
-            }
-          ]
-        }
-      ]
+      "status": "needs-review",
+      "evidence": [],
+      "review_reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "id": "TECH-3D-013",
@@ -1731,39 +1404,36 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 6,
-        "mentioned": 1,
+        "inferred": 4,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DfLKZF7usQe",
-        "Dg4nQjHnSHT",
-        "DgGaMp_DCp4",
         "DgKneS2s-pc",
         "Dgq1SwyiTUR",
-        "MTeMFkdNVNE",
         "aq-qxoXvpes",
         "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 8,
-        "unique_creators": 8,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 8,
-        "source_clusters": 8,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.12,
+        "creator_concentration": 0.2,
         "independence_states": {
-          "likely-related": 4,
-          "not-detected-as-related": 4
+          "likely-related": 3,
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -1793,42 +1463,6 @@
               "technologies": [
                 "canvas"
               ]
-            }
-          ]
-        },
-        {
-          "reel_id": "Dg4nQjHnSHT",
-          "matched": [
-            "exploded view"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "exploded view",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "The caption states the method: start with a finished pose, use that image as the reference for an exploded view, assemble the pieces, and animate them in Paper Studio.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DgGaMp_DCp4",
-          "matched": [
-            "teardown"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "teardown",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "inferred",
-              "context": "Shaan Johari (@viashaan) presents a numbered menu of ten animation styles — Globe Arcs, Turntable, Hologram, Flat Cartoon, 3D Map Route, Billboard, Ink Doodle, Glow World, 3D Teardown, Iceberg Dive — each demonstrated briefly in a phone-frame mockup against a brown gradient, with",
-              "technologies": []
             }
           ]
         },
@@ -1873,24 +1507,6 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Several are conversion-relevant: exploded view explains product, before/after proves transformation.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "MTeMFkdNVNE",
-          "matched": [
-            "teardown"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "teardown",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "A catalogue of generative-visualisation skills: interactive 3D teardowns (Teardown), isometric machine figures (Anatomy), factory/bottleneck simulation (Factory Skill), hand-drawn animated charts (Tinycharts), diagram-to-video (SeeCode), and citation-backed science figures (Anima",
               "technologies": []
             }
           ]
@@ -1953,42 +1569,35 @@
         "output": "completed web workflow"
       },
       "technologies": [
-        "claude",
-        "composio",
-        "firecrawl",
-        "playwright",
-        "posthog"
+        "claude"
       ],
       "complexity": "high",
       "reusability": "context-dependent",
       "evidence_type": "inferred",
-      "confidence": 63,
-      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
+      "confidence": 62,
+      "confidence_reason": "best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 2,
+        "inferred": 1,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "Meun2jweYZo",
         "gaWJ7JPYFk4"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "likely-related": 1,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -2000,34 +1609,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "Meun2jweYZo",
-          "matched": [
-            "playwright"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [
-            "composio",
-            "firecrawl",
-            "playwright",
-            "posthog"
-          ],
-          "provenance": [
-            {
-              "alias": "playwright",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "A connector stack pitch covering five capability layers for a business agent: live research (Perplexity), web extraction (Firecrawl), product analytics (PostHog), browser actuation (Playwright), and broad SaaS integration (Composio).",
-              "technologies": [
-                "composio",
-                "firecrawl",
-                "playwright",
-                "posthog"
-              ]
-            }
-          ]
-        },
         {
           "reel_id": "gaWJ7JPYFk4",
           "matched": [
@@ -2083,40 +1664,35 @@
         "output": "maintained outcome over time"
       },
       "technologies": [
-        "claude",
-        "claude code"
+        "claude"
       ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 87,
-      "confidence_reason": "best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
+      "confidence": 88,
+      "confidence_reason": "best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 2,
-        "inferred": 1,
+        "demonstrated": 1,
+        "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "gaWJ7JPYFk4",
-        "i9fcB987iH0",
-        "oDaixpTfUHk"
+        "gaWJ7JPYFk4"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "likely-related": 2,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -2167,46 +1743,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "i9fcB987iH0",
-          "matched": [
-            "routine"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [
-            "claude code"
-          ],
-          "provenance": [
-            {
-              "alias": "routine",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Advisor is presented as model routing inside Claude Code: a cheaper main model does routine work, a stronger model advises on hard moments, and the cheapest tier handles small sub-agent jobs.",
-              "technologies": [
-                "claude code"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "oDaixpTfUHk",
-          "matched": [
-            "weekly"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "weekly",
-              "source_file": "visual_analysis.md",
-              "section": "visual",
-              "evidence_type": "demonstrated",
-              "context": "- **00:17** — Caption cue: individual agents' jobs listed (hooks, comments, replies, profile score, weekly plan).",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -2227,33 +1763,32 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 62,
-      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 1 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 3})",
+      "confidence": 64,
+      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 4,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
         "aq-qxoXvpes",
-        "cDb-wPq0Iyk",
         "g9xoKm5DEeU",
         "oDaixpTfUHk"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -2313,33 +1848,6 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Human approval gate on the still before filming — cheap checkpoint before expensive render.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "cDb-wPq0Iyk",
-          "matched": [
-            "approval gate",
-            "storyboard approval"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "approval gate",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "A production system, not a prompt trick: asset folder + skill, storyboard approval gate, transform-don't-dissolve direction, sound-last, duration-fitted voice/music via connectors, and Blender-via-Claude for real 3D lighting.",
-              "technologies": []
-            },
-            {
-              "alias": "storyboard approval",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "A production system, not a prompt trick: asset folder + skill, storyboard approval gate, transform-don't-dissolve direction, sound-last, duration-fitted voice/music via connectors, and Blender-via-Claude for real 3D lighting.",
               "technologies": []
             }
           ]
@@ -2620,31 +2128,29 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/3 sources demonstrated, 1 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'not-detected-as-related': 3})",
+      "evidence_type": "mentioned",
+      "confidence": 40,
+      "confidence_reason": "best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 1,
-        "inferred": 1,
+        "demonstrated": 0,
+        "inferred": 0,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
-        "DhOjdVPDbxu",
-        "coR_heX82LI",
-        "qzQT1K8Z0yM"
+        "coR_heX82LI"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "not-detected-as-related": 3
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -2658,24 +2164,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "DhOjdVPDbxu",
-          "matched": [
-            "permissions"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "permissions",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "Advice is heuristic; in agentic setups, tool permissions and eval criteria matter as much as phrasing.",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "coR_heX82LI",
           "matched": [
@@ -2702,33 +2190,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "qzQT1K8Z0yM",
-          "matched": [
-            "guardrail",
-            "guardrails"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "guardrail",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "A sceptical explainer, not an endorsement: Decepticon is presented as a full kill-chain autonomous pentest agent whose architecture is interesting, whose headline benchmark is inflated by hints, tuning and an outdated test set, and whose guardrails are materially weaker than its ",
-              "technologies": []
-            },
-            {
-              "alias": "guardrails",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "A sceptical explainer, not an endorsement: Decepticon is presented as a full kill-chain autonomous pentest agent whose architecture is interesting, whose headline benchmark is inflated by hints, tuning and an outdated test set, and whose guardrails are materially weaker than its ",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -2742,37 +2203,33 @@
         "trigger": "prompt writing",
         "output": "concrete generated output"
       },
-      "technologies": [
-        "claude"
-      ],
+      "technologies": [],
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 78,
-      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 2 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'not-detected-as-related': 4})",
+      "confidence": 84,
+      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 1,
-        "mentioned": 2,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "DhOjdVPDbxu",
         "DhbFapateJF",
-        "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "not-detected-as-related": 4
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -2789,39 +2246,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "DhOjdVPDbxu",
-          "matched": [
-            "forbidden words",
-            "vague vs specific"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "vague vs specific",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "Forbidden Words You Should Never Say to Claude: Vague vs Specific Prompting.",
-              "technologies": [
-                "claude"
-              ]
-            },
-            {
-              "alias": "forbidden words",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "Forbidden Words You Should Never Say to Claude: Vague vs Specific Prompting.",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
         {
           "reel_id": "DhbFapateJF",
           "matched": [
@@ -2854,24 +2278,6 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "Say these twelve words.\"",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "QrL8yWt7HMM",
-          "matched": [
-            "12 words"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "12 words",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "Use these 12 words.",
               "technologies": []
             }
           ]
@@ -2926,59 +2332,50 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 8/24 sources demonstrated, 6 mentioned-only; 21 source clusters (capped per source cluster); independence: 24 reels / 21 creators / 24 content families / 21 source clusters (capped per source cluster; states {'likely-related': 7, 'not-detected-as-related': 16, 'unknown-independence': 1})",
+      "confidence": 85,
+      "confidence_reason": "best evidence demonstrated; 6/15 sources demonstrated, 2 mentioned-only; 12 source clusters (capped per source cluster); independence: 15 reels / 12 creators / 15 content families / 12 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 8, 'unknown-independence': 1})",
       "evidence_quality": {
-        "demonstrated": 8,
-        "inferred": 10,
-        "mentioned": 6,
+        "demonstrated": 6,
+        "inferred": 7,
+        "mentioned": 2,
         "unknown": 0
       },
       "source_reels": [
         "2OCR_Cxlq_4",
-        "3Bqda-M-9mc",
-        "5f6LW1V72Do",
         "9289-uJnAwQ",
         "DfYJGHxKsL2",
         "Dg_mSjVsBZR",
         "DgsY_L_yGjK",
-        "DhVayFsq9ly",
-        "DhYsjx5P5zY",
         "GtUjxhVbmro",
         "KSRiO_MjPnM",
-        "MTeMFkdNVNE",
         "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
         "aq-qxoXvpes",
-        "cDb-wPq0Iyk",
         "eLbVFXri2JM",
         "g9xoKm5DEeU",
         "gN6wl-OX8-Q",
-        "kEXtgrjOxlM",
         "oDaixpTfUHk",
         "ol51oxOzOi4",
-        "qzQT1K8Z0yM",
-        "uIiUlZZdinM",
         "vbNXhtxBNUc"
       ],
       "independence": {
-        "unique_reels": 24,
-        "unique_creators": 21,
+        "unique_reels": 15,
+        "unique_creators": 12,
         "unknown_creator_reels": 1,
-        "unique_content_families": 24,
-        "source_clusters": 21,
+        "unique_content_families": 15,
+        "source_clusters": 12,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.12,
-        "creator_concentration": 0.08,
+        "repeated_content_share": 0.2,
+        "creator_concentration": 0.13,
         "independence_states": {
-          "likely-related": 7,
-          "not-detected-as-related": 16,
+          "likely-related": 6,
+          "not-detected-as-related": 8,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "7 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "6 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 24 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 15 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -3016,57 +2413,6 @@
               "evidence_type": "mentioned",
               "context": "First, to give Claude code the ability to watch YouTube videos and make agents out of them, use this YouTube to agent skill.",
               "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "3Bqda-M-9mc",
-          "matched": [
-            "design.md"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "design.md",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "One idea, cleanly stated: persist taste as a machine-readable design.md extracted from a reference site, and reference it in every build prompt.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "5f6LW1V72Do",
-          "matched": [
-            "claude skill",
-            "skills"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "claude skill",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "the smartest Claude skills that I have ever personally come across.",
-              "technologies": [
-                "claude"
-              ]
-            },
-            {
-              "alias": "skills",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "the smartest Claude skills that I have ever personally come across.",
-              "technologies": [
-                "claude"
-              ]
             }
           ]
         },
@@ -3229,50 +2575,6 @@
           ]
         },
         {
-          "reel_id": "DhVayFsq9ly",
-          "matched": [
-            "skills"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "skills",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Claimed skill commands: prompt-audit (scans CLAUDE.md, skills, system prompts) and harness-audit (flags dead hooks, loops, forced sub-agents), with auto-clean diff removing lines.",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "DhYsjx5P5zY",
-          "matched": [
-            "skills"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [
-            "claude code"
-          ],
-          "provenance": [
-            {
-              "alias": "skills",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- A Claude Code skill (install via `npx skills add doorlessai/explainer-video`",
-              "technologies": [
-                "claude code"
-              ]
-            }
-          ]
-        },
-        {
           "reel_id": "GtUjxhVbmro",
           "matched": [
             "claude skill",
@@ -3348,39 +2650,6 @@
           ]
         },
         {
-          "reel_id": "MTeMFkdNVNE",
-          "matched": [
-            "claude skill",
-            "skills"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "claude skill",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "I just found seven niche Claude skills that can turn a single sentence into crazy 3D animations like these.",
-              "technologies": [
-                "claude"
-              ]
-            },
-            {
-              "alias": "skills",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "I just found seven niche Claude skills that can turn a single sentence into crazy 3D animations like these.",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
-        {
           "reel_id": "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
           "matched": [
             "claude skill",
@@ -3440,28 +2709,6 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "Image-to-exploded-view pipeline as a Claude skill: code-built parts, self-verification against the source image, human still-approval gate, then animated teardown with SFX.",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "cDb-wPq0Iyk",
-          "matched": [
-            "claude skill"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "claude skill",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "so you can just learn everything, and we've even created a free Claude skill that's going to help you create higher-quality animations with Claude.",
               "technologies": [
                 "claude"
               ]
@@ -3582,24 +2829,6 @@
           ]
         },
         {
-          "reel_id": "kEXtgrjOxlM",
-          "matched": [
-            "skills"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "skills",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "Many YouTubers are explaining this process by installing cloud code skills , which is entirely paid.",
-              "technologies": []
-            }
-          ]
-        },
-        {
           "reel_id": "oDaixpTfUHk",
           "matched": [
             "agent skill",
@@ -3659,48 +2888,6 @@
               "context": "A promotional Short for Zelwa Style Kit, presented as a ready-made Claude skill/workflow for recreating viral (Disney/Pixar-evoking) animation styles from a story, without building each step from scratch.",
               "technologies": [
                 "claude"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "qzQT1K8Z0yM",
-          "matched": [
-            "skills"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "skills",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Skills: 300+ markdown files, progressive disclosure (descriptions first, load on demand), Claude Code-style.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "uIiUlZZdinM",
-          "matched": [
-            "skills"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [
-            "claude code",
-            "codex"
-          ],
-          "provenance": [
-            {
-              "alias": "skills",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "Claude Code / Cursor / Codex skills; browser-in-the-loop visual QA; multi-agent maker-checker; no repo URLs, licences, model requirements or costs given in captions/description (description empty).",
-              "technologies": [
-                "claude code",
-                "codex"
               ]
             }
           ]
@@ -4054,34 +3241,31 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
+      "confidence": 88,
+      "confidence_reason": "best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 0,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "6_MrVEXM06E",
         "i9fcB987iH0"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "likely-related": 1,
-          "not-detected-as-related": 1
+          "likely-related": 1
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)"
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution"
         ]
       },
       "aliases": [
@@ -4093,24 +3277,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "6_MrVEXM06E",
-          "matched": [
-            "opus as"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "opus as",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "And because this prompt is so specific, you can easily use Opus as well as Sonnet to generate those videos.",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "i9fcB987iH0",
           "matched": [
@@ -4407,7 +3573,6 @@
       "technologies": [
         "apify",
         "claude",
-        "codex",
         "composio",
         "figma",
         "firecrawl",
@@ -4420,43 +3585,40 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 2/10 sources demonstrated, 3 mentioned-only; 9 source clusters (capped per source cluster); independence: 10 reels / 9 creators / 10 content families / 9 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 5})",
+      "confidence": 80,
+      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 2 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 3})",
       "evidence_quality": {
-        "demonstrated": 2,
-        "inferred": 5,
-        "mentioned": 3,
+        "demonstrated": 1,
+        "inferred": 4,
+        "mentioned": 2,
         "unknown": 0
       },
       "source_reels": [
         "4IYe3bZytgs",
         "6yzYmd2aMVM",
         "DfFGLzcon-T",
-        "Dg7h7ablNUd",
         "Dg_fx46zGXO",
         "Meun2jweYZo",
         "ZFMkX0WAiC4",
-        "cDb-wPq0Iyk",
-        "gaWJ7JPYFk4",
         "t0-chnMIDQM"
       ],
       "independence": {
-        "unique_reels": 10,
-        "unique_creators": 9,
+        "unique_reels": 7,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 10,
-        "source_clusters": 9,
+        "unique_content_families": 7,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.1,
-        "creator_concentration": 0.2,
+        "repeated_content_share": 0.14,
+        "creator_concentration": 0.29,
         "independence_states": {
-          "likely-related": 5,
-          "not-detected-as-related": 5
+          "likely-related": 4,
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 10 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 7 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4524,28 +3686,6 @@
               "context": "How Claude is wired to the renderer — skill, MCP, local scripts or a custom studio product — is not explained in the extraction.",
               "technologies": [
                 "claude"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "Dg7h7ablNUd",
-          "matched": [
-            "connector"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [
-            "codex"
-          ],
-          "provenance": [
-            {
-              "alias": "connector",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- Tools as stated: Paper Studio (assembly/animation of paper pieces) and Codex; no model versions, settings, or the 16 prompt texts were returned by the connector — the prompts are the gated product, so this package records their structure, not their wording.",
-              "technologies": [
-                "codex"
               ]
             }
           ]
@@ -4658,57 +3798,6 @@
                 "claude",
                 "mobbin"
               ]
-            }
-          ]
-        },
-        {
-          "reel_id": "cDb-wPq0Iyk",
-          "matched": [
-            "connector",
-            "connectors"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "connector",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Connectors beat standalone tools when duration matters: Claude knows the timeline, so ElevenLabs voiceover and Suno music fit exact lengths/shots.",
-              "technologies": [
-                "claude"
-              ]
-            },
-            {
-              "alias": "connectors",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Connectors beat standalone tools when duration matters: Claude knows the timeline, so ElevenLabs voiceover and Suno music fit exact lengths/shots.",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "gaWJ7JPYFk4",
-          "matched": [
-            "connector"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "connector",
-              "source_file": "analysis.md",
-              "section": "C",
-              "evidence_type": "mentioned",
-              "context": "Hook claim (removed from hundreds of sites) -> prompt 1 discovery -> prompt 2 removal drafts -> Chrome connector trick -> prompt 3 submit -> prompt 4 weekly recheck -> comment-'Erase' CTA.",
-              "technologies": []
             }
           ]
         },
@@ -4961,36 +4050,33 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 78,
-      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 4 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 7})",
+      "confidence": 80,
+      "confidence_reason": "best evidence demonstrated; 1/5 sources demonstrated, 1 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 3,
-        "mentioned": 4,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
-        "6_MrVEXM06E",
         "DgGaMp_DCp4",
         "DhDRcVjN9AM",
         "DhR-3qwxFGy",
-        "DhXg4LbQBCe",
-        "DhXnZ0qgwlm",
         "DhYsjx5P5zY",
         "DhcFn48gVcJ"
       ],
       "independence": {
-        "unique_reels": 8,
-        "unique_creators": 8,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 8,
-        "source_clusters": 8,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.12,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 7
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -5007,28 +4093,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "6_MrVEXM06E",
-          "matched": [
-            "code-animated"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "code-animated",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "Explainer Videos With Claude Artifacts: Code-Animated Motion Graphics, Styles and Voiceover Sync.",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
         {
           "reel_id": "DgGaMp_DCp4",
           "matched": [
@@ -5097,57 +4161,6 @@
               "evidence_type": "inferred",
               "context": "A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the \"AI is thinking\" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label.",
               "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhXg4LbQBCe",
-          "matched": [
-            "no video model"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "no video model",
-              "source_file": "analysis.md",
-              "section": "C",
-              "evidence_type": "mentioned",
-              "context": "No video model.\" with the flat-clip counterfactual.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhXnZ0qgwlm",
-          "matched": [
-            "animation styles, all code",
-            "no video model"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "no video model",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "9 Claude animation styles, all code, no video model.",
-              "technologies": [
-                "claude"
-              ]
-            },
-            {
-              "alias": "animation styles, all code",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "9 Claude animation styles, all code, no video model.",
-              "technologies": [
-                "claude"
-              ]
             }
           ]
         },
@@ -5226,19 +4239,18 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 5/30 sources demonstrated, 3 mentioned-only; 22 source clusters (capped per source cluster); independence: 30 reels / 22 creators / 30 content families / 22 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 16})",
+      "confidence": 84,
+      "confidence_reason": "best evidence demonstrated; 5/28 sources demonstrated, 1 mentioned-only; 22 source clusters (capped per source cluster); independence: 28 reels / 22 creators / 28 content families / 22 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 16})",
       "evidence_quality": {
         "demonstrated": 5,
         "inferred": 22,
-        "mentioned": 3,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "Df3BsGshhwq",
         "Dfrkv2Ch90q",
         "Dfym_jPRnH7",
-        "Dg1V4wevdvG",
         "Dg1jqd8v6k8",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
@@ -5248,7 +4260,6 @@
         "DhDBLu5SsVq",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
-        "DhKxel4ylwi",
         "DhND1kpkWpT",
         "DhQU2FijVt1",
         "DhR-3qwxFGy",
@@ -5267,22 +4278,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 30,
+        "unique_reels": 28,
         "unique_creators": 22,
         "unknown_creator_reels": 0,
-        "unique_content_families": 30,
+        "unique_content_families": 28,
         "source_clusters": 22,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.27,
-        "creator_concentration": 0.17,
+        "repeated_content_share": 0.21,
+        "creator_concentration": 0.18,
         "independence_states": {
-          "likely-related": 14,
+          "likely-related": 12,
           "not-detected-as-related": 16
         },
         "uncertainty_flags": [
-          "14 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "12 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 30 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 28 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5382,24 +4393,6 @@
               "technologies": [
                 "claude"
               ]
-            }
-          ]
-        },
-        {
-          "reel_id": "Dg1V4wevdvG",
-          "matched": [
-            "animation styles"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "animation styles",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "Animation styles\".",
-              "technologies": []
             }
           ]
         },
@@ -5630,28 +4623,6 @@
               "evidence_type": "inferred",
               "context": "- Style-menu specimen grids: twenty numbered, named hero treatments make",
               "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhKxel4ylwi",
-          "matched": [
-            "animation styles"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "animation styles",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "\"10 Claude Animation styles (Raincoat Edition)\".",
-              "technologies": [
-                "claude"
-              ]
             }
           ]
         },
@@ -6264,42 +5235,36 @@
       },
       "technologies": [
         "claude",
-        "figma",
         "remotion"
       ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 61,
-      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 2 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
+      "confidence": 59,
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 3,
-        "mentioned": 2,
+        "inferred": 1,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
-        "6_MrVEXM06E",
-        "DhXg4LbQBCe",
         "cDb-wPq0Iyk",
-        "g9xoKm5DEeU",
-        "wRQjaZg6RKk"
+        "g9xoKm5DEeU"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 1,
-          "not-detected-as-related": 4
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -6310,46 +5275,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "6_MrVEXM06E",
-          "matched": [
-            "storyboard"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "storyboard",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Style library (8 styles) with preview + customisable prompt + optional storyboard approval before rendering.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhXg4LbQBCe",
-          "matched": [
-            "storyboard"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "figma"
-          ],
-          "provenance": [
-            {
-              "alias": "storyboard",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "ChatGPT generated keyframe pictures (people/places, raster), Claude coded vector layers and motion inside Adobe Illustrator (scissors, paper, snow, stars, light), Figma held rough storyboards (nine ideas narrowed to one), and the human directed, selected and iterated.",
-              "technologies": [
-                "figma"
-              ]
-            }
-          ]
-        },
         {
           "reel_id": "cDb-wPq0Iyk",
           "matched": [
@@ -6400,24 +5325,6 @@
               "technologies": [
                 "remotion"
               ]
-            }
-          ]
-        },
-        {
-          "reel_id": "wRQjaZg6RKk",
-          "matched": [
-            "storyboard"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "storyboard",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- 66 preset styles as a catalog; plain-English idea in, story/voiceover/storyboard/music/SFX/render out.",
-              "technologies": []
             }
           ]
         }
@@ -6639,47 +5546,39 @@
         "output": "audible motion feedback"
       },
       "technologies": [
-        "claude",
-        "remotion"
+        "claude"
       ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 2/13 sources demonstrated, 6 mentioned-only; 13 source clusters (capped per source cluster); independence: 13 reels / 13 creators / 13 content families / 13 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 11})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 4})",
       "evidence_quality": {
-        "demonstrated": 2,
-        "inferred": 5,
-        "mentioned": 6,
+        "demonstrated": 1,
+        "inferred": 4,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
-        "1x38WvVdvO8",
-        "6_MrVEXM06E",
-        "DfFGLzcon-T",
-        "DgkCXJVCNOF",
         "DhH2XMYCUnW",
         "DhaBjAkBo-L",
-        "Duv4RQZVtSo",
         "ZxaMmG71g8c",
         "aq-qxoXvpes",
         "cDb-wPq0Iyk",
-        "g9xoKm5DEeU",
-        "kEXtgrjOxlM",
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 13,
-        "unique_creators": 13,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 13,
-        "source_clusters": 13,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.08,
+        "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 11
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -6694,78 +5593,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "1x38WvVdvO8",
-          "matched": [
-            "sound effects"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "sound effects",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "So, basically it needs to get a recording of the app, and then make any sound effects, basically.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "6_MrVEXM06E",
-          "matched": [
-            "sound effects"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "sound effects",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "The music and sound effects are generated in code as well.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DfFGLzcon-T",
-          "matched": [
-            "sfx"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "sfx",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "The interface shown is a chat with slash commands; rendering is presented as automated (4K, 30fps, captions, grade, SFX, pause removal per on-screen text).",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DgkCXJVCNOF",
-          "matched": [
-            "sound design"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "sound design",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "Caption states the chain: Picsart Flow with Seedance 2.5, each prompt carrying its own sound design and a clean final frame.",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "DhH2XMYCUnW",
           "matched": [
@@ -6833,24 +5660,6 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Sound design as the demo, not the garnish: the audio layers are the",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Duv4RQZVtSo",
-          "matched": [
-            "sound effects"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "sound effects",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "There are tons of other features and with all the animations and sound effects, it's just super fun to use.",
               "technologies": []
             }
           ]
@@ -6959,46 +5768,6 @@
           ]
         },
         {
-          "reel_id": "g9xoKm5DEeU",
-          "matched": [
-            "sound design"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "remotion"
-          ],
-          "provenance": [
-            {
-              "alias": "sound design",
-              "source_file": "analysis.md",
-              "section": "C",
-              "evidence_type": "mentioned",
-              "context": "Promise/setup -> 10 principles -> why editors must understand the style -> course promotion -> training workflow (20 videos, Figma, Claude skill) -> plan the clip scene-by-scene -> build in Remotion -> revisions -> sound design -> final playthrough -> time/cost -> course promotio",
-              "technologies": [
-                "remotion"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "kEXtgrjOxlM",
-          "matched": [
-            "sfx"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "sfx",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Assembly, BGM/SFX and thumbnail remain manual, separate steps.",
-              "technologies": []
-            }
-          ]
-        },
-        {
           "reel_id": "wRQjaZg6RKk",
           "matched": [
             "sfx",
@@ -7049,11 +5818,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/72 sources demonstrated, 25 mentioned-only; 58 source clusters (capped per source cluster); independence: 72 reels / 58 creators / 72 content families / 58 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 45, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/70 sources demonstrated, 24 mentioned-only; 56 source clusters (capped per source cluster); independence: 70 reels / 56 creators / 70 content families / 56 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 43, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 42,
-        "mentioned": 25,
+        "inferred": 41,
+        "mentioned": 24,
         "unknown": 0
       },
       "source_reels": [
@@ -7116,10 +5885,8 @@
         "Dhe3LcHRSDH",
         "DheqiA8s40g",
         "Dhf06tMuef9",
-        "DhfXTfvhJf_",
         "GtUjxhVbmro",
         "Meun2jweYZo",
-        "PQucl9LBAQ8",
         "RsUVvO-knGo",
         "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
         "oDaixpTfUHk",
@@ -7131,24 +5898,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 72,
-        "unique_creators": 58,
+        "unique_reels": 70,
+        "unique_creators": 56,
         "unknown_creator_reels": 1,
-        "unique_content_families": 72,
-        "source_clusters": 58,
+        "unique_content_families": 70,
+        "source_clusters": 56,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.19,
+        "repeated_content_share": 0.2,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 26,
-          "not-detected-as-related": 45,
+          "not-detected-as-related": 43,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 72 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 70 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8684,33 +7451,6 @@
           ]
         },
         {
-          "reel_id": "DhfXTfvhJf_",
-          "matched": [
-            "__comment_gate__",
-            "comment-gated"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "comment-gated",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Save-and-series distribution: \"Save this for your next project\", comment-a-number engagement, and a Part 02 follow hook — utility content engineered for saves rather than comment-gated prompts.",
-              "technologies": []
-            },
-            {
-              "alias": "__comment_gate__",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Save-and-series distribution: \"Save this for your next project\", comment-a-number engagement, and a Part 02 follow hook — utility content engineered for saves rather than comment-gated prompts.",
-              "technologies": []
-            }
-          ]
-        },
-        {
           "reel_id": "GtUjxhVbmro",
           "matched": [
             "__comment_gate__"
@@ -8742,24 +7482,6 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "Hook → numbered connectors 1–5, each with a metaphor (research engine, detective, hands) and concrete task → comment-keyword CTA for link and setup guide.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "PQucl9LBAQ8",
-          "matched": [
-            "commenting"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "commenting",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "Griffin Wooldridge (44s) lists nine UI animation libraries by use case, from hero sections and voice orbs to AI chat interfaces and dashboard charts, with links gated behind commenting 'MOTION'..",
               "technologies": []
             }
           ]
@@ -8989,35 +7711,33 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 1})",
+      "confidence": 84,
+      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 2,
-        "mentioned": 1,
+        "inferred": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "Dg_mSjVsBZR",
-        "DgsY_L_yGjK",
-        "UUVVz6AmLn4",
-        "oDaixpTfUHk"
+        "DgsY_L_yGjK"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 3,
+          "likely-related": 1,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -9109,42 +7829,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "UUVVz6AmLn4",
-          "matched": [
-            "ai writing"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "ai writing",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "Follow for more ways to make your AI writing sound human.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "oDaixpTfUHk",
-          "matched": [
-            "humanizer"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "humanizer",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Eleven specialised Claude skills are packaged to run LinkedIn content operations — writing, engaging, profile optimisation and planning — with a humanizer quality gate and human approval before anything goes live.",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -9230,68 +7914,35 @@
       "technologies": [],
       "complexity": "low",
       "reusability": "context-dependent",
-      "evidence_type": "inferred",
-      "confidence": 62,
-      "confidence_reason": "best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
+      "evidence_type": "unknown",
+      "confidence": 0,
+      "confidence_reason": "no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 1,
+        "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
-      "source_reels": [
-        "lI1MSx8LlLM"
-      ],
+      "source_reels": [],
       "independence": {
-        "unique_reels": 1,
-        "unique_creators": 1,
+        "unique_reels": 0,
+        "unique_creators": 0,
         "unknown_creator_reels": 0,
-        "unique_content_families": 1,
-        "source_clusters": 1,
+        "unique_content_families": 0,
+        "source_clusters": 0,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 1.0,
-        "independence_states": {
-          "not-detected-as-related": 1
-        },
-        "uncertainty_flags": [
-          "independence not established for not-detected-as-related reels (no positive evidence)"
-        ]
+        "repeated_content_share": 1.0,
+        "creator_concentration": 0.0,
+        "independence_states": {},
+        "uncertainty_flags": []
       },
       "aliases": [
         "flipbook",
         "flipsnack"
       ],
-      "status": "discovered",
-      "evidence": [
-        {
-          "reel_id": "lI1MSx8LlLM",
-          "matched": [
-            "flipbook",
-            "flipsnack"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "flipbook",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Flipsnack is pitched as turning static proposal PDFs into trackable, interactive flipbooks so freelancers know who read what before following up.",
-              "technologies": []
-            },
-            {
-              "alias": "flipsnack",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Flipsnack is pitched as turning static proposal PDFs into trackable, interactive flipbooks so freelancers know who read what before following up.",
-              "technologies": []
-            }
-          ]
-        }
-      ]
+      "status": "needs-review",
+      "evidence": [],
+      "review_reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "id": "TECH-MK-005",
@@ -9304,45 +7955,40 @@
         "output": "faster style selection"
       },
       "technologies": [
-        "claude",
-        "codex"
+        "claude"
       ],
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 60,
-      "confidence_reason": "best evidence inferred; 0/6 sources demonstrated, 3 mentioned-only; 5 source clusters (capped per source cluster); independence: 6 reels / 5 creators / 6 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
+      "confidence": 64,
+      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 3,
-        "mentioned": 3,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "0phrAAtpfiY",
         "DfLKZF7usQe",
-        "Dg4nQjHnSHT",
-        "Dg7h7ablNUd",
-        "DgqJP-6H4_r",
         "RaGn-CAHCPo"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 5,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 5,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.17,
+        "repeated_content_share": 0.0,
         "creator_concentration": 0.33,
         "independence_states": {
-          "likely-related": 3,
-          "not-detected-as-related": 3
+          "likely-related": 1,
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 6 reels, counted once per source cluster"
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
       "aliases": [
@@ -9416,68 +8062,6 @@
           ]
         },
         {
-          "reel_id": "Dg4nQjHnSHT",
-          "matched": [
-            "prompt motion"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "codex"
-          ],
-          "provenance": [
-            {
-              "alias": "prompt motion",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "paper-animation paper-studio codex look-prompt motion-prompt prompt-pack specimen-carousel cut-paper torn-paper origami ink-and-wash exploded-view character-rig loop-animation comment-gate ai-animation",
-              "technologies": [
-                "codex"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "Dg7h7ablNUd",
-          "matched": [
-            "prompt motion"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "codex"
-          ],
-          "provenance": [
-            {
-              "alias": "prompt motion",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "paper-animation cut-paper origami prompt-library look-prompt motion-prompt paper-studio codex character-animation comment-gate",
-              "technologies": [
-                "codex"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "DgqJP-6H4_r",
-          "matched": [
-            "prompt library"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "prompt library",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "The caption's stated offer is a prompt library with previews: per style, one image prompt to make the still and one image-to-video prompt to bring it to life.",
-              "technologies": []
-            }
-          ]
-        },
-        {
           "reel_id": "RaGn-CAHCPo",
           "matched": [
             "gallery of",
@@ -9521,7 +8105,6 @@
         "output": "finished explainer video"
       },
       "technologies": [
-        "claude",
         "claude code",
         "elevenlabs",
         "gemini",
@@ -9531,35 +8114,32 @@
       "reusability": "context-dependent",
       "evidence_type": "inferred",
       "confidence": 59,
-      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 3 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 3})",
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 2,
-        "mentioned": 3,
+        "inferred": 1,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
-        "6_MrVEXM06E",
-        "DhYsjx5P5zY",
         "kEXtgrjOxlM",
-        "vbNXhtxBNUc",
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 2,
-          "not-detected-as-related": 3
+          "likely-related": 1,
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -9571,46 +8151,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "6_MrVEXM06E",
-          "matched": [
-            "explainer video"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "explainer video",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "I've spent the last few weeks creating motion graphics and explainer videos with Claude.",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "DhYsjx5P5zY",
-          "matched": [
-            "explainer video"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "explainer video",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "A ~49-second promotional Reel by @thinkingsolo (Ahad) for \"Explainer Video\",",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "kEXtgrjOxlM",
           "matched": [
@@ -9644,28 +8184,6 @@
                 "elevenlabs",
                 "gemini",
                 "python"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "vbNXhtxBNUc",
-          "matched": [
-            "documentary"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "documentary",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "A lead-magnet Short for a documentary-generation Claude skill.",
-              "technologies": [
-                "claude"
               ]
             }
           ]
@@ -9716,42 +8234,35 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "context-dependent",
-      "evidence_type": "demonstrated",
-      "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 3})",
+      "evidence_type": "inferred",
+      "confidence": 63,
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 1,
-        "inferred": 6,
-        "mentioned": 1,
+        "demonstrated": 0,
+        "inferred": 2,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "6cSkyeH_jl4",
-        "DgiB6tJs5LE",
-        "DgsJZzqsIVx",
-        "Dgtu1cRyLXi",
-        "DhSZ8pizkZl",
-        "Dhc4nBUJ1ny",
-        "Dhe3LcHRSDH",
-        "Duv4RQZVtSo"
+        "DgsJZzqsIVx"
       ],
       "independence": {
-        "unique_reels": 8,
-        "unique_creators": 7,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 8,
-        "source_clusters": 7,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.12,
-        "creator_concentration": 0.25,
+        "repeated_content_share": 0.0,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 5,
-          "not-detected-as-related": 3
+          "likely-related": 1,
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
       "aliases": [
@@ -9800,24 +8311,6 @@
           ]
         },
         {
-          "reel_id": "DgiB6tJs5LE",
-          "matched": [
-            "shake"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "shake",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Users shake the window to stir it, grab digits, and tweak aqua controls (waves, bubbles, water level, gravity) via Liquid Glass UI, with 'Take me home' as the recovery path.",
-              "technologies": []
-            }
-          ]
-        },
-        {
           "reel_id": "DgsJZzqsIVx",
           "matched": [
             "accelerometer",
@@ -9849,96 +8342,6 @@
               "section": "other",
               "evidence_type": "inferred",
               "context": "Desktop window-shake, winter freeze and mobile accelerometer are shown as one continuous concept across form factors.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Dgtu1cRyLXi",
-          "matched": [
-            "gesture"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "gesture",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Gestures (swipe tabs, hold, swipe-back) add power but need discoverability cues.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhSZ8pizkZl",
-          "matched": [
-            "gesture"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "gesture",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Metaphor must match the domain action, not just look cute: pull gesture maps to a real pull.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Dhc4nBUJ1ny",
-          "matched": [
-            "gesture"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "gesture",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "inferred",
-              "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Dhe3LcHRSDH",
-          "matched": [
-            "shake"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "shake",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "mentioned",
-              "context": "hold-to-confirm, error shake, confetti, day/night, search expand).",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Duv4RQZVtSo",
-          "matched": [
-            "gesture"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "gesture",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "Product techniques on display per captions: album-art-adaptive theming, gesture-driven weather scrubbing, auto-categorisation of expenses, 3D skeuomorphic camera controls with manual exposure settings, themed timers with ambient music, and speech-to-structured-tasks with grouping",
               "technologies": []
             }
           ]
@@ -10158,32 +8561,31 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
+      "confidence": 83,
+      "confidence_reason": "best evidence demonstrated; 1/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 2,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "Dgq1SwyiTUR",
         "DhQghd8CJpE",
-        "DhUj0QZx38l",
-        "PQucl9LBAQ8"
+        "DhUj0QZx38l"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.33,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -10248,24 +8650,6 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "PQucl9LBAQ8",
-          "matched": [
-            "magnetic button"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "magnetic button",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "interactions like magnetic buttons.",
               "technologies": []
             }
           ]
@@ -10411,41 +8795,36 @@
       "technologies": [],
       "complexity": "low",
       "reusability": "high",
-      "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 2})",
+      "evidence_type": "inferred",
+      "confidence": 64,
+      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 1,
-        "inferred": 6,
+        "demonstrated": 0,
+        "inferred": 3,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "8JsFi_ZOvio",
-        "DghPd8WTK7o",
         "DhR-3qwxFGy",
-        "DhSZ8pizkZl",
-        "DhcFn48gVcJ",
-        "DhcSMF-xDhd",
-        "vOZ93oivUVQ"
+        "DhcFn48gVcJ"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 6,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 6,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.14,
-        "creator_concentration": 0.29,
+        "repeated_content_share": 0.0,
+        "creator_concentration": 0.33,
         "independence_states": {
-          "likely-related": 5,
+          "likely-related": 1,
           "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 7 reels, counted once per source cluster"
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
       "aliases": [
@@ -10473,24 +8852,6 @@
               "section": "metadata",
               "evidence_type": "inferred",
               "context": "An 82s rapid-fire list of 31 app-speed fixes - skeleton screens, WebP/AVIF, dedupe/debounce/paginate APIs, CDN, queues, N+1, compression, Redis, indexes, streaming, virtualisation, pooling, monitoring - gated toolkit via Instagram comment..",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DghPd8WTK7o",
-          "matched": [
-            "loader"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "loader",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "A motion-first dashboard showcase for property management: animated entry from loader to KPI overview (properties, sales count, sales value, report-sales and cost-breakdown charts), then listings, a properties table, and analytics, all with smooth state transitions.",
               "technologies": []
             }
           ]
@@ -10527,24 +8888,6 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A music-only specimen Reel posted by @builtbyzeroth showing 25 named, code-drawn loading animations for the \"AI is thinking\" state in a static 5x5 grid on black, each cell looping with an orange-and-white graphic and numbered label.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhSZ8pizkZl",
-          "matched": [
-            "loader"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "loader",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Each loader also communicates state (buckled, dimmed, measured, tuned), not only 'loading'.",
               "technologies": []
             }
           ]
@@ -10590,51 +8933,6 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "- Conclusion: footer \"Save this for your next loading state.\"",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhcSMF-xDhd",
-          "matched": [
-            "loader"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "loader",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Companion piece to the loader specimen (DhcFn48gVcJ): same named-grid vocabulary approach for a different UI moment.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "vOZ93oivUVQ",
-          "matched": [
-            "loader",
-            "loaders"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "loader",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "Named examples: Apple Wallet, SMS code autofill, Twitter heart animation, Uber live car, Duolingo onboarding character, skeleton loaders, haptics.",
-              "technologies": []
-            },
-            {
-              "alias": "loaders",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "Named examples: Apple Wallet, SMS code autofill, Twitter heart animation, Uber live car, Duolingo onboarding character, skeleton loaders, haptics.",
               "technologies": []
             }
           ]
@@ -10760,17 +9058,59 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "context-dependent",
-      "evidence_type": "mentioned",
-      "confidence": 40,
-      "confidence_reason": "best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1})",
+      "evidence_type": "unknown",
+      "confidence": 0,
+      "confidence_reason": "no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 0,
-        "mentioned": 1,
+        "mentioned": 0,
+        "unknown": 0
+      },
+      "source_reels": [],
+      "independence": {
+        "unique_reels": 0,
+        "unique_creators": 0,
+        "unknown_creator_reels": 0,
+        "unique_content_families": 0,
+        "source_clusters": 0,
+        "confirmed_independent_reels": 0,
+        "repeated_content_share": 1.0,
+        "creator_concentration": 0.0,
+        "independence_states": {},
+        "uncertainty_flags": []
+      },
+      "aliases": [
+        "pull-to-refresh"
+      ],
+      "status": "needs-review",
+      "evidence": [],
+      "review_reason": "no evidence survived v2 context guards; record preserved, not deleted"
+    },
+    {
+      "id": "TECH-UX-006",
+      "name": "Animated Number Counters",
+      "description": "Metrics animate between values (odometer, flip, scramble) so change is felt, not just read.",
+      "domain": "design-ux",
+      "mechanism": {
+        "input": [],
+        "trigger": "value change",
+        "output": "legible data transition"
+      },
+      "technologies": [],
+      "complexity": "low",
+      "reusability": "high",
+      "evidence_type": "inferred",
+      "confidence": 62,
+      "confidence_reason": "best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1})",
+      "evidence_quality": {
+        "demonstrated": 0,
+        "inferred": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "DhSZ8pizkZl"
+        "DhcSMF-xDhd"
       ],
       "independence": {
         "unique_reels": 1,
@@ -10789,76 +9129,6 @@
         ]
       },
       "aliases": [
-        "pull-to-refresh"
-      ],
-      "status": "discovered",
-      "evidence": [
-        {
-          "reel_id": "DhSZ8pizkZl",
-          "matched": [
-            "pull-to-refresh"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "pull-to-refresh",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "8 Pull-to-Refresh Loaders Made From Things You Actually Pull.",
-              "technologies": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "TECH-UX-006",
-      "name": "Animated Number Counters",
-      "description": "Metrics animate between values (odometer, flip, scramble) so change is felt, not just read.",
-      "domain": "design-ux",
-      "mechanism": {
-        "input": [],
-        "trigger": "value change",
-        "output": "legible data transition"
-      },
-      "technologies": [],
-      "complexity": "low",
-      "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
-      "evidence_quality": {
-        "demonstrated": 0,
-        "inferred": 3,
-        "mentioned": 0,
-        "unknown": 0
-      },
-      "source_reels": [
-        "DhB18uut7Kn",
-        "DhcFn48gVcJ",
-        "DhcSMF-xDhd"
-      ],
-      "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
-        "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
-        "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
-        "independence_states": {
-          "likely-related": 2,
-          "not-detected-as-related": 1
-        },
-        "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)"
-        ]
-      },
-      "aliases": [
         "number animation",
         "odometer",
         "count up",
@@ -10867,42 +9137,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "DhB18uut7Kn",
-          "matched": [
-            "odometer"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "odometer",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Ten precisely named UI transitions: theme spreading from the toggle like ink, digits rolling odometer-style, letters scrambling then resolving, dragged card lifting with growing shadow as the list parts, stacked avatars fanning on hover, toasts compressing then expanding, swipe r",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhcFn48gVcJ",
-          "matched": [
-            "odometer"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "odometer",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- The 16 named patterns: Comet Ring, Elastic Dots, Liquid Fill, Odometer, Skeleton Sweep, Halftone Blob, Tilted Orbit, Pulse Bars, Check Morph, Button Morph, Hourglass Flip, Infinity Trace, Card Shuffle, Grid Ripple, Thinking Text, Newton's Cradle.",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "DhcSMF-xDhd",
           "matched": [
@@ -10957,37 +9191,33 @@
       "complexity": "medium",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 3/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 4})",
+      "confidence": 84,
+      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 3,
-        "inferred": 2,
-        "mentioned": 1,
+        "demonstrated": 1,
+        "inferred": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DfybnbITXu0",
-        "DgdYBSSPhPP",
-        "Dge0Yz6g7PZ",
-        "DhQghd8CJpE",
-        "Dhc4nBUJ1ny",
-        "DhfXTfvhJf_"
+        "DhQghd8CJpE"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 6,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 6,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 2,
-          "not-detected-as-related": 4
+          "likely-related": 1,
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -11050,42 +9280,6 @@
           ]
         },
         {
-          "reel_id": "DgdYBSSPhPP",
-          "matched": [
-            "toggles"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "toggles",
-              "source_file": "visual_analysis.md",
-              "section": "visual",
-              "evidence_type": "demonstrated",
-              "context": "- **00:05** — Presenter to camera with overlaid phone demos: pull-cord light switch toggles dark mode, receipt prints from top of screen on pay (approximate)",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Dge0Yz6g7PZ",
-          "matched": [
-            "toggles"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "toggles",
-              "source_file": "visual_analysis.md",
-              "section": "visual",
-              "evidence_type": "demonstrated",
-              "context": "early** — Cursor toggles a 'Light' switch between light and dark mode; a Range control shows 68.",
-              "technologies": []
-            }
-          ]
-        },
-        {
           "reel_id": "DhQghd8CJpE",
           "matched": [
             "toggle squash"
@@ -11102,42 +9296,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "Dhc4nBUJ1ny",
-          "matched": [
-            "toggles"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "toggles",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "inferred",
-              "context": "01\": 56 labelled micro-animations in one seamless ~16s loop, organised as a specimen grid of 7 categories × 8 — Toggles (Switch, Check, Radio, Slider, Stepper, Segment, Knob, Like), Progress (Bar, Stripes, Ring, Steps, Battery, Upload, Skeleton, Sync), Feedback (Success, Error, W",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DhfXTfvhJf_",
-          "matched": [
-            "toggles"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "toggles",
-              "source_file": "analysis.md",
-              "section": "C",
-              "evidence_type": "mentioned",
-              "context": "- Caption: 42-in-55-seconds framing, toggles/loaders/buttons/swipes summary, save prompt, comment-a-number-1-to-42, follow for Part 02, design hashtags.",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -11151,51 +9309,40 @@
         "trigger": "interaction",
         "output": "tactile, weighty motion"
       },
-      "technologies": [
-        "anime.js",
-        "canvas",
-        "css",
-        "svg"
-      ],
+      "technologies": [],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 89,
-      "confidence_reason": "best evidence demonstrated; 7/9 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 9 reels / 7 creators / 9 content families / 7 source clusters (capped per source cluster; states {'likely-related': 8, 'not-detected-as-related': 1})",
+      "confidence": 88,
+      "confidence_reason": "best evidence demonstrated; 3/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 7,
-        "inferred": 2,
+        "demonstrated": 3,
+        "inferred": 1,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "DfybnbITXu0",
         "Dge0Yz6g7PZ",
-        "DgiB6tJs5LE",
         "Dgq1SwyiTUR",
         "DhUj0QZx38l",
-        "Dhe3LcHRSDH",
-        "H98apzTjz9U",
-        "iUY_UQDmDqA",
-        "jjpwTEEsIEE"
+        "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 9,
-        "unique_creators": 7,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 9,
-        "source_clusters": 7,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.22,
-        "creator_concentration": 0.22,
+        "repeated_content_share": 0.0,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 8,
+          "likely-related": 3,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "8 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 9 reels, counted once per source cluster"
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
       "aliases": [
@@ -11208,32 +9355,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "DfybnbITXu0",
-          "matched": [
-            "spring"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [
-            "canvas",
-            "css",
-            "svg"
-          ],
-          "provenance": [
-            {
-              "alias": "spring",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- Likely implementation (inferred from visuals, not shown): CSS/SVG/canvas animations per toggle, spring/liquid easing for Symbiote/Mercury, pixel-art sprites for Snow Globe/Boulder Run, glow filters for Neon/Arc Reactor, morphing paths for Origami/Eclipse.",
-              "technologies": [
-                "canvas",
-                "css",
-                "svg"
-              ]
-            }
-          ]
-        },
         {
           "reel_id": "Dge0Yz6g7PZ",
           "matched": [
@@ -11266,24 +9387,6 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A screen-recorded launch demo for uipeak.io, a component library by @harshil_designer (Harshil Acharya) positioned as \"Interfaces you can feel.\" Instead of static screenshots, the Reel shows live components being operated by a cursor — a light/dark switch, range, stepper, segment",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "DgiB6tJs5LE",
-          "matched": [
-            "gravity"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "gravity",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Users shake the window to stir it, grab digits, and tweak aqua controls (waves, bubbles, water level, gravity) via Liquid Glass UI, with 'Take me home' as the recovery path.",
               "technologies": []
             }
           ]
@@ -11343,46 +9446,6 @@
           ]
         },
         {
-          "reel_id": "Dhe3LcHRSDH",
-          "matched": [
-            "gooey"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "gooey",
-              "source_file": "visual_analysis.md",
-              "section": "visual",
-              "evidence_type": "demonstrated",
-              "context": "04 / @AWEO_IO', 'one button, 36 reactions', 'Press Down', 'Ripple', 'Jelly', 'Magnetic', '3D Tilt', 'Echo Ring', 'Fill Sweep', 'Border Draw', 'Shine', 'Pixel Fill', 'Spotlight', 'Liquid Fill', 'Text Roll', 'Arrow Slide', 'Flip', 'Peel', 'Tooltip', 'Gooey Split', 'Load to Check', ",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "H98apzTjz9U",
-          "matched": [
-            "spring"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [
-            "anime.js"
-          ],
-          "provenance": [
-            {
-              "alias": "spring",
-              "source_file": "visual_analysis.md",
-              "section": "visual",
-              "evidence_type": "demonstrated",
-              "context": "- **00:13 (approx.)** — Approximate, inferred from title/description/caption cues only (not frame-verified): anime.js springs/timelines/morphing motion are described",
-              "technologies": [
-                "anime.js"
-              ]
-            }
-          ]
-        },
-        {
           "reel_id": "iUY_UQDmDqA",
           "matched": [
             "liquid distortion"
@@ -11396,24 +9459,6 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Effects span scroll (exploded view, liquid distortion, dither), hover (accordion, venom button) and media transforms (particle portrait, ASCII, depth-map parallax).",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "jjpwTEEsIEE",
-          "matched": [
-            "spring"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "spring",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- Motion parameters implied by names/descriptions: velocity-coupled tilt (drag), continuous hue cycling, coupled panel-expand + chevron rotation, icon path morph, stepped two-line scroll with edge fade masks, spring overshoot-and-settle, stack scale-down + fade-behind, diagonal t",
               "technologies": []
             }
           ]
@@ -11436,35 +9481,32 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 2/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3})",
+      "confidence": 87,
+      "confidence_reason": "best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 2,
         "inferred": 1,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "9EV68rINQ48",
         "Dg2GAkOh_MM",
-        "iUY_UQDmDqA",
         "mImbbszCjCI"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.33,
         "independence_states": {
-          "likely-related": 1,
           "not-detected-as-related": 3
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -11509,24 +9551,6 @@
               "section": "other",
               "evidence_type": "inferred",
               "context": "Byron (@buildwithbyron) demonstrates ten interactive website effects, each shown as a screen recording with a named example site: silk page, flashlight mode, pour scroll, pond ripple, photo trail, sunset scroll, follow text, book flip, liquid glass and glass shatter.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "iUY_UQDmDqA",
-          "matched": [
-            "scroll effect"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "scroll effect",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "website effects scroll effects 3D website AI web design interaction design ASCII art parallax",
               "technologies": []
             }
           ]
@@ -11578,31 +9602,30 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 61,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 1 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
+      "confidence": 63,
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 2,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "Df3BsGshhwq",
-        "cDb-wPq0Iyk",
-        "g9xoKm5DEeU"
+        "cDb-wPq0Iyk"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.5,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -11681,24 +9704,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "g9xoKm5DEeU",
-          "matched": [
-            "text animation"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "text animation",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "It's his line and text animations.",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -11712,38 +9717,35 @@
         "trigger": "style selection",
         "output": "distinct type identity"
       },
-      "technologies": [
-        "claude"
-      ],
+      "technologies": [],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 89,
-      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 2})",
+      "confidence": 88,
+      "confidence_reason": "best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1})",
       "evidence_quality": {
-        "demonstrated": 2,
+        "demonstrated": 1,
         "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "Dg1V4wevdvG",
         "DhZwbMQxax0"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "likely-related": 2
+          "likely-related": 1
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution"
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution"
         ]
       },
       "aliases": [
@@ -11755,28 +9757,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "Dg1V4wevdvG",
-          "matched": [
-            "halftone"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "halftone",
-              "source_file": "visual_analysis.md",
-              "section": "visual",
-              "evidence_type": "demonstrated",
-              "context": "['10 Claude Animation styles', '1) Comic Halftone 2) Risograph 3) Blueprint 4) Linocut 5) Woodblock Print 6) Screen Print 7) Cyanotype 8) Letterpress 9) Postage Stamp 10) Banknote Engraving', 'Comment \"ANIMATION\" for the Prompts', 'ANIMATION']",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
-        },
         {
           "reel_id": "DhZwbMQxax0",
           "matched": [
@@ -11838,38 +9818,32 @@
       "complexity": "low",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
+      "confidence": 84,
+      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 2})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 4,
-        "mentioned": 1,
+        "inferred": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "6_MrVEXM06E",
-        "De1g24PjT0-",
-        "Dg2GAkOh_MM",
         "DgC6ruhT2NZ",
-        "DgiB6tJs5LE",
-        "DhDBLu5SsVq"
+        "DgiB6tJs5LE"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 6,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 6,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 3,
-          "not-detected-as-related": 3
+          "likely-related": 2
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)"
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution"
         ]
       },
       "aliases": [
@@ -11879,60 +9853,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "6_MrVEXM06E",
-          "matched": [
-            "liquid glass"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "liquid glass",
-              "source_file": "analysis.md",
-              "section": "C",
-              "evidence_type": "mentioned",
-              "context": "Intro (0-22s), how it works (22s-1:41), style library (1:41-2:28), example 1 AI agents + Sonnet comparison (2:28-3:42), example 2 liquid glass + vertical flat-vector (3:42-5:20), example 3 voiceover (5:20-7:45), conclusion (7:45-end) - per description timestamps.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "De1g24PjT0-",
-          "matched": [
-            "glassmorphism"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "glassmorphism",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "inferred",
-              "context": "A Reel by @sebintel (Seb Intel), \"Graphic Design Styles\": 20 named graphic-design styles shown one at a time as numbered poster specimens — Minimalism, Maximalism, Futuristic, Vector Art, Collage Art, Retro, Cyberpunk, Pop Art, Glassmorphism, Clay Style, Pixel Art, Editorial, Y2K",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Dg2GAkOh_MM",
-          "matched": [
-            "liquid glass"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "liquid glass",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "Byron (@buildwithbyron) demonstrates ten interactive website effects, each shown as a screen recording with a named example site: silk page, flashlight mode, pour scroll, pond ripple, photo trail, sunset scroll, follow text, book flip, liquid glass and glass shatter.",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "DgC6ruhT2NZ",
           "matched": [
@@ -11977,24 +9897,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "DhDBLu5SsVq",
-          "matched": [
-            "liquid glass"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "liquid glass",
-              "source_file": "analysis.md",
-              "section": "A",
-              "evidence_type": "inferred",
-              "context": "A Reel by @tonistelk, \"10 Claude Explainer styles\" (credited on screen to Claude + Nano Banana): ten named explainer-video illustration styles presented one at a time in a central card against a dark starry background, with a numbered list below that fills in as it progresses — F",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -12008,39 +9910,34 @@
         "trigger": "drag item",
         "output": "visible plan outcome"
       },
-      "technologies": [
-        "claude"
-      ],
+      "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 59,
-      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 1 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
+      "evidence_type": "mentioned",
+      "confidence": 40,
+      "confidence_reason": "best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 1,
+        "inferred": 0,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
-        "DhW3sgxBaEz",
-        "jjpwTEEsIEE"
+        "DhW3sgxBaEz"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "likely-related": 1,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -12058,15 +9955,15 @@
             "drag-and-drop",
             "drag-and-drop leave"
           ],
-          "evidence_type": "inferred",
+          "evidence_type": "mentioned",
           "technologies": [],
           "provenance": [
             {
               "alias": "drag-and-drop",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Drag-and-drop with live recalculation makes optimisation playful.",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "mentioned",
+              "context": "4 Leave Days, 10 Days Away: Drag-and-Drop Leave Planner Calendar.",
               "technologies": []
             },
             {
@@ -12086,28 +9983,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "jjpwTEEsIEE",
-          "matched": [
-            "drag-and-drop"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "claude"
-          ],
-          "provenance": [
-            {
-              "alias": "drag-and-drop",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "claude ui-motion micro-interactions transitions easing-curves overshoot physics-drag-and-drop hue-rotation flipping-chevron morphing-icons reasoning-scroll stacking-banners badge-pop ease-out dot-field-reveal prompt-vocabulary interaction-design",
-              "technologies": [
-                "claude"
-              ]
-            }
-          ]
         }
       ]
     },
@@ -12124,33 +9999,27 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "mentioned",
-      "confidence": 40,
-      "confidence_reason": "best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
+      "evidence_type": "unknown",
+      "confidence": 0,
+      "confidence_reason": "no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 0,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
-      "source_reels": [
-        "DhUgonLgdmj"
-      ],
+      "source_reels": [],
       "independence": {
-        "unique_reels": 1,
-        "unique_creators": 1,
+        "unique_reels": 0,
+        "unique_creators": 0,
         "unknown_creator_reels": 0,
-        "unique_content_families": 1,
-        "source_clusters": 1,
+        "unique_content_families": 0,
+        "source_clusters": 0,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 1.0,
-        "independence_states": {
-          "not-detected-as-related": 1
-        },
-        "uncertainty_flags": [
-          "independence not established for not-detected-as-related reels (no positive evidence)"
-        ]
+        "repeated_content_share": 1.0,
+        "creator_concentration": 0.0,
+        "independence_states": {},
+        "uncertainty_flags": []
       },
       "aliases": [
         "visual builder",
@@ -12158,36 +10027,9 @@
         "build your ice cream",
         "live pricing"
       ],
-      "status": "discovered",
-      "evidence": [
-        {
-          "reel_id": "DhUgonLgdmj",
-          "matched": [
-            "build your ice cream",
-            "live price"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "live price",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "Build Your Ice Cream: Visual Sundae Builder With Live Price (Carte/CRUST).",
-              "technologies": []
-            },
-            {
-              "alias": "build your ice cream",
-              "source_file": "index.json",
-              "section": "metadata",
-              "evidence_type": "mentioned",
-              "context": "Build Your Ice Cream: Visual Sundae Builder With Live Price (Carte/CRUST).",
-              "technologies": []
-            }
-          ]
-        }
-      ]
+      "status": "needs-review",
+      "evidence": [],
+      "review_reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "id": "TECH-UX-015",
@@ -12308,30 +10150,29 @@
       "complexity": "medium",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 87,
-      "confidence_reason": "best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'not-detected-as-related': 3})",
+      "confidence": 89,
+      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 2,
-        "inferred": 1,
+        "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DgdYBSSPhPP",
-        "DhX6N4coHyk",
-        "Duv4RQZVtSo"
+        "DhX6N4coHyk"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "not-detected-as-related": 3
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -12394,24 +10235,6 @@
               "section": "visual",
               "evidence_type": "demonstrated",
               "context": "['Receipt print\\nAnimation', \"Payment Successful\\nYou're all set—now let the receipt roll!\", 'Print receipt', 'Printing...', 'WEBLIX STUDIO\\nORDER #0482 - PAID\\n$18.50\\n22 DEC 2024 | 10:42 AM\\n1X Iced Spanish Latte $5.50\\n1X Matcha Oat Cortado $6.00\\n2X Almond Croissant $7.00\\nSu",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "Duv4RQZVtSo",
-          "matched": [
-            "skeuomorphic"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "skeuomorphic",
-              "source_file": "analysis.md",
-              "section": "other",
-              "evidence_type": "inferred",
-              "context": "The six picks (names as heard in auto-captions: MD Vinyl, Hourline, an expense app whose name is garbled in captions, Not Boring Camera, Not Boring Timer, and a voice-reminder app rendered as 'Stupido') share skeuomorphic/tactile interfaces, animation, sound and haptics, widgets ",
               "technologies": []
             }
           ]
@@ -12544,34 +10367,31 @@
       "technologies": [],
       "complexity": "low",
       "reusability": "high",
-      "evidence_type": "demonstrated",
-      "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
+      "evidence_type": "inferred",
+      "confidence": 62,
+      "confidence_reason": "best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
       "evidence_quality": {
-        "demonstrated": 1,
+        "demonstrated": 0,
         "inferred": 1,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "Dhe0CjSpqeD",
         "mImbbszCjCI"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "likely-related": 1,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -12582,24 +10402,6 @@
       ],
       "status": "discovered",
       "evidence": [
-        {
-          "reel_id": "Dhe0CjSpqeD",
-          "matched": [
-            "one accent"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "one accent",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "- Design language: minimalist soft/neumorphic widgets (caption hashtags say soft UI / claymorphism), rounded tiles, one accent value per face, day/night theme pair.",
-              "technologies": []
-            }
-          ]
-        },
         {
           "reel_id": "mImbbszCjCI",
           "matched": [
@@ -12800,32 +10602,31 @@
       "complexity": "high",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 1 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 2})",
+      "confidence": 88,
+      "confidence_reason": "best evidence demonstrated; 1/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 0,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
-        "DgiB6tJs5LE",
-        "ag5ziGt4NR8"
+        "DgiB6tJs5LE"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 1,
+        "unique_creators": 1,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 1,
+        "source_clusters": 1,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 1.0,
         "independence_states": {
-          "likely-related": 2
+          "likely-related": 1
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution"
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution"
         ]
       },
       "aliases": [
@@ -12884,24 +10685,6 @@
               "technologies": []
             }
           ]
-        },
-        {
-          "reel_id": "ag5ziGt4NR8",
-          "matched": [
-            "404 page"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "404 page",
-              "source_file": "transcript.md",
-              "section": "transcript",
-              "evidence_type": "mentioned",
-              "context": "It's a UI inspiration [music] catalog across many things like footers, 404 pages, and UI interactions.",
-              "technologies": []
-            }
-          ]
         }
       ]
     },
@@ -12917,38 +10700,36 @@
       },
       "technologies": [
         "anime.js",
-        "figma",
         "shadcn"
       ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 2/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
+      "confidence": 87,
+      "confidence_reason": "best evidence demonstrated; 2/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 2,
-        "inferred": 2,
+        "inferred": 1,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DfC09EUBJwJ",
         "DghPd8WTK7o",
-        "H98apzTjz9U",
-        "PQucl9LBAQ8"
+        "H98apzTjz9U"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.33,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -13050,28 +10831,6 @@
               "technologies": [
                 "anime.js",
                 "shadcn"
-              ]
-            }
-          ]
-        },
-        {
-          "reel_id": "PQucl9LBAQ8",
-          "matched": [
-            "dashboards"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [
-            "figma"
-          ],
-          "provenance": [
-            {
-              "alias": "dashboards",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Specialisation by surface: hero (Osmo), voice/AI assistant (OrbUI), backgrounds (Originkit), copy-paste interactions (beUI per description), state transitions (Transitions.dev), playful controls (Bencho), AI chat (affectUI per description), dashboards (BoardUI), full kits Figma",
-              "technologies": [
-                "figma"
               ]
             }
           ]
@@ -13206,88 +10965,35 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 1/2 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 2 reels / 1 creators / 2 content families / 1 source clusters (capped per source cluster; states {'likely-related': 2})",
+      "evidence_type": "unknown",
+      "confidence": 0,
+      "confidence_reason": "no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {})",
       "evidence_quality": {
-        "demonstrated": 1,
-        "inferred": 1,
+        "demonstrated": 0,
+        "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
-      "source_reels": [
-        "t0-chnMIDQM",
-        "vOZ93oivUVQ"
-      ],
+      "source_reels": [],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 1,
+        "unique_reels": 0,
+        "unique_creators": 0,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 1,
+        "unique_content_families": 0,
+        "source_clusters": 0,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.5,
-        "creator_concentration": 1.0,
-        "independence_states": {
-          "likely-related": 2
-        },
-        "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "creator concentration: top creator contributes 2 of 2 reels, counted once per source cluster"
-        ]
+        "repeated_content_share": 1.0,
+        "creator_concentration": 0.0,
+        "independence_states": {},
+        "uncertainty_flags": []
       },
       "aliases": [
         "mascot",
         "onboarding"
       ],
-      "status": "discovered",
-      "evidence": [
-        {
-          "reel_id": "t0-chnMIDQM",
-          "matched": [
-            "mascot",
-            "onboarding"
-          ],
-          "evidence_type": "inferred",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "mascot",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Mascot as personality layer across onboarding states, not decoration on one screen.",
-              "technologies": []
-            },
-            {
-              "alias": "onboarding",
-              "source_file": "analysis.md",
-              "section": "B-takeaways",
-              "evidence_type": "inferred",
-              "context": "- Mascot as personality layer across onboarding states, not decoration on one screen.",
-              "technologies": []
-            }
-          ]
-        },
-        {
-          "reel_id": "vOZ93oivUVQ",
-          "matched": [
-            "onboarding"
-          ],
-          "evidence_type": "demonstrated",
-          "technologies": [],
-          "provenance": [
-            {
-              "alias": "onboarding",
-              "source_file": "analysis.md",
-              "section": "D-technical",
-              "evidence_type": "demonstrated",
-              "context": "Named examples: Apple Wallet, SMS code autofill, Twitter heart animation, Uber live car, Duolingo onboarding character, skeleton loaders, haptics.",
-              "technologies": []
-            }
-          ]
-        }
-      ]
+      "status": "needs-review",
+      "evidence": [],
+      "review_reason": "no evidence survived v2 context guards; record preserved, not deleted"
     },
     {
       "id": "TECH-UX-024",
@@ -13299,38 +11005,30 @@
         "trigger": "design prompt",
         "output": "non-generic UI output"
       },
-      "technologies": [
-        "mobbin"
-      ],
+      "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "mentioned",
-      "confidence": 40,
-      "confidence_reason": "best evidence mentioned; 0/1 sources demonstrated, 1 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'likely-related': 1})",
+      "evidence_type": "unknown",
+      "confidence": 0,
+      "confidence_reason": "no surviving evidence after context guards; flagged for review; independence: 0 reels / 0 creators / 0 content families / 0 source clusters (capped per source cluster; states {})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 0,
-        "mentioned": 1,
+        "mentioned": 0,
         "unknown": 0
       },
-      "source_reels": [
-        "ZFMkX0WAiC4"
-      ],
+      "source_reels": [],
       "independence": {
-        "unique_reels": 1,
-        "unique_creators": 1,
+        "unique_reels": 0,
+        "unique_creators": 0,
         "unknown_creator_reels": 0,
-        "unique_content_families": 1,
-        "source_clusters": 1,
+        "unique_content_families": 0,
+        "source_clusters": 0,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.0,
-        "creator_concentration": 1.0,
-        "independence_states": {
-          "likely-related": 1
-        },
-        "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution"
-        ]
+        "repeated_content_share": 1.0,
+        "creator_concentration": 0.0,
+        "independence_states": {},
+        "uncertainty_flags": []
       },
       "aliases": [
         "mobbin",
@@ -13338,31 +11036,9 @@
         "reference screens",
         "screen design"
       ],
-      "status": "discovered",
-      "evidence": [
-        {
-          "reel_id": "ZFMkX0WAiC4",
-          "matched": [
-            "mobbin"
-          ],
-          "evidence_type": "mentioned",
-          "technologies": [
-            "mobbin"
-          ],
-          "provenance": [
-            {
-              "alias": "mobbin",
-              "source_file": "analysis.md",
-              "section": "C",
-              "evidence_type": "mentioned",
-              "context": "0:00 before/after hook → 1:01 PRD creation (~5 min) → 3:31 baseline Figma flow → 4:17 'AI slop' critique → 5:21 clean-room rerun + one-style instruction → 7:51 connecting Mobbin MCP → 8:41 reference pull → 9:51 result walkthrough → 11:01 profile-photo polish → 12:16 two takeaways",
-              "technologies": [
-                "mobbin"
-              ]
-            }
-          ]
-        }
-      ]
+      "status": "needs-review",
+      "evidence": [],
+      "review_reason": "no evidence survived v2 context guards; record preserved, not deleted"
     }
   ]
 }

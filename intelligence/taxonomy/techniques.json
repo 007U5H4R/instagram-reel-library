@@ -5207,12 +5207,12 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/26 sources demonstrated, 2 mentioned-only; 18 source clusters (capped per source cluster); independence: 26 reels / 18 creators / 26 content families / 18 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 12})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 4/27 sources demonstrated, 3 mentioned-only; 19 source clusters (capped per source cluster); independence: 27 reels / 19 creators / 27 content families / 19 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 13})",
       "evidence_quality": {
         "demonstrated": 4,
         "inferred": 20,
-        "mentioned": 2,
+        "mentioned": 3,
         "unknown": 0
       },
       "source_reels": [
@@ -5241,25 +5241,26 @@
         "Dhe0CjSpqeD",
         "Dhe3LcHRSDH",
         "Dhehftsh1CG",
+        "Dhf06tMuef9",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 26,
-        "unique_creators": 18,
+        "unique_reels": 27,
+        "unique_creators": 19,
         "unknown_creator_reels": 0,
-        "unique_content_families": 26,
-        "source_clusters": 18,
+        "unique_content_families": 27,
+        "source_clusters": 19,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.31,
+        "repeated_content_share": 0.3,
         "creator_concentration": 0.19,
         "independence_states": {
           "likely-related": 14,
-          "not-detected-as-related": 12
+          "not-detected-as-related": 13
         },
         "uncertainty_flags": [
           "14 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 26 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 27 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5840,6 +5841,37 @@
               "evidence_type": "inferred",
               "context": "- Style as a named menu / specimen grid: six labels (Flat Vector, Isometric, Hand-Drawn, Watercolor, Line Art, Clay Render) each bundle outline treatment, dimensionality, texture and detail level; the 2-column grid is the selection interface.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhf06tMuef9",
+          "matched": [
+            "animation styles",
+            "style menu"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Unlike most style menus in this library, the caption states the production chain: prompts written with Claude, brought to life in Kling.",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "A Reel by @_thecodingdiva_ (Divya Sharma, verified), \"10 claude animation styles (to go viral).\" The creator sits at a desk with a mug while a preview window cycles through ten AI-generated treatments of her likeness walking with a coffee cup: comic book, toy bricks, anime, story",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },
@@ -6900,10 +6932,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/67 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 67 reels / 53 creators / 67 content families / 53 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 40, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/68 sources demonstrated, 25 mentioned-only; 54 source clusters (capped per source cluster); independence: 68 reels / 54 creators / 68 content families / 54 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 41, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 37,
+        "inferred": 38,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6963,6 +6995,7 @@
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "Dhe3LcHRSDH",
+        "Dhf06tMuef9",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "PQucl9LBAQ8",
@@ -6977,24 +7010,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 67,
-        "unique_creators": 53,
+        "unique_reels": 68,
+        "unique_creators": 54,
         "unknown_creator_reels": 1,
-        "unique_content_families": 67,
-        "source_clusters": 53,
+        "unique_content_families": 68,
+        "source_clusters": 54,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.21,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 26,
-          "not-detected-as-related": 40,
+          "not-detected-as-related": 41,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 67 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 68 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8399,6 +8432,51 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Distribution is comment-gated (\"BUTTON\") with a save-for-later prompt;",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhf06tMuef9",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "commenting",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
+              "technologies": []
+            },
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
               "technologies": []
             }
           ]

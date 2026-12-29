@@ -1,5 +1,5 @@
 {
-  "count": 347,
+  "count": 349,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6142,6 +6142,86 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Style as a named menu / specimen grid: six labels (Flat Vector, Isometric, Hand-Drawn, Watercolor, Line Art, Clay Render) each bundle outline treatment, dimensionality, texture and detail level; the 2-column grid is the selection interface.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dhf06tMuef9",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "style menu"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Unlike most style menus in this library, the caption states the production chain: prompts written with Claude, brought to life in Kling.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A Reel by @_thecodingdiva_ (Divya Sharma, verified), \"10 claude animation styles (to go viral).\" The creator sits at a desk with a mug while a preview window cycles through ten AI-generated treatments of her likeness walking with a coffee cup: comic book, toy bricks, anime, story",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "Dhf06tMuef9",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "commenting",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
+          "technologies": []
+        },
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: all 10 prompts free behind commenting \"ANIMATION\", with a simulated comment box shown on screen to model the action.",
           "technologies": []
         }
       ],

@@ -5,6 +5,7 @@
                [--notes N] [--analysis analysis.md] [--video authorized.mp4] [--force]
   validate <reel_id> --root <library>
   check-duplicate <url> --root <library>
+  links --root <library>   # regenerate LINKS.md from index.json
 
 Extraction payload JSON (from Muse instagram-cli/media-understanding/
 hatch-zeitgeist, or Apify adapter): {creator_username, caption, published_at,
@@ -21,6 +22,7 @@ from .core import ReelError, ReelPackage, Status, parse_reel_url, canonical_url,
 from .package import write_package
 from .frames import extract_frames
 from .categories import classify, valid_category, regenerate_category_pages, CATEGORIES
+from .links import regenerate_links
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="reel-pipeline")
@@ -34,6 +36,7 @@ def main(argv=None) -> int:
     p.add_argument("--analysis"); p.add_argument("--video"); p.add_argument("--force", action="store_true")
     p.add_argument("--category", default=""); p.add_argument("--summary", default="")
     p = sub.add_parser("recategorise"); p.add_argument("--root", default=".")
+    p = sub.add_parser("links"); p.add_argument("--root", default=".")
     a = ap.parse_args(argv)
     try:
         if a.cmd == "validate-url":
@@ -56,7 +59,10 @@ def main(argv=None) -> int:
                     r["category"] = classify(r.get("title", ""), r.get("tags"), text)
                 r.setdefault("summary", "")
             (root / "index.json").write_text(json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-            print(json.dumps({"category_counts": regenerate_category_pages(root)}))
+            counts = regenerate_category_pages(root)
+            print(json.dumps({"category_counts": counts, "links_entries": regenerate_links(root)}))
+        elif a.cmd == "links":
+            print(json.dumps({"links_entries": regenerate_links(Path(a.root))}))
         elif a.cmd == "ingest":
             rid = parse_reel_url(a.url); root = Path(a.root)
             if is_duplicate(root, rid) and not a.force:
@@ -86,7 +92,8 @@ def main(argv=None) -> int:
                               analysis_md=analysis_text or None,
                               force=a.force)
             counts = regenerate_category_pages(root)
-            print(json.dumps({"status": Status.COMPLETED.value, "reel_id": rid, "path": str(d), "category": category, "category_counts": counts}))
+            links_entries = regenerate_links(root)
+            print(json.dumps({"status": Status.COMPLETED.value, "reel_id": rid, "path": str(d), "category": category, "category_counts": counts, "links_entries": links_entries}))
         return 0
     except ReelError as e:
         print(json.dumps({"status": Status.FAILED.value, "error": str(e)}), file=sys.stderr)

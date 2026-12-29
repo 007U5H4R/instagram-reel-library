@@ -1,5 +1,5 @@
 {
-  "count": 366,
+  "count": 369,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6719,6 +6719,66 @@
           "section": "C",
           "evidence_type": "mentioned",
           "context": "- Caption: 42-in-55-seconds framing, toggles/loaders/buttons/swipes summary, save prompt, comment-a-number-1-to-42, follow for Part 02, design hashtags.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhhcQmERW7L",
+      "technique_id": "TECH-AI-001",
+      "technique_name": "Named-Technique Prompting",
+      "matched_aliases": [
+        "named technique"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "named technique",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Named techniques span easing/physics (Drop, Jump, Topple), particle/material simulation (Shatter, Dust, Confetti, Melt), masking/reveals (Curtain, Lift Doors, Peel, Spotlight), and mechanical counters (Countdown, Slot Machine, Split-Flap, Clock Digits, Dial).",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhhcQmERW7L",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@builtbyzeroth shares a 6x6 specimen grid, \"36 Ways to Enter 2027\" (New Year Specimen Vol.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DhhcQmERW7L",
+      "technique_id": "TECH-UX-010",
+      "technique_name": "Dynamic Typography Transitions",
+      "matched_aliases": [
+        "typewriter"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "typewriter",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "- **00:00** — Techniques evidenced in narrative: dropping digits, shattering, melting, confetti, curtain reveals, typewriter effects; transformations loop; no human subjects.",
           "technologies": []
         }
       ],

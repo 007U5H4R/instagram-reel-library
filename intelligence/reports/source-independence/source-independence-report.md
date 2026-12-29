@@ -1,14 +1,14 @@
 # Source Independence Report (v2.1.1)
 
-- Reels: 142 · unique creators: 110 · unknown-creator reels: 1
-- Content families: 142 (multi-reel families: 0) · source clusters: 110 · human-confirmed independent reels: 0
-- Independence states: {'likely-related': 52, 'not-detected-as-related': 89, 'unknown-independence': 1}
+- Reels: 143 · unique creators: 110 · unknown-creator reels: 1
+- Content families: 143 (multi-reel families: 0) · source clusters: 110 · human-confirmed independent reels: 0
+- Independence states: {'likely-related': 53, 'not-detected-as-related': 89, 'unknown-independence': 1}
 - `confirmed-independent` is never auto-assigned: absence of detected similarity is not proof of independence. It requires an explicit human approval record in `taxonomy/independence-approvals.json` (approver, reason, evidence, date). Singleton families are `not-detected-as-related`; multi-reel families and same-creator siblings are `likely-related`; missing creator metadata is `unknown-independence` and forms no source cluster.
 
 ## Largest source clusters
 
+- @builtbyzeroth: 6 reels
 - @itssssss_jack: 6 reels
-- @builtbyzeroth: 5 reels
 - @charles.unemployed: 3 reels
 - @codewithimrannn: 3 reels
 - @wyattfeaster: 3 reels

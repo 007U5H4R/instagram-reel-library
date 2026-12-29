@@ -2,9 +2,9 @@
 
 Presenting N named variants in a grid turns taste into a selectable, promptable menu.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 35 reels / 27 creators / 27 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.94
-- **Discovery:** existing-pattern-matching: 3 techniques, 35 reels / 27 creators / 27 source clusters, 3 core reels, dominant share 0.94.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 61 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 36 reels / 27 creators / 27 source clusters · **Core reels:** 4 across 3 source clusters · **Dominant share:** 0.94
+- **Discovery:** existing-pattern-matching: 3 techniques, 36 reels / 27 creators / 27 source clusters, 4 core reels, dominant share 0.94.
 
 ## Proof — shared mechanism
 
@@ -12,13 +12,13 @@ Presenting N named variants in a grid turns taste into a selectable, promptable 
 - **Typographic Treatment Menus** (TECH-UX-011): Same word rendered in many named type treatments; typography as a selectable style layer. (trigger: style selection → distinct type identity)
 - **Dynamic Typography Transitions** (TECH-UX-010): Headline text enters/changes through named motion treatments (typewriter, scramble, stagger). (trigger: content change → expressive text transition)
 
-Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Df3BsGshhwq, Dg1V4wevdvG, DhZwbMQxax0
+Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Df3BsGshhwq, Dg1V4wevdvG, DhZwbMQxax0, DhhcQmERW7L
 
 ## Differences
 
 - Menus of motion vs type vs loading variants
 
-## Evidence grouped by core reel (complete in JSON: 13 excerpts across 3 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 15 excerpts across 4 core reels; Markdown may sample per reel)
 
 ### Core reel Df3BsGshhwq
 
@@ -41,6 +41,11 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Df3B
 - TECH-UX-011 · analysis.md · A · inferred · matched `halftone`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
 - TECH-UX-011 · analysis.md · A · inferred · matched `typographic treatment`: A 6×6 type-style specimen grid showing the same word ("LOOK") rendered in 36 named typographic treatments — Halftone, Sticker, Inline, Liquid, 8-Bit, Bubble, Keycaps, Contour, Script, Patch, Long Shadow, Stencil, Low Poly, Chalk, Drip, Chrome, Ransom, Vector, Stamp, Stripes, Bulg
 - TECH-UX-011 · visual_analysis.md · visual · demonstrated · matched `type style`: ['36 Ways to Style a Word', 'TYPE STYLE SPECIMEN VOL.
+
+### Core reel DhhcQmERW7L
+
+- TECH-ANIM-002 · analysis.md · A · inferred · matched `specimen grid`: @builtbyzeroth shares a 6x6 specimen grid, "36 Ways to Enter 2027" (New Year Specimen Vol.
+- TECH-UX-010 · visual_analysis.md · visual · demonstrated · matched `typewriter`: - **00:00** — Techniques evidenced in narrative: dropping digits, shattering, melting, confetti, curtain reveals, typewriter effects; transformations loop; no human subjects.
 
 ## Source reels
 
@@ -76,6 +81,7 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Df3B
 - [Dhehftsh1CG](../../../reels/Dhehftsh1CG/analysis.md)
 - [Dhf06tMuef9](../../../reels/Dhf06tMuef9/analysis.md)
 - [DhfXTfvhJf_](../../../reels/DhfXTfvhJf_/analysis.md)
+- [DhhcQmERW7L](../../../reels/DhhcQmERW7L/analysis.md)
 - [cDb-wPq0Iyk](../../../reels/cDb-wPq0Iyk/analysis.md)
 - [g9xoKm5DEeU](../../../reels/g9xoKm5DEeU/analysis.md)
 - [ol51oxOzOi4](../../../reels/ol51oxOzOi4/analysis.md)

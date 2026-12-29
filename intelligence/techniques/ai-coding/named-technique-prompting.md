@@ -6,13 +6,14 @@ Replace vague quality adjectives with named, checkable techniques in prompts.
 - **Mechanism:** trigger: prompt writing → output: concrete generated output
 - **Technologies (evidence-passage level only):** claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 1, 'mentioned': 2, 'unknown': 0} · **Confidence:** 78 (best evidence demonstrated; 1/4 sources demonstrated, 2 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'not-detected-as-related': 4}))
+- **Evidence:** demonstrated {'demonstrated': 2, 'inferred': 1, 'mentioned': 2, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 2/5 sources demonstrated, 2 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4}))
 - **Status:** discovered
 - **Aliases:** named technique, twelve words, 12 words, specific prompt, vague vs specific, forbidden words, say these
 
-## Source reels (4)
+## Source reels (5)
 
 - [DhOjdVPDbxu](../../../reels/DhOjdVPDbxu/analysis.md)
 - [DhbFapateJF](../../../reels/DhbFapateJF/analysis.md)
+- [DhhcQmERW7L](../../../reels/DhhcQmERW7L/analysis.md)
 - [QrL8yWt7HMM](../../../reels/QrL8yWt7HMM/analysis.md)
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)

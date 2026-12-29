@@ -2748,10 +2748,10 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 78,
-      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 2 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'not-detected-as-related': 4})",
+      "confidence": 81,
+      "confidence_reason": "best evidence demonstrated; 2/5 sources demonstrated, 2 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
       "evidence_quality": {
-        "demonstrated": 1,
+        "demonstrated": 2,
         "inferred": 1,
         "mentioned": 2,
         "unknown": 0
@@ -2759,22 +2759,25 @@
       "source_reels": [
         "DhOjdVPDbxu",
         "DhbFapateJF",
+        "DhhcQmERW7L",
         "QrL8yWt7HMM",
         "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
+          "likely-related": 1,
           "not-detected-as-related": 4
         },
         "uncertainty_flags": [
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -2854,6 +2857,24 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "Say these twelve words.\"",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhhcQmERW7L",
+          "matched": [
+            "named technique"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "named technique",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Named techniques span easing/physics (Drop, Jump, Topple), particle/material simulation (Shatter, Dust, Confetti, Melt), masking/reveals (Curtain, Lift Doors, Peel, Spotlight), and mechanical counters (Countdown, Slot Machine, Split-Flap, Clock Digits, Dial).",
               "technologies": []
             }
           ]
@@ -5227,10 +5248,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 6/33 sources demonstrated, 3 mentioned-only; 25 source clusters (capped per source cluster); independence: 33 reels / 25 creators / 33 content families / 25 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 18})",
+      "confidence_reason": "best evidence demonstrated; 6/34 sources demonstrated, 3 mentioned-only; 25 source clusters (capped per source cluster); independence: 34 reels / 25 creators / 34 content families / 25 source clusters (capped per source cluster; states {'likely-related': 16, 'not-detected-as-related': 18})",
       "evidence_quality": {
         "demonstrated": 6,
-        "inferred": 24,
+        "inferred": 25,
         "mentioned": 3,
         "unknown": 0
       },
@@ -5267,25 +5288,26 @@
         "Dhehftsh1CG",
         "Dhf06tMuef9",
         "DhfXTfvhJf_",
+        "DhhcQmERW7L",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 33,
+        "unique_reels": 34,
         "unique_creators": 25,
         "unknown_creator_reels": 0,
-        "unique_content_families": 33,
+        "unique_content_families": 34,
         "source_clusters": 25,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.24,
-        "creator_concentration": 0.15,
+        "repeated_content_share": 0.26,
+        "creator_concentration": 0.18,
         "independence_states": {
-          "likely-related": 15,
+          "likely-related": 16,
           "not-detected-as-related": 18
         },
         "uncertainty_flags": [
-          "15 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "16 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 33 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 6 of 34 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6071,6 +6093,24 @@
               "section": "D-technical",
               "evidence_type": "demonstrated",
               "context": "- Layout: persistent 6x7 specimen grid with a roving focus state (enlarge + blue glow) and a caption strip for name/definition — the grid never leaves frame, so context is never lost during the tour.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhhcQmERW7L",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@builtbyzeroth shares a 6x6 specimen grid, \"36 Ways to Enter 2027\" (New Year Specimen Vol.",
               "technologies": []
             }
           ]
@@ -11809,35 +11849,36 @@
       "technologies": [],
       "complexity": "low",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 61,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 1 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
+      "evidence_type": "demonstrated",
+      "confidence": 80,
+      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 0,
+        "demonstrated": 1,
         "inferred": 2,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "Df3BsGshhwq",
+        "DhhcQmERW7L",
         "cDb-wPq0Iyk",
         "g9xoKm5DEeU"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 1,
+          "likely-related": 2,
           "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -11892,6 +11933,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- The 20 named styles: Typewriter, Mask Rise, Scramble Decode, Gradient Flow, Word Stagger, Blur In, Letter Bounce, Marker Highlight, Number Count-up, Rotating Word, Tracking Expand, Outline to Fill, RGB Glitch, Wave, Letter Flip, Squiggle Underline, 3D Extrude, Zoom Punch, Strik",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhhcQmERW7L",
+          "matched": [
+            "typewriter"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "typewriter",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "- **00:00** — Techniques evidenced in narrative: dropping digits, shattering, melting, confetti, curtain reveals, typewriter effects; transformations loop; no human subjects.",
               "technologies": []
             }
           ]

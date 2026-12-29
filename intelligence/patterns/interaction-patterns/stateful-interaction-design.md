@@ -2,9 +2,9 @@
 
 Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 66 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 16 reels / 14 creators / 14 source clusters · **Core reels:** 3 across 2 source clusters · **Dominant share:** 0.44
-- **Discovery:** existing-pattern-matching: 5 techniques, 16 reels / 14 creators / 14 source clusters, 3 core reels, dominant share 0.44.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 70 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 17 reels / 14 creators / 14 source clusters · **Core reels:** 4 across 3 source clusters · **Dominant share:** 0.47
+- **Discovery:** existing-pattern-matching: 5 techniques, 17 reels / 14 creators / 14 source clusters, 4 core reels, dominant share 0.47.
 
 ## Proof — shared mechanism
 
@@ -14,14 +14,14 @@ Interfaces communicate changes in interaction, processing and content state thro
 - **State-Morphing Authentication Flow** (TECH-UX-015): Auth states (locked/checking/unlocked) shown as one morphing object rather than separate screens. (trigger: code entry → legible auth state)
 - **Themed Toggle Switches** (TECH-UX-007): Binary control rendered as a tiny themed world with a state-change story. (trigger: tap toggle → expressive on/off feedback)
 
-Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: DhR-3qwxFGy, DhcFn48gVcJ, DhcSMF-xDhd
+Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: DhR-3qwxFGy, DhcFn48gVcJ, DhcSMF-xDhd, OpiCVDQjotc
 
 ## Differences
 
 - Different triggers (wait, value change, auth)
 - Different feedback channels (motion, number, object morph)
 
-## Evidence grouped by core reel (complete in JSON: 15 excerpts across 3 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 17 excerpts across 4 core reels; Markdown may sample per reel)
 
 ### Core reel DhR-3qwxFGy
 
@@ -47,6 +47,11 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: DhR-
 - TECH-UX-006 · analysis.md · B-takeaways · inferred · matched `delta badge`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
 - TECH-UX-006 · analysis.md · B-takeaways · inferred · matched `odometer`: - The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,
 
+### Core reel OpiCVDQjotc
+
+- TECH-UX-003 · analysis.md · B-takeaways · inferred · matched `loading state`: - Loading states as motion opportunities: edge glow (Siri-style) and ring-to-checkbox turn waiting into feedback.
+- TECH-UX-006 · analysis.md · A · inferred · matched `odometer`: Charles Liu (@charles.unemployed) names 10 high-craft UI transitions "AI won't do unless you ask", each demoed in a card beside the presenter with a numbered list filling in: edge glow, arc paths, squash and stretch, text morph, stagger, genie effect, icon swap, odometer, icon-to
+
 ## Source reels
 
 - [8JsFi_ZOvio](../../../reels/8JsFi_ZOvio/analysis.md)
@@ -63,5 +68,6 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: DhR-
 - [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)
 - [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
 - [DhfXTfvhJf_](../../../reels/DhfXTfvhJf_/analysis.md)
+- [OpiCVDQjotc](../../../reels/OpiCVDQjotc/analysis.md)
 - [jjpwTEEsIEE](../../../reels/jjpwTEEsIEE/analysis.md)
 - [vOZ93oivUVQ](../../../reels/vOZ93oivUVQ/analysis.md)

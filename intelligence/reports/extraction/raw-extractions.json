@@ -1,5 +1,5 @@
 {
-  "count": 369,
+  "count": 372,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -7180,6 +7180,66 @@
           "section": "C",
           "evidence_type": "mentioned",
           "context": "Hook → numbered connectors 1–5, each with a metaphor (research engine, detective, hands) and concrete task → comment-keyword CTA for link and setup guide.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "OpiCVDQjotc",
+      "technique_id": "TECH-3D-011",
+      "technique_name": "Motion Blur",
+      "matched_aliases": [
+        "motion blur"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "motion blur",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Odometer: per-digit roll with motion blur.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "OpiCVDQjotc",
+      "technique_id": "TECH-UX-003",
+      "technique_name": "Animated Loading States",
+      "matched_aliases": [
+        "loading state"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "loading state",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Loading states as motion opportunities: edge glow (Siri-style) and ring-to-checkbox turn waiting into feedback.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "OpiCVDQjotc",
+      "technique_id": "TECH-UX-006",
+      "technique_name": "Animated Number Counters",
+      "matched_aliases": [
+        "odometer"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "odometer",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Charles Liu (@charles.unemployed) names 10 high-craft UI transitions \"AI won't do unless you ask\", each demoed in a card beside the presenter with a numbered list filling in: edge glow, arc paths, squash and stretch, text morph, stagger, genie effect, icon swap, odometer, icon-to",
           "technologies": []
         }
       ],

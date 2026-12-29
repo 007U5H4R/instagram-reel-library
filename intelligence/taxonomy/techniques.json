@@ -1398,10 +1398,10 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3})",
+      "confidence": 84,
+      "confidence_reason": "best evidence demonstrated; 2/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 3})",
       "evidence_quality": {
-        "demonstrated": 1,
+        "demonstrated": 2,
         "inferred": 3,
         "mentioned": 0,
         "unknown": 0
@@ -1410,23 +1410,24 @@
         "Dha4nHfovpc",
         "DhbFapateJF",
         "DhcSMF-xDhd",
+        "OpiCVDQjotc",
         "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
-          "likely-related": 1,
+          "likely-related": 2,
           "not-detected-as-related": 3
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -1485,6 +1486,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "OpiCVDQjotc",
+          "matched": [
+            "motion blur"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "motion blur",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Odometer: per-digit roll with motion blur.",
               "technologies": []
             }
           ]
@@ -10685,10 +10704,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 5, 'not-detected-as-related': 2})",
+      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 8 reels / 7 creators / 8 content families / 7 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 6,
+        "inferred": 7,
         "mentioned": 0,
         "unknown": 0
       },
@@ -10699,25 +10718,26 @@
         "DhSZ8pizkZl",
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
+        "OpiCVDQjotc",
         "vOZ93oivUVQ"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 6,
+        "unique_reels": 8,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 6,
+        "unique_content_families": 8,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.14,
-        "creator_concentration": 0.29,
+        "repeated_content_share": 0.12,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 5,
+          "likely-related": 6,
           "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "5 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "6 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 7 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -10880,6 +10900,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Companion piece to the loader specimen (DhcFn48gVcJ): same named-grid vocabulary approach for a different UI moment.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "OpiCVDQjotc",
+          "matched": [
+            "loading state"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "loading state",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Loading states as motion opportunities: edge glow (Siri-style) and ring-to-checkbox turn waiting into feedback.",
               "technologies": []
             }
           ]
@@ -11100,33 +11138,34 @@
       "reusability": "high",
       "evidence_type": "inferred",
       "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
+      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 3,
+        "inferred": 4,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DhB18uut7Kn",
         "DhcFn48gVcJ",
-        "DhcSMF-xDhd"
+        "DhcSMF-xDhd",
+        "OpiCVDQjotc"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 2,
+          "likely-related": 3,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -11207,6 +11246,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "OpiCVDQjotc",
+          "matched": [
+            "odometer"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "odometer",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Charles Liu (@charles.unemployed) names 10 high-craft UI transitions \"AI won't do unless you ask\", each demoed in a card beside the presenter with a numbered list filling in: edge glow, arc paths, squash and stretch, text morph, stagger, genie effect, icon swap, odometer, icon-to",
               "technologies": []
             }
           ]

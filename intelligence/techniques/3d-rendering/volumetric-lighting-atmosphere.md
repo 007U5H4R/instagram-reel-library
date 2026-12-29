@@ -6,12 +6,13 @@ Visible light shafts/haze that give air depth.
 - **Mechanism:** trigger: scene render → output: atmospheric depth
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 0, 'unknown': 0} · **Confidence:** 83 (best evidence demonstrated; 1/6 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'not-detected-as-related': 6}))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 1, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 1/7 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'not-detected-as-related': 7}))
 - **Status:** discovered
 - **Aliases:** volumetric, atmosphere, fog
 
-## Source reels (6)
+## Source reels (7)
 
+- [DgkCXJVCNOF](../../../reels/DgkCXJVCNOF/analysis.md)
 - [Dha4nHfovpc](../../../reels/Dha4nHfovpc/analysis.md)
 - [Dha7VQXqbCS](../../../reels/Dha7VQXqbCS/analysis.md)
 - [DhbFapateJF](../../../reels/DhbFapateJF/analysis.md)

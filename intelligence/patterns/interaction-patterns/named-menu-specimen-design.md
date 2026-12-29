@@ -3,8 +3,8 @@
 Presenting N named variants in a grid turns taste into a selectable, promptable menu.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 59 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 30 reels / 22 creators / 22 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.93
-- **Discovery:** existing-pattern-matching: 3 techniques, 30 reels / 22 creators / 22 source clusters, 3 core reels, dominant share 0.93.
+- **Recurrence:** 31 reels / 23 creators / 23 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.94
+- **Discovery:** existing-pattern-matching: 3 techniques, 31 reels / 23 creators / 23 source clusters, 3 core reels, dominant share 0.94.
 
 ## Proof — shared mechanism
 
@@ -51,6 +51,7 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Df3B
 - [Dg1jqd8v6k8](../../../reels/Dg1jqd8v6k8/analysis.md)
 - [Dg5ep0Sxod9](../../../reels/Dg5ep0Sxod9/analysis.md)
 - [DgGaMp_DCp4](../../../reels/DgGaMp_DCp4/analysis.md)
+- [DgkCXJVCNOF](../../../reels/DgkCXJVCNOF/analysis.md)
 - [DgqJP-6H4_r](../../../reels/DgqJP-6H4_r/analysis.md)
 - [DhDBLu5SsVq](../../../reels/DhDBLu5SsVq/analysis.md)
 - [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)

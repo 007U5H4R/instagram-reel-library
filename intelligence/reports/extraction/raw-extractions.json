@@ -1,5 +1,5 @@
 {
-  "count": 352,
+  "count": 356,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2622,6 +2622,113 @@
       "technologies": [
         "canvas"
       ]
+    },
+    {
+      "reel_id": "DgkCXJVCNOF",
+      "technique_id": "TECH-3D-008",
+      "technique_name": "Volumetric Lighting & Atmosphere",
+      "matched_aliases": [
+        "fog"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "fog",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A 9-slide carousel by @ai.withphil (Phil Franco, verified), \"100 years of animation, from ONE still image.\" Eight historical animation styles are recreated as short video specimens, each a tiny self-contained story: 01 Screwball Cartoon (1940s wolf-chef pie gag), 02 Painted Light",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgkCXJVCNOF",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Sound design and clean final frame as stated prompt ingredients: the caption explicitly names per-prompt sound and an end-frame requirement, two production details most style menus omit.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A 9-slide carousel by @ai.withphil (Phil Franco, verified), \"100 years of animation, from ONE still image.\" Eight historical animation styles are recreated as short video specimens, each a tiny self-contained story: 01 Screwball Cartoon (1940s wolf-chef pie gag), 02 Painted Light",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgkCXJVCNOF",
+      "technique_id": "TECH-ANIM-007",
+      "technique_name": "Sound Design for Motion Graphics",
+      "matched_aliases": [
+        "sound design"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "sound design",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption states the chain: Picsart Flow with Seedance 2.5, each prompt carrying its own sound design and a clean final frame.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DgkCXJVCNOF",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet with partner disclosure: prompts behind \"CARTOON\", save prompt, and a Picsart partnership in the bio; engagement skew (5,072 comments vs 3,235 likes) is consistent with keyword gating.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet with partner disclosure: prompts behind \"CARTOON\", save prompt, and a Picsart partnership in the bio; engagement skew (5,072 comments vs 3,235 likes) is consistent with keyword gating.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet with partner disclosure: prompts behind \"CARTOON\", save prompt, and a Picsart partnership in the bio; engagement skew (5,072 comments vs 3,235 likes) is consistent with keyword gating.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
     },
     {
       "reel_id": "Dgq1SwyiTUR",

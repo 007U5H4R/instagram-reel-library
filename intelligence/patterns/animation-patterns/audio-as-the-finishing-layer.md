@@ -2,9 +2,9 @@
 
 Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.
 
-- **Maturity:** strong · **Review state:** published · **Confidence:** 60 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 15 reels / 15 creators / 15 source clusters · **Core reels:** 6 across 6 source clusters · **Dominant share:** 0.8
-- **Discovery:** co-occurrence-discovery-reviewed: 4 techniques, 15 reels / 15 creators / 15 source clusters, 6 core reels, dominant share 0.8.
+- **Maturity:** strong · **Review state:** published · **Confidence:** 61 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 16 reels / 16 creators / 16 source clusters · **Core reels:** 6 across 6 source clusters · **Dominant share:** 0.81
+- **Discovery:** co-occurrence-discovery-reviewed: 4 techniques, 16 reels / 16 creators / 16 source clusters, 6 core reels, dominant share 0.81.
 
 ## Proof — shared mechanism
 
@@ -72,6 +72,7 @@ Co-occurrence: 6 core reel(s) evidence ≥2 supporting techniques together: 6_Mr
 - [1x38WvVdvO8](../../../reels/1x38WvVdvO8/analysis.md)
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
 - [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)
+- [DgkCXJVCNOF](../../../reels/DgkCXJVCNOF/analysis.md)
 - [DhH2XMYCUnW](../../../reels/DhH2XMYCUnW/analysis.md)
 - [DhXg4LbQBCe](../../../reels/DhXg4LbQBCe/analysis.md)
 - [DhYsjx5P5zY](../../../reels/DhYsjx5P5zY/analysis.md)

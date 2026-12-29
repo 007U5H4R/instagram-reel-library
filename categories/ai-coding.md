@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-16 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+17 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhg-qB0MXNS](../reels/Dhg-qB0MXNS/)** — 5 free GitHub repos that turn Claude into an illustration studio (comment DRAW) · @theadnaankhan · 2026-12-28
+  - Five named GitHub repos (/anidoodle, /anatomy, /claude-drawing, /orange-line-illustration, /illo) encode illustration house styles for Claude; 4 more gated behind comment DRAW.
+  - Tags: claude, github-repos, illustration, animation-studio, skill-files, comment-gate, watercolour, isometric, editorial-illustration, mascot
 - **[DheqiA8s40g](../reels/DheqiA8s40g/)** — 17 video effects Claude can create: orbit to glass type (comment CODE) · @charliecumming_ · 2026-12-27
   - 17 named Claude-built video effects (orbit, couch wall, ui world, frame break, digital zoom, phone mockup, checklist, headline wall, zoom-through cut, chart grow, pull-back reveal, green screen, paper cut, doodle boll, vertigo, cover story, glass type) demoed in a phone inset; build gated behind comment CODE.
   - Tags: claude, video-effects, video-editing, effects-menu, specimen-reel, orbit, frame-break, digital-zoom, phone-mockup, zoom-through-cut, green-screen, paper-cut, vertigo, glass-type, comment-gate

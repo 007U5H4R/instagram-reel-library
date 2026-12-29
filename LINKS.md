@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-144 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+145 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -18,8 +18,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 - [Six prompts that make a Claude jet game look realistic](https://www.instagram.com/reel/Dha4nHfovpc/) — @adilet.fndr · [Package](reels/Dha4nHfovpc/)
 - [Twelve words that make an AI game look real (snow rally)](https://www.instagram.com/reel/DhbFapateJF/) — @holcdenis · [Package](reels/DhbFapateJF/)
 
-## AI Coding (`ai-coding`) (16)
+## AI Coding (`ai-coding`) (17)
 
+- [5 free GitHub repos that turn Claude into an illustration studio (comment DRAW)](https://www.instagram.com/reel/Dhg-qB0MXNS/) — @theadnaankhan · [Package](reels/Dhg-qB0MXNS/)
 - [17 video effects Claude can create: orbit to glass type (comment CODE)](https://www.instagram.com/reel/DheqiA8s40g/) — @charliecumming_ · [Package](reels/DheqiA8s40g/)
 - [5 free Claude skills for posters, websites, 3D models, cartoons and games (comment SKILLS)](https://youtube.com/post/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i) — creator unknown (needs review) · [Package](reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/)
 - [10 free GitHub repos that let Claude Code build AAA-style games](https://youtube.com/shorts/rIWmppww07s) — @soltaneyousfi · [Package](reels/rIWmppww07s/)
@@ -69,6 +70,7 @@ _No entries yet._
 
 ## Design, UI & UX (`design-ui-ux`) (79)
 
+- [10 high-craft transitions AI won't do unless you ask: edge glow to ring-to-checkbox](https://youtube.com/shorts/OpiCVDQjotc) — @charles.unemployed · [Package](reels/OpiCVDQjotc/)
 - [36 ways to enter 2027: one digit, 36 changes (comment 2027)](https://www.instagram.com/reel/DhhcQmERW7L/) — @builtbyzeroth · [Package](reels/DhhcQmERW7L/)
 - [7 cartoon styles worth trying: painterly to vintage puppet (comment CARTOON)](https://www.instagram.com/p/DhciChNFEeB/) — @syntx_global · [Package](reels/DhciChNFEeB/)
 - [19 editing styles every video editor should know (comment Style)](https://www.instagram.com/reel/Dgve4ZjCj-L/) — @mykyta.videoediting · [Package](reels/Dgve4ZjCj-L/)
@@ -147,7 +149,6 @@ _No entries yet._
 - [36 Ways to Style a Word: type style specimen](https://www.instagram.com/reel/DhZwbMQxax0/) — @builtbyzeroth · [Package](reels/DhZwbMQxax0/)
 - [36 Ways to Change a Number: number motion specimen](https://www.instagram.com/reel/DhcSMF-xDhd/) — @builtbyzeroth · [Package](reels/DhcSMF-xDhd/)
 - [16 Ways to Make Waiting Feel Good: code-drawn loader specimen](https://www.instagram.com/reel/DhcFn48gVcJ/) — @uiximran · [Package](reels/DhcFn48gVcJ/)
-- [10 high-craft transitions AI won't do unless you ask: edge glow to ring-to-checkbox](https://youtube.com/shorts/OpiCVDQjotc) — @charles.unemployed · [Package](reels/OpiCVDQjotc/)
 
 ## Marketing & Content (`marketing-content`) (14)
 

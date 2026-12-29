@@ -1,0 +1,45 @@
+{
+  "reel_id": "Dhg-qB0MXNS",
+  "source_url": "https://www.instagram.com/reel/Dhg-qB0MXNS/",
+  "title": "5 free GitHub repos that turn Claude into an illustration studio (comment DRAW)",
+  "category": "ai-coding",
+  "summary": "Five named GitHub repos (/anidoodle, /anatomy, /claude-drawing, /orange-line-illustration, /illo) encode illustration house styles for Claude; 4 more gated behind comment DRAW.",
+  "tags": [
+    "claude",
+    "github-repos",
+    "illustration",
+    "animation-studio",
+    "skill-files",
+    "comment-gate",
+    "watercolour",
+    "isometric",
+    "editorial-illustration",
+    "mascot"
+  ],
+  "notes": "",
+  "creator_username": "theadnaankhan",
+  "caption": "Caption (summarised, not verbatim): Claude as a personal animation studio; 9 free GitHub tools for hand-drawn watercolours, animated sketches and engineering illustrations via simple prompts; favourite is Anidoodle (watch illustrations come to life stroke by stroke); 5 covered in the Reel, 4 more gated behind comment 'DRAW' for an inbox list.",
+  "published_at": "2026-12-28 18:14:27 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Spoken narration to camera over licensed music (Global Genius, 'Delicato Pizzicato'); stored transcript present, no timing.",
+  "metrics": {
+    "comments": 51,
+    "likes": null,
+    "play_count": null
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; segment times are 00:00 placeholders)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T11:15:18+00:00",
+  "provenance": {
+    "attribution": "posted by @theadnaankhan (Adnaan Khan, verified, creative technologist, Toronto per bio)",
+    "caption": "summarised, not stored verbatim; metrics point-in-time (comments 51; likes/play count not returned)",
+    "duration": "not returned (licensed-audio length 125s is not reel duration)",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding 2026-12-29",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative/on-screen text",
+    "repos": "5 repos named on screen (/anidoodle, /anatomy, /claude-drawing, /orange-line-illustration, /illo) as slash-names only; full GitHub URLs/owners not returned, 4 further tools gated behind comment 'DRAW'",
+    "transcript": "stored transcript present with speaker labels, no timing; 00:00 placeholders preserved"
+  },
+  "schema_version": 1
+}

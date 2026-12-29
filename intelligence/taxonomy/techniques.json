@@ -7017,10 +7017,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/70 sources demonstrated, 25 mentioned-only; 56 source clusters (capped per source cluster); independence: 70 reels / 56 creators / 70 content families / 56 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 43, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/71 sources demonstrated, 25 mentioned-only; 57 source clusters (capped per source cluster); independence: 71 reels / 57 creators / 71 content families / 57 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 44, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 40,
+        "inferred": 41,
         "mentioned": 25,
         "unknown": 0
       },
@@ -7081,6 +7081,7 @@
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "Dhe3LcHRSDH",
+        "DheqiA8s40g",
         "Dhf06tMuef9",
         "DhfXTfvhJf_",
         "GtUjxhVbmro",
@@ -7097,24 +7098,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 70,
-        "unique_creators": 56,
+        "unique_reels": 71,
+        "unique_creators": 57,
         "unknown_creator_reels": 1,
-        "unique_content_families": 70,
-        "source_clusters": 56,
+        "unique_content_families": 71,
+        "source_clusters": 57,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.2,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 26,
-          "not-detected-as-related": 43,
+          "not-detected-as-related": 44,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 70 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 71 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8555,6 +8556,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Distribution is comment-gated (\"BUTTON\") with a save-for-later prompt;",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DheqiA8s40g",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- \"Claude as video editor\" positioning: the claim is not a style but a build — effects generated as code, with the build itself as the gated asset (\"comment CODE\") and a tutorial as the follow hook.",
               "technologies": []
             }
           ]

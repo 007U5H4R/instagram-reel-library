@@ -1,5 +1,5 @@
 {
-  "count": 356,
+  "count": 357,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6249,6 +6249,26 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Style as a named menu / specimen grid: six labels (Flat Vector, Isometric, Hand-Drawn, Watercolor, Line Art, Clay Render) each bundle outline treatment, dimensionality, texture and detail level; the 2-column grid is the selection interface.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "DheqiA8s40g",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- \"Claude as video editor\" positioning: the claim is not a style but a build — effects generated as code, with the build itself as the gated asset (\"comment CODE\") and a tutorial as the follow hook.",
           "technologies": []
         }
       ],

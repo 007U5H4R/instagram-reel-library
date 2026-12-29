@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-80 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+81 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhcEqD5o-Bl](../reels/DhcEqD5o-Bl/)** — Viral website prompts Part 3: five motionix.app templates that move, one prompt each (comment PROMPT) · @code_zenith.ai · 2026-12-26
+  - Five motionix.app website templates (Squint eyewear, Plume beverages, Stomp 3D sneakers, BIND fruit gallery, Momo portfolio) demoed as screen recordings; copy the ready-made prompt into Claude/Lovable/Cursor, swap brand, publish — prompts gated behind comment PROMPT.
+  - Tags: website-templates, motionix, ai-builder, claude, lovable, cursor, animated-website, 3d-product, variant-switcher, eyewear, beverage, sneaker, art-gallery, portfolio, carousel, comment-gate, prompt-pack, web-design
 - **[DhhGTdOE-yP](../reels/DhhGTdOE-yP/)** — Photo to premium minimalist poster: one ChatGPT prompt, rooted-beauty edition (comment PROMPT) · @design.deb · 2026-12-28
   - One ChatGPT prompt turns everyday photos (child feeding a dog, rice farmer) into premium minimalist ivory posters — preserve silhouette/pose, geometric shapes, frosted-glass layers, elegant type; prompt shown on-slide and gated behind comment PROMPT.
   - Tags: chatgpt-prompt, poster-design, minimalist-poster, photo-to-poster, before-after, carousel, silhouette, geometric-shapes, frosted-glass, ivory-background, typography, rooted-beauty, comment-gate, prompt-pack

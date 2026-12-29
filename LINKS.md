@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-146 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+147 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -68,8 +68,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (80)
+## Design, UI & UX (`design-ui-ux`) (81)
 
+- [Viral website prompts Part 3: five motionix.app templates that move, one prompt each (comment PROMPT)](https://www.instagram.com/p/DhcEqD5o-Bl/) — @code_zenith.ai · [Package](reels/DhcEqD5o-Bl/)
 - [Photo to premium minimalist poster: one ChatGPT prompt, rooted-beauty edition (comment PROMPT)](https://www.instagram.com/p/DhhGTdOE-yP/) — @design.deb · [Package](reels/DhhGTdOE-yP/)
 - [10 high-craft transitions AI won't do unless you ask: edge glow to ring-to-checkbox](https://youtube.com/shorts/OpiCVDQjotc) — @charles.unemployed · [Package](reels/OpiCVDQjotc/)
 - [36 ways to enter 2027: one digit, 36 changes (comment 2027)](https://www.instagram.com/reel/DhhcQmERW7L/) — @builtbyzeroth · [Package](reels/DhhcQmERW7L/)

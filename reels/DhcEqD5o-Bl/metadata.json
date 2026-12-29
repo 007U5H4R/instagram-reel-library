@@ -1,0 +1,53 @@
+{
+  "reel_id": "DhcEqD5o-Bl",
+  "source_url": "https://www.instagram.com/p/DhcEqD5o-Bl/",
+  "title": "Viral website prompts Part 3: five motionix.app templates that move, one prompt each (comment PROMPT)",
+  "category": "design-ui-ux",
+  "summary": "Five motionix.app website templates (Squint eyewear, Plume beverages, Stomp 3D sneakers, BIND fruit gallery, Momo portfolio) demoed as screen recordings; copy the ready-made prompt into Claude/Lovable/Cursor, swap brand, publish — prompts gated behind comment PROMPT.",
+  "tags": [
+    "website-templates",
+    "motionix",
+    "ai-builder",
+    "claude",
+    "lovable",
+    "cursor",
+    "animated-website",
+    "3d-product",
+    "variant-switcher",
+    "eyewear",
+    "beverage",
+    "sneaker",
+    "art-gallery",
+    "portfolio",
+    "carousel",
+    "comment-gate",
+    "prompt-pack",
+    "web-design"
+  ],
+  "notes": "",
+  "creator_username": "code_zenith.ai",
+  "caption": "Caption (summarised, not verbatim): comment 'PROMPT' to receive the link by DM; pitch is websites that actually move, built with one prompt — choose a template on motionix.app, copy its ready-made prompt, paste into Claude, Lovable, Cursor or another AI builder, swap in your brand and publish; no design skills needed; save for later. Creator bio positions a full-stack developer exploring AI x web innovation, sharing tools, 3D websites and creative ideas (contact details omitted); co-author @zenithbuilds.studio's bio promotes premium digital experiences/designer builds managed by @code_zenith.ai — promotional context.",
+  "published_at": "2026-12-26 20:30:08 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "8-slide mixed carousel (3 image, 5 video screen-recording slides) with background music ('Solace' by Txmy, as returned); stored transcript null, on_screen_text empty. No speech evidenced in the accessible record.",
+  "metrics": {
+    "comments": 6534,
+    "likes": null
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding parent narrative, summarised)",
+  "transcription_provider": "none (stored transcript null; music only, no speech evidenced)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T15:45:33+00:00",
+  "provenance": {
+    "attribution": "posted by @code_zenith.ai (@CodeZenithAI, verified), co-authored/tagged @zenithbuilds.studio (Zenith.Builds, managed by @code_zenith.ai)",
+    "caption": "summarised, not stored verbatim; comments point-in-time at extraction, likes not returned; creator contact details from bio deliberately omitted",
+    "duration": "mixed carousel, no single duration; background music credited in audio_info",
+    "extraction": "instagram-cli post --url (public, visibility_verified, carousel, 8 children: 3 image + 5 video) + media-understanding parent narrative 2026-12-29; whole carousel captured despite img_index=8",
+    "format": "Instagram carousel post, 8 slides: cover, five video template demos (Squint, Plume, Stomp, BIND, Momo), how-to guide, CTA",
+    "frames": "none — no authorised media bytes; visual observations from stored parent narrative",
+    "prompts": "template prompts are gated behind comment 'PROMPT' (DM/link) and hosted on motionix.app; no prompt text was returned by the connector and none is reconstructed here — only template names, demo content and the four-step workflow are recorded",
+    "transcript": "stored transcript null; music only — transcript.md states no speech plainly"
+  },
+  "schema_version": 1
+}

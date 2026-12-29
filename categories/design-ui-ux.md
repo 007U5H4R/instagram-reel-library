@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-73 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+74 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg_baJ5BTxf](../reels/Dg_baJ5BTxf/)** — 10 Claude animation styles: rain edition, red umbrella street (comment RAIN) · @aakaash_sharmaa · 2026-12-15
+  - One red-umbrella rainy-street scene restyled 10 ways (Cinematic 3D to Golden Neon), Hindi narration naming each style, prompt guide gated behind comment RAIN.
+  - Tags: claude, animation-styles, style-menu, specimen-reel, rain, cinematic-3d, soft-3d, toy-bricks, retro-console, pop-comic, 8-bit, flat-poster, chalk-doodle, line-diagram, golden-neon, comment-gate, hindi-narration
 - **[DgkCXJVCNOF](../reels/DgkCXJVCNOF/)** — 100 years of animation from one still: 8 historical styles, Picsart Flow + Seedance 2.5 (comment CARTOON) · @ai.withphil · 2026-12-05
   - Eight historical animation styles as tiny-story specimens (screwball cartoon, painted light, silhouette, pinscreen, Soviet puppet, marionettes, fog cut-out, ligne claire) plus promo CTA slide; caption states Picsart Flow with Seedance 2.5, prompts gated behind comment CARTOON.
   - Tags: animation-history, style-menu, specimen-carousel, screwball-cartoon, painted-light, silhouette, pinscreen, soviet-puppet, marionette, fog-cut-out, ligne-claire, picsart-flow, seedance, prompt-pack, comment-gate

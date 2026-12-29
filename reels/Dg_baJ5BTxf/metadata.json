@@ -1,0 +1,53 @@
+{
+  "reel_id": "Dg_baJ5BTxf",
+  "source_url": "https://www.instagram.com/reel/Dg_baJ5BTxf/",
+  "title": "10 Claude animation styles: rain edition, red umbrella street (comment RAIN)",
+  "category": "design-ui-ux",
+  "summary": "One red-umbrella rainy-street scene restyled 10 ways (Cinematic 3D to Golden Neon), Hindi narration naming each style, prompt guide gated behind comment RAIN.",
+  "tags": [
+    "claude",
+    "animation-styles",
+    "style-menu",
+    "specimen-reel",
+    "rain",
+    "cinematic-3d",
+    "soft-3d",
+    "toy-bricks",
+    "retro-console",
+    "pop-comic",
+    "8-bit",
+    "flat-poster",
+    "chalk-doodle",
+    "line-diagram",
+    "golden-neon",
+    "comment-gate",
+    "hindi-narration"
+  ],
+  "notes": "",
+  "creator_username": "aakaash_sharmaa",
+  "caption": "Caption (summarised, not verbatim): comment anything to get the animations free (caption spells it 'cloud animations', apparently meaning Claude); hashtags for Claude, AI and animations. No prompts, tools or workflow in the caption. On-screen closing text instead specifies commenting 'RAIN' for the complete guide with all 10 prompts sent to inbox.",
+  "published_at": "2026-12-15 17:30:04 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Original audio by @aakaash_sharmaa, 21.9s original-audio length; Hindi (romanised in stored transcript) narration naming each style plus closing comment-RAIN call (stored transcript, no timing, two near-identical passes). Reel duration inferred ~22s from original-audio length, labelled inferred.",
+  "metrics": {
+    "comments": 446,
+    "likes": 721,
+    "views": 34259
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding stored transcript/on_screen_text/narrative, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; 00:00 placeholders; romanised Hindi, two near-identical passes)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T05:18:46+00:00",
+  "provenance": {
+    "attribution": "posted by @aakaash_sharmaa (Akash Sharma | Free AI Tools, not verified; bio positions AI engineering, apps/websites/agents and free guides)",
+    "caption": "summarised, not stored verbatim; caption says comment anything / 'cloud animations' while on-screen text specifies comment 'RAIN' — discrepancy preserved",
+    "duration": "~22s inferred from original-audio length (21919ms); duration_seconds left null rather than asserted",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding stored transcript/on_screen_text/narrative, 2026-12-29",
+    "format": "Instagram Reel, single video, style-menu specimen sequence over one constant rainy-street scene, original audio with Hindi narration",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative/on-screen text",
+    "prompts": "exact prompt texts were not returned (guide gated behind comment 'RAIN'); package records style labels, scene and structure only, nothing invented",
+    "transcript": "stored transcript, no timing; romanised Hindi naming each style ('Ise kehte hain …' = 'This is called …'); second near-identical pass noted as likely duplicate"
+  },
+  "schema_version": 1
+}

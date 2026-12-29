@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-74 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+75 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhF2nXYCF1b](../reels/DhF2nXYCF1b/)** — 6 Kling 2D animation styles: flat cut-out to hand-drawn feature (comment KLING) · @tudormorari.ai · 2026-12-18
+  - Six named 2D animation styles (flat cut-out, manga ink, retro space anime, dark fantasy, storybook, hand-drawn feature) as 15s Kling specimens in an 8-slide carousel; prompts gated behind comment KLING.
+  - Tags: kling, 2d-animation, animation-styles, style-menu, specimen-grid, carousel, flat-cut-out, manga-ink, retro-space-anime, dark-fantasy, storybook, hand-drawn, comment-gate, prompt-pack
 - **[Dg_baJ5BTxf](../reels/Dg_baJ5BTxf/)** — 10 Claude animation styles: rain edition, red umbrella street (comment RAIN) · @aakaash_sharmaa · 2026-12-15
   - One red-umbrella rainy-street scene restyled 10 ways (Cinematic 3D to Golden Neon), Hindi narration naming each style, prompt guide gated behind comment RAIN.
   - Tags: claude, animation-styles, style-menu, specimen-reel, rain, cinematic-3d, soft-3d, toy-bricks, retro-console, pop-comic, 8-bit, flat-poster, chalk-doodle, line-diagram, golden-neon, comment-gate, hindi-narration

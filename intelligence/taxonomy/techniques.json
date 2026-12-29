@@ -5208,10 +5208,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 4/25 sources demonstrated, 2 mentioned-only; 18 source clusters (capped per source cluster); independence: 25 reels / 18 creators / 25 content families / 18 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 13})",
+      "confidence_reason": "best evidence demonstrated; 4/26 sources demonstrated, 2 mentioned-only; 18 source clusters (capped per source cluster); independence: 26 reels / 18 creators / 26 content families / 18 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 12})",
       "evidence_quality": {
         "demonstrated": 4,
-        "inferred": 19,
+        "inferred": 20,
         "mentioned": 2,
         "unknown": 0
       },
@@ -5220,6 +5220,7 @@
         "Dfrkv2Ch90q",
         "Dfym_jPRnH7",
         "Dg1V4wevdvG",
+        "Dg1jqd8v6k8",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
         "DgqJP-6H4_r",
@@ -5243,22 +5244,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 25,
+        "unique_reels": 26,
         "unique_creators": 18,
         "unknown_creator_reels": 0,
-        "unique_content_families": 25,
+        "unique_content_families": 26,
         "source_clusters": 18,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.28,
-        "creator_concentration": 0.2,
+        "repeated_content_share": 0.31,
+        "creator_concentration": 0.19,
         "independence_states": {
-          "likely-related": 12,
-          "not-detected-as-related": 13
+          "likely-related": 14,
+          "not-detected-as-related": 12
         },
         "uncertainty_flags": [
-          "12 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "14 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 25 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 26 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5376,6 +5377,37 @@
               "evidence_type": "mentioned",
               "context": "Animation styles\".",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg1jqd8v6k8",
+          "matched": [
+            "animation styles",
+            "named styles"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "named styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A Reel by @aisenseii (AI Sensei, verified), \"10 Claude Animation styles (To Go Viral).\" One scene — a green dragon with orange wings flying over mountains — is held constant and rendered in ten named styles in sequence: Cinematic Realism, Stained Glass, Illuminated Manuscript, Ce",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A Reel by @aisenseii (AI Sensei, verified), \"10 Claude Animation styles (To Go Viral).\" One scene — a green dragon with orange wings flying over mountains — is held constant and rendered in ten named styles in sequence: Cinematic Realism, Stained Glass, Illuminated Manuscript, Ce",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },
@@ -6868,10 +6900,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/66 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 66 reels / 53 creators / 66 content families / 53 source clusters (capped per source cluster; states {'likely-related': 24, 'not-detected-as-related': 41, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/67 sources demonstrated, 25 mentioned-only; 53 source clusters (capped per source cluster); independence: 67 reels / 53 creators / 67 content families / 53 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 40, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
-        "inferred": 36,
+        "inferred": 37,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6889,6 +6921,7 @@
         "Dfym_jPRnH7",
         "Dg-OFQPIRVm",
         "Dg1V4wevdvG",
+        "Dg1jqd8v6k8",
         "Dg2GAkOh_MM",
         "Dg4nQjHnSHT",
         "Dg5ep0Sxod9",
@@ -6944,24 +6977,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 66,
+        "unique_reels": 67,
         "unique_creators": 53,
         "unknown_creator_reels": 1,
-        "unique_content_families": 66,
+        "unique_content_families": 67,
         "source_clusters": 53,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.2,
+        "repeated_content_share": 0.21,
         "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 24,
-          "not-detected-as-related": 41,
+          "likely-related": 26,
+          "not-detected-as-related": 40,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "24 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 66 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 67 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7286,6 +7319,51 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "grid of six styles with comment-gated lead magnets distribution: comment",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg1jqd8v6k8",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "commenting",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
+              "technologies": []
+            },
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
               "technologies": []
             }
           ]
@@ -11315,7 +11393,7 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 89,
-      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
+      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 2})",
       "evidence_quality": {
         "demonstrated": 2,
         "inferred": 0,
@@ -11336,12 +11414,10 @@
         "repeated_content_share": 0.0,
         "creator_concentration": 0.5,
         "independence_states": {
-          "likely-related": 1,
-          "not-detected-as-related": 1
+          "likely-related": 2
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
-          "independence not established for not-detected-as-related reels (no positive evidence)"
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution"
         ]
       },
       "aliases": [

@@ -8,11 +8,11 @@
 - PATTERN-AI-003 Checked Autonomy: emerging, 10 reels/10 clusters, core 1, conf 56
 - PATTERN-AI-004 Reference-Grounded Generation: recurring, 26 reels/23 clusters, core 3, conf 54
 - PATTERN-ANIM-001 Code as Animation Medium: recurring, 12 reels/12 clusters, core 3, conf 66
-- PATTERN-ANIM-002 Style as Swappable Layer: recurring, 28 reels/21 clusters, core 2, conf 55
-- PATTERN-MK-001 Comment-Gated Distribution: recurring, 68 reels/55 clusters, core 4, conf 56
+- PATTERN-ANIM-002 Style as Swappable Layer: recurring, 29 reels/21 clusters, core 2, conf 55
+- PATTERN-MK-001 Comment-Gated Distribution: recurring, 69 reels/55 clusters, core 4, conf 56
 - PATTERN-UX-001 Stateful Interaction Design: recurring, 15 reels/13 clusters, core 3, conf 65
 - PATTERN-UX-002 Pointer as Designed Surface: recurring, 11 reels/9 clusters, core 2, conf 54
-- PATTERN-UX-003 Named-Menu Specimen Design: recurring, 27 reels/20 clusters, core 3, conf 59
+- PATTERN-UX-003 Named-Menu Specimen Design: recurring, 28 reels/20 clusters, core 3, conf 59
 - PATTERN-UX-004 Physical Metaphor Interfaces: emerging, 10 reels/9 clusters, core 1, conf 65
 
 ## Process B — review-decision acceptances published
@@ -24,7 +24,7 @@
 
 - none met strict gates
 
-Candidate generation: 84 technique pairs (co-occurrence/Jaccard/lift/containment/semantic), 36 clusters, 60 evaluated candidates (Counter({'needs-review': 34, 'rejected': 24, 'accepted': 2})).
+Candidate generation: 83 technique pairs (co-occurrence/Jaccard/lift/containment/semantic), 35 clusters, 58 evaluated candidates (Counter({'needs-review': 34, 'rejected': 22, 'accepted': 2})).
 
 ## Candidates
 
@@ -52,7 +52,7 @@ Candidate generation: 84 technique pairs (co-occurrence/Jaccard/lift/containment
 - CAND-568ECCF6 [needs-review] GPU Particle Systems + Exploded Teardown View + Prompt Libraries With Previews + Physics-Based UI Motion + Before/After Comparison Divider — core 7, clusters 18, dominant 0.38; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-56A64CEF [accepted] Sound Design for Motion Graphics + Faceless Documentary/Explainer Pipelines — core 3, clusters 14, dominant 0.86; matched persistent review decision
 - CAND-5D6C170E [needs-review] Human-in-the-Loop Approval Gates + Code-Rendered Animation (No Video Model) + Voiceover-Synced Animation + Storyboard-First Video Production + Sound Design for Motion Graphics + Faceless Documentary/Explainer Pipelines — core 9, clusters 21, dominant 0.57; passes evidence gates; awaiting human review or strict auto-acceptance
-- CAND-62CD2C89 [needs-review] GPU Particle Systems + Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Storyboard-First Video Production + Faceless Documentary/Explainer Pipelines + Animated Loading States — core 11, clusters 33, dominant 0.61; passes evidence gates; awaiting human review or strict auto-acceptance
+- CAND-62CD2C89 [needs-review] GPU Particle Systems + Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Storyboard-First Video Production + Faceless Documentary/Explainer Pipelines + Animated Loading States — core 11, clusters 33, dominant 0.62; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-65705502 [needs-review] Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Storyboard-First Video Production + Sound Design for Motion Graphics + Dynamic Typography Transitions — core 7, clusters 31, dominant 0.71; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-65C32993 [rejected] Browser-Using Agents + MCP Tool Integration — core 2, clusters 9, dominant 1.0; duplicate/semantically equivalent to an existing pattern technique set; dominant share >0.90: single-technique dominance
 - CAND-660CF800 [needs-review] GPU Particle Systems + Exploded Teardown View + Gesture & Edge Controls + Magnetic Cursor Interaction + Cursor Trail & Pointer Effects + Themed Toggle Switches — core 5, clusters 23, dominant 0.3; passes evidence gates; awaiting human review or strict auto-acceptance
@@ -76,11 +76,9 @@ Candidate generation: 84 technique pairs (co-occurrence/Jaccard/lift/containment
 - CAND-B40AA44C [needs-review] Physically Based Rendering + Motion Blur — core 3, clusters 7, dominant 0.86; passes evidence gates; awaiting human review or strict auto-acceptance
 - CAND-C02F6AA1 [rejected] Storyboard-First Video Production + Sound Design for Motion Graphics — core 4, clusters 13, dominant 0.92; dominant share >0.90: single-technique dominance
 - CAND-C4379E84 [needs-review] GPU Particle Systems + Exploded Teardown View + Physics-Based UI Motion + Before/After Comparison Divider — core 5, clusters 16, dominant 0.45; passes evidence gates; awaiting human review or strict auto-acceptance
-- CAND-C8AD1DDD [rejected] Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Typographic Treatment Menus — core 8, clusters 20, dominant 0.93; dominant share >0.90: single-technique dominance
 - CAND-C93B1E65 [rejected] GPU Particle Systems + Magnetic Cursor Interaction + Cursor Trail & Pointer Effects + Physics-Based UI Motion — core 3, clusters 13, dominant 0.56; duplicate/semantically equivalent to an existing pattern technique set
 - CAND-C9870432 [rejected] Physically Based Rendering + Ambient Occlusion — core 3, clusters 6, dominant 1.0; dominant share >0.90: single-technique dominance
 - CAND-CF99D689 [needs-review] Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion + Soft Shadows + Planar Reflections + Subsurface Scattering — core 4, clusters 7, dominant 0.86; passes evidence gates; awaiting human review or strict auto-acceptance
-- CAND-D8816830 [rejected] Style-Menu Specimen Grids + Typographic Treatment Menus — core 2, clusters 18, dominant 1.0; duplicate/semantically equivalent to an existing pattern technique set; dominant share >0.90: single-technique dominance
 - CAND-D90687CC [rejected] Physically Based Rendering + Subsurface Scattering — core 3, clusters 6, dominant 1.0; dominant share >0.90: single-technique dominance
 - CAND-DB3435AB [rejected] Human-in-the-Loop Approval Gates + Sound Design for Motion Graphics — core 4, clusters 13, dominant 0.92; dominant share >0.90: single-technique dominance
 - CAND-E3D188D1 [needs-review] Themed Toggle Switches + Physics-Based UI Motion — core 2, clusters 10, dominant 0.75; passes evidence gates; awaiting human review or strict auto-acceptance

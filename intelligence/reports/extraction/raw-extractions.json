@@ -1,5 +1,5 @@
 {
-  "count": 345,
+  "count": 347,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1578,6 +1578,86 @@
       "technologies": [
         "claude"
       ]
+    },
+    {
+      "reel_id": "Dg1jqd8v6k8",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "named styles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "named styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A Reel by @aisenseii (AI Sensei, verified), \"10 Claude Animation styles (To Go Viral).\" One scene — a green dragon with orange wings flying over mountains — is held constant and rendered in ten named styles in sequence: Cinematic Realism, Stained Glass, Illuminated Manuscript, Ce",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A Reel by @aisenseii (AI Sensei, verified), \"10 Claude Animation styles (To Go Viral).\" One scene — a green dragon with orange wings flying over mountains — is held constant and rendered in ten named styles in sequence: Cinematic Realism, Stained Glass, Illuminated Manuscript, Ce",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ]
+    },
+    {
+      "reel_id": "Dg1jqd8v6k8",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "commenting",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
+          "technologies": []
+        },
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Comment-gated lead magnet: prompts are not shown; commenting \"Animation\" is the gate, and the caption upsells a larger 50+ style set.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
     },
     {
       "reel_id": "Dg2GAkOh_MM",

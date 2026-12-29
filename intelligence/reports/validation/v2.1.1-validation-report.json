@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 133,
-  "processed": 133,
+  "indexed_reels": 134,
+  "processed": 134,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -21,7 +21,7 @@
     "MxwJXt3sjwM",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 345,
+  "raw_extractions": 347,
   "consolidated_techniques": 70,
   "techniques_with_evidence": 70,
   "patterns": 14,
@@ -32,13 +32,13 @@
   },
   "pending_review_patterns": 40,
   "zero_core_published": 0,
-  "candidates": 60,
+  "candidates": 58,
   "candidates_by_state": {
     "accepted": 2,
     "needs-review": 34,
-    "rejected": 24
+    "rejected": 22
   },
-  "rejected_candidates": 24,
+  "rejected_candidates": 22,
   "hard_failures": [],
   "warnings": [
     "TECH-AG-005 mentioned-only evidence",
@@ -55,7 +55,7 @@
     "PATTERN-AG-001 Agents With Real Tools: dominant share 0.91",
     "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.96",
     "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.92",
-    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.89",
+    "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.9",
     "PATTERN-ANIM-003 Audio as the Finishing Layer: dominant share 0.8",
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.97",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.82",

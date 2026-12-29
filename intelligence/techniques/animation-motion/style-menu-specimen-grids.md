@@ -6,11 +6,11 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - **Mechanism:** trigger: comparison → output: named, reusable style options
 - **Technologies (evidence-passage level only):** chatgpt, claude, higgsfield
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 5, 'inferred': 22, 'mentioned': 1, 'unknown': 0} · **Confidence:** 84 (best evidence demonstrated; 5/28 sources demonstrated, 1 mentioned-only; 22 source clusters (capped per source cluster); independence: 28 reels / 22 creators / 28 content families / 22 source clusters (capped per source cluster; states {'likely-related': 12, 'not-detected-as-related': 16}))
+- **Evidence:** demonstrated {'demonstrated': 6, 'inferred': 24, 'mentioned': 1, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 6/31 sources demonstrated, 1 mentioned-only; 25 source clusters (capped per source cluster); independence: 31 reels / 25 creators / 31 content families / 25 source clusters (capped per source cluster; states {'likely-related': 13, 'not-detected-as-related': 18}))
 - **Status:** discovered
 - **Aliases:** specimen grid, style menu, named styles, animation styles, style sampler, numbered grid, named variants
 
-## Source reels (28)
+## Source reels (31)
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [Dfrkv2Ch90q](../../../reels/Dfrkv2Ch90q/analysis.md)
@@ -21,9 +21,11 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - [Dg_baJ5BTxf](../../../reels/Dg_baJ5BTxf/analysis.md)
 - [DgkCXJVCNOF](../../../reels/DgkCXJVCNOF/analysis.md)
 - [DgqJP-6H4_r](../../../reels/DgqJP-6H4_r/analysis.md)
+- [Dgve4ZjCj-L](../../../reels/Dgve4ZjCj-L/analysis.md)
 - [DhDBLu5SsVq](../../../reels/DhDBLu5SsVq/analysis.md)
 - [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)
 - [DhESFFfhT0P](../../../reels/DhESFFfhT0P/analysis.md)
+- [DhF2nXYCF1b](../../../reels/DhF2nXYCF1b/analysis.md)
 - [DhND1kpkWpT](../../../reels/DhND1kpkWpT/analysis.md)
 - [DhQU2FijVt1](../../../reels/DhQU2FijVt1/analysis.md)
 - [DhR-3qwxFGy](../../../reels/DhR-3qwxFGy/analysis.md)
@@ -34,6 +36,7 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - [Dhc4nBUJ1ny](../../../reels/Dhc4nBUJ1ny/analysis.md)
 - [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)
 - [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
+- [DhciChNFEeB](../../../reels/DhciChNFEeB/analysis.md)
 - [Dhe0CjSpqeD](../../../reels/Dhe0CjSpqeD/analysis.md)
 - [Dhe3LcHRSDH](../../../reels/Dhe3LcHRSDH/analysis.md)
 - [Dhehftsh1CG](../../../reels/Dhehftsh1CG/analysis.md)

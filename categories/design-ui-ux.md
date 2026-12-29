@@ -2,8 +2,17 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-74 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+77 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhciChNFEeB](../reels/DhciChNFEeB/)** — 7 cartoon styles worth trying: painterly to vintage puppet (comment CARTOON) · @syntx_global · 2026-12-27
+  - Seven festive cartoon styles (painterly, 1980s Disney-style, embroidery, watercolor storybook, papercraft, gouache, vintage puppet) as holiday specimens in an 8-slide carousel; prompts gated behind comment CARTOON.
+  - Tags: cartoon-styles, animation-styles, style-menu, specimen-grid, carousel, painterly, embroidery, watercolor, papercraft, gouache, vintage-puppet, christmas, comment-gate, prompt-pack
+- **[Dgve4ZjCj-L](../reels/Dgve4ZjCj-L/)** — 19 editing styles every video editor should know (comment Style) · @mykyta.videoediting · 2026-12-09
+  - 19 named editing styles in split-screen list-plus-example format, regrouped in caption into Pace/Story/Design/Content/Brand families; master one, then mix for a signature look.
+  - Tags: video-editing, editing-styles, style-menu, specimen-reel, short-form, fast-paced, storytelling, cinematic, motion-graphics, kinetic-typography, faceless-content, talking-head, documentary, explainer, minimalist, collage, comment-gate
+- **[DhF2nXYCF1b](../reels/DhF2nXYCF1b/)** — 6 Kling 2D animation styles: flat cut-out to hand-drawn feature (comment KLING) · @tudormorari.ai · 2026-12-18
+  - Six named 2D animation styles (flat cut-out, manga ink, retro space anime, dark fantasy, storybook, hand-drawn feature) as 15s Kling specimens in an 8-slide carousel; prompts gated behind comment KLING.
+  - Tags: kling, 2d-animation, animation-styles, style-menu, specimen-grid, carousel, flat-cut-out, manga-ink, retro-space-anime, dark-fantasy, storybook, hand-drawn, comment-gate, prompt-pack
 - **[Dg_baJ5BTxf](../reels/Dg_baJ5BTxf/)** — 10 Claude animation styles: rain edition, red umbrella street (comment RAIN) · @aakaash_sharmaa · 2026-12-15
   - One red-umbrella rainy-street scene restyled 10 ways (Cinematic 3D to Golden Neon), Hindi narration naming each style, prompt guide gated behind comment RAIN.
   - Tags: claude, animation-styles, style-menu, specimen-reel, rain, cinematic-3d, soft-3d, toy-bricks, retro-console, pop-comic, 8-bit, flat-poster, chalk-doodle, line-diagram, golden-neon, comment-gate, hindi-narration

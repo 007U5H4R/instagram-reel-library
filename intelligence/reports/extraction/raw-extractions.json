@@ -1,5 +1,5 @@
 {
-  "count": 256,
+  "count": 262,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2646,6 +2646,48 @@
       "alias_floor": "two independent alias hits"
     },
     {
+      "reel_id": "Dgve4ZjCj-L",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Editing-style taxonomy as a named menu: 19 labels spanning pace (short form, fast paced), narrative register (storytelling, cinematic, documentary), design treatment (motion graphics, kinetic typography, minimalist, collage), format (talking head, faceless, podcast, gaming, vlo",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dgve4ZjCj-L",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "19 editing styles every video editor should know (comment Style).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
       "reel_id": "DhDBLu5SsVq",
       "technique_id": "TECH-ANIM-002",
       "technique_name": "Style-Menu Specimen Grids",
@@ -2814,6 +2856,93 @@
           "section": "A",
           "evidence_type": "mentioned",
           "context": "Distribution is comment-gated lead",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhF2nXYCF1b",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "named styles",
+        "specimen grid",
+        "style menu"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "named styles",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "- **slide 1/8 (intro)** — Cartoon man waking to an alarm clock, fluid animation — introductory specimen before the six named styles.",
+          "technologies": []
+        },
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, carousel edition: six named 2D looks, each proven by a tiny complete scene rather than a still — the specimen is a 15-second clip, so motion character (squash and stretch, cel-shadow hardness) is part of the evidence.",
+          "technologies": []
+        },
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, carousel edition: six named 2D looks, each proven by a tiny complete scene rather than a still — the specimen is a 15-second clip, so motion character (squash and stretch, cel-shadow hardness) is part of the evidence.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "An 8-slide carousel by @tudormorari.ai (Morari Tudor) demonstrating six 2D animation styles he attributes to Kling 4.5 (as stated), one prompt per style, 15 seconds per clip: Flat cut-out (restaurant dumpling scene), Manga ink (black line art, one spot colour, scooter hero vs pin",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "DhF2nXYCF1b",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"KLING\") for the prompt pack, from a creator whose bio funnels to an AI Animation Lab — the carousel is the free preview, prompts and teaching are the gated assets.",
           "technologies": []
         }
       ],
@@ -5160,6 +5289,93 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhciChNFEeB",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "specimen grid",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, festive edition: seven named cartoon treatments, each proven by a wholesome holiday micro-scene; the Christmas-tree motif recurs across styles, loosely holding subject constant.",
+          "technologies": []
+        },
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style menu specimen grid, festive edition: seven named cartoon treatments, each proven by a wholesome holiday micro-scene; the Christmas-tree motif recurs across styles, loosely holding subject constant.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "An 8-slide carousel by @syntx_global (SYNTX.AI) showcasing seven AI cartoon animation styles as short festive clips, plus a static closing CTA slide: painterly (teddy bear in striped pajamas placing a golden star on a Christmas tree), 1980s Disney-style (blonde woman in a fur coa",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "DhciChNFEeB",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "commenting",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution: comment-gated lead magnet (\"CARTOON\", prompts by DM) in service of a tools-bundle subscription — the styles advertise the bundle, not a single model; no production chain is stated for these clips.",
+          "technologies": []
+        },
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The caption offers the prompts by DM for commenting \"CARTOON\".",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
     },
     {
       "reel_id": "Dhe0CjSpqeD",

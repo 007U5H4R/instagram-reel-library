@@ -1,5 +1,5 @@
 {
-  "count": 93,
+  "count": 94,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -587,6 +587,37 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Gestures (swipe tabs, hold, swipe-back) add power but need discoverability cues.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dgve4ZjCj-L",
+      "technique_id": "TECH-MK-006",
+      "technique_name": "Faceless Documentary/Explainer Pipelines",
+      "matched_aliases": [
+        "documentary",
+        "faceless"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "documentary",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A short Reel by @mykyta.videoediting (Mykyta), \"19 Editing Styles.\" Split screen: a numbered list 1–19 on the left, a matching example clip on the right as each style is highlighted and narrated: Short Form, Fast Paced, Storytelling, Cinematic, YouTube Content, Commercial, Motion",
+          "technologies": []
+        },
+        {
+          "alias": "faceless",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A short Reel by @mykyta.videoediting (Mykyta), \"19 Editing Styles.\" Split screen: a numbered list 1–19 on the left, a matching example clip on the right as each style is highlighted and narrated: Short Form, Fast Paced, Storytelling, Cinematic, YouTube Content, Commercial, Motion",
           "technologies": []
         }
       ],

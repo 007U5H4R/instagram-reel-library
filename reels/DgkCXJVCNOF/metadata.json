@@ -1,0 +1,51 @@
+{
+  "reel_id": "DgkCXJVCNOF",
+  "source_url": "https://www.instagram.com/reel/DgkCXJVCNOF/",
+  "title": "100 years of animation from one still: 8 historical styles, Picsart Flow + Seedance 2.5 (comment CARTOON)",
+  "category": "design-ui-ux",
+  "summary": "Eight historical animation styles as tiny-story specimens (screwball cartoon, painted light, silhouette, pinscreen, Soviet puppet, marionettes, fog cut-out, ligne claire) plus promo CTA slide; caption states Picsart Flow with Seedance 2.5, prompts gated behind comment CARTOON.",
+  "tags": [
+    "animation-history",
+    "style-menu",
+    "specimen-carousel",
+    "screwball-cartoon",
+    "painted-light",
+    "silhouette",
+    "pinscreen",
+    "soviet-puppet",
+    "marionette",
+    "fog-cut-out",
+    "ligne-claire",
+    "picsart-flow",
+    "seedance",
+    "prompt-pack",
+    "comment-gate"
+  ],
+  "notes": "",
+  "creator_username": "ai.withphil",
+  "caption": "Caption (summarised, not verbatim): '100 years of animation, from ONE still image' — eight historical styles listed chronologically (1920s silhouette sea dragon and lantern; 1930s pinscreen giant pin-shadow face; 1940s cartoon pan-and-pie backfire; 1960s marionette race with visible strings; 70s puppet film owlet sleeping while music plays; 70s cut-out heron rising from fog; 90s ligne claire coastal chase; painted light walrus stealing fish and hat). Creator states every prompt is a tiny story with its own sound design and a clean final frame, all made in Picsart Flow with Seedance 2.5; all 8 prompts gated behind commenting 'CARTOON'. Creator is a Picsart Creative Partner per bio (contact details not reproduced).",
+  "published_at": "2026-12-05 02:12:36 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Licensed music 'Mr. Sandman' by The Chordettes at post level; no spoken narration (stored transcript null for parent and all 9 children). Caption claims each prompt carries its own sound design; per-slide durations and audio not returned.",
+  "metrics": {
+    "likes": 3235,
+    "comments": 5072,
+    "views": null
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding parent and 9 children stored narratives, summarised)",
+  "transcription_provider": "none — no speech; stored transcript null, licensed music only",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-29T01:07:48+00:00",
+  "provenance": {
+    "attribution": "posted by @ai.withphil (Phil Franco, verified; bio states Picsart Creative Partner and Adobe Firefly Ambassador — contact details deliberately not reproduced)",
+    "caption": "summarised, not stored verbatim; caption lists styles chronologically while slide order differs (Screwball first, Painted Light second)",
+    "duration": "not returned; per-slide durations not returned, duration_seconds left null",
+    "extraction": "instagram-cli post --url (public, visibility_verified) + media-understanding for parent and all 9 video children, 2026-12-29; whole carousel captured despite img_index=9",
+    "format": "Instagram carousel post, 9 slides all video (8 style specimens + promo CTA loop), licensed music, no narration",
+    "frames": "none — no authorised media bytes; slide observations from stored parent/child narratives",
+    "prompts": "exact prompt texts were not returned (gated behind comment 'CARTOON'); package records style labels, per-slide scenes, the stated Picsart Flow + Seedance 2.5 chain and structure only, nothing invented",
+    "transcript": "no speech detected / stored transcript null for parent and children; transcript.md states this plainly"
+  },
+  "schema_version": 1
+}

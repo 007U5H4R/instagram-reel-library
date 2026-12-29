@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-72 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+73 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DgkCXJVCNOF](../reels/DgkCXJVCNOF/)** — 100 years of animation from one still: 8 historical styles, Picsart Flow + Seedance 2.5 (comment CARTOON) · @ai.withphil · 2026-12-05
+  - Eight historical animation styles as tiny-story specimens (screwball cartoon, painted light, silhouette, pinscreen, Soviet puppet, marionettes, fog cut-out, ligne claire) plus promo CTA slide; caption states Picsart Flow with Seedance 2.5, prompts gated behind comment CARTOON.
+  - Tags: animation-history, style-menu, specimen-carousel, screwball-cartoon, painted-light, silhouette, pinscreen, soviet-puppet, marionette, fog-cut-out, ligne-claire, picsart-flow, seedance, prompt-pack, comment-gate
 - **[DhfXTfvhJf_](../reels/DhfXTfvhJf_/)** — 42 UI micro-interactions: The ABC of UI specimen grid (Part 01) · @mdabdurrouf1996 · 2026-12-28
   - 42 UI micro-interactions in a 6x7 dark specimen grid, each highlighted with name plus one-line description (toggle, like burst, spinner, toast, swipe delete and more); no narration, save-for-project framing, Part 02 teased.
   - Tags: ui-design, ux-design, micro-interactions, specimen-grid, motion-design, toggle, like-burst, spinner, progress-bar, toast, swipe-delete, card-flip, typing-indicator, day-night-toggle, save-for-later

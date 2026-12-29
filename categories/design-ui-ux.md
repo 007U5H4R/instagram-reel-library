@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-71 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+72 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhfXTfvhJf_](../reels/DhfXTfvhJf_/)** — 42 UI micro-interactions: The ABC of UI specimen grid (Part 01) · @mdabdurrouf1996 · 2026-12-28
+  - 42 UI micro-interactions in a 6x7 dark specimen grid, each highlighted with name plus one-line description (toggle, like burst, spinner, toast, swipe delete and more); no narration, save-for-project framing, Part 02 teased.
+  - Tags: ui-design, ux-design, micro-interactions, specimen-grid, motion-design, toggle, like-burst, spinner, progress-bar, toast, swipe-delete, card-flip, typing-indicator, day-night-toggle, save-for-later
 - **[Dhf06tMuef9](../reels/Dhf06tMuef9/)** — 10 Claude animation styles: same walk, 10 worlds — Claude prompts, Kling animation (comment ANIMATION) · @_thecodingdiva_ · 2026-12-28
   - Same girl, same walk with a coffee cup restyled in 10 named worlds (comic book, toy bricks, anime, storybook, cartoon, claymation, retro low-poly, pixel art, 3D animation, flat vector); caption states prompts written with Claude, animated in Kling, gated behind comment ANIMATION.
   - Tags: claude, kling, animation-styles, style-menu, specimen-reel, same-scene-comparison, comic-book, toy-bricks, anime, storybook, cartoon, claymation, retro-low-poly, pixel-art, 3d-animation, flat-vector, prompt-pack, comment-gate

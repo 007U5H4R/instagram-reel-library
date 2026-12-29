@@ -1,5 +1,5 @@
 {
-  "count": 361,
+  "count": 364,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3203,6 +3203,75 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Gestures (swipe tabs, hold, swipe-back) add power but need discoverability cues.",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dgve4ZjCj-L",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Editing-style taxonomy as a named menu: 19 labels spanning pace (short form, fast paced), narrative register (storytelling, cinematic, documentary), design treatment (motion graphics, kinetic typography, minimalist, collage), format (talking head, faceless, podcast, gaming, vlo",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dgve4ZjCj-L",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "19 editing styles every video editor should know (comment Style).",
+          "technologies": []
+        }
+      ],
+      "technologies": []
+    },
+    {
+      "reel_id": "Dgve4ZjCj-L",
+      "technique_id": "TECH-MK-006",
+      "technique_name": "Faceless Documentary/Explainer Pipelines",
+      "matched_aliases": [
+        "documentary",
+        "faceless"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "documentary",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A short Reel by @mykyta.videoediting (Mykyta), \"19 Editing Styles.\" Split screen: a numbered list 1–19 on the left, a matching example clip on the right as each style is highlighted and narrated: Short Form, Fast Paced, Storytelling, Cinematic, YouTube Content, Commercial, Motion",
+          "technologies": []
+        },
+        {
+          "alias": "faceless",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A short Reel by @mykyta.videoediting (Mykyta), \"19 Editing Styles.\" Split screen: a numbered list 1–19 on the left, a matching example clip on the right as each style is highlighted and narrated: Short Form, Fast Paced, Storytelling, Cinematic, YouTube Content, Commercial, Motion",
           "technologies": []
         }
       ],

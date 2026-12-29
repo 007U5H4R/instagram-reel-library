@@ -5227,10 +5227,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 6/31 sources demonstrated, 3 mentioned-only; 23 source clusters (capped per source cluster); independence: 31 reels / 23 creators / 31 content families / 23 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 16})",
+      "confidence_reason": "best evidence demonstrated; 6/32 sources demonstrated, 3 mentioned-only; 24 source clusters (capped per source cluster); independence: 32 reels / 24 creators / 32 content families / 24 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 17})",
       "evidence_quality": {
         "demonstrated": 6,
-        "inferred": 22,
+        "inferred": 23,
         "mentioned": 3,
         "unknown": 0
       },
@@ -5245,6 +5245,7 @@
         "Dg_baJ5BTxf",
         "DgkCXJVCNOF",
         "DgqJP-6H4_r",
+        "Dgve4ZjCj-L",
         "DhDBLu5SsVq",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
@@ -5268,22 +5269,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 31,
-        "unique_creators": 23,
+        "unique_reels": 32,
+        "unique_creators": 24,
         "unknown_creator_reels": 0,
-        "unique_content_families": 31,
-        "source_clusters": 23,
+        "unique_content_families": 32,
+        "source_clusters": 24,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.26,
+        "repeated_content_share": 0.25,
         "creator_concentration": 0.16,
         "independence_states": {
           "likely-related": 15,
-          "not-detected-as-related": 16
+          "not-detected-as-related": 17
         },
         "uncertainty_flags": [
           "15 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 31 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 32 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5567,6 +5568,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Style-menu specimen carousel: six named styles (crochet amigurumi, toon-shaded 3D, chalk pastel, 1960s retro cartoon, furry puppet stop-motion, French caricature) presented as a selectable menu, one looping specimen per slide — the same named-menu specimen grid pattern as the a",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dgve4ZjCj-L",
+          "matched": [
+            "style menu"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Editing-style taxonomy as a named menu: 19 labels spanning pace (short form, fast paced), narrative register (storytelling, cinematic, documentary), design treatment (motion graphics, kinetic typography, minimalist, collage), format (talking head, faceless, podcast, gaming, vlo",
               "technologies": []
             }
           ]
@@ -7095,11 +7114,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 5/73 sources demonstrated, 25 mentioned-only; 58 source clusters (capped per source cluster); independence: 73 reels / 58 creators / 73 content families / 58 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 44, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 5/74 sources demonstrated, 26 mentioned-only; 59 source clusters (capped per source cluster); independence: 74 reels / 59 creators / 74 content families / 59 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 45, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 5,
         "inferred": 43,
-        "mentioned": 25,
+        "mentioned": 26,
         "unknown": 0
       },
       "source_reels": [
@@ -7132,6 +7151,7 @@
         "DgqJP-6H4_r",
         "DgsY_L_yGjK",
         "Dgtu1cRyLXi",
+        "Dgve4ZjCj-L",
         "DhDBLu5SsVq",
         "DhESFFfhT0P",
         "DhF2nXYCF1b",
@@ -7178,24 +7198,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 73,
-        "unique_creators": 58,
+        "unique_reels": 74,
+        "unique_creators": 59,
         "unknown_creator_reels": 1,
-        "unique_content_families": 73,
-        "source_clusters": 58,
+        "unique_content_families": 74,
+        "source_clusters": 59,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.21,
+        "repeated_content_share": 0.2,
         "creator_concentration": 0.05,
         "independence_states": {
           "likely-related": 28,
-          "not-detected-as-related": 44,
+          "not-detected-as-related": 45,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "28 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 73 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 4 of 74 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7965,6 +7985,24 @@
               "section": "transcript",
               "evidence_type": "mentioned",
               "context": "S1: Comment NAV and I'll send you all ten.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dgve4ZjCj-L",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "mentioned",
+              "context": "19 editing styles every video editor should know (comment Style).",
               "technologies": []
             }
           ]
@@ -9613,33 +9651,34 @@
       "complexity": "high",
       "reusability": "context-dependent",
       "evidence_type": "inferred",
-      "confidence": 59,
-      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 3 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 3})",
+      "confidence": 61,
+      "confidence_reason": "best evidence inferred; 0/6 sources demonstrated, 3 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 2,
+        "inferred": 3,
         "mentioned": 3,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
+        "Dgve4ZjCj-L",
         "DhYsjx5P5zY",
         "kEXtgrjOxlM",
         "vbNXhtxBNUc",
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -9673,6 +9712,33 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dgve4ZjCj-L",
+          "matched": [
+            "documentary",
+            "faceless"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "documentary",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A short Reel by @mykyta.videoediting (Mykyta), \"19 Editing Styles.\" Split screen: a numbered list 1–19 on the left, a matching example clip on the right as each style is highlighted and narrated: Short Form, Fast Paced, Storytelling, Cinematic, YouTube Content, Commercial, Motion",
+              "technologies": []
+            },
+            {
+              "alias": "faceless",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A short Reel by @mykyta.videoediting (Mykyta), \"19 Editing Styles.\" Split screen: a numbered list 1–19 on the left, a matching example clip on the right as each style is highlighted and narrated: Short Form, Fast Paced, Storytelling, Cinematic, YouTube Content, Commercial, Motion",
+              "technologies": []
             }
           ]
         },

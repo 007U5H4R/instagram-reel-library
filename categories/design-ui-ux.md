@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-87 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+88 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhjIW3_olfu](../reels/DhjIW3_olfu/)** — 10 After Effects effects in one snowboard edit: CC Ball Action to Trapcode Particular (reply with a number) · @noa.vegaart · 2026-12-29
+  - Presenter names ten After Effects effects counted in a black-and-white snowboarding flow edit (CC Ball Action, Pixel Sorter, S_Hotspots, Mosaic, Stretch Wipe, S_Shake, Dust Overlay, Minimax, One Framers, Trapcode Particular) as a 12-slot list fills in; a breakdown of one effect offered for a follow plus a reply naming its number.
+  - Tags: after-effects, vfx, video-editing, effects-breakdown, snowboard-edit, plugins, trapcode, sapphire, motion-design, numbered-list
 - **[Dhd5VPJsN69](../reels/Dhd5VPJsN69/)** — Stop grey silhouettes: five avatar rules (hashed initials, shape, stack, status dot, fixed sizes) (comment AVATAR) · @leohartman.ai · 2026-12-27
   - Five-rule avatar system: initials on hash(name) colour from 8 fixed colours, circles for people and rounded squares for teams, 30% stack overlap with 2px ring and +N after four, 25% status dot, fixed 24/32/48/64px sizes with initials at 40%; implementing Claude prompt offered for a reply.
   - Tags: avatar, ui-design, design-system, initials, hashed-color, presence, status-dot, avatar-stack, claude-code, component-spec

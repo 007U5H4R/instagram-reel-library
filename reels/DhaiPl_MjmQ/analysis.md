@@ -6,7 +6,7 @@
 ## B. Key Takeaways
 - Year-in-review as a rotating fan: chronological Polaroids fanned/rotating over a calm aerial background turns 11 dated stills into one continuous motion piece; the fan rotation is the transition system.
 - Date labels do the storytelling: handwritten day-month captions on each Polaroid carry chronology, so no narration or scene text is needed.
-- Template as gift/lead magnet without a keyword gate: distribution moved to link-in-bio after the keyword route broke — distribution mechanics changed, the free-template offer stayed.
+- Template as a free gift without a keyword gate: distribution moved to link-in-bio after the keyword route broke — distribution mechanics changed, the free-template offer stayed.
 - One format, three uses: the same template is pitched for year recap, trip recap, month recap, or outfit collection — a reusable recap shell, content swapped.
 
 ## C. Content Structure

@@ -6045,9 +6045,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 6/78 sources demonstrated, 26 mentioned-only; 62 source clusters (capped per source cluster); independence: 78 reels / 62 creators / 78 content families / 62 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 48, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 7/79 sources demonstrated, 26 mentioned-only; 63 source clusters (capped per source cluster); independence: 79 reels / 63 creators / 79 content families / 63 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 49, 'unknown-independence': 1})",
       "evidence_quality": {
-        "demonstrated": 6,
+        "demonstrated": 7,
         "inferred": 46,
         "mentioned": 26,
         "unknown": 0
@@ -6113,6 +6113,7 @@
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "DhciChNFEeB",
+        "Dhd5VPJsN69",
         "Dhe3LcHRSDH",
         "DheqiA8s40g",
         "Dhf06tMuef9",
@@ -6133,24 +6134,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 78,
-        "unique_creators": 62,
+        "unique_reels": 79,
+        "unique_creators": 63,
         "unknown_creator_reels": 1,
-        "unique_content_families": 78,
-        "source_clusters": 62,
+        "unique_content_families": 79,
+        "source_clusters": 63,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.21,
+        "repeated_content_share": 0.2,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 29,
-          "not-detected-as-related": 48,
+          "not-detected-as-related": 49,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "29 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 78 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 79 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7708,6 +7709,24 @@
               "section": "A",
               "evidence_type": "mentioned",
               "context": "The caption offers the prompts by DM for commenting \"CARTOON\".",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhd5VPJsN69",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "/ 3 people, 1 grey face / color = hash(name) / 8 fixed colors / hash(\"Noa Brandt\") / comment task inbox / Circles for people.",
               "technologies": []
             }
           ]

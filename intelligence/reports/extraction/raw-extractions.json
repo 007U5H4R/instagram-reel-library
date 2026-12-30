@@ -1,5 +1,5 @@
 {
-  "count": 274,
+  "count": 275,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5406,6 +5406,27 @@
       ],
       "technologies": [],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "Dhd5VPJsN69",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "/ 3 people, 1 grey face / color = hash(name) / 8 fixed colors / hash(\"Noa Brandt\") / comment task inbox / Circles for people.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "Dhe0CjSpqeD",

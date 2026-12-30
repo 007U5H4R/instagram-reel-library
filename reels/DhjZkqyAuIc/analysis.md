@@ -10,7 +10,7 @@
 - Fake stats (99.99%, 98+) are called out as "never measured" — credibility theatre, not just aesthetics.
 
 ## C. Content Structure
-Presenter to camera in front of a dark numbered-list graphic with a running timer ("in under 25 seconds"); each spoken item highlights on the list and cuts to an example website screenshot with a snarky annotation (e.g. "On 93% of AI pages", "Light with no source", "Slide up, fade in, repeat"). Ends ~23s with follow CTA and "tell me which ones I missed" comment prompt. No comment-gate.
+Presenter to camera in front of a dark numbered-list graphic with a running timer ("in under 25 seconds"); each spoken item highlights on the list and cuts to an example website screenshot with a snarky annotation (e.g. "On 93% of AI pages", "Light with no source", "Slide up, fade in, repeat"). Ends ~23s with follow CTA and an audience prompt asking which ones he missed. No gated lead magnet.
 
 ## D. Technical Breakdown
 - Layout tropes: everything in a card; three icon cards in a row; numbered sections (01/02/03); pills/badges above the headline; arrows appended to every button label.

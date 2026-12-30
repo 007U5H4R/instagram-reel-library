@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-82 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+83 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhkBUknxsc1](../reels/DhkBUknxsc1/)** — 36 ways to fold a sheet: paper-folding specimen grid (comment FOLD) · @builtbyzeroth · 2026-12-29
+  - 6x6 specimen grid of 36 numbered paper folds (crane to stairs, incl. Miura/hypar/accordion engineering folds) as orange-white 3D fold animations; interfaces do not have to be flat, 8 open-source projects gated behind comment FOLD.
+  - Tags: paper-folding, origami, specimen-grid, creative-coding, ui-design, motion, miura-fold, accordion, fold-animation, comment-gate, open-source
 - **[DhjZkqyAuIc](../reels/DhjZkqyAuIc/)** — 20 signs a design is AI slop, in under 25 seconds · @miles.yooon · 2026-12-29
   - 20 AI landing-page tropes (button arrows, interpuncts, eyebrows, cream #F4F1EA, one italic headline word, sparkle icons, everything-in-a-card, quiet/real copy, numbered sections, pulsing green dots, hero glows, Instrument Serif, left borders, three icon cards, headline pills, made-up stats, two-word sentences, scroll fade-ins, dithering) — none bad alone, the pile-up screams AI.
   - Tags: ai-slop, web-design, ui-design, design-critique, landing-page, typography, instrument-serif, cream-background, design-tropes, checklist

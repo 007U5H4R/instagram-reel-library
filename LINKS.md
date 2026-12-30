@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-151 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+152 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -68,8 +68,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (85)
+## Design, UI & UX (`design-ui-ux`) (86)
 
+- [14 effects hiding in one New York edit: low shutter to match cut, numbered breakdown](https://www.instagram.com/reel/Dhg8-5JRfm2/) — @daniielkoh · [Package](reels/Dhg8-5JRfm2/)
 - [Polaroid recap templates: Deck, Wheel and Video layouts for trips, months and outfits (bio link)](https://www.instagram.com/p/DhdCs7LjBxc/) — @ansyva · [Package](reels/DhdCs7LjBxc/)
 - [2026 outfit recap: rotating Polaroid fan over aerial landscape (free template)](https://www.instagram.com/reel/DhaiPl_MjmQ/) — @ansyva · [Package](reels/DhaiPl_MjmQ/)
 - [36 ways to fold a sheet: paper-folding specimen grid (comment FOLD)](https://www.instagram.com/reel/DhkBUknxsc1/) — @builtbyzeroth · [Package](reels/DhkBUknxsc1/)

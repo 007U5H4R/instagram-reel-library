@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-85 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+86 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhg8-5JRfm2](../reels/Dhg8-5JRfm2/)** — 14 effects hiding in one New York edit: low shutter to match cut, numbered breakdown · @daniielkoh · 2026-12-28
+  - Presenter dissects a New York montage into 14 named editing effects (low shutter, red block transition, kinetic title, duotone, match cut and more) unified by a red graphic system; instructions offered for a reply naming a favourite number.
+  - Tags: video-editing, effects-breakdown, new-york, montage, kinetic-type, duotone, match-cut, transitions, red-accent, specimen-list
 - **[DhdCs7LjBxc](../reels/DhdCs7LjBxc/)** — Polaroid recap templates: Deck, Wheel and Video layouts for trips, months and outfits (bio link) · @ansyva · 2026-12-27
   - Free Polaroid-style recap template in three motion layouts (Deck, Wheel, Video) demoed on travel and outfit photo sets; browser tool takes 10-20 photos plus dates/filters/backdrops, distributed via bio link.
   - Tags: polaroid, recap-template, photo-template, deck-wheel-video, browser-tool, travel-recap, outfit-recap, carousel, motion-template, instagram-template

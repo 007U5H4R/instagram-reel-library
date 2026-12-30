@@ -1,5 +1,5 @@
 {
-  "count": 272,
+  "count": 274,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5677,6 +5677,48 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dhg8-5JRfm2",
+      "technique_id": "TECH-3D-011",
+      "technique_name": "Motion Blur",
+      "matched_aliases": [
+        "motion blur"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "motion blur",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Capture/edit effects: low shutter (motion blur), detail shots (insert coverage), match cut (edit-point craft).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "Dhg8-5JRfm2",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "transcript.md",
+          "section": "transcript",
+          "evidence_type": "mentioned",
+          "context": "Follow me and comment which number was your favorite and I'll send you how to make it.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "canonical single-token identifier"
     },
     {

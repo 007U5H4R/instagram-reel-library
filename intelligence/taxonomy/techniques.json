@@ -1104,10 +1104,10 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 2/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 3})",
+      "confidence": 86,
+      "confidence_reason": "best evidence demonstrated; 3/6 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 4})",
       "evidence_quality": {
-        "demonstrated": 2,
+        "demonstrated": 3,
         "inferred": 3,
         "mentioned": 0,
         "unknown": 0
@@ -1116,21 +1116,22 @@
         "Dha4nHfovpc",
         "DhbFapateJF",
         "DhcSMF-xDhd",
+        "Dhg8-5JRfm2",
         "OpiCVDQjotc",
         "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -1192,6 +1193,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- The 36 named patterns: Count Up, Odometer, Flip Card, Slot Machine, Digit Roll, Scramble, Motion Blur, Push Up, Pop, Retype, Stagger, Dot Matrix, 7-Segment, Countdown, Progress, Ring, Gauge, Stopwatch, Price Drop, Delta Badge, Bar Labels, Sparkline, Big Count, Stepper, Like +1,",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhg8-5JRfm2",
+          "matched": [
+            "motion blur"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "motion blur",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Capture/edit effects: low shutter (motion blur), detail shots (insert coverage), match cut (edit-point craft).",
               "technologies": []
             }
           ]
@@ -6026,11 +6045,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 6/77 sources demonstrated, 25 mentioned-only; 61 source clusters (capped per source cluster); independence: 77 reels / 61 creators / 77 content families / 61 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 47, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 6/78 sources demonstrated, 26 mentioned-only; 62 source clusters (capped per source cluster); independence: 78 reels / 62 creators / 78 content families / 62 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 48, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 6,
         "inferred": 46,
-        "mentioned": 25,
+        "mentioned": 26,
         "unknown": 0
       },
       "source_reels": [
@@ -6098,6 +6117,7 @@
         "DheqiA8s40g",
         "Dhf06tMuef9",
         "Dhg-qB0MXNS",
+        "Dhg8-5JRfm2",
         "DhhGTdOE-yP",
         "DhkBUknxsc1",
         "GtUjxhVbmro",
@@ -6113,24 +6133,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 77,
-        "unique_creators": 61,
+        "unique_reels": 78,
+        "unique_creators": 62,
         "unknown_creator_reels": 1,
-        "unique_content_families": 77,
-        "source_clusters": 61,
+        "unique_content_families": 78,
+        "source_clusters": 62,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.21,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 29,
-          "not-detected-as-related": 47,
+          "not-detected-as-related": 48,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "29 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 77 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 78 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7810,6 +7830,24 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhg8-5JRfm2",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "transcript.md",
+              "section": "transcript",
+              "evidence_type": "mentioned",
+              "context": "Follow me and comment which number was your favorite and I'll send you how to make it.",
+              "technologies": []
             }
           ]
         },

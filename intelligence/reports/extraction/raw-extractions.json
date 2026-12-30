@@ -1,5 +1,5 @@
 {
-  "count": 275,
+  "count": 277,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5426,6 +5426,54 @@
         }
       ],
       "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhdVc_CgNvR",
+      "technique_id": "TECH-3D-014",
+      "technique_name": "Exploded Teardown View",
+      "matched_aliases": [
+        "exploded view"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "exploded view",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The taxonomy, in order: Wrapped, subway map, starter pack, departures board, mocked-up post, stacked area chart, red-pen markup, tier list, bingo card, treemap, pyramid, phone home screen, waffle chart, timeline, snakes and ladders, side-by-side, geographical map, bar chart, ci",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhdVc_CgNvR",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "transcript.md",
+          "section": "transcript",
+          "evidence_type": "mentioned",
+          "context": "If you want my full swipe file where you can one click copy and paste any one of these into Claude or ChatGPT, just comment swipe and I'll DM it to you.",
+          "technologies": [
+            "chatgpt",
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "chatgpt",
+        "claude"
+      ],
       "alias_floor": "canonical single-token identifier"
     },
     {

@@ -4,13 +4,13 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 
 - **Domain:** marketing-content
 - **Mechanism:** trigger: post publish → output: comments + lead capture
-- **Technologies (evidence-passage level only):** blender, claude, ffmpeg, framer motion, react, whisper
+- **Technologies (evidence-passage level only):** blender, chatgpt, claude, ffmpeg, framer motion, react, whisper
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 7, 'inferred': 46, 'mentioned': 26, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 7/79 sources demonstrated, 26 mentioned-only; 63 source clusters (capped per source cluster); independence: 79 reels / 63 creators / 79 content families / 63 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 49, 'unknown-independence': 1}))
+- **Evidence:** demonstrated {'demonstrated': 7, 'inferred': 46, 'mentioned': 27, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 7/80 sources demonstrated, 27 mentioned-only; 64 source clusters (capped per source cluster); independence: 80 reels / 64 creators / 80 content families / 64 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 50, 'unknown-independence': 1}))
 - **Status:** discovered
 - **Aliases:** comment-gated, lead magnet, commenting, comment ', comment ", __comment_gate__
 
-## Source reels (79)
+## Source reels (80)
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
@@ -73,6 +73,7 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
 - [DhciChNFEeB](../../../reels/DhciChNFEeB/analysis.md)
 - [Dhd5VPJsN69](../../../reels/Dhd5VPJsN69/analysis.md)
+- [DhdVc_CgNvR](../../../reels/DhdVc_CgNvR/analysis.md)
 - [Dhe3LcHRSDH](../../../reels/Dhe3LcHRSDH/analysis.md)
 - [DheqiA8s40g](../../../reels/DheqiA8s40g/analysis.md)
 - [Dhf06tMuef9](../../../reels/Dhf06tMuef9/analysis.md)

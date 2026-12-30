@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-81 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+82 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhjZkqyAuIc](../reels/DhjZkqyAuIc/)** — 20 signs a design is AI slop, in under 25 seconds · @miles.yooon · 2026-12-29
+  - 20 AI landing-page tropes (button arrows, interpuncts, eyebrows, cream #F4F1EA, one italic headline word, sparkle icons, everything-in-a-card, quiet/real copy, numbered sections, pulsing green dots, hero glows, Instrument Serif, left borders, three icon cards, headline pills, made-up stats, two-word sentences, scroll fade-ins, dithering) — none bad alone, the pile-up screams AI.
+  - Tags: ai-slop, web-design, ui-design, design-critique, landing-page, typography, instrument-serif, cream-background, design-tropes, checklist
 - **[DhcEqD5o-Bl](../reels/DhcEqD5o-Bl/)** — Viral website prompts Part 3: five motionix.app templates that move, one prompt each (comment PROMPT) · @code_zenith.ai · 2026-12-26
   - Five motionix.app website templates (Squint eyewear, Plume beverages, Stomp 3D sneakers, BIND fruit gallery, Momo portfolio) demoed as screen recordings; copy the ready-made prompt into Claude/Lovable/Cursor, swap brand, publish — prompts gated behind comment PROMPT.
   - Tags: website-templates, motionix, ai-builder, claude, lovable, cursor, animated-website, 3d-product, variant-switcher, eyewear, beverage, sneaker, art-gallery, portfolio, carousel, comment-gate, prompt-pack, web-design

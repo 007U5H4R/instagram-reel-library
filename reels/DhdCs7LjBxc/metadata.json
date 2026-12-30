@@ -1,0 +1,45 @@
+{
+  "reel_id": "DhdCs7LjBxc",
+  "source_url": "https://www.instagram.com/p/DhdCs7LjBxc/",
+  "title": "Polaroid recap templates: Deck, Wheel and Video layouts for trips, months and outfits (bio link)",
+  "category": "design-ui-ux",
+  "summary": "Free Polaroid-style recap template in three motion layouts (Deck, Wheel, Video) demoed on travel and outfit photo sets; browser tool takes 10-20 photos plus dates/filters/backdrops, distributed via bio link.",
+  "tags": [
+    "polaroid",
+    "recap-template",
+    "photo-template",
+    "deck-wheel-video",
+    "browser-tool",
+    "travel-recap",
+    "outfit-recap",
+    "carousel",
+    "motion-template",
+    "instagram-template"
+  ],
+  "notes": "",
+  "creator_username": "ansyva",
+  "caption": "Caption (summarised, not verbatim): the template link is in the creator's bio; an older reply-word route no longer works, so use the bio link instead. She made the template as a gift; it contains three layouts — Deck, Wheel and Video — and works for a trip, a month, or favourite outfits. Creator bio presents a creative personal playground (contact details omitted); Paris location tag; @claudeai tagged in the post.",
+  "published_at": "2026-12-27 05:32:17 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "6-slide mixed carousel (5 video, 1 image) with background music ('oh yeah?' by Steve Lacy, as returned); stored transcript null, on_screen_text empty. No speech evidenced in the accessible record.",
+  "metrics": {
+    "comments": 3285,
+    "likes": 8998
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding parent narrative, summarised)",
+  "transcription_provider": "none (stored transcript null; music only, no speech evidenced)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-30T10:57:34+00:00",
+  "provenance": {
+    "attribution": "posted by @ansyva (Anastasiia, verified); @claudeai tagged; Paris, France location tag",
+    "caption": "summarised, not stored verbatim; likes/comments point-in-time at extraction; creator contact details from bio deliberately omitted",
+    "duration": "mixed carousel, no single duration; background music credited in audio_info",
+    "extraction": "instagram-cli post --url (public, visibility_verified, carousel, 6 children: 5 video + 1 image) + media-understanding parent narrative 2026-12-30; whole carousel captured",
+    "format": "Instagram carousel post, 6 slides: travel recap, outfit recap, single-moment demo, three-layout comparison, browser-tool tutorial, closing photo",
+    "frames": "none — no authorised media bytes; visual observations from stored parent narrative",
+    "template": "template itself lives behind the creator's bio link; no template files, tool URL, pricing or build details were returned by the connector and none are reconstructed here — only layout names, demo content and the summarised workflow are recorded",
+    "transcript": "stored transcript null; music only — transcript.md states no speech plainly"
+  },
+  "schema_version": 1
+}

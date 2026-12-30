@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-84 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+85 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhdCs7LjBxc](../reels/DhdCs7LjBxc/)** — Polaroid recap templates: Deck, Wheel and Video layouts for trips, months and outfits (bio link) · @ansyva · 2026-12-27
+  - Free Polaroid-style recap template in three motion layouts (Deck, Wheel, Video) demoed on travel and outfit photo sets; browser tool takes 10-20 photos plus dates/filters/backdrops, distributed via bio link.
+  - Tags: polaroid, recap-template, photo-template, deck-wheel-video, browser-tool, travel-recap, outfit-recap, carousel, motion-template, instagram-template
 - **[DhaiPl_MjmQ](../reels/DhaiPl_MjmQ/)** — 2026 outfit recap: rotating Polaroid fan over aerial landscape (free template) · @ansyva · 2026-12-26
   - Handwritten 2026 outfit recap: dated Polaroid photos fanned and rotating over an aerial coastline backdrop, one outfit per month; 3 reusable recap templates (year/trip/month) offered via link in bio.
   - Tags: year-recap, outfit-recap, polaroid, template, photo-fan, handwritten-labels, link-in-bio, scrapbook, chronological

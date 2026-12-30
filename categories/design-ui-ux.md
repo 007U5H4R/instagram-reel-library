@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-83 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+84 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhaiPl_MjmQ](../reels/DhaiPl_MjmQ/)** — 2026 outfit recap: rotating Polaroid fan over aerial landscape (free template) · @ansyva · 2026-12-26
+  - Handwritten 2026 outfit recap: dated Polaroid photos fanned and rotating over an aerial coastline backdrop, one outfit per month; 3 reusable recap templates (year/trip/month) offered via link in bio.
+  - Tags: year-recap, outfit-recap, polaroid, template, photo-fan, handwritten-labels, link-in-bio, scrapbook, chronological
 - **[DhkBUknxsc1](../reels/DhkBUknxsc1/)** — 36 ways to fold a sheet: paper-folding specimen grid (comment FOLD) · @builtbyzeroth · 2026-12-29
   - 6x6 specimen grid of 36 numbered paper folds (crane to stairs, incl. Miura/hypar/accordion engineering folds) as orange-white 3D fold animations; interfaces do not have to be flat, 8 open-source projects gated behind comment FOLD.
   - Tags: paper-folding, origami, specimen-grid, creative-coding, ui-design, motion, miura-fold, accordion, fold-animation, comment-gate, open-source

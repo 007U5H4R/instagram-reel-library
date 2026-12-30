@@ -1,5 +1,5 @@
 {
-  "count": 270,
+  "count": 272,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5750,6 +5750,75 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhkBUknxsc1",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "numbered grid",
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@builtbyzeroth (Calvin Moses) shares a 6x6 specimen grid, \"36 Ways to Fold a Sheet\" (Paper Folding Specimen / Vol.",
+          "technologies": []
+        },
+        {
+          "alias": "numbered grid",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "inferred",
+          "context": "Static infographic frame for the whole Reel: title, specimen volume/credit line, 6x6 numbered grid with each cell animating its fold cycle, footer line \"Every cell: one sheet, folded a different way.\" Licensed music only, no presenter, no speech.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "DhkBUknxsc1",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "GtUjxhVbmro",

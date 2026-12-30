@@ -4280,10 +4280,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 7/33 sources demonstrated, 1 mentioned-only; 26 source clusters (capped per source cluster); independence: 33 reels / 26 creators / 33 content families / 26 source clusters (capped per source cluster; states {'likely-related': 14, 'not-detected-as-related': 19})",
+      "confidence_reason": "best evidence demonstrated; 7/34 sources demonstrated, 1 mentioned-only; 26 source clusters (capped per source cluster); independence: 34 reels / 26 creators / 34 content families / 26 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 19})",
       "evidence_quality": {
         "demonstrated": 7,
-        "inferred": 25,
+        "inferred": 26,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4320,25 +4320,26 @@
         "DhfXTfvhJf_",
         "Dhg-qB0MXNS",
         "DhhcQmERW7L",
+        "DhkBUknxsc1",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 33,
+        "unique_reels": 34,
         "unique_creators": 26,
         "unknown_creator_reels": 0,
-        "unique_content_families": 33,
+        "unique_content_families": 34,
         "source_clusters": 26,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.21,
-        "creator_concentration": 0.18,
+        "repeated_content_share": 0.24,
+        "creator_concentration": 0.21,
         "independence_states": {
-          "likely-related": 14,
+          "likely-related": 15,
           "not-detected-as-related": 19
         },
         "uncertainty_flags": [
-          "14 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "15 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 6 of 33 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 34 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5120,6 +5121,33 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "@builtbyzeroth shares a 6x6 specimen grid, \"36 Ways to Enter 2027\" (New Year Specimen Vol.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhkBUknxsc1",
+          "matched": [
+            "numbered grid",
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@builtbyzeroth (Calvin Moses) shares a 6x6 specimen grid, \"36 Ways to Fold a Sheet\" (Paper Folding Specimen / Vol.",
+              "technologies": []
+            },
+            {
+              "alias": "numbered grid",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "inferred",
+              "context": "Static infographic frame for the whole Reel: title, specimen volume/credit line, 6x6 numbered grid with each cell animating its fold cycle, footer line \"Every cell: one sheet, folded a different way.\" Licensed music only, no presenter, no speech.",
               "technologies": []
             }
           ]
@@ -5998,10 +6026,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 6/76 sources demonstrated, 25 mentioned-only; 61 source clusters (capped per source cluster); independence: 76 reels / 61 creators / 76 content families / 61 source clusters (capped per source cluster; states {'likely-related': 28, 'not-detected-as-related': 47, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 6/77 sources demonstrated, 25 mentioned-only; 61 source clusters (capped per source cluster); independence: 77 reels / 61 creators / 77 content families / 61 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 47, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 6,
-        "inferred": 45,
+        "inferred": 46,
         "mentioned": 25,
         "unknown": 0
       },
@@ -6071,6 +6099,7 @@
         "Dhf06tMuef9",
         "Dhg-qB0MXNS",
         "DhhGTdOE-yP",
+        "DhkBUknxsc1",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "RsUVvO-knGo",
@@ -6084,24 +6113,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 76,
+        "unique_reels": 77,
         "unique_creators": 61,
         "unknown_creator_reels": 1,
-        "unique_content_families": 76,
+        "unique_content_families": 77,
         "source_clusters": 61,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.2,
-        "creator_concentration": 0.05,
+        "repeated_content_share": 0.21,
+        "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 28,
+          "likely-related": 29,
           "not-detected-as-related": 47,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "28 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "29 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 4 of 76 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 77 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7807,6 +7836,42 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- **Distribution is comment-gated:** prompt displayed on-slide *and* offered via comment \"PROMPT\" DM/download, with a follow CTA — the visible prompt builds trust, the gate builds the funnel (308 comments at extraction).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhkBUknxsc1",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
               "technologies": []
             }
           ]

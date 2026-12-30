@@ -2,8 +2,11 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-14 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+15 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhdVc_CgNvR](../reels/DhdVc_CgNvR/)** — 50 viral LinkedIn graphic formats you can steal: Wrapped to heatmap, swipe file (comment SWIPE) · @dibratto · 2026-12-27
+  - Rapid-fire numbered list of LinkedIn graphic formats (Spotify Wrapped, subway map, tier list, iceberg, periodic table, Sankey and more; 44 unique, six repeats) with pop-up examples; personal swipe file with copy-paste prompts offered for a reply to recreate formats in Claude or ChatGPT.
+  - Tags: linkedin, graphic-formats, swipe-file, b2b-marketing, content-templates, data-viz, claude, chatgpt, founder-content, specimen-list
 - **[DhNUfQFxLMq](../reels/DhNUfQFxLMq/)** — Meet Rishita: Building The Blu Edit While Mentally Rebranding Every Business · @theblu.edit · 2026-12-21
   - AI-avatar-style founder story for Ahmedabad agency The Blu Edit: Rishita's romantic view of marketing vs agency reality, five client personalities, and finally building her own presence.
   - Tags: agency-story, brand-strategy, founder-story, creative-agency, personal-brand, ai-avatar

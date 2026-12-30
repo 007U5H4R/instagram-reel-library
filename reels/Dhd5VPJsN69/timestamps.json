@@ -1,0 +1,86 @@
+{
+  "reel_id": "Dhd5VPJsN69",
+  "duration_seconds": 52,
+  "transcript_segments": [
+    {
+      "end": 6,
+      "speaker": "S1",
+      "start": 0,
+      "text": "Stop using gray silhouettes for users without a photo. Show their initials instead.",
+      "uncertain": false
+    },
+    {
+      "end": 16,
+      "speaker": "S1",
+      "start": 6,
+      "text": "No photo? Show two initials on a color picked from a hash of the name. So the same person keeps the same color everywhere in comments and chats all over your app.",
+      "uncertain": false
+    },
+    {
+      "end": 22,
+      "speaker": "S1",
+      "start": 16,
+      "text": "Circles for people. Rounded squares for teams. The shape tells you who is who at a glance.",
+      "uncertain": false
+    },
+    {
+      "end": 30,
+      "speaker": "S1",
+      "start": 22,
+      "text": "In a stack, overlap the faces by about thirty percent and give each one a two pixel ring. After four faces, stop and show plus N.",
+      "uncertain": false
+    },
+    {
+      "end": 37,
+      "speaker": "S1",
+      "start": 30,
+      "text": "The status dot is a quarter of the avatar's width. It sits bottom right and it gets the same two pixel ring.",
+      "uncertain": false
+    },
+    {
+      "end": 46,
+      "speaker": "S1",
+      "start": 37,
+      "text": "Use a fixed scale so nothing looks random. Twenty-four, thirty-two, forty-eight, sixty-four pixels. And set the initials at about forty percent.",
+      "uncertain": false
+    },
+    {
+      "end": 52,
+      "speaker": "S1",
+      "start": 46,
+      "text": "Five rules and every user is recognizable. Follow me and comment AVATAR and I'll send you the prompt that makes Claude build all five into your app.",
+      "uncertain": false
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "observation": "Split screen: presenter with microphone in lower half; upper half shows design slides for an app called 'Wrenmoor' illustrating each rule as it is spoken.",
+      "timestamp": "throughout (approx.)"
+    },
+    {
+      "observation": "Grey silhouette replaced by initials 'NB' (Noa Brandt) on a coloured disc; slide notes colour = hash(name) from 8 fixed colours, same person same colour in comment, task and inbox contexts.",
+      "timestamp": "rule 1 (approx.)"
+    },
+    {
+      "observation": "Circle avatars for people beside rounded-square avatars for teams; shape encodes entity type.",
+      "timestamp": "rule 2 (approx.)"
+    },
+    {
+      "observation": "Avatar stack overlapped about 30% with 2px rings, capped at four faces then a '+N' disc.",
+      "timestamp": "rule 3 (approx.)"
+    },
+    {
+      "observation": "Green status dot at bottom right, 25% of avatar width, with the same 2px ring.",
+      "timestamp": "rule 4 (approx.)"
+    },
+    {
+      "observation": "Four fixed sizes 24/32/48/64px with initials set at 40% of the disc.",
+      "timestamp": "rule 5 (approx.)"
+    },
+    {
+      "observation": "Summary slide 'Five rules, every user recognizable' and follow/reply-'AVATAR' call to action.",
+      "timestamp": "close (approx.)"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "reel_id": "Dhd5VPJsN69",
+  "source_url": "https://www.instagram.com/reel/Dhd5VPJsN69/",
+  "title": "Stop grey silhouettes: five avatar rules (hashed initials, shape, stack, status dot, fixed sizes) (comment AVATAR)",
+  "category": "design-ui-ux",
+  "summary": "Five-rule avatar system: initials on hash(name) colour from 8 fixed colours, circles for people and rounded squares for teams, 30% stack overlap with 2px ring and +N after four, 25% status dot, fixed 24/32/48/64px sizes with initials at 40%; implementing Claude prompt offered for a reply.",
+  "tags": [
+    "avatar",
+    "ui-design",
+    "design-system",
+    "initials",
+    "hashed-color",
+    "presence",
+    "status-dot",
+    "avatar-stack",
+    "claude-code",
+    "component-spec"
+  ],
+  "notes": "",
+  "creator_username": "leohartman.ai",
+  "caption": "Caption (summarised, not verbatim): grey silhouettes make every app look unfinished; follow the creator and reply 'AVATAR' and he will send the prompt that builds all five rules into your app. Hashtags cover UI design, Claude Code and web design. Creator bio: ex-motion designer working on Gen AI video, effects and creative pipelines (contact details omitted).",
+  "published_at": "2026-12-27 13:30:34 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 52,
+  "audio_info": "Original audio (creator speaking to camera); stored transcript present without timing, segment times approximate.",
+  "metrics": {
+    "comments": 11,
+    "likes": 252,
+    "play_count": 18054
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; segment times approximate, distributed across 52s)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-30T11:34:35+00:00",
+  "provenance": {
+    "attribution": "posted by @leohartman.ai (Leo Hartman, verified); demo app named 'Wrenmoor' on screen, relationship to creator unstated",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction; creator contact details from bio deliberately omitted",
+    "duration": "52s from original-audio duration as returned",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2026-12-30; stored transcript and on-screen text returned",
+    "format": "Instagram Reel, talking-head presenter with split-screen design slides",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative and on-screen text",
+    "prompt": "the Claude prompt implementing the five rules is offered in exchange for a reply reading 'AVATAR'; no prompt text was returned by the connector and none is reconstructed here — the five rules themselves are fully stated on screen and in speech",
+    "transcript": "stored transcript present, no timing; seven segments with approximate times"
+  },
+  "schema_version": 1
+}

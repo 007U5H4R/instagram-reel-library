@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-152 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+153 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -68,8 +68,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (86)
+## Design, UI & UX (`design-ui-ux`) (87)
 
+- [Stop grey silhouettes: five avatar rules (hashed initials, shape, stack, status dot, fixed sizes) (comment AVATAR)](https://www.instagram.com/reel/Dhd5VPJsN69/) — @leohartman.ai · [Package](reels/Dhd5VPJsN69/)
 - [14 effects hiding in one New York edit: low shutter to match cut, numbered breakdown](https://www.instagram.com/reel/Dhg8-5JRfm2/) — @daniielkoh · [Package](reels/Dhg8-5JRfm2/)
 - [Polaroid recap templates: Deck, Wheel and Video layouts for trips, months and outfits (bio link)](https://www.instagram.com/p/DhdCs7LjBxc/) — @ansyva · [Package](reels/DhdCs7LjBxc/)
 - [2026 outfit recap: rotating Polaroid fan over aerial landscape (free template)](https://www.instagram.com/reel/DhaiPl_MjmQ/) — @ansyva · [Package](reels/DhaiPl_MjmQ/)

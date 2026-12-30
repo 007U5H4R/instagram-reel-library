@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-86 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+87 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhd5VPJsN69](../reels/Dhd5VPJsN69/)** — Stop grey silhouettes: five avatar rules (hashed initials, shape, stack, status dot, fixed sizes) (comment AVATAR) · @leohartman.ai · 2026-12-27
+  - Five-rule avatar system: initials on hash(name) colour from 8 fixed colours, circles for people and rounded squares for teams, 30% stack overlap with 2px ring and +N after four, 25% status dot, fixed 24/32/48/64px sizes with initials at 40%; implementing Claude prompt offered for a reply.
+  - Tags: avatar, ui-design, design-system, initials, hashed-color, presence, status-dot, avatar-stack, claude-code, component-spec
 - **[Dhg8-5JRfm2](../reels/Dhg8-5JRfm2/)** — 14 effects hiding in one New York edit: low shutter to match cut, numbered breakdown · @daniielkoh · 2026-12-28
   - Presenter dissects a New York montage into 14 named editing effects (low shutter, red block transition, kinetic title, duotone, match cut and more) unified by a red graphic system; instructions offered for a reply naming a favourite number.
   - Tags: video-editing, effects-breakdown, new-york, montage, kinetic-type, duotone, match-cut, transitions, red-accent, specimen-list

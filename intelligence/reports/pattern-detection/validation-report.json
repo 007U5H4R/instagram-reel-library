@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 160,
-  "processed": 160,
+  "indexed_reels": 161,
+  "processed": 161,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -38,8 +38,8 @@
     "3Bqda-M-9mc",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 282,
-  "pending_review_extractions": 100,
+  "raw_extractions": 284,
+  "pending_review_extractions": 101,
   "saturated_formula_reels": [
     "DhkBUknxsc1",
     "Dhg-qB0MXNS",
@@ -87,8 +87,6 @@
     "TECH-AG-006 low confidence 40",
     "TECH-AI-010 mentioned-only evidence",
     "TECH-AI-010 low confidence 40",
-    "TECH-UX-013 mentioned-only evidence",
-    "TECH-UX-013 low confidence 40",
     "PATTERN-3D-001 Layered Realism Stack: dominant share 1.0",
     "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.88",
     "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.88",
@@ -116,7 +114,6 @@
     "technique-no-evidence: Bloom & Post-Processing Grade",
     "technique-no-evidence: Caustics & Fresnel Effects",
     "technique-no-evidence: Pull-to-Refresh Microinteraction",
-    "technique-mentioned-only: Drag-and-Drop Planning",
     "technique-no-evidence: Visual Product Builder With Live Price",
     "technique-no-evidence: Mascot-Led Onboarding",
     "technique-no-evidence: Reference-Driven Design Generation",
@@ -140,7 +137,7 @@
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 100 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 101 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

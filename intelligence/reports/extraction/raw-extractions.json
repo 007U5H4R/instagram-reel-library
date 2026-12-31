@@ -1,5 +1,5 @@
 {
-  "count": 282,
+  "count": 284,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6054,6 +6054,48 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhlMz7ohGBd",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "Part 2 / How I create my AI agents; Good morning.; Organization; Choose its face; Its name and its job — Name: Leo, Business Developer; Its team, and how it works; and that's it, he's in; but he's new; he knows nothing; so he reads the Brain; it's all our notes in one place; and ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhlMz7ohGBd",
+      "technique_id": "TECH-UX-013",
+      "technique_name": "Drag-and-Drop Planning",
+      "matched_aliases": [
+        "drag-and-drop"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "drag-and-drop",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "An Organization view manages the whole team by drag-and-drop, with companies, teams and connections; each agent gets tools (Gmail, Google Calendar, CRM named), skills (finding companies, writing emails) and even a computer.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "GtUjxhVbmro",

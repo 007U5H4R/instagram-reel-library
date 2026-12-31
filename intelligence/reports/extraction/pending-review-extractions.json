@@ -1,5 +1,5 @@
 {
-  "count": 100,
+  "count": 101,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1337,6 +1337,28 @@
           "section": "metadata",
           "evidence_type": "mentioned",
           "context": "ai-assistant app-design ui-design product-design onboarding permissions motion-design 3d-character booking-flow proactive-reminders",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhlMz7ohGBd",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "skills"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "skills",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "An Organization view manages the whole team by drag-and-drop, with companies, teams and connections; each agent gets tools (Gmail, Google Calendar, CRM named), skills (finding companies, writing emails) and even a computer.",
           "technologies": []
         }
       ],

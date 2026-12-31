@@ -1,5 +1,5 @@
 {
-  "count": 103,
+  "count": 107,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -219,6 +219,50 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Df5EhGLBHL5",
+      "technique_id": "TECH-UX-013",
+      "technique_name": "Drag-and-Drop Planning",
+      "matched_aliases": [
+        "drag-and-drop"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "drag-and-drop",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "@pixelift.studio presents one dashboard, Fluxboard, as a motion showcase claiming 15 animations in HTML, CSS and JS, organised into five labelled scenes: skeleton loading resolving into live KPI data, animated charts (weekly throughput line, task-status donut), a drag-and-drop Ka",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Df5EhGLBHL5",
+      "technique_id": "TECH-UX-021",
+      "technique_name": "Dashboard Data Visualisation Patterns",
+      "matched_aliases": [
+        "kpi"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "kpi",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "@pixelift.studio presents one dashboard, Fluxboard, as a motion showcase claiming 15 animations in HTML, CSS and JS, organised into five labelled scenes: skeleton loading resolving into live KPI data, animated charts (weekly throughput line, task-status donut), a drag-and-drop Ka",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },
@@ -904,6 +948,28 @@
       "status": "pending-review"
     },
     {
+      "reel_id": "DhW13jvixe8",
+      "technique_id": "TECH-UX-021",
+      "technique_name": "Dashboard Data Visualisation Patterns",
+      "matched_aliases": [
+        "dashboard design"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "dashboard design",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "@alokknightofficial, an agency account, walks through an AI Automation Dashboard design concept in dark mode with orange accents, set to instrumental music.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
       "reel_id": "DhXg4LbQBCe",
       "technique_id": "TECH-ANIM-001",
       "technique_name": "Code-Rendered Animation (No Video Model)",
@@ -948,6 +1014,28 @@
       "technologies": [
         "figma"
       ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhXmjpEADmv",
+      "technique_id": "TECH-AG-006",
+      "technique_name": "Guardrails & Safety Limits for Agents",
+      "matched_aliases": [
+        "safety"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "safety",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- No tool, code, data source or prompt is returned; production method is unstated, and legibility at real dashboard sizes, axis labelling and colour-blind safety of the rolling accent are unaddressed.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

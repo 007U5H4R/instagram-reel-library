@@ -1,5 +1,5 @@
 {
-  "count": 286,
+  "count": 291,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -699,6 +699,48 @@
       ],
       "technologies": [],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "Df5EhGLBHL5",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "It ends by asking which animation was the favourite and offering the code for commenting CODE.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Df5EhGLBHL5",
+      "technique_id": "TECH-UX-003",
+      "technique_name": "Animated Loading States",
+      "matched_aliases": [
+        "loading state"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "loading state",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Patterns demonstrated: skeleton loading states, animated line and donut charts, HTML drag and drop between Kanban columns, a keyboard-first command palette with actions and an invite flow, and theme switching.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DfC09EUBJwJ",
@@ -4130,6 +4172,78 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "['Receipt print\\nAnimation', \"Payment Successful\\nYou're all set—now let the receipt roll!\", 'Print receipt', 'Printing...', 'WEBLIX STUDIO\\nORDER #0482 - PAID\\n$18.50\\n22 DEC 2024 | 10:42 AM\\n1X Iced Spanish Latte $5.50\\n1X Matcha Oat Cortado $6.00\\n2X Almond Croissant $7.00\\nSu",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhXmjpEADmv",
+      "technique_id": "TECH-3D-005",
+      "technique_name": "Soft Shadows",
+      "matched_aliases": [
+        "soft shadow",
+        "soft shadows"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "soft shadow",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Neumorphic styling: soft shadows on white tiles, one saturated accent at a time, minimal labels.",
+          "technologies": []
+        },
+        {
+          "alias": "soft shadows",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Neumorphic styling: soft shadows on white tiles, one saturated accent at a time, minimal labels.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "DhXmjpEADmv",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@uiximran presents twelve chart types — Bars, Line, Rings, Donut, Heatmap, Gauge, Bubbles, Candles, Radar, Bar race, Stream and Scatter — as a 4x3 specimen grid of soft white neumorphic tiles.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhXmjpEADmv",
+      "technique_id": "TECH-UX-018",
+      "technique_name": "Accent Discipline (60-30-10)",
+      "matched_aliases": [
+        "one accent"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "one accent",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Each chart animates with changing values while one accent colour rolls across the whole grid through orange, blue and green, then the sequence collapses back into blank shapes so it loops seamlessly.",
           "technologies": []
         }
       ],

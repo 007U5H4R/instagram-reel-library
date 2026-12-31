@@ -534,32 +534,35 @@
       "technologies": [],
       "complexity": "low",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 63,
-      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
+      "evidence_type": "demonstrated",
+      "confidence": 83,
+      "confidence_reason": "best evidence demonstrated; 1/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 0,
+        "demonstrated": 1,
         "inferred": 2,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
+        "DhXmjpEADmv",
         "DhbFapateJF",
         "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 0.33,
         "independence_states": {
+          "likely-related": 1,
           "not-detected-as-related": 2
         },
         "uncertainty_flags": [
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -569,6 +572,33 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "DhXmjpEADmv",
+          "matched": [
+            "soft shadow",
+            "soft shadows"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "soft shadow",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Neumorphic styling: soft shadows on white tiles, one saturated accent at a time, minimal labels.",
+              "technologies": []
+            },
+            {
+              "alias": "soft shadows",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Neumorphic styling: soft shadows on white tiles, one saturated accent at a time, minimal labels.",
+              "technologies": []
+            }
+          ]
+        },
         {
           "reel_id": "DhbFapateJF",
           "matched": [
@@ -4149,7 +4179,7 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 5})",
+      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 4,
@@ -4174,11 +4204,11 @@
         "repeated_content_share": 0.0,
         "creator_concentration": 0.17,
         "independence_states": {
-          "likely-related": 1,
-          "not-detected-as-related": 5
+          "likely-related": 2,
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -4372,10 +4402,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 7/34 sources demonstrated, 1 mentioned-only; 26 source clusters (capped per source cluster); independence: 34 reels / 26 creators / 34 content families / 26 source clusters (capped per source cluster; states {'likely-related': 15, 'not-detected-as-related': 19})",
+      "confidence_reason": "best evidence demonstrated; 7/35 sources demonstrated, 1 mentioned-only; 26 source clusters (capped per source cluster); independence: 35 reels / 26 creators / 35 content families / 26 source clusters (capped per source cluster; states {'likely-related': 17, 'not-detected-as-related': 18})",
       "evidence_quality": {
         "demonstrated": 7,
-        "inferred": 26,
+        "inferred": 27,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4398,6 +4428,7 @@
         "DhQU2FijVt1",
         "DhR-3qwxFGy",
         "DhUj0QZx38l",
+        "DhXmjpEADmv",
         "DhXnZ0qgwlm",
         "DhYsjx5P5zY",
         "DhZwbMQxax0",
@@ -4416,22 +4447,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 34,
+        "unique_reels": 35,
         "unique_creators": 26,
         "unknown_creator_reels": 0,
-        "unique_content_families": 34,
+        "unique_content_families": 35,
         "source_clusters": 26,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.24,
-        "creator_concentration": 0.21,
+        "repeated_content_share": 0.26,
+        "creator_concentration": 0.2,
         "independence_states": {
-          "likely-related": 15,
-          "not-detected-as-related": 19
+          "likely-related": 17,
+          "not-detected-as-related": 18
         },
         "uncertainty_flags": [
-          "15 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "17 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 34 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 35 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4908,6 +4939,24 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhXmjpEADmv",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@uiximran presents twelve chart types — Bars, Line, Rings, Donut, Heatmap, Gauge, Bubbles, Candles, Radar, Bar race, Stream and Scatter — as a 4x3 specimen grid of soft white neumorphic tiles.",
               "technologies": []
             }
           ]
@@ -6119,11 +6168,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 10/85 sources demonstrated, 29 mentioned-only; 69 source clusters (capped per source cluster); independence: 85 reels / 69 creators / 85 content families / 69 source clusters (capped per source cluster; states {'likely-related': 30, 'not-detected-as-related': 54, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 10/86 sources demonstrated, 30 mentioned-only; 70 source clusters (capped per source cluster); independence: 86 reels / 70 creators / 86 content families / 70 source clusters (capped per source cluster; states {'likely-related': 31, 'not-detected-as-related': 54, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 10,
         "inferred": 46,
-        "mentioned": 29,
+        "mentioned": 30,
         "unknown": 0
       },
       "source_reels": [
@@ -6131,6 +6180,7 @@
         "4IYe3bZytgs",
         "De1g24PjT0-",
         "Df3BsGshhwq",
+        "Df5EhGLBHL5",
         "DfFGLzcon-T",
         "DfLKZF7usQe",
         "DfYJGHxKsL2",
@@ -6214,24 +6264,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 85,
-        "unique_creators": 69,
+        "unique_reels": 86,
+        "unique_creators": 70,
         "unknown_creator_reels": 1,
-        "unique_content_families": 85,
-        "source_clusters": 69,
+        "unique_content_families": 86,
+        "source_clusters": 70,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.19,
         "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 30,
+          "likely-related": 31,
           "not-detected-as-related": 54,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "30 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "31 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 85 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 86 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6330,6 +6380,24 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "- Call to action: caption asks which viewers will try first; keyword comment for prompts/resources.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Df5EhGLBHL5",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "It ends by asking which animation was the favourite and offering the code for commenting CODE.",
               "technologies": []
             }
           ]
@@ -9499,36 +9567,37 @@
       "technologies": [],
       "complexity": "low",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
+      "evidence_type": "demonstrated",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 0,
+        "demonstrated": 1,
         "inferred": 4,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "8JsFi_ZOvio",
+        "Df5EhGLBHL5",
         "DhR-3qwxFGy",
         "DhcFn48gVcJ",
         "OpiCVDQjotc"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
-          "likely-related": 2,
+          "likely-related": 3,
           "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -9557,6 +9626,24 @@
               "section": "metadata",
               "evidence_type": "inferred",
               "context": "An 82s rapid-fire list of 31 app-speed fixes - skeleton screens, WebP/AVIF, dedupe/debounce/paginate APIs, CDN, queues, N+1, compression, Redis, indexes, streaming, virtualisation, pooling, monitoring - gated toolkit via Instagram comment..",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Df5EhGLBHL5",
+          "matched": [
+            "loading state"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "loading state",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Patterns demonstrated: skeleton loading states, animated line and donut charts, HTML drag and drop between Kanban columns, a keyboard-first command palette with actions and an invite flow, and theme switching.",
               "technologies": []
             }
           ]
@@ -11112,30 +11199,33 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 62,
-      "confidence_reason": "best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
+      "confidence": 63,
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 1,
+        "inferred": 2,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
+        "DhXmjpEADmv",
         "mImbbszCjCI"
       ],
       "independence": {
-        "unique_reels": 1,
-        "unique_creators": 1,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 1,
-        "source_clusters": 1,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 1.0,
+        "creator_concentration": 0.5,
         "independence_states": {
+          "likely-related": 1,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -11146,6 +11236,24 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "DhXmjpEADmv",
+          "matched": [
+            "one accent"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "one accent",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Each chart animates with changing values while one accent colour rolls across the whole grid through orange, blue and green, then the sequence collapses back into blank shapes so it loops seamlessly.",
+              "technologies": []
+            }
+          ]
+        },
         {
           "reel_id": "mImbbszCjCI",
           "matched": [

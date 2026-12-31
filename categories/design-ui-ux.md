@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-91 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+92 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dg0ibimkkPI](../reels/Dg0ibimkkPI/)** — 7 Claude motion prompts Part 3: fast kinetic type showreels (reply MOTION) · @thinkingods · 2026-12-11
+  - Seven Claude motion specimens curated in a 10-slide carousel — kinetic type, square type loop, Japanese brand promo, agency and portfolio showreels, graphic showreel, Remotion beat-sync — with the showreel-framing trick stated and prompt texts delivered by direct message.
+  - Tags: motion-design, kinetic-typography, claude, prompts, showreel, remotion, carousel, type-in-motion, creative-coding, brand-film
 - **[DhbsqUKh6FR](../reels/DhbsqUKh6FR/)** — 10 Claude effects in one talking-head reel: blur-in title to stacked words (reply CLAUDE) · @edita.visuals · 2026-12-26
   - Ten named editing effects demonstrated over one seated talking-head take — blur-in title, text behind subject, arc captions, video card, color bars, halftone beam, face slices, ring draw, icon tiles, stacked words — with a full guide offered for replying CLAUDE and prompts inside a paid club; Claude-production claims unverified.
   - Tags: video-editing, talking-head, kinetic-typography, captions, claude, effects, short-form-video

@@ -1,0 +1,45 @@
+{
+  "reel_id": "Dg0ibimkkPI",
+  "source_url": "https://www.instagram.com/p/Dg0ibimkkPI/",
+  "title": "7 Claude motion prompts Part 3: fast kinetic type showreels (reply MOTION)",
+  "category": "design-ui-ux",
+  "summary": "Seven Claude motion specimens curated in a 10-slide carousel — kinetic type, square type loop, Japanese brand promo, agency and portfolio showreels, graphic showreel, Remotion beat-sync — with the showreel-framing trick stated and prompt texts delivered by direct message.",
+  "tags": [
+    "motion-design",
+    "kinetic-typography",
+    "claude",
+    "prompts",
+    "showreel",
+    "remotion",
+    "carousel",
+    "type-in-motion",
+    "creative-coding",
+    "brand-film"
+  ],
+  "notes": "",
+  "creator_username": "thinkingods",
+  "caption": "Caption (summarised, not verbatim): Part 3 of a motion-prompt series, focused on fast type. Seven clips are listed — kinetic type reel, square type loop, Japanese brand promo, agency showreel, portfolio motion reel, graphic showreel, and a music-synced Remotion reel — each said to come from Claude via a single prompt, most one line long. The stated trick is asking for a showreel rather than a video, letting Claude choose type, pacing and transitions. Replying with the stated word is said to deliver all seven prompts, their videos, creator credits and a larger library; Parts 1 and 2 are also linked. Prompts and videos are credited to their creators on each slide and curated from prompt-motion.com.",
+  "published_at": "2026-12-11 12:00:40 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "10-slide video carousel with background music ('Vice City' by Neon Dust, as returned); stored transcript null, on_screen_text empty. No speech or dialogue evidenced in the accessible record.",
+  "metrics": {
+    "comments": 213,
+    "likes": 110
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding parent narrative, summarised)",
+  "transcription_provider": "none (stored transcript null; music only, no speech evidenced)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-31T09:23:39+00:00",
+  "provenance": {
+    "attribution": "posted by @thinkingods (Thinking Gods, AI workflows; not verified), co-authored by @kunal_chaudhary.fig (Kunal Chaudhary); underlying prompts/videos credited to their creators on each slide per caption, curated from prompt-motion.com",
+    "caption": "summarised, not stored verbatim; likes/comments point-in-time at extraction; no contact details stored",
+    "duration": "10-slide video carousel, no single duration returned; background music credited in audio_info",
+    "extraction": "instagram-cli post --url (public, visibility_verified, carousel, 10 video children) + media-understanding parent narrative 2026-12-31; whole carousel captured despite img_index=10; slide order follows caption list plus intro/mid/outro calls to action from stored narrative, whose slide numbering is approximate",
+    "format": "Instagram carousel post, 10 video slides: intro, seven motion specimens, mid and closing calls to action",
+    "frames": "none — no authorised media bytes; visual observations from stored parent narrative",
+    "prompts": "exact prompt texts were not returned by the connector and are offered via direct message; only specimen labels, recorded on-screen words and the summarised showreel-framing trick are recorded, nothing reconstructed",
+    "transcript": "stored transcript null; music only — transcript.md states no speech plainly"
+  },
+  "schema_version": 1
+}

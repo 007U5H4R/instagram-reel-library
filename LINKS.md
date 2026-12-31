@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-159 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+160 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -68,8 +68,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (91)
+## Design, UI & UX (`design-ui-ux`) (92)
 
+- [7 Claude motion prompts Part 3: fast kinetic type showreels (reply MOTION)](https://www.instagram.com/p/Dg0ibimkkPI/) — @thinkingods · [Package](reels/Dg0ibimkkPI/)
 - [10 Claude effects in one talking-head reel: blur-in title to stacked words (reply CLAUDE)](https://www.instagram.com/reel/DhbsqUKh6FR/) — @edita.visuals · [Package](reels/DhbsqUKh6FR/)
 - [Meet Bolo: AI assistant app walkthrough — onboarding, table booking, stash, proactive reminder](https://www.instagram.com/reel/Dhk75wLqhhq/) — @achraf.elkaami · [Package](reels/Dhk75wLqhhq/)
 - [10 Claude effects in one storytelling reel: teal silhouette to whip blur (reply CLAUDE)](https://www.instagram.com/reel/Dhk7I4UB6D5/) — @edita.visuals · [Package](reels/Dhk7I4UB6D5/)

@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-155 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+156 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -68,8 +68,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (88)
+## Design, UI & UX (`design-ui-ux`) (89)
 
+- [10 Claude effects in one storytelling reel: teal silhouette to whip blur (reply CLAUDE)](https://www.instagram.com/reel/Dhk7I4UB6D5/) — @edita.visuals · [Package](reels/Dhk7I4UB6D5/)
 - [10 After Effects effects in one snowboard edit: CC Ball Action to Trapcode Particular (reply with a number)](https://www.instagram.com/reel/DhjIW3_olfu/) — @noa.vegaart · [Package](reels/DhjIW3_olfu/)
 - [Stop grey silhouettes: five avatar rules (hashed initials, shape, stack, status dot, fixed sizes) (comment AVATAR)](https://www.instagram.com/reel/Dhd5VPJsN69/) — @leohartman.ai · [Package](reels/Dhd5VPJsN69/)
 - [14 effects hiding in one New York edit: low shutter to match cut, numbered breakdown](https://www.instagram.com/reel/Dhg8-5JRfm2/) — @daniielkoh · [Package](reels/Dhg8-5JRfm2/)

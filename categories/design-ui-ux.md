@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-88 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+89 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhk7I4UB6D5](../reels/Dhk7I4UB6D5/)** — 10 Claude effects in one storytelling reel: teal silhouette to whip blur (reply CLAUDE) · @edita.visuals · 2026-12-30
+  - Creator demonstrates ten named text-and-subject effects (Teal Silhouette, Comic Bubble, Negative Flash, Tracking Box, Comic Panels, Newspaper, Marker Circle, Sign Behind Her, Neon Script, Whip Blur) inside one storytelling lesson on the three beats, hook first; full guide offered for replying CLAUDE, prompts inside paid edita club.
+  - Tags: claude, video-editing, effects-breakdown, storytelling, hook, text-effects, motion-design, numbered-list, script-school
 - **[DhjIW3_olfu](../reels/DhjIW3_olfu/)** — 10 After Effects effects in one snowboard edit: CC Ball Action to Trapcode Particular (reply with a number) · @noa.vegaart · 2026-12-29
   - Presenter names ten After Effects effects counted in a black-and-white snowboarding flow edit (CC Ball Action, Pixel Sorter, S_Hotspots, Mosaic, Stretch Wipe, S_Shake, Dust Overlay, Minimax, One Framers, Trapcode Particular) as a 12-slot list fills in; a breakdown of one effect offered for a follow plus a reply naming its number.
   - Tags: after-effects, vfx, video-editing, effects-breakdown, snowboard-edit, plugins, trapcode, sapphire, motion-design, numbered-list

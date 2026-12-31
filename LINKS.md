@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-165 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+166 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (96)
+## Design, UI & UX (`design-ui-ux`) (97)
 
+- [15 UI animations in one dashboard: skeleton to theme switch in five scenes (comment CODE)](https://www.instagram.com/reel/Df5EhGLBHL5/) — @pixelift.studio · [Package](reels/Df5EhGLBHL5/)
 - [Floe cash-flow dashboard: Sankey money flow, accounts and waiting approvals](https://www.instagram.com/reel/DhPYfEYRDBQ/) — @mohammad_ali_121211 · [Package](reels/DhPYfEYRDBQ/)
 - [Dashboard looks expensive because of spacing: 248 sidebar, 32 rows, 16-in/12-between cards](https://www.instagram.com/reel/DhiI4NLO-N7/) — @tamimalarafat · [Package](reels/DhiI4NLO-N7/)
 - [Order button that ships: truck drives across the pill to Order Placed (reply UI)](https://www.instagram.com/reel/Dhk4JkkoACs/) — @weblix_jo · [Package](reels/Dhk4JkkoACs/)

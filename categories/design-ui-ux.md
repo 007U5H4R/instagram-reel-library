@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-96 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+97 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Df5EhGLBHL5](../reels/Df5EhGLBHL5/)** — 15 UI animations in one dashboard: skeleton to theme switch in five scenes (comment CODE) · @pixelift.studio · 2026-11-18
+  - Five-scene motion showcase of one dashboard claiming 15 animations: skeleton to live data, animated charts, drag-and-drop board, command palette invites, theme switch; code behind a comment word, not inspected.
+  - Tags: ui-animation, dashboard-design, micro-interactions, command-palette, drag-and-drop, skeleton-loading, theme-switch, claude
 - **[DhPYfEYRDBQ](../reels/DhPYfEYRDBQ/)** — Floe cash-flow dashboard: Sankey money flow, accounts and waiting approvals · @mohammad_ali_121211 · 2026-12-21
   - Music-only walkthrough of a cash-flow dashboard: headline balances, Sankey where-the-money-went flow with judgement tooltips, four accounts with sparklines, and a waiting-for-you approval queue with undo.
   - Tags: fintech, dashboard-design, cash-flow, sankey, saas-design, approvals, product-design

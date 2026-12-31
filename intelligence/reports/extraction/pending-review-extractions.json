@@ -1,5 +1,5 @@
 {
-  "count": 101,
+  "count": 102,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1359,6 +1359,28 @@
           "section": "A",
           "evidence_type": "inferred",
           "context": "An Organization view manages the whole team by drag-and-drop, with companies, teams and connections; each agent gets tools (Gmail, Google Calendar, CRM named), skills (finding companies, writing emails) and even a computer.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhmcrS2toI2",
+      "technique_id": "TECH-UX-007",
+      "technique_name": "Themed Toggle Switches",
+      "matched_aliases": [
+        "toggles"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "toggles",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "- **00:00** — Fictional hotel app (Kohra House) on a phone screen; pull-cord lamp toggles light/dark mode (Tactile UI).",
           "technologies": []
         }
       ],

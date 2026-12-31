@@ -6119,9 +6119,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 8/83 sources demonstrated, 29 mentioned-only; 67 source clusters (capped per source cluster); independence: 83 reels / 67 creators / 83 content families / 67 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 53, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 10/85 sources demonstrated, 29 mentioned-only; 69 source clusters (capped per source cluster); independence: 85 reels / 69 creators / 85 content families / 69 source clusters (capped per source cluster; states {'likely-related': 30, 'not-detected-as-related': 54, 'unknown-independence': 1})",
       "evidence_quality": {
-        "demonstrated": 8,
+        "demonstrated": 10,
         "inferred": 46,
         "mentioned": 29,
         "unknown": 0
@@ -6196,9 +6196,11 @@
         "Dhg8-5JRfm2",
         "DhhGTdOE-yP",
         "DhjIW3_olfu",
+        "Dhk4JkkoACs",
         "DhkBUknxsc1",
         "DhkGh0yP6PF",
         "DhlMz7ohGBd",
+        "DhmcrS2toI2",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "RsUVvO-knGo",
@@ -6212,24 +6214,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 83,
-        "unique_creators": 67,
+        "unique_reels": 85,
+        "unique_creators": 69,
         "unknown_creator_reels": 1,
-        "unique_content_families": 83,
-        "source_clusters": 67,
+        "unique_content_families": 85,
+        "source_clusters": 69,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.19,
         "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 29,
-          "not-detected-as-related": 53,
+          "likely-related": 30,
+          "not-detected-as-related": 54,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "29 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "30 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 83 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 85 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8018,6 +8020,24 @@
           ]
         },
         {
+          "reel_id": "Dhk4JkkoACs",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- No code was returned or inspected; the download sits behind the comment word, and its licence is unstated.",
+              "technologies": []
+            }
+          ]
+        },
+        {
           "reel_id": "DhkBUknxsc1",
           "matched": [
             "__comment_gate__",
@@ -8085,6 +8105,24 @@
               "section": "visual",
               "evidence_type": "demonstrated",
               "context": "Part 2 / How I create my AI agents; Good morning.; Organization; Choose its face; Its name and its job — Name: Leo, Business Developer; Its team, and how it works; and that's it, he's in; but he's new; he knows nothing; so he reads the Brain; it's all our notes in one place; and ",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhmcrS2toI2",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "8 free UI libraries that feel real — What is each one best for?; Room 12, Evening, Ira; This lamp is just code; Best for Light and dark mode — Tactile UI, tactileui.dev; Best for Passes and ID cards — odiaui, odiaui.xyz; Best for Knobs and dials — Echo UI, echo-ui.com; Best for M",
               "technologies": []
             }
           ]
@@ -10855,7 +10893,7 @@
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
       "confidence": 89,
-      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
+      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 2,
         "inferred": 0,
@@ -10876,9 +10914,11 @@
         "repeated_content_share": 0.0,
         "creator_concentration": 0.5,
         "independence_states": {
-          "not-detected-as-related": 2
+          "likely-related": 1,
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },

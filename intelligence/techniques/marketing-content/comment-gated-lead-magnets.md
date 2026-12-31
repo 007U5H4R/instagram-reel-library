@@ -6,11 +6,11 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - **Mechanism:** trigger: post publish → output: comments + lead capture
 - **Technologies (evidence-passage level only):** blender, chatgpt, claude, ffmpeg, framer motion, react, whisper
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 8, 'inferred': 46, 'mentioned': 29, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 8/83 sources demonstrated, 29 mentioned-only; 67 source clusters (capped per source cluster); independence: 83 reels / 67 creators / 83 content families / 67 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 53, 'unknown-independence': 1}))
+- **Evidence:** demonstrated {'demonstrated': 10, 'inferred': 46, 'mentioned': 29, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 10/85 sources demonstrated, 29 mentioned-only; 69 source clusters (capped per source cluster); independence: 85 reels / 69 creators / 85 content families / 69 source clusters (capped per source cluster; states {'likely-related': 30, 'not-detected-as-related': 54, 'unknown-independence': 1}))
 - **Status:** discovered
 - **Aliases:** comment-gated, lead magnet, commenting, comment ', comment ", __comment_gate__
 
-## Source reels (83)
+## Source reels (85)
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
@@ -81,9 +81,11 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - [Dhg8-5JRfm2](../../../reels/Dhg8-5JRfm2/analysis.md)
 - [DhhGTdOE-yP](../../../reels/DhhGTdOE-yP/analysis.md)
 - [DhjIW3_olfu](../../../reels/DhjIW3_olfu/analysis.md)
+- [Dhk4JkkoACs](../../../reels/Dhk4JkkoACs/analysis.md)
 - [DhkBUknxsc1](../../../reels/DhkBUknxsc1/analysis.md)
 - [DhkGh0yP6PF](../../../reels/DhkGh0yP6PF/analysis.md)
 - [DhlMz7ohGBd](../../../reels/DhlMz7ohGBd/analysis.md)
+- [DhmcrS2toI2](../../../reels/DhmcrS2toI2/analysis.md)
 - [GtUjxhVbmro](../../../reels/GtUjxhVbmro/analysis.md)
 - [Meun2jweYZo](../../../reels/Meun2jweYZo/analysis.md)
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)

@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-167 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+168 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (98)
+## Design, UI & UX (`design-ui-ux`) (99)
 
+- [Alokknight AI Automation Dashboard concept: work that runs itself, six screens](https://www.instagram.com/reel/DhW13jvixe8/) — @alokknightofficial · [Package](reels/DhW13jvixe8/)
 - [Data That Moves: 12 animated charts in one soft neumorphic loop](https://www.instagram.com/reel/DhXmjpEADmv/) — @uiximran · [Package](reels/DhXmjpEADmv/)
 - [15 UI animations in one dashboard: skeleton to theme switch in five scenes (comment CODE)](https://www.instagram.com/reel/Df5EhGLBHL5/) — @pixelift.studio · [Package](reels/Df5EhGLBHL5/)
 - [Floe cash-flow dashboard: Sankey money flow, accounts and waiting approvals](https://www.instagram.com/reel/DhPYfEYRDBQ/) — @mohammad_ali_121211 · [Package](reels/DhPYfEYRDBQ/)

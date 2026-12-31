@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-98 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+99 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhW13jvixe8](../reels/DhW13jvixe8/)** — Alokknight AI Automation Dashboard concept: work that runs itself, six screens · @alokknightofficial · 2026-12-24
+  - Agency design-concept walkthrough of an AI automation dashboard: home outcomes, projects, automations, leads, teams and billing, each with a five-word headline; sample data, capabilities unverified.
+  - Tags: dashboard-design, ai-automation, saas, agency, design-concept, dark-mode, product-design
 - **[DhXmjpEADmv](../reels/DhXmjpEADmv/)** — Data That Moves: 12 animated charts in one soft neumorphic loop · @uiximran · 2026-12-25
   - Twelve labelled chart types animating in a 4x3 neumorphic specimen grid while one accent colour rolls orange to blue to green, collapsing to blank for a seamless loop.
   - Tags: data-visualisation, charts, micro-interactions, neumorphism, dashboard-design, motion-design, specimen-grid

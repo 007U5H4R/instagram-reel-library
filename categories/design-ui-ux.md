@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-95 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+96 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhPYfEYRDBQ](../reels/DhPYfEYRDBQ/)** — Floe cash-flow dashboard: Sankey money flow, accounts and waiting approvals · @mohammad_ali_121211 · 2026-12-21
+  - Music-only walkthrough of a cash-flow dashboard: headline balances, Sankey where-the-money-went flow with judgement tooltips, four accounts with sparklines, and a waiting-for-you approval queue with undo.
+  - Tags: fintech, dashboard-design, cash-flow, sankey, saas-design, approvals, product-design
 - **[DhiI4NLO-N7](../reels/DhiI4NLO-N7/)** — Dashboard looks expensive because of spacing: 248 sidebar, 32 rows, 16-in/12-between cards · @tamimalarafat · 2026-12-29
   - Dashboard spacing breakdown with exact numbers: 248px sidebar, 32px rows, cards 16px inside and 12px between, one job per colour, one bordered task; audit your gaps down to six numbers.
   - Tags: dashboard-design, spacing-system, design-tokens, ui-design, layout-grid, semantic-colour, ux-design

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-89 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+90 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhk75wLqhhq](../reels/Dhk75wLqhhq/)** — Meet Bolo: AI assistant app walkthrough — onboarding, table booking, stash, proactive reminder · @achraf.elkaami · 2026-12-30
+  - Music-only walkthrough of Bolo, an AI assistant app concept: warm onboarding with per-source permission reasons, a table-for-six booking with visible reasoning steps and consent before calling, a 142-item memory stash with forget/copy, and a proactive leave-for-the-dentist reminder; shipped-product status unstated.
+  - Tags: ai-assistant, app-design, ui-design, product-design, onboarding, permissions, motion-design, 3d-character, booking-flow, proactive-reminders
 - **[Dhk7I4UB6D5](../reels/Dhk7I4UB6D5/)** — 10 Claude effects in one storytelling reel: teal silhouette to whip blur (reply CLAUDE) · @edita.visuals · 2026-12-30
   - Creator demonstrates ten named text-and-subject effects (Teal Silhouette, Comic Bubble, Negative Flash, Tracking Box, Comic Panels, Newspaper, Marker Circle, Sign Behind Her, Neon Script, Whip Blur) inside one storytelling lesson on the three beats, hook first; full guide offered for replying CLAUDE, prompts inside paid edita club.
   - Tags: claude, video-editing, effects-breakdown, storytelling, hook, text-effects, motion-design, numbered-list, script-school

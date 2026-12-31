@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-170 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+171 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (101)
+## Design, UI & UX (`design-ui-ux`) (102)
 
+- [594 tickets, 594 dots: one dot per seat regrouping into seats, days and sources](https://www.instagram.com/p/DhUdN18E3x0/) — @edi.snrd · [Package](reels/DhUdN18E3x0/)
 - [Funnel that shows where visitors drop off: particle flow, Lost view, biggest loss in orange](https://www.instagram.com/reel/DhWAyBNJSfa/) — @zellapui · [Package](reels/DhWAyBNJSfa/)
 - [LifePilot 2027 planner: watch the day ring fill 78 to 100 percent, $4.99 once](https://www.instagram.com/reel/DhfSAczuZdp/) — @atlas_studio2 · [Package](reels/DhfSAczuZdp/)
 - [Alokknight AI Automation Dashboard concept: work that runs itself, six screens](https://www.instagram.com/reel/DhW13jvixe8/) — @alokknightofficial · [Package](reels/DhW13jvixe8/)

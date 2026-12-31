@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-101 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+102 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhUdN18E3x0](../reels/DhUdN18E3x0/)** — 594 tickets, 594 dots: one dot per seat regrouping into seats, days and sources · @edi.snrd · 2026-12-23
+  - Nine-slide carousel concept: 594 tickets drawn as 594 dots, one per seat, regrouping by headline phrase into seat map, busiest day and crowd sources; fictional brand, AI-assisted imagery.
+  - Tags: data-visualisation, ticketing, dashboard-design, unit-dots, seat-map, figma, concept, carousel
 - **[DhWAyBNJSfa](../reels/DhWAyBNJSfa/)** — Funnel that shows where visitors drop off: particle flow, Lost view, biggest loss in orange · @zellapui · 2026-12-24
   - Conversion funnel dashboard with a narrowing particle stream, step counts and percentages, a Lost view highlighting the biggest drop-off step in orange, and 7/30-day range switching.
   - Tags: data-visualisation, funnel-analytics, ecommerce, dashboard-design, conversion, frontend, ui-components

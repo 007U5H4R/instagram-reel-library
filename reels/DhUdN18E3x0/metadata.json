@@ -1,0 +1,43 @@
+{
+  "reel_id": "DhUdN18E3x0",
+  "source_url": "https://www.instagram.com/p/DhUdN18E3x0/",
+  "title": "594 tickets, 594 dots: one dot per seat regrouping into seats, days and sources",
+  "category": "design-ui-ux",
+  "summary": "Nine-slide carousel concept: 594 tickets drawn as 594 dots, one per seat, regrouping by headline phrase into seat map, busiest day and crowd sources; fictional brand, AI-assisted imagery.",
+  "tags": [
+    "data-visualisation",
+    "ticketing",
+    "dashboard-design",
+    "unit-dots",
+    "seat-map",
+    "figma",
+    "concept",
+    "carousel"
+  ],
+  "notes": "",
+  "creator_username": "edi.snrd",
+  "caption": "Caption (summarised, not verbatim): 594 tickets, 594 dots, one dashboard; every dot is a real seat; click a phrase in the headline and the same dots regroup into the seat map, the busiest day, or where the crowd came from; swipe through every view, then rotate your phone for the last three; seats, days or sources — which view first; explicitly a concept with a fictional brand and AI-assisted illustration and photo.",
+  "published_at": "2026-12-23 21:30:48 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Music only ('Simple Joys' by Lowtone Music, as returned), no speech; stored transcript null.",
+  "metrics": {
+    "comments": 1,
+    "likes": 20
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "none — music only, no speech; stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-31T16:11:41+00:00",
+  "provenance": {
+    "attribution": "posted by @edi.snrd (Edi Sunardi; not verified)",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction; caption explicitly labels concept, fictional brand, AI-assisted illustration and photo",
+    "duration": "carousel post, not applicable",
+    "extraction": "instagram-cli post --url (public, visibility_verified, carousel, 9 children: 1 video + 8 images) + media-understanding 2026-12-31; child-slide understanding unavailable, on-screen text empty in returned record",
+    "format": "Instagram carousel post, 9 slides, dashboard concept showcase",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative, slide order approximate",
+    "product": "fictional brand and event per caption; all figures are concept data",
+    "transcript": "no speech; stored transcript null, transcript.md states this plainly"
+  },
+  "schema_version": 1
+}

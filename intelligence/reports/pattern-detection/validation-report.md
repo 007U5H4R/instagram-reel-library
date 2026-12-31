@@ -1,9 +1,9 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 155/155
+- Indexed/processed reels: 157/157
 - Incomplete source: 7 ['UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
-- Zero-technique reels: ['DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
-- Raw extractions: 279 (+98 pending-review below alias floor, not counted)
+- Zero-technique reels: ['Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
+- Raw extractions: 280 (+99 pending-review below alias floor, not counted)
 - Saturated-formula reels: 22
 - Techniques: 70 (63 with evidence)
 - Patterns: 12 {'emerging': 5, 'recurring': 7}; pending review: 15
@@ -29,7 +29,7 @@
 - PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.98
 - PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.97
-- reels with zero techniques: ['DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
+- reels with zero techniques: ['Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
 
 ## Human review items (42)
 
@@ -74,7 +74,7 @@
 - pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
-- alias-floor pending-review extractions: 98 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
+- alias-floor pending-review extractions: 99 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
 
 ## Passed checks
 

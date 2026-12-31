@@ -1,5 +1,5 @@
 {
-  "count": 98,
+  "count": 99,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1293,6 +1293,28 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- The ten named effects, in order: CC Ball Action, Pixel Sorter, S_Hotspots, Mosaic, Stretch Wipe, S_Shake, Dust Overlay, Minimax, One Framers, Trapcode Particular.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhk75wLqhhq",
+      "technique_id": "TECH-UX-023",
+      "technique_name": "Mascot-Led Onboarding",
+      "matched_aliases": [
+        "onboarding"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "onboarding",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "ai-assistant app-design ui-design product-design onboarding permissions motion-design 3d-character booking-flow proactive-reminders",
           "technologies": []
         }
       ],

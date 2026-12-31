@@ -8408,32 +8408,35 @@
         "trigger": "video start",
         "output": "retained attention"
       },
-      "technologies": [],
+      "technologies": [
+        "claude"
+      ],
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "inferred",
-      "confidence": 62,
-      "confidence_reason": "best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1})",
+      "confidence": 63,
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 1,
+        "inferred": 2,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
+        "Dhk7I4UB6D5",
         "OtbLL6OBNE4"
       ],
       "independence": {
-        "unique_reels": 1,
-        "unique_creators": 1,
+        "unique_reels": 2,
+        "unique_creators": 2,
         "unknown_creator_reels": 0,
-        "unique_content_families": 1,
-        "source_clusters": 1,
+        "unique_content_families": 2,
+        "source_clusters": 2,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 1.0,
+        "creator_concentration": 0.5,
         "independence_states": {
-          "not-detected-as-related": 1
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "independence not established for not-detected-as-related reels (no positive evidence)"
@@ -8447,6 +8450,28 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "Dhk7I4UB6D5",
+          "matched": [
+            "hook first"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "hook first",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "inferred",
+              "context": "Creator demonstrates ten named text-and-subject effects (Teal Silhouette, Comic Bubble, Negative Flash, Tracking Box, Comic Panels, Newspaper, Marker Circle, Sign Behind Her, Neon Script, Whip Blur) inside one storytelling lesson on the three beats, hook first; full guide offered",
+              "technologies": [
+                "claude"
+              ]
+            }
+          ]
+        },
         {
           "reel_id": "OtbLL6OBNE4",
           "matched": [

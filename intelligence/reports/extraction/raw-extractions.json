@@ -1,5 +1,5 @@
 {
-  "count": 279,
+  "count": 280,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5903,6 +5903,31 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dhk7I4UB6D5",
+      "technique_id": "TECH-MK-003",
+      "technique_name": "Hook-First Short-Form Structure",
+      "matched_aliases": [
+        "hook first"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "hook first",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "inferred",
+          "context": "Creator demonstrates ten named text-and-subject effects (Teal Silhouette, Comic Bubble, Negative Flash, Tracking Box, Comic Panels, Newspaper, Marker Circle, Sign Behind Her, Neon Script, Whip Blur) inside one storytelling lesson on the three beats, hook first; full guide offered",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DhkBUknxsc1",

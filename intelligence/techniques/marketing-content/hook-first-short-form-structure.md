@@ -4,12 +4,13 @@ Open with a sharp hook/problem, demonstrate named levers, close with CTA.
 
 - **Domain:** marketing-content
 - **Mechanism:** trigger: video start → output: retained attention
-- **Technologies (evidence-passage level only):** none evidenced
+- **Technologies (evidence-passage level only):** claude
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 1, 'mentioned': 0, 'unknown': 0} · **Confidence:** 62 (best evidence inferred; 0/1 sources demonstrated, 0 mentioned-only; 1 source clusters (capped per source cluster); independence: 1 reels / 1 creators / 1 content families / 1 source clusters (capped per source cluster; states {'not-detected-as-related': 1}))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2}))
 - **Status:** discovered
 - **Aliases:** hook-first, hook first, sharp hook, hook structure
 
-## Source reels (1)
+## Source reels (2)
 
+- [Dhk7I4UB6D5](../../../reels/Dhk7I4UB6D5/analysis.md)
 - [OtbLL6OBNE4](../../../reels/OtbLL6OBNE4/analysis.md)

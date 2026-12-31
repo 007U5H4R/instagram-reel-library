@@ -1,0 +1,43 @@
+{
+  "reel_id": "DhWAyBNJSfa",
+  "source_url": "https://www.instagram.com/reel/DhWAyBNJSfa/",
+  "title": "Funnel that shows where visitors drop off: particle flow, Lost view, biggest loss in orange",
+  "category": "design-ui-ux",
+  "summary": "Conversion funnel dashboard with a narrowing particle stream, step counts and percentages, a Lost view highlighting the biggest drop-off step in orange, and 7/30-day range switching.",
+  "tags": [
+    "data-visualisation",
+    "funnel-analytics",
+    "ecommerce",
+    "dashboard-design",
+    "conversion",
+    "frontend",
+    "ui-components"
+  ],
+  "notes": "",
+  "creator_username": "zellapui",
+  "caption": "Caption (summarised, not verbatim): where do people drop off before they buy; click and you see how many visits ended at each step, with the biggest loss in orange; follow for more.",
+  "published_at": "2026-12-24 12:00:06 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "No speech; stored transcript null; audio details not returned.",
+  "metrics": {
+    "comments": 0,
+    "likes": 13,
+    "plays": 2246
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "none — no speech; stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-31T15:46:04+00:00",
+  "provenance": {
+    "attribution": "posted by @zellapui (Zellap UI; verified)",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction",
+    "duration": "not returned",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2026-12-31",
+    "figures": "demo figures as shown; checkout step reads 1,353 in on-screen text and 1,153 in stored narrative, discrepancy preserved; arithmetic not audited",
+    "format": "Instagram Reel, screen-capture component demo, no speech",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative and on-screen text",
+    "transcript": "no speech; stored transcript null, transcript.md states this plainly"
+  },
+  "schema_version": 1
+}

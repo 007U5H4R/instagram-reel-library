@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-100 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+101 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhWAyBNJSfa](../reels/DhWAyBNJSfa/)** — Funnel that shows where visitors drop off: particle flow, Lost view, biggest loss in orange · @zellapui · 2026-12-24
+  - Conversion funnel dashboard with a narrowing particle stream, step counts and percentages, a Lost view highlighting the biggest drop-off step in orange, and 7/30-day range switching.
+  - Tags: data-visualisation, funnel-analytics, ecommerce, dashboard-design, conversion, frontend, ui-components
 - **[DhfSAczuZdp](../reels/DhfSAczuZdp/)** — LifePilot 2027 planner: watch the day ring fill 78 to 100 percent, $4.99 once · @atlas_studio2 · 2026-12-28
   - Promotional planner demo built around one mechanic: checking off tasks fills a daily progress ring from 78 to 100 percent; $4.99 once, no subscription claim unverified.
   - Tags: digital-planner, productivity, progress-ring, gamification, dashboard-design, one-time-pricing, goal-setting

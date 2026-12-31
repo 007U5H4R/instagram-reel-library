@@ -2,8 +2,11 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-15 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+16 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhkGh0yP6PF](../reels/DhkGh0yP6PF/)** — 12 visual hooks that stop scrolling: slide-in to break something (reply HOOK) · @ig.aryaman · 2026-12-29
+  - Twelve opening visual hooks named and demonstrated with inset examples — slide into frame, text behind person, quick zoom out, hand reveal, object-as-mic, camera pull back, stack montage, walk to camera, unexpected environment, laptop turn, timer countdown, break something — with more offered for replying HOOK; retention claims unverified.
+  - Tags: visual-hooks, content-strategy, instagram-growth, video-hooks, retention, short-form-video, creator-tips
 - **[DhdVc_CgNvR](../reels/DhdVc_CgNvR/)** — 50 viral LinkedIn graphic formats you can steal: Wrapped to heatmap, swipe file (comment SWIPE) · @dibratto · 2026-12-27
   - Rapid-fire numbered list of LinkedIn graphic formats (Spotify Wrapped, subway map, tier list, iceberg, periodic table, Sankey and more; 44 unique, six repeats) with pop-up examples; personal swipe file with copy-paste prompts offered for a reply to recreate formats in Claude or ChatGPT.
   - Tags: linkedin, graphic-formats, swipe-file, b2b-marketing, content-templates, data-viz, claude, chatgpt, founder-content, specimen-list

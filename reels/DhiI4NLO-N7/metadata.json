@@ -1,0 +1,43 @@
+{
+  "reel_id": "DhiI4NLO-N7",
+  "source_url": "https://www.instagram.com/reel/DhiI4NLO-N7/",
+  "title": "Dashboard looks expensive because of spacing: 248 sidebar, 32 rows, 16-in/12-between cards",
+  "category": "design-ui-ux",
+  "summary": "Dashboard spacing breakdown with exact numbers: 248px sidebar, 32px rows, cards 16px inside and 12px between, one job per colour, one bordered task; audit your gaps down to six numbers.",
+  "tags": [
+    "dashboard-design",
+    "spacing-system",
+    "design-tokens",
+    "ui-design",
+    "layout-grid",
+    "semantic-colour",
+    "ux-design"
+  ],
+  "notes": "",
+  "creator_username": "tamimalarafat",
+  "caption": "Caption (summarised, not verbatim): dashboards feel messy because every gap is a different number; the spacing behind this one is sidebar 248px wide with 32px menu rows, cards 16px inside and 12px between (inside bigger than outside so each card reads as one group), one job per colour (blue means answered everywhere), only one task with a coloured border, small parts on one scale (buttons 32px, badges 24, small icons 16). Exercise: write down every gap in your last design; if the list is longer than six numbers, cut it before touching colour. Inspired by a Reel from @jidan_designer; demo data; AI voice via ElevenLabs.",
+  "published_at": "2026-12-29 05:03:16 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "AI voiceover (ElevenLabs, per caption) over original audio (original-audio length 43.836s as returned; Reel duration itself not separately returned). Stored transcript present without timing.",
+  "metrics": {
+    "comments": 8,
+    "likes": 334,
+    "plays": 22038
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; segment times are 00:00 placeholders)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-31T13:48:24+00:00",
+  "provenance": {
+    "attribution": "posted by @tamimalarafat (Tamim Al Arafat; not verified); creator contact detail in bio omitted; inspired by @jidan_designer per caption",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction",
+    "duration": "not separately returned; original-audio length 43.836s noted in audio_info only",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2026-12-31",
+    "format": "Instagram Reel, narrated dashboard design breakdown with AI voiceover, demo data",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative and on-screen text",
+    "measurements": "pixel values as stated in narration, caption and stored narrative; not independently measured from frames",
+    "transcript": "stored transcript present without timing; segment times are 00:00 placeholders"
+  },
+  "schema_version": 1
+}

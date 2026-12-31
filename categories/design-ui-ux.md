@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-94 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+95 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhiI4NLO-N7](../reels/DhiI4NLO-N7/)** — Dashboard looks expensive because of spacing: 248 sidebar, 32 rows, 16-in/12-between cards · @tamimalarafat · 2026-12-29
+  - Dashboard spacing breakdown with exact numbers: 248px sidebar, 32px rows, cards 16px inside and 12px between, one job per colour, one bordered task; audit your gaps down to six numbers.
+  - Tags: dashboard-design, spacing-system, design-tokens, ui-design, layout-grid, semantic-colour, ux-design
 - **[Dhk4JkkoACs](../reels/Dhk4JkkoACs/)** — Order button that ships: truck drives across the pill to Order Placed (reply UI) · @weblix_jo · 2026-12-30
   - Looping order-button micro-interaction: click turns the pill into a road, a branded truck drives across, then green Order Placed; claimed pure HTML/CSS/SVG/JS with download behind a reply word, code not inspected.
   - Tags: micro-interactions, order-button, css-animation, svg, button-states, checkout, reply-word, web-design

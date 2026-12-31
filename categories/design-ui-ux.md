@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-90 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+91 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhbsqUKh6FR](../reels/DhbsqUKh6FR/)** — 10 Claude effects in one talking-head reel: blur-in title to stacked words (reply CLAUDE) · @edita.visuals · 2026-12-26
+  - Ten named editing effects demonstrated over one seated talking-head take — blur-in title, text behind subject, arc captions, video card, color bars, halftone beam, face slices, ring draw, icon tiles, stacked words — with a full guide offered for replying CLAUDE and prompts inside a paid club; Claude-production claims unverified.
+  - Tags: video-editing, talking-head, kinetic-typography, captions, claude, effects, short-form-video
 - **[Dhk75wLqhhq](../reels/Dhk75wLqhhq/)** — Meet Bolo: AI assistant app walkthrough — onboarding, table booking, stash, proactive reminder · @achraf.elkaami · 2026-12-30
   - Music-only walkthrough of Bolo, an AI assistant app concept: warm onboarding with per-source permission reasons, a table-for-six booking with visible reasoning steps and consent before calling, a 142-item memory stash with forget/copy, and a proactive leave-for-the-dentist reminder; shipped-product status unstated.
   - Tags: ai-assistant, app-design, ui-design, product-design, onboarding, permissions, motion-design, 3d-character, booking-flow, proactive-reminders

@@ -1,5 +1,5 @@
 {
-  "count": 99,
+  "count": 100,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1073,6 +1073,28 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "subsurface scattering, particles, volumetric light, motion blur, color grade.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhbsqUKh6FR",
+      "technique_id": "TECH-UX-011",
+      "technique_name": "Typographic Treatment Menus",
+      "matched_aliases": [
+        "halftone"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "halftone",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A 34-second talking-head Reel by @edita.visuals (Alija Alihodžić), companion to her earlier ten-effects storytelling Reel in this library, demonstrating ten named editing effects over a single seated take as a numbered list at the left of frame fills in: Blur-in Title, Text Behin",
           "technologies": []
         }
       ],

@@ -8434,7 +8434,7 @@
       "reusability": "high",
       "evidence_type": "inferred",
       "confidence": 63,
-      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'not-detected-as-related': 2})",
+      "confidence_reason": "best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 0,
         "inferred": 2,
@@ -8455,9 +8455,11 @@
         "repeated_content_share": 0.0,
         "creator_concentration": 0.5,
         "independence_states": {
-          "not-detected-as-related": 2
+          "likely-related": 1,
+          "not-detected-as-related": 1
         },
         "uncertainty_flags": [
+          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },

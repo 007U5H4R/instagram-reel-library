@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 163,
-  "processed": 163,
+  "indexed_reels": 164,
+  "processed": 164,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -12,6 +12,7 @@
     "vbNXhtxBNUc"
   ],
   "zero_technique_reels": [
+    "DhiI4NLO-N7",
     "DhbsqUKh6FR",
     "Dhk75wLqhhq",
     "DhdCs7LjBxc",
@@ -39,7 +40,7 @@
     "DgaprhGxfsr"
   ],
   "raw_extractions": 286,
-  "pending_review_extractions": 102,
+  "pending_review_extractions": 103,
   "saturated_formula_reels": [
     "DhkBUknxsc1",
     "Dhg-qB0MXNS",
@@ -94,7 +95,7 @@
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.98",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8",
     "PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.97",
-    "reels with zero techniques: ['DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']"
+    "reels with zero techniques: ['DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']"
   ],
   "human_review_items": [
     "TECH-3D-010 Bloom & Post-Processing Grade: needs-review",
@@ -137,7 +138,7 @@
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 102 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 103 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

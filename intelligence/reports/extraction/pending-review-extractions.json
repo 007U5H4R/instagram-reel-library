@@ -1,5 +1,5 @@
 {
-  "count": 102,
+  "count": 103,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1293,6 +1293,28 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "- **00:00** — Techniques evidenced in narrative: dropping digits, shattering, melting, confetti, curtain reveals, typewriter effects; transformations loop; no human subjects.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhiI4NLO-N7",
+      "technique_id": "TECH-UX-021",
+      "technique_name": "Dashboard Data Visualisation Patterns",
+      "matched_aliases": [
+        "dashboards"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "dashboards",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "The caption adds the diagnostic: messy dashboards use a different gap everywhere — 14 here, 18 there, 23 elsewhere — and the fix is to list every gap you used and cut the list to six numbers or fewer before touching colour.",
           "technologies": []
         }
       ],

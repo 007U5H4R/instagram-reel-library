@@ -1,0 +1,36 @@
+{
+  "reel_id": "Dhk04B5SjkH",
+  "duration_seconds": null,
+  "transcript_segments": [
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "भाई तुम बनाने तो कुछ ऐसा यूआई जाते हो लेकिन बन तुमसे ऐसा जाता है और फिर मेक इट मॉडर्न और मेक इट ब्यूटीफुल करते रहते हो तो चलो बताता हूं ऐसा यूआई एक्चुअल में कैसे बनता है सबसे पहले विजुअल हायरार्की सही करो फिर एट ग्रिड सिस्टम फॉलो करो जिससे स्पेसिंग एकदम क्लीन लगेगी ऐप में उसके बाद दस अलग-अलग फोंट साइज की जगह बस चार फोंट साइज पूरे ऐप में यूज करो फिर लेयर्ड ग्लास इफेक्ट लगाओ जिससे सारी डिटेल्स फ्लोट करती हुई दिखेंगी और लास्ट में ऐप के बैकग्राउंड में एम्बिएंट लाइट इंप्लीमेंट करो जो पूरे ऐप को एक प्रीमियम फील देगी अब ये पांच चीजें करके पूरे ऐप का यूआई चेंज हो गया है इन सबका एक सिंगल मास्टर प्रॉम्प्ट बनाया मैंने अगर वो चाहिए तो कमेंट कर दो यूआई और वो मैं सीधा तुम्हें डीएम कर दूंगा",
+      "uncertain": false
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Split screen: creator speaking to camera below, app UI mockups above. Per-segment timing not returned; timestamps are placeholders."
+    },
+    {
+      "timestamp": "00:00",
+      "observation": "Before UI: cluttered colourful finance app branded WalletPro, greeting and total balance $2,830.24; caption overlays contrast the clean premium UI asked for with what was got, and the repeated make-it-modern / make-it-beautiful requests."
+    },
+    {
+      "timestamp": "00:00",
+      "observation": "Five rules walked through in order with English caption lines: visual hierarchy puts the needed number first; 8-point grid gives elements room to breathe; type scale cuts 10 font sizes to 4; layered glass makes details float; ambient light gives the premium feel."
+    },
+    {
+      "timestamp": "00:00",
+      "observation": "Transformed dark-mode spending UI ($2,830.24 this month; Food & Dining $720.40, Shopping $540.20, Bills & Utilities $380.10, Travel $310.50) shown beside the original: same app, same data, five changes."
+    },
+    {
+      "timestamp": "00:00",
+      "observation": "Master-prompt card lists the five rule names with a Copy affordance; comment-UI instruction and a mock new-DM card close the Reel. Exact prompt wording not shown."
+    }
+  ]
+}

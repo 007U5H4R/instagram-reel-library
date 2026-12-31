@@ -1,0 +1,46 @@
+{
+  "reel_id": "Dhk04B5SjkH",
+  "source_url": "https://www.instagram.com/reel/Dhk04B5SjkH/",
+  "title": "Stop asking for modern and beautiful: five UI rules — hierarchy, 8-point grid, 4 font sizes, layered glass, ambient light (comment UI)",
+  "category": "design-ui-ux",
+  "summary": "Hindi split-screen demo: replace make-it-modern requests with five named UI rules — visual hierarchy, 8-point grid, 4-size type scale, layered glass, ambient light — shown as a same-data finance-app before/after, master prompt offered for commenting UI.",
+  "tags": [
+    "ui-design",
+    "visual-hierarchy",
+    "spacing-grid",
+    "type-scale",
+    "glassmorphism",
+    "ambient-light",
+    "vibe-coding",
+    "prompting",
+    "app-design",
+    "before-after"
+  ],
+  "notes": "",
+  "creator_username": "kartikeysinggh",
+  "caption": "Caption (summarised, not verbatim): comment UI and the master prompt will be DMed; stop typing make it modern / make it beautiful and ask for five things instead — visual hierarchy, 8-point grid, 4 font sizes not 10, layered glass, ambient light; save for your next app. Hashtags cover UI/app design, vibe coding, AI tools and Flutter.",
+  "published_at": "2026-12-30 06:07:00 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Hindi spoken narration over licensed instrumental music (Rasputin (Instrumental) — Boney M., as returned); track length is not the Reel duration.",
+  "metrics": {
+    "comments": 5869,
+    "likes": 4846,
+    "plays": 418787
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (Hindi, no timing returned; segment times are 00:00 placeholders)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-31T17:48:46+00:00",
+  "provenance": {
+    "attribution": "posted by @kartikeysinggh (Kartikey Singh; verified)",
+    "caption": "summarised, not stored verbatim; bio contact detail omitted; metrics point-in-time at extraction, comment count inflated by comment-UI mechanic",
+    "duration": "not returned; licensed track length not recorded as duration",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2026-12-31",
+    "format": "Instagram Reel, split-screen talking head with UI mockups, Hindi narration, English on-screen captions",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative and on-screen text, not independently frame-checked",
+    "prompt": "master prompt delivered by DM for commenting UI; only the five rule names returned, exact wording not reconstructed",
+    "transcript": "stored Hindi transcript without timing; segments grouped by sentence with 00:00 placeholder times, labelled approximate"
+  },
+  "schema_version": 1
+}

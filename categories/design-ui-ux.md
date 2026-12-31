@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-102 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+103 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhk04B5SjkH](../reels/Dhk04B5SjkH/)** — Stop asking for modern and beautiful: five UI rules — hierarchy, 8-point grid, 4 font sizes, layered glass, ambient light (comment UI) · @kartikeysinggh · 2026-12-30
+  - Hindi split-screen demo: replace make-it-modern requests with five named UI rules — visual hierarchy, 8-point grid, 4-size type scale, layered glass, ambient light — shown as a same-data finance-app before/after, master prompt offered for commenting UI.
+  - Tags: ui-design, visual-hierarchy, spacing-grid, type-scale, glassmorphism, ambient-light, vibe-coding, prompting, app-design, before-after
 - **[DhUdN18E3x0](../reels/DhUdN18E3x0/)** — 594 tickets, 594 dots: one dot per seat regrouping into seats, days and sources · @edi.snrd · 2026-12-23
   - Nine-slide carousel concept: 594 tickets drawn as 594 dots, one per seat, regrouping by headline phrase into seat map, busiest day and crowd sources; fictional brand, AI-assisted imagery.
   - Tags: data-visualisation, ticketing, dashboard-design, unit-dots, seat-map, figma, concept, carousel

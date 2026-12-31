@@ -1,5 +1,5 @@
 {
-  "count": 280,
+  "count": 281,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5992,6 +5992,27 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhkGh0yP6PF",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "transcript.md",
+          "section": "transcript",
+          "evidence_type": "mentioned",
+          "context": "Comment hook and I will share more such visual hooks with you.",
           "technologies": []
         }
       ],

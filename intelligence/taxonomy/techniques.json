@@ -6084,11 +6084,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 7/81 sources demonstrated, 28 mentioned-only; 65 source clusters (capped per source cluster); independence: 81 reels / 65 creators / 81 content families / 65 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 51, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 7/82 sources demonstrated, 29 mentioned-only; 66 source clusters (capped per source cluster); independence: 82 reels / 66 creators / 82 content families / 66 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 52, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 7,
         "inferred": 46,
-        "mentioned": 28,
+        "mentioned": 29,
         "unknown": 0
       },
       "source_reels": [
@@ -6162,6 +6162,7 @@
         "DhhGTdOE-yP",
         "DhjIW3_olfu",
         "DhkBUknxsc1",
+        "DhkGh0yP6PF",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "RsUVvO-knGo",
@@ -6175,24 +6176,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 81,
-        "unique_creators": 65,
+        "unique_reels": 82,
+        "unique_creators": 66,
         "unknown_creator_reels": 1,
-        "unique_content_families": 81,
-        "source_clusters": 65,
+        "unique_content_families": 82,
+        "source_clusters": 66,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.2,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 29,
-          "not-detected-as-related": 51,
+          "not-detected-as-related": 52,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "29 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 81 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 82 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8012,6 +8013,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Distribution is the standard comment-gated lead magnet: the grid is the specimen, the 8 open-source projects are the withheld payload.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhkGh0yP6PF",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "transcript.md",
+              "section": "transcript",
+              "evidence_type": "mentioned",
+              "context": "Comment hook and I will share more such visual hooks with you.",
               "technologies": []
             }
           ]

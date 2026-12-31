@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 154,
-  "processed": 154,
+  "indexed_reels": 155,
+  "processed": 155,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -36,8 +36,8 @@
     "3Bqda-M-9mc",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 277,
-  "pending_review_extractions": 97,
+  "raw_extractions": 279,
+  "pending_review_extractions": 98,
   "saturated_formula_reels": [
     "DhkBUknxsc1",
     "Dhg-qB0MXNS",
@@ -69,14 +69,14 @@
     "emerging": 5,
     "recurring": 7
   },
-  "pending_review_patterns": 14,
+  "pending_review_patterns": 15,
   "zero_core_published": 0,
   "candidates": 21,
   "candidates_by_state": {
-    "needs-review": 6,
-    "rejected": 15
+    "needs-review": 7,
+    "rejected": 14
   },
-  "rejected_candidates": 15,
+  "rejected_candidates": 14,
   "hard_failures": [],
   "warnings": [
     "TECH-AG-005 mentioned-only evidence",
@@ -132,12 +132,13 @@
     "pattern pending: Character as Guide & Companion — review-accepted in v2 but fails v2.1 core-evidence gate: fewer than two supporting techniques; zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged",
     "pattern pending: Preview Before Commitment — review-accepted in v2 but fails v2.1 core-evidence gate: zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged",
     "pattern pending: Procedural Texture & Geometry Generation + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Exploded Teardown View + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: GPU Particle Systems + Exploded Teardown View + Magnetic Cursor Interaction — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows + Voiceover-Synced Animation — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 97 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 98 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

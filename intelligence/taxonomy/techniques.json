@@ -942,11 +942,11 @@
       "technologies": [],
       "complexity": "medium",
       "reusability": "high",
-      "evidence_type": "inferred",
-      "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
+      "evidence_type": "demonstrated",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 0,
+        "demonstrated": 1,
         "inferred": 3,
         "mentioned": 0,
         "unknown": 0
@@ -954,20 +954,21 @@
       "source_reels": [
         "Dgq1SwyiTUR",
         "Dha4nHfovpc",
+        "DhjIW3_olfu",
         "iUY_UQDmDqA"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 1
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -1023,6 +1024,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "atmospheric scattering, volumetric clouds, GPU particles, and motion",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhjIW3_olfu",
+          "matched": [
+            "particle system"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "particle system",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Light/particle family: S_Hotspots (Sapphire glow spots), Trapcode Particular (particle system), Dust Overlay (grain/dust texture layer).",
               "technologies": []
             }
           ]
@@ -6065,11 +6084,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 7/80 sources demonstrated, 27 mentioned-only; 64 source clusters (capped per source cluster); independence: 80 reels / 64 creators / 80 content families / 64 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 50, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 7/81 sources demonstrated, 28 mentioned-only; 65 source clusters (capped per source cluster); independence: 81 reels / 65 creators / 81 content families / 65 source clusters (capped per source cluster; states {'likely-related': 29, 'not-detected-as-related': 51, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 7,
         "inferred": 46,
-        "mentioned": 27,
+        "mentioned": 28,
         "unknown": 0
       },
       "source_reels": [
@@ -6141,6 +6160,7 @@
         "Dhg-qB0MXNS",
         "Dhg8-5JRfm2",
         "DhhGTdOE-yP",
+        "DhjIW3_olfu",
         "DhkBUknxsc1",
         "GtUjxhVbmro",
         "Meun2jweYZo",
@@ -6155,24 +6175,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 80,
-        "unique_creators": 64,
+        "unique_reels": 81,
+        "unique_creators": 65,
         "unknown_creator_reels": 1,
-        "unique_content_families": 80,
-        "source_clusters": 64,
+        "unique_content_families": 81,
+        "source_clusters": 65,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.2,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 29,
-          "not-detected-as-related": 50,
+          "not-detected-as-related": 51,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "29 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 80 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 81 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7938,6 +7958,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- **Distribution is comment-gated:** prompt displayed on-slide *and* offered via comment \"PROMPT\" DM/download, with a follow CTA — the visible prompt builds trust, the gate builds the funnel (308 comments at extraction).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhjIW3_olfu",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "transcript.md",
+              "section": "transcript",
+              "evidence_type": "mentioned",
+              "context": "Follow me and comment your favorite number, and I'll send you a breakdown of that effect.",
               "technologies": []
             }
           ]

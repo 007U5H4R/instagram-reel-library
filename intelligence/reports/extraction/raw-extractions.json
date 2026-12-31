@@ -1,5 +1,5 @@
 {
-  "count": 277,
+  "count": 279,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5861,6 +5861,48 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhjIW3_olfu",
+      "technique_id": "TECH-3D-009",
+      "technique_name": "GPU Particle Systems",
+      "matched_aliases": [
+        "particle system"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "particle system",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Light/particle family: S_Hotspots (Sapphire glow spots), Trapcode Particular (particle system), Dust Overlay (grain/dust texture layer).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhjIW3_olfu",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "transcript.md",
+          "section": "transcript",
+          "evidence_type": "mentioned",
+          "context": "Follow me and comment your favorite number, and I'll send you a breakdown of that effect.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "DhkBUknxsc1",

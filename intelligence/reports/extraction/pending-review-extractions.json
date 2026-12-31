@@ -1,5 +1,5 @@
 {
-  "count": 97,
+  "count": 98,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1271,6 +1271,28 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "- **00:00** — Techniques evidenced in narrative: dropping digits, shattering, melting, confetti, curtain reveals, typewriter effects; transformations loop; no human subjects.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhjIW3_olfu",
+      "technique_id": "TECH-OT-001",
+      "technique_name": "Gesture & Edge Controls",
+      "matched_aliases": [
+        "shake"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "shake",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The ten named effects, in order: CC Ball Action, Pixel Sorter, S_Hotspots, Mosaic, Stretch Wipe, S_Shake, Dust Overlay, Minimax, One Framers, Trapcode Particular.",
           "technologies": []
         }
       ],

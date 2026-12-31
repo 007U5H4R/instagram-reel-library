@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-161 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+163 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,10 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (92)
+## Design, UI & UX (`design-ui-ux`) (94)
 
+- [Order button that ships: truck drives across the pill to Order Placed (reply UI)](https://www.instagram.com/reel/Dhk4JkkoACs/) — @weblix_jo · [Package](reels/Dhk4JkkoACs/)
+- [8 free UI libraries that feel real: pull-cord dark mode to printed receipt (reply TOUCH)](https://www.instagram.com/reel/DhmcrS2toI2/) — @om_ux.design · [Package](reels/DhmcrS2toI2/)
 - [7 Claude motion prompts Part 3: fast kinetic type showreels (reply MOTION)](https://www.instagram.com/p/Dg0ibimkkPI/) — @thinkingods · [Package](reels/Dg0ibimkkPI/)
 - [10 Claude effects in one talking-head reel: blur-in title to stacked words (reply CLAUDE)](https://www.instagram.com/reel/DhbsqUKh6FR/) — @edita.visuals · [Package](reels/DhbsqUKh6FR/)
 - [Meet Bolo: AI assistant app walkthrough — onboarding, table booking, stash, proactive reminder](https://www.instagram.com/reel/Dhk75wLqhhq/) — @achraf.elkaami · [Package](reels/Dhk75wLqhhq/)

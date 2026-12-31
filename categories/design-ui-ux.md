@@ -2,8 +2,14 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-92 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+94 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhk4JkkoACs](../reels/Dhk4JkkoACs/)** — Order button that ships: truck drives across the pill to Order Placed (reply UI) · @weblix_jo · 2026-12-30
+  - Looping order-button micro-interaction: click turns the pill into a road, a branded truck drives across, then green Order Placed; claimed pure HTML/CSS/SVG/JS with download behind a reply word, code not inspected.
+  - Tags: micro-interactions, order-button, css-animation, svg, button-states, checkout, reply-word, web-design
+- **[DhmcrS2toI2](../reels/DhmcrS2toI2/)** — 8 free UI libraries that feel real: pull-cord dark mode to printed receipt (reply TOUCH) · @om_ux.design · 2026-12-30
+  - Eight free UI libraries demoed inside a fictional hotel app, each with a best-for job: pull-cord dark mode, swinging ID card, dial, unfolding map, paper-plane send, flippable album, opening wallet, printed receipt; caption caveats on paid kit, account gate and missing licence preserved.
+  - Tags: ui-libraries, micro-interactions, tactile-ui, dark-mode, component-libraries, hotel-app, reply-word, web-design
 - **[Dg0ibimkkPI](../reels/Dg0ibimkkPI/)** — 7 Claude motion prompts Part 3: fast kinetic type showreels (reply MOTION) · @thinkingods · 2026-12-11
   - Seven Claude motion specimens curated in a 10-slide carousel — kinetic type, square type loop, Japanese brand promo, agency and portfolio showreels, graphic showreel, Remotion beat-sync — with the showreel-framing trick stated and prompt texts delivered by direct message.
   - Tags: motion-design, kinetic-typography, claude, prompts, showreel, remotion, carousel, type-in-motion, creative-coding, brand-film

@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-97 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+98 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhXmjpEADmv](../reels/DhXmjpEADmv/)** — Data That Moves: 12 animated charts in one soft neumorphic loop · @uiximran · 2026-12-25
+  - Twelve labelled chart types animating in a 4x3 neumorphic specimen grid while one accent colour rolls orange to blue to green, collapsing to blank for a seamless loop.
+  - Tags: data-visualisation, charts, micro-interactions, neumorphism, dashboard-design, motion-design, specimen-grid
 - **[Df5EhGLBHL5](../reels/Df5EhGLBHL5/)** — 15 UI animations in one dashboard: skeleton to theme switch in five scenes (comment CODE) · @pixelift.studio · 2026-11-18
   - Five-scene motion showcase of one dashboard claiming 15 animations: skeleton to live data, animated charts, drag-and-drop board, command palette invites, theme switch; code behind a comment word, not inspected.
   - Tags: ui-animation, dashboard-design, micro-interactions, command-palette, drag-and-drop, skeleton-loading, theme-switch, claude

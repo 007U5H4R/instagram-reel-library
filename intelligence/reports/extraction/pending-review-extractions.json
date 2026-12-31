@@ -1,5 +1,5 @@
 {
-  "count": 107,
+  "count": 109,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1425,6 +1425,50 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- The ten named effects, in order: CC Ball Action, Pixel Sorter, S_Hotspots, Mosaic, Stretch Wipe, S_Shake, Dust Overlay, Minimax, One Framers, Trapcode Particular.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhk04B5SjkH",
+      "technique_id": "TECH-MK-006",
+      "technique_name": "Faceless Documentary/Explainer Pipelines",
+      "matched_aliases": [
+        "master prompt"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "master prompt",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Five changes.\") and offers one master prompt containing all five steps to viewers who comment \"UI\" for a DM.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhk04B5SjkH",
+      "technique_id": "TECH-UX-012",
+      "technique_name": "Glassmorphism Navigation",
+      "matched_aliases": [
+        "glassmorphism"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "glassmorphism",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "inferred",
+          "context": "ui-design visual-hierarchy spacing-grid type-scale glassmorphism ambient-light vibe-coding prompting app-design before-after",
           "technologies": []
         }
       ],

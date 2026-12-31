@@ -1,5 +1,5 @@
 {
-  "count": 281,
+  "count": 282,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1244,6 +1244,42 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dg0ibimkkPI",
+      "technique_id": "TECH-ANIM-001",
+      "technique_name": "Code-Rendered Animation (No Video Model)",
+      "matched_aliases": [
+        "code animation",
+        "code-drawn"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "code animation",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Two render paths are implied: browser/code animation for most specimens and Remotion for the beat-synced pixel-grid reel.",
+          "technologies": [
+            "remotion"
+          ]
+        },
+        {
+          "alias": "code-drawn",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The theme is fast type: a kinetic type reel, a square type loop, a Japanese brand promo, an agency showreel, a portfolio motion reel, a code-drawn graphic showreel, and a music-synced Remotion reel.",
+          "technologies": [
+            "remotion"
+          ]
+        }
+      ],
+      "technologies": [
+        "remotion"
+      ],
+      "alias_floor": "two independent alias hits"
     },
     {
       "reel_id": "Dg1V4wevdvG",

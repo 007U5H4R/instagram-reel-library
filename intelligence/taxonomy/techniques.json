@@ -4142,20 +4142,22 @@
       "technologies": [
         "canvas",
         "claude",
-        "claude code"
+        "claude code",
+        "remotion"
       ],
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/5 sources demonstrated, 1 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 4})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 5})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 3,
+        "inferred": 4,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
+        "Dg0ibimkkPI",
         "DgGaMp_DCp4",
         "DhDRcVjN9AM",
         "DhR-3qwxFGy",
@@ -4163,17 +4165,17 @@
         "DhcFn48gVcJ"
       ],
       "independence": {
-        "unique_reels": 5,
-        "unique_creators": 5,
+        "unique_reels": 6,
+        "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 5,
-        "source_clusters": 5,
+        "unique_content_families": 6,
+        "source_clusters": 6,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.2,
+        "creator_concentration": 0.17,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 4
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -4190,6 +4192,39 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "Dg0ibimkkPI",
+          "matched": [
+            "code animation",
+            "code-drawn"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "remotion"
+          ],
+          "provenance": [
+            {
+              "alias": "code animation",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Two render paths are implied: browser/code animation for most specimens and Remotion for the beat-synced pixel-grid reel.",
+              "technologies": [
+                "remotion"
+              ]
+            },
+            {
+              "alias": "code-drawn",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The theme is fast type: a kinetic type reel, a square type loop, a Japanese brand promo, an agency showreel, a portfolio motion reel, a code-drawn graphic showreel, and a music-synced Remotion reel.",
+              "technologies": [
+                "remotion"
+              ]
+            }
+          ]
+        },
         {
           "reel_id": "DgGaMp_DCp4",
           "matched": [

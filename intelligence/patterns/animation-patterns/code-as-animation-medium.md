@@ -2,9 +2,9 @@
 
 Animation is written as deterministic code and rendered, replacing video-model generation.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 55 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 9 reels / 9 creators / 9 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.56
-- **Discovery:** existing-pattern-matching: 3 techniques, 9 reels / 9 creators / 9 source clusters, 1 core reels, dominant share 0.56.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 56 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 10 reels / 10 creators / 10 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.6
+- **Discovery:** existing-pattern-matching: 3 techniques, 10 reels / 10 creators / 10 source clusters, 1 core reels, dominant share 0.6.
 
 ## Proof — shared mechanism
 
@@ -28,6 +28,7 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: g9xo
 ## Source reels
 
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
+- [Dg0ibimkkPI](../../../reels/Dg0ibimkkPI/analysis.md)
 - [DgGaMp_DCp4](../../../reels/DgGaMp_DCp4/analysis.md)
 - [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)
 - [DhR-3qwxFGy](../../../reels/DhR-3qwxFGy/analysis.md)

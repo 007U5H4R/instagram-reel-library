@@ -2,8 +2,11 @@
 
 Agents, MCP, multi-agent systems, automation workflows, agent tooling.
 
-11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+12 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhlMz7ohGBd](../reels/DhlMz7ohGBd/)** — How I create my AI agents, Part 2: Leo, the Brain, Organization, Health, morning brief (reply LINK) · @w_cr_bm · 2026-12-30
+  - Screen-recorded demo of an AI-agent app: create Leo (face, name, job, team), shared Brain knowledge base, drag-and-drop Organization view, per-agent tools/skills/computer, minute-level Health monitoring, and a done/blocked/needs-me morning brief; waitlist via reply word, capabilities unverified.
+  - Tags: ai-agents, agent-platform, shared-memory, organization-graph, tools-and-skills, health-monitoring, morning-brief, waitlist, build-in-public, product-demo
 - **[DhVayFsq9ly](../reels/DhVayFsq9ly/)** — Anthropic 'Unhobbling' Skill Audits Your Claude Code Harness — Claim Check · @hamza.sghir.ai · 2026-12-24
   - hamza.sghir.ai claims Anthropic released a free official claude-api skill (prompt-audit/harness-audit) that scans CLAUDE.md/skills/hooks and auto-removes bloated prompts, redundant tool checks and outdated ritual rules, citing large cost/bloat percentages and 25.8K bookmarks.
   - Tags: claude-code, anthropic, agent-harness, prompt-audit, skills, claude-md, anti-patterns, cost-optimisation

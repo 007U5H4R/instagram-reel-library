@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-160 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+161 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -38,8 +38,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 - [31 Performance Fixes for a Slow Vibe-Coded App, Framed as One Claude Prompt](https://www.youtube.com/watch?v=8JsFi_ZOvio) — @BreakingBreach · [Package](reels/8JsFi_ZOvio/)
 - [9 Claude animation styles, all code, no video model](https://www.instagram.com/reel/DhXnZ0qgwlm/) — @karam.mahaan · [Package](reels/DhXnZ0qgwlm/)
 
-## AI Agents & Automation (`ai-agents`) (11)
+## AI Agents & Automation (`ai-agents`) (12)
 
+- [How I create my AI agents, Part 2: Leo, the Brain, Organization, Health, morning brief (reply LINK)](https://www.instagram.com/reel/DhlMz7ohGBd/) — @w_cr_bm · [Package](reels/DhlMz7ohGBd/)
 - [Anthropic 'Unhobbling' Skill Audits Your Claude Code Harness — Claim Check](https://www.instagram.com/reel/DhVayFsq9ly/) — @hamza.sghir.ai · [Package](reels/DhVayFsq9ly/)
 - [Someone Built Claude Code, but for Hacking](https://www.youtube.com/watch?v=qzQT1K8Z0yM) — @betterstack · [Package](reels/qzQT1K8Z0yM/)
 - [Claude Hired ChatGPT as Its Employee! (AI Agent Experiment)](https://www.youtube.com/watch?v=vIJBKMYRRxM) — @ca_nandini19 · [Package](reels/vIJBKMYRRxM/)

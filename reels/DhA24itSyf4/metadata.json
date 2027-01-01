@@ -1,0 +1,44 @@
+{
+  "reel_id": "DhA24itSyf4",
+  "source_url": "https://www.instagram.com/reel/DhA24itSyf4/",
+  "title": "15 free GitHub repos for making videos with Claude Code",
+  "category": "ai-coding",
+  "summary": "Static infographic listing 15 GitHub tools and skills for Claude Code video workflows: download, transcribe, FFmpeg editing, shorts, Three.js, motion graphics and code-rendered video.",
+  "tags": [
+    "claude-code",
+    "github-repos",
+    "video-tools",
+    "agent-skills",
+    "ffmpeg",
+    "remotion",
+    "motion-graphics",
+    "specimen-grid"
+  ],
+  "notes": "",
+  "creator_username": "qa_map",
+  "caption": "Caption (summarised, not verbatim): 15 free GitHub repos to create videos with Claude Code, spanning downloading, subtitles, 3D animation, motion graphics and automated editing; save the list; follow @qa_map. The caption names the same 15 tools shown on screen. Hashtags: ClaudeCode, AIVideo, GitHub, VideoEditing, QAMap.",
+  "published_at": "2026-12-16 06:50:40 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 12,
+  "audio_info": "Original audio by @qa_map, 12.0s as returned; no spoken dialogue and no stored transcript — content is a static infographic.",
+  "metrics": {
+    "comments": 134,
+    "likes": 1313,
+    "plays": 167060
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "none — no speech, no stored transcript returned",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-01T16:21:25+00:00",
+  "provenance": {
+    "attribution": "posted by @qa_map (QA_Map, QA engineer/tech creator, not verified, 22,541 followers at extraction)",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction",
+    "duration": "12.0s from original-audio length as returned",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video, no children) + media-understanding 2027-01-01; 15 tool names/descriptions from returned on-screen text and stored narrative",
+    "format": "Instagram Reel, single static infographic / numbered tool-list specimen grid, no demonstration",
+    "frames": "none — no authorised media bytes committed",
+    "jev": "Jev leaned ai-coding, confidence 0.82 <0.85 threshold; Muse categorised ai-coding per criteria v2.1 (fallback, agrees with Jev lean)",
+    "transcript": "no stored transcript returned and narrative states no spoken dialogue; treated as no-speech, content in visual_analysis.md"
+  },
+  "schema_version": 1
+}

@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-18 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+19 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhA24itSyf4](../reels/DhA24itSyf4/)** — 15 free GitHub repos for making videos with Claude Code · @qa_map · 2026-12-16
+  - Static infographic listing 15 GitHub tools and skills for Claude Code video workflows: download, transcribe, FFmpeg editing, shorts, Three.js, motion graphics and code-rendered video.
+  - Tags: claude-code, github-repos, video-tools, agent-skills, ffmpeg, remotion, motion-graphics, specimen-grid
 - **[DhSxZ2PMs8j](../reels/DhSxZ2PMs8j/)** — Turn Claude into a video editor: 15 free GitHub repos, import to full edit (comment VIDEO EDITOR) · @thinkscaleaiii · 2026-12-23
   - Single-image infographic maps 15 GitHub repos onto five editing stages — import, cut, caption, animate, full edit — so Claude edits from a timestamped transcript instead of a timeline; links gated behind a comment.
   - Tags: claude, video-editing, github-repos, yt-dlp, whisper, ffmpeg, threejs, infographic, comment-gate

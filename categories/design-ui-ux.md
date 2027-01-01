@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-113 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+114 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhnvGAaKCCh](../reels/DhnvGAaKCCh/)** — 10 VOX animations Claude made in one talking-head reel: marker swipe to late stamp (comment VOX) · @alexmediacrafts · 2026-12-31
+  - Talking-head Reel demonstrating ten named Vox-style paper animation treatments — marker swipe, paper cut-out, ink words, red circle, torn captions, red tear, typed form, steam train, label tape and late stamp — over a pitch that AI editing outpaces hiring Premiere/After Effects editors, closing with a Motion Library Studio promo and a comment-VOX guide offer.
+  - Tags: vox-style, paper-animation, talking-head, video-editing, claude, motion-design, captions
 - **[DhVJ0Ncuetr](../reels/DhVJ0Ncuetr/)** — 15 fixes for AI-slop websites in under 25 seconds: mono restraint to specific titles (comment Design) · @sal.growth_ · 2026-12-24
   - Fast numbered before-and-after Reel naming 15 UI fixes that stop AI-built websites looking generic — mono only when needed, no filler badges or repeat labels, one design system, real product, clear CTA, one accent, matching icons, contrast, loading states, useful motion and specific titles — with an exact md file offered for commenting Design.
   - Tags: ai-slop, web-design, ui-fixes, design-system, typography, cta, contrast, claude

@@ -1,0 +1,44 @@
+{
+  "reel_id": "DhnvGAaKCCh",
+  "source_url": "https://www.instagram.com/reel/DhnvGAaKCCh/",
+  "title": "10 VOX animations Claude made in one talking-head reel: marker swipe to late stamp (comment VOX)",
+  "category": "design-ui-ux",
+  "summary": "Talking-head Reel demonstrating ten named Vox-style paper animation treatments — marker swipe, paper cut-out, ink words, red circle, torn captions, red tear, typed form, steam train, label tape and late stamp — over a pitch that AI editing outpaces hiring Premiere/After Effects editors, closing with a Motion Library Studio promo and a comment-VOX guide offer.",
+  "tags": [
+    "vox-style",
+    "paper-animation",
+    "talking-head",
+    "video-editing",
+    "claude",
+    "motion-design",
+    "captions"
+  ],
+  "notes": "",
+  "creator_username": "alexmediacrafts",
+  "caption": "Caption (summarised, not verbatim): creator says a free guide is in his highlights.",
+  "published_at": "2026-12-31 09:13:45 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 30,
+  "audio_info": "Spoken English narration over original audio (track length 30.316s); duration recorded as approximately 30s.",
+  "metrics": {
+    "likes": 425,
+    "comments": 285,
+    "plays": 28504
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing returned; segment times approximate across ~30s, labelled in provenance)",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-01T12:41:50+00:00",
+  "provenance": {
+    "attribution": "posted by @alexmediacrafts (Alex Guba | AI for Content Creators; not verified as returned)",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction",
+    "categorisation": "Jev auto-categorised design-ui-ux at confidence 0.90 (>=0.85 threshold, criteria v2.1); Muse did not override",
+    "duration": "~30s from original-audio track length 30.316s",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2027-01-01",
+    "format": "Instagram Reel, talking-head presenter intercut with ten named Vox-style paper animation treatments",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative and on-screen text, not independently frame-checked",
+    "guide": "full guide offered for commenting VOX and free guide in highlights per caption not returned or inspected; Motion Library Studio contents/pricing not returned; only the ten style names and on-screen labels recorded, nothing gated reconstructed",
+    "transcript": "stored transcript present without timing; four segments distributed across ~30s and labelled approximate; narration covers only option one of the claimed three options in the accessible record"
+  },
+  "schema_version": 1
+}

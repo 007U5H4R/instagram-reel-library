@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-112 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+113 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhVJ0Ncuetr](../reels/DhVJ0Ncuetr/)** — 15 fixes for AI-slop websites in under 25 seconds: mono restraint to specific titles (comment Design) · @sal.growth_ · 2026-12-24
+  - Fast numbered before-and-after Reel naming 15 UI fixes that stop AI-built websites looking generic — mono only when needed, no filler badges or repeat labels, one design system, real product, clear CTA, one accent, matching icons, contrast, loading states, useful motion and specific titles — with an exact md file offered for commenting Design.
+  - Tags: ai-slop, web-design, ui-fixes, design-system, typography, cta, contrast, claude
 - **[DhdibLTSNy0](../reels/DhdibLTSNy0/)** — 20 loader animations worth waiting for: gooey merge to grid ripple · @shiv.remastered · 2026-12-27
   - Static numbered grid of 20 named loading animations (gooey merge, gyroscope, hourglass, infinity, endless stairs, dot sphere, liquid fill, folding square, Newton's cradle, odometer, shape morph, DNA helix, heartbeat, iso shuffle, pendulum wave, button morph, rolling square, spirograph, bending bar, grid ripple) cycling in red, black and white, background flipping white to black midway, framed as alternatives to the default spinner for websites and apps.
   - Tags: loading-animation, loader, micro-interaction, ui-animation, css-animation, frontend, specimen-grid, spinner-alternatives

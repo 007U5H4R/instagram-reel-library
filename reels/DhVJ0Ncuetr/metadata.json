@@ -1,0 +1,45 @@
+{
+  "reel_id": "DhVJ0Ncuetr",
+  "source_url": "https://www.instagram.com/reel/DhVJ0Ncuetr/",
+  "title": "15 fixes for AI-slop websites in under 25 seconds: mono restraint to specific titles (comment Design)",
+  "category": "design-ui-ux",
+  "summary": "Fast numbered before-and-after Reel naming 15 UI fixes that stop AI-built websites looking generic — mono only when needed, no filler badges or repeat labels, one design system, real product, clear CTA, one accent, matching icons, contrast, loading states, useful motion and specific titles — with an exact md file offered for commenting Design.",
+  "tags": [
+    "ai-slop",
+    "web-design",
+    "ui-fixes",
+    "design-system",
+    "typography",
+    "cta",
+    "contrast",
+    "claude"
+  ],
+  "notes": "",
+  "creator_username": "sal.growth_",
+  "caption": "Caption (summarised, not verbatim): creator offers to send the exact md file he uses to stop AI producing generic slop to viewers who comment Design; hashtags cover Claude, website, design and UI design.",
+  "published_at": "2026-12-24 04:00:04 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 25,
+  "audio_info": "Spoken Hindi/Urdu-English narration listing the 15 fixes rapidly; on-screen timer runs to 24.45s per stored narrative, so duration recorded as approximately 25s (original-audio track length 57.885s is not the Reel duration).",
+  "metrics": {
+    "likes": 316,
+    "comments": 90,
+    "plays": 38104
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing returned; segment times approximate across ~25s, labelled in provenance; likely ASR errors flagged uncertain)",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-01T12:24:20+00:00",
+  "provenance": {
+    "attribution": "posted by @sal.growth_ (Salman | Design Engineer; verified as returned)",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction",
+    "categorisation": "Jev auto-categorised design-ui-ux at confidence 1.00 (>=0.85 threshold, criteria v2.1); Muse did not override",
+    "duration": "~25s from on-screen timer (00.00 to 24.45 per stored narrative) and title claim; original-audio track length 57.885s not recorded as duration",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2027-01-01",
+    "format": "Instagram Reel, presenter plus numbered list with before-and-after UI cards, rapid-fire under-25-seconds format",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative and on-screen text, not independently frame-checked",
+    "md_file": "exact md file offered for commenting Design not returned or inspected; only the 15 fix names and example-card labels recorded, file contents not reconstructed",
+    "transcript": "stored transcript present without timing; Hindi/Urdu-English mix romanised; likely ASR errors preserved and flagged uncertain ('use our design system', 'overdue loading states'); stored narrative once renders title as 'AI-Stop Websites', on-screen text reads 'AI-Slop'"
+  },
+  "schema_version": 1
+}

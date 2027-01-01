@@ -1,5 +1,5 @@
 {
-  "count": 319,
+  "count": 321,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6942,6 +6942,66 @@
         "claude"
       ],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhsMVslhFRH",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style-menu specimen grids: ten numbered, named transition treatments",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "DhsMVslhFRH",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead magnets style: comment",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead magnets style: comment",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Distribution is comment-gated lead magnets style: comment",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
     },
     {
       "reel_id": "GtUjxhVbmro",

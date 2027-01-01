@@ -4499,10 +4499,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/41 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 41 reels / 29 creators / 41 content families / 29 source clusters (capped per source cluster; states {'likely-related': 21, 'not-detected-as-related': 20})",
+      "confidence_reason": "best evidence demonstrated; 8/42 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 42 reels / 29 creators / 42 content families / 29 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 20})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 32,
+        "inferred": 33,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4547,25 +4547,26 @@
         "DhkBUknxsc1",
         "Dhm_UvsKgUm",
         "DhniJeFAi8K",
+        "DhsMVslhFRH",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 41,
+        "unique_reels": 42,
         "unique_creators": 29,
         "unknown_creator_reels": 0,
-        "unique_content_families": 41,
+        "unique_content_families": 42,
         "source_clusters": 29,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.29,
+        "repeated_content_share": 0.31,
         "creator_concentration": 0.17,
         "independence_states": {
-          "likely-related": 21,
+          "likely-related": 22,
           "not-detected-as-related": 20
         },
         "uncertainty_flags": [
-          "21 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 41 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 42 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5518,6 +5519,24 @@
           ]
         },
         {
+          "reel_id": "DhsMVslhFRH",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style-menu specimen grids: ten numbered, named transition treatments",
+              "technologies": []
+            }
+          ]
+        },
+        {
           "reel_id": "ol51oxOzOi4",
           "matched": [
             "animation styles"
@@ -6392,11 +6411,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/96 sources demonstrated, 34 mentioned-only; 74 source clusters (capped per source cluster); independence: 96 reels / 74 creators / 94 content families / 74 source clusters (capped per source cluster; states {'likely-related': 42, 'not-detected-as-related': 53, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/97 sources demonstrated, 35 mentioned-only; 74 source clusters (capped per source cluster); independence: 97 reels / 74 creators / 95 content families / 74 source clusters (capped per source cluster; states {'likely-related': 43, 'not-detected-as-related': 53, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 50,
-        "mentioned": 34,
+        "mentioned": 35,
         "unknown": 0
       },
       "source_reels": [
@@ -6485,6 +6504,7 @@
         "DhmcrS2toI2",
         "DhnvGAaKCCh",
         "Dhoq31mo_7j",
+        "DhsMVslhFRH",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "RsUVvO-knGo",
@@ -6498,24 +6518,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 96,
+        "unique_reels": 97,
         "unique_creators": 74,
         "unknown_creator_reels": 1,
-        "unique_content_families": 94,
+        "unique_content_families": 95,
         "source_clusters": 74,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.23,
+        "repeated_content_share": 0.24,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 42,
+          "likely-related": 43,
           "not-detected-as-related": 53,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "42 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "43 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 96 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 97 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8650,6 +8670,42 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "DhsMVslhFRH",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead magnets style: comment",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead magnets style: comment",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Distribution is comment-gated lead magnets style: comment",
+              "technologies": []
             }
           ]
         },

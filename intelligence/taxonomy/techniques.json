@@ -4459,10 +4459,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 7/37 sources demonstrated, 1 mentioned-only; 27 source clusters (capped per source cluster); independence: 37 reels / 27 creators / 37 content families / 27 source clusters (capped per source cluster; states {'likely-related': 18, 'not-detected-as-related': 19})",
+      "confidence_reason": "best evidence demonstrated; 7/38 sources demonstrated, 1 mentioned-only; 28 source clusters (capped per source cluster); independence: 38 reels / 28 creators / 38 content families / 28 source clusters (capped per source cluster; states {'likely-related': 18, 'not-detected-as-related': 20})",
       "evidence_quality": {
         "demonstrated": 7,
-        "inferred": 29,
+        "inferred": 30,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4478,6 +4478,7 @@
         "DgkCXJVCNOF",
         "DgqJP-6H4_r",
         "Dgve4ZjCj-L",
+        "DgxRKk4BAQF",
         "DhDBLu5SsVq",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
@@ -4506,22 +4507,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 37,
-        "unique_creators": 27,
+        "unique_reels": 38,
+        "unique_creators": 28,
         "unknown_creator_reels": 0,
-        "unique_content_families": 37,
-        "source_clusters": 27,
+        "unique_content_families": 38,
+        "source_clusters": 28,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.27,
-        "creator_concentration": 0.19,
+        "repeated_content_share": 0.26,
+        "creator_concentration": 0.18,
         "independence_states": {
           "likely-related": 18,
-          "not-detected-as-related": 19
+          "not-detected-as-related": 20
         },
         "uncertainty_flags": [
           "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 37 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 38 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4823,6 +4824,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Editing-style taxonomy as a named menu: 19 labels spanning pace (short form, fast paced), narrative register (storytelling, cinematic, documentary), design treatment (motion graphics, kinetic typography, minimalist, collage), format (talking head, faceless, podcast, gaming, vlo",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DgxRKk4BAQF",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Example-per-label pairing is the teaching device: each name is anchored to one concrete poster, so the list is browsable as a specimen grid rather than abstract vocabulary.",
               "technologies": []
             }
           ]
@@ -6263,10 +6282,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 10/87 sources demonstrated, 30 mentioned-only; 70 source clusters (capped per source cluster); independence: 87 reels / 70 creators / 87 content families / 70 source clusters (capped per source cluster; states {'likely-related': 32, 'not-detected-as-related': 54, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 10/88 sources demonstrated, 30 mentioned-only; 71 source clusters (capped per source cluster); independence: 88 reels / 71 creators / 88 content families / 71 source clusters (capped per source cluster; states {'likely-related': 32, 'not-detected-as-related': 55, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 10,
-        "inferred": 47,
+        "inferred": 48,
         "mentioned": 30,
         "unknown": 0
       },
@@ -6302,6 +6321,7 @@
         "DgsY_L_yGjK",
         "Dgtu1cRyLXi",
         "Dgve4ZjCj-L",
+        "DgxRKk4BAQF",
         "Dgz_ubgTxxv",
         "DhDBLu5SsVq",
         "DhESFFfhT0P",
@@ -6360,24 +6380,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 87,
-        "unique_creators": 70,
+        "unique_reels": 88,
+        "unique_creators": 71,
         "unknown_creator_reels": 1,
-        "unique_content_families": 87,
-        "source_clusters": 70,
+        "unique_content_families": 88,
+        "source_clusters": 71,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.2,
+        "repeated_content_share": 0.19,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 32,
-          "not-detected-as-related": 54,
+          "not-detected-as-related": 55,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "32 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 87 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 88 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7183,6 +7203,24 @@
               "section": "metadata",
               "evidence_type": "mentioned",
               "context": "19 editing styles every video editor should know (comment Style).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DgxRKk4BAQF",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Distribution is a genuine reply-word gate: commenting POSTER is the stated route to the prompt pack, and the comment count (1,388 against 2,265 likes) reflects that mechanic.",
               "technologies": []
             }
           ]

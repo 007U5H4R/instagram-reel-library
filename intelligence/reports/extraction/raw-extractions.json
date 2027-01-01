@@ -1,5 +1,5 @@
 {
-  "count": 301,
+  "count": 303,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2801,6 +2801,48 @@
           "section": "metadata",
           "evidence_type": "mentioned",
           "context": "19 editing styles every video editor should know (comment Style).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DgxRKk4BAQF",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Example-per-label pairing is the teaching device: each name is anchored to one concrete poster, so the list is browsable as a specimen grid rather than abstract vocabulary.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DgxRKk4BAQF",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is a genuine reply-word gate: commenting POSTER is the stated route to the prompt pack, and the comment count (1,388 against 2,265 likes) reflects that mechanic.",
           "technologies": []
         }
       ],

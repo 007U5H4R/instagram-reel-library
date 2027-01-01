@@ -1,0 +1,44 @@
+{
+  "reel_id": "Dhn0kfFBjBj",
+  "source_url": "https://www.instagram.com/reel/Dhn0kfFBjBj/",
+  "title": "10 Claude animations: Book City to Deep Dive (comment CLAUDE)",
+  "category": "design-ui-ux",
+  "summary": "Fast-paced showcase of ten named AI animation concepts attributed to Claude Opus 5.6, closing thumbnail grid, full guide gated behind commenting CLAUDE and a paid community for prompts.",
+  "tags": [
+    "claude",
+    "ai-animation",
+    "motion-design",
+    "style-menu",
+    "specimen-grid",
+    "comment-gated",
+    "transformation-reveal"
+  ],
+  "notes": "",
+  "creator_username": "edita.visuals",
+  "caption": "Caption (summarised, not verbatim): free guide in highlights; creator claims every movement, transition and sound was made with Claude Opus 5.6.",
+  "published_at": "2026-12-31 10:00:05 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 29.3,
+  "audio_info": "Original audio by @edita.visuals, 29.302s as returned; no stored transcript returned.",
+  "metrics": {
+    "comments": 64,
+    "likes": 118,
+    "plays": 8284
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "none — no stored transcript returned",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-01T16:23:37+00:00",
+  "provenance": {
+    "attribution": "posted by @edita.visuals (Alija Alihodžić, verified, 32,995 followers at extraction); bio promotes paid Edita Club community",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction",
+    "duration": "29.302s from original-audio length as returned",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video, no children) + media-understanding 2027-01-01; ten animation names from returned on-screen text and stored narrative",
+    "format": "Instagram Reel, numbered style-menu specimen showcase of AI animation concepts, closing thumbnail grid",
+    "frames": "none — no authorised media bytes committed",
+    "gate": "full guide behind commenting CLAUDE / highlights and prompts behind paid Edita Club not returned or reconstructed; only the ten named animations recorded",
+    "jev": "Jev categorised design-ui-ux, confidence 1.00, auto-accepted at threshold 0.85 per criteria v2.1",
+    "transcript": "no stored transcript returned; treated as no-speech/visual-led, content in visual_analysis.md"
+  },
+  "schema_version": 1
+}

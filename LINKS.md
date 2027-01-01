@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-192 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+193 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -71,8 +71,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (120)
+## Design, UI & UX (`design-ui-ux`) (121)
 
+- [10 Claude animations: Book City to Deep Dive (comment CLAUDE)](https://www.instagram.com/reel/Dhn0kfFBjBj/) — @edita.visuals · [Package](reels/Dhn0kfFBjBj/)
 - [10 page transitions: curved wipe to liquid type (comment TRANSITIONS)](https://www.instagram.com/reel/DhsMVslhFRH/) — @crownzdesigns · [Package](reels/DhsMVslhFRH/)
 - [20 graphic design styles: neon cyberpunk to pixel illustration (comment STYLE)](https://www.instagram.com/reel/DfesaB7BVyV/) — @ericdoestech · [Package](reels/DfesaB7BVyV/)
 - [9 animation pattern names to prompt precisely: gooey to tilt](https://www.instagram.com/reel/Deh1rz5AQFl/) — @davidm_ai · [Package](reels/Deh1rz5AQFl/)

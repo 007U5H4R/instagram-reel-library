@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-120 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+121 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhn0kfFBjBj](../reels/Dhn0kfFBjBj/)** — 10 Claude animations: Book City to Deep Dive (comment CLAUDE) · @edita.visuals · 2026-12-31
+  - Fast-paced showcase of ten named AI animation concepts attributed to Claude Opus 5.6, closing thumbnail grid, full guide gated behind commenting CLAUDE and a paid community for prompts.
+  - Tags: claude, ai-animation, motion-design, style-menu, specimen-grid, comment-gated, transformation-reveal
 - **[DhsMVslhFRH](../reels/DhsMVslhFRH/)** — 10 page transitions: curved wipe to liquid type (comment TRANSITIONS) · @crownzdesigns · 2027-01-01
   - Showcase of ten named website page-transition effects in a browser window, full list offered for commenting TRANSITIONS.
   - Tags: page-transitions, web-animation, motion-design, style-menu, specimen-grid, comment-gated

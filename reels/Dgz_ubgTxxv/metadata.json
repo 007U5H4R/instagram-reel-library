@@ -1,0 +1,45 @@
+{
+  "reel_id": "Dgz_ubgTxxv",
+  "source_url": "https://www.instagram.com/reel/Dgz_ubgTxxv/",
+  "title": "Your thumb exposes AI apps: 20 mobile mistakes + 6 native iOS rebuild steps (comment MENU)",
+  "category": "design-ui-ux",
+  "summary": "Teardown of an AI-built food app: claimed 20 mobile mistakes (17 labelled in accessible text) then 6 native iOS steps — safe-area bleed, concentric cards, thumb-zone bag, recessed sheet, slide-to-pay, Live Activity; checklist/prompt DM-gated.",
+  "tags": [
+    "mobile-ui",
+    "ios-design",
+    "thumb-zone",
+    "safe-area",
+    "bottom-sheet",
+    "live-activity",
+    "app-design",
+    "ai-built-apps",
+    "teardown"
+  ],
+  "notes": "",
+  "creator_username": "ali.builds.things",
+  "caption": "Caption (summarised, not verbatim): an AI-built app is exposed by the thumb in half a second because AI shrinks websites into a phone — Dynamic Island collisions, top-right dead-zone buttons, six cramped tabs, browser dropdowns, eight keyboard fields. Six native rebuild steps listed: safe-area hero bleed, concentric dish cards with corner formula and 3-level hierarchy, 60% thumb-zone ergonomics with bag dock over a 4-tab bar, 3D recessed bottom sheet at scale 0.90, zero-typing Apple Pay receipt with slide-to-pay morph, non-blocking Dynamic Island Live Activity. Commenting MENU is offered for a DM with interactive playground, full 20-point checklist and copy-paste SwiftUI/Expo/Cursor prompt. Hashtags cover mobile UI and iOS design.",
+  "published_at": "2026-12-11 07:00:46 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "English spoken narration over licensed music (ACIDO III (Over Slowed) — UdieNnx, Mc Denny, as returned); track length is not the Reel duration.",
+  "metrics": {
+    "comments": 97,
+    "likes": 121,
+    "plays": 8760
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (English, no timing returned; segment times are 00:00 placeholders)",
+  "status": "COMPLETED",
+  "processed_at": "2026-12-31T19:43:06+00:00",
+  "provenance": {
+    "attribution": "posted by @ali.builds.things (ali; not verified)",
+    "caption": "summarised, not stored verbatim; metrics point-in-time, comment count includes MENU replies",
+    "duration": "not returned; licensed track length not recorded as duration",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2027-01-01",
+    "format": "Instagram Reel, screen-recorded mobile UI teardown and native rebuild demo",
+    "frames": "none — no authorised media bytes; observations from stored narrative/on-screen text, not frame-checked",
+    "gated": "playground, full checklist and SwiftUI/Expo/Cursor prompt offered by DM for commenting MENU; not returned, none reconstructed",
+    "transcript": "stored English transcript without timing, returned as two overlapping speaker tracks with wording differences; longer track stored, 00:00 placeholders labelled approximate"
+  },
+  "schema_version": 1
+}

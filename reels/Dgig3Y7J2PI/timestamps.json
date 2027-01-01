@@ -1,0 +1,74 @@
+{
+  "reel_id": "Dgig3Y7J2PI",
+  "duration_seconds": 37.8,
+  "transcript_segments": [
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "Does your app look messy? Don't just add more space. Now everything floats and the button falls off the screen. Use five spacing rules instead.",
+      "uncertain": false
+    },
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "One, pick one scale. Eight, sixteen, twenty-four. No more random numbers.",
+      "uncertain": false
+    },
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "Two, group things. Eight inside a group, twenty-four between groups.",
+      "uncertain": false
+    },
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "Three, one margin. Everything starts on the same line.",
+      "uncertain": false
+    },
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "Four, equal padding. The same space on every side of a card.",
+      "uncertain": false
+    },
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "Five, room for thumbs. Buttons forty-eight tall, with eight between them.",
+      "uncertain": false
+    },
+    {
+      "start": 0,
+      "end": 0,
+      "speaker": "S1",
+      "text": "Same content, much cleaner. Save this for your next screen.",
+      "uncertain": false
+    }
+  ],
+  "frames": [],
+  "visual_observations": [
+    {
+      "timestamp": "00:00",
+      "observation": "Dark blue grid background, phone mockups and small cartoon avatar; per-segment timing not returned, timestamps are placeholders."
+    },
+    {
+      "timestamp": "00:00",
+      "observation": "Messy booking screen (Book a visit, Dr. Lea Lindt) with arbitrary space added: elements float, button falls off-screen."
+    },
+    {
+      "timestamp": "00:00",
+      "observation": "Five numbered rules presented in order with their values: scale 8/16/24; grouping 8 in / 24 between; one margin line; equal card padding; 48-tall buttons with 8 between."
+    },
+    {
+      "timestamp": "00:00",
+      "observation": "Side-by-side before/after of the same booking content; save-the-rules close."
+    }
+  ]
+}

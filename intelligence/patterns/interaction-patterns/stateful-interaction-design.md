@@ -2,9 +2,9 @@
 
 Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 54 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 10 reels / 8 creators / 8 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.5
-- **Discovery:** existing-pattern-matching: 5 techniques, 10 reels / 8 creators / 8 source clusters, 1 core reels, dominant share 0.5.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 55 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 11 reels / 9 creators / 9 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.55
+- **Discovery:** existing-pattern-matching: 5 techniques, 11 reels / 9 creators / 9 source clusters, 1 core reels, dominant share 0.55.
 
 ## Proof — shared mechanism
 
@@ -42,5 +42,6 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DhR-
 - [DhUfLNXBP1G](../../../reels/DhUfLNXBP1G/analysis.md)
 - [DhcFn48gVcJ](../../../reels/DhcFn48gVcJ/analysis.md)
 - [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
+- [DhnLVbFulnZ](../../../reels/DhnLVbFulnZ/analysis.md)
 - [OpiCVDQjotc](../../../reels/OpiCVDQjotc/analysis.md)
 - [jjpwTEEsIEE](../../../reels/jjpwTEEsIEE/analysis.md)

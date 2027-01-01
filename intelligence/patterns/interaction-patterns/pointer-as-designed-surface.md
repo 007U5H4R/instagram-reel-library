@@ -2,9 +2,9 @@
 
 The cursor/pointer is treated as a designed feedback surface, not a default arrow.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 50 · **Evidence:** demonstrated (core-evidenced)
-- **Recurrence:** 5 reels / 5 creators / 5 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.8
-- **Discovery:** existing-pattern-matching: 3 techniques, 5 reels / 5 creators / 5 source clusters, 2 core reels, dominant share 0.8.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 55 · **Evidence:** demonstrated (core-evidenced)
+- **Recurrence:** 6 reels / 6 creators / 6 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.83
+- **Discovery:** existing-pattern-matching: 3 techniques, 6 reels / 6 creators / 6 source clusters, 3 core reels, dominant share 0.83.
 
 ## Proof — shared mechanism
 
@@ -12,13 +12,13 @@ The cursor/pointer is treated as a designed feedback surface, not a default arro
 - **Cursor Trail & Pointer Effects** (TECH-UX-002): The pointer leaves trails/rings/ripples or reveals content, making pointing itself a designed surface. (trigger: pointer move/click → visible pointer feedback)
 - **Physics-Based UI Motion** (TECH-UX-008): Elements move with spring/gravity/fluid simulation so interfaces feel physical. (trigger: interaction → tactile, weighty motion)
 
-Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Dgq1SwyiTUR, DhUj0QZx38l
+Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Dgq1SwyiTUR, DhUj0QZx38l, DhnLVbFulnZ
 
 ## Differences
 
 - Attraction vs trail vs physics response
 
-## Evidence grouped by core reel (complete in JSON: 12 excerpts across 2 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 16 excerpts across 3 core reels; Markdown may sample per reel)
 
 ### Core reel Dgq1SwyiTUR
 
@@ -38,10 +38,18 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Dgq1
 - TECH-UX-008 · analysis.md · A · inferred · matched `gooey`: A specimen grid of thirty-six named cursor effects — trails, lagging followers, gooey blobs, magnetic snap, spotlight, magnifier, click ripples, tilt cards and more — demonstrated by one pointer moving cell to cell in a 6x6 grid.
 - TECH-UX-008 · analysis.md · D-technical · demonstrated · matched `spring`: - Implementation pattern (inferred from the named effects, not shown in code): pointer position tracked on mousemove; followers use lerp/spring easing toward the pointer (lag ring, elastic blob, gooey follow, rubber band); trails spawn fading particles or canvas strokes (dot/come
 
+### Core reel DhnLVbFulnZ
+
+- TECH-UX-001 · analysis.md · B-takeaways · inferred · matched `magnetic button`: - The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal 
+- TECH-UX-001 · analysis.md · D-technical · demonstrated · matched `magnetic cursor`: - Demo mapping from the stored narrative: morphing shapes, bouncing elements, parallax scrolling, sticky cards, blurred motion, masked text reveals, scroll-controlled carousels, magnetic cursors, popup origins, skeleton screens, highlighted items, grouped icons, progress bars, fo
+- TECH-UX-008 · analysis.md · B-takeaways · inferred · matched `spring`: - The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal 
+- TECH-UX-008 · analysis.md · B-takeaways · inferred · matched `spring physics`: - The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal 
+
 ## Source reels
 
 - [Dge0Yz6g7PZ](../../../reels/Dge0Yz6g7PZ/analysis.md)
 - [Dgq1SwyiTUR](../../../reels/Dgq1SwyiTUR/analysis.md)
 - [DhQghd8CJpE](../../../reels/DhQghd8CJpE/analysis.md)
 - [DhUj0QZx38l](../../../reels/DhUj0QZx38l/analysis.md)
+- [DhnLVbFulnZ](../../../reels/DhnLVbFulnZ/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)

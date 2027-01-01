@@ -6,11 +6,12 @@ Reveal complexity gradually; one primary action per screen to reduce cognitive l
 - **Mechanism:** trigger: screen flow → output: lower decision friction
 - **Technologies (evidence-passage level only):** claude code
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** inferred {'demonstrated': 0, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 63 (best evidence inferred; 0/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1}))
+- **Evidence:** inferred {'demonstrated': 0, 'inferred': 3, 'mentioned': 0, 'unknown': 0} · **Confidence:** 64 (best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2}))
 - **Status:** discovered
 - **Aliases:** progressive disclosure, one action per page, don't make people think
 
-## Source reels (2)
+## Source reels (3)
 
+- [DhnLVbFulnZ](../../../reels/DhnLVbFulnZ/analysis.md)
 - [qzQT1K8Z0yM](../../../reels/qzQT1K8Z0yM/analysis.md)
 - [vOZ93oivUVQ](../../../reels/vOZ93oivUVQ/analysis.md)

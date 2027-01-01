@@ -1,12 +1,12 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 178/178
+- Indexed/processed reels: 179/179
 - Incomplete source: 7 ['UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
-- Raw extractions: 295 (+111 pending-review below alias floor, not counted)
+- Raw extractions: 301 (+112 pending-review below alias floor, not counted)
 - Saturated-formula reels: 23
 - Techniques: 70 (63 with evidence)
-- Patterns: 12 {'emerging': 5, 'recurring': 7}; pending review: 18
+- Patterns: 12 {'emerging': 4, 'recurring': 8}; pending review: 19
 
 ## Hard failures (0)
 
@@ -25,11 +25,11 @@
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.88
 - PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.93
 - PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.98
-- PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8
+- PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.83
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.97
 - reels with zero techniques: ['DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
 
-## Human review items (44)
+## Human review items (45)
 
 - TECH-3D-010 Bloom & Post-Processing Grade: needs-review
 - TECH-3D-012 Caustics & Fresnel Effects: needs-review
@@ -66,6 +66,7 @@
 - pattern pending: Preview Before Commitment — review-accepted in v2 but fails v2.1 core-evidence gate: zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged
 - pattern pending: Procedural Texture & Geometry Generation + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- pattern pending: Motion Blur + Web Performance Optimisation Checklist + Code-Rendered Animation (No Video Model) — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Exploded Teardown View + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Code-Rendered Animation (No Video Model) + Style-Menu Specimen Grids + Animated Loading States — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
@@ -74,7 +75,7 @@
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
-- alias-floor pending-review extractions: 111 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
+- alias-floor pending-review extractions: 112 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
 
 ## Passed checks
 

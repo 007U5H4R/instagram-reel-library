@@ -1,5 +1,5 @@
 {
-  "count": 295,
+  "count": 301,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6324,6 +6324,150 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhnLVbFulnZ",
+      "technique_id": "TECH-3D-011",
+      "technique_name": "Motion Blur",
+      "matched_aliases": [
+        "motion blur"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "motion blur",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "DhnLVbFulnZ",
+      "technique_id": "TECH-AI-009",
+      "technique_name": "Web Performance Optimisation Checklist",
+      "matched_aliases": [
+        "skeleton screens"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "skeleton screens",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Demo mapping from the stored narrative: morphing shapes, bouncing elements, parallax scrolling, sticky cards, blurred motion, masked text reveals, scroll-controlled carousels, magnetic cursors, popup origins, skeleton screens, highlighted items, grouped icons, progress bars, fo",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhnLVbFulnZ",
+      "technique_id": "TECH-UX-001",
+      "technique_name": "Magnetic Cursor Interaction",
+      "matched_aliases": [
+        "magnetic button",
+        "magnetic cursor"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "magnetic cursor",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Demo mapping from the stored narrative: morphing shapes, bouncing elements, parallax scrolling, sticky cards, blurred motion, masked text reveals, scroll-controlled carousels, magnetic cursors, popup origins, skeleton screens, highlighted items, grouped icons, progress bars, fo",
+          "technologies": []
+        },
+        {
+          "alias": "magnetic button",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "DhnLVbFulnZ",
+      "technique_id": "TECH-UX-003",
+      "technique_name": "Animated Loading States",
+      "matched_aliases": [
+        "skeleton screen"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "skeleton screen",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Demo mapping from the stored narrative: morphing shapes, bouncing elements, parallax scrolling, sticky cards, blurred motion, masked text reveals, scroll-controlled carousels, magnetic cursors, popup origins, skeleton screens, highlighted items, grouped icons, progress bars, fo",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhnLVbFulnZ",
+      "technique_id": "TECH-UX-008",
+      "technique_name": "Physics-Based UI Motion",
+      "matched_aliases": [
+        "spring",
+        "spring physics"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "spring physics",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal ",
+          "technologies": []
+        },
+        {
+          "alias": "spring",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhnLVbFulnZ",
+      "technique_id": "TECH-UX-017",
+      "technique_name": "Progressive Disclosure & One-Action Screens",
+      "matched_aliases": [
+        "progressive disclosure"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "progressive disclosure",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DhniJeFAi8K",

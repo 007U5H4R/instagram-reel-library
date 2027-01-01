@@ -2,9 +2,9 @@
 
 Interfaces and scenes feel alive when matter is simulated (particles, spring/gravity/fluid physics, motion blur) rather than keyframed.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 63 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 11 reels / 9 creators / 9 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.55
-- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 11 reels / 9 creators / 9 source clusters, 3 core reels, dominant share 0.55.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 68 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 12 reels / 10 creators / 10 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 0.58
+- **Discovery:** co-occurrence-discovery-reviewed: 3 techniques, 12 reels / 10 creators / 10 source clusters, 4 core reels, dominant share 0.58.
 
 ## Proof — shared mechanism
 
@@ -12,13 +12,13 @@ Interfaces and scenes feel alive when matter is simulated (particles, spring/gra
 - **Physics-Based UI Motion** (TECH-UX-008): Elements move with spring/gravity/fluid simulation so interfaces feel physical. (trigger: interaction → tactile, weighty motion)
 - **Motion Blur** (TECH-3D-011): Directional blur on fast movement to sell speed. (trigger: fast motion → perceived velocity)
 
-Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Dgq1SwyiTUR, Dha4nHfovpc, iUY_UQDmDqA
+Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: Dgq1SwyiTUR, Dha4nHfovpc, DhnLVbFulnZ, iUY_UQDmDqA
 
 ## Differences
 
 - 3D particle spectacle vs 2D UI springs vs blur as speed cue
 
-## Evidence grouped by core reel (complete in JSON: 8 excerpts across 3 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 11 excerpts across 4 core reels; Markdown may sample per reel)
 
 ### Core reel Dgq1SwyiTUR
 
@@ -31,6 +31,12 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Dgq1
 - TECH-3D-009 · analysis.md · B-takeaways · inferred · matched `gpu particle`: atmospheric scattering, volumetric clouds, GPU particles, and motion
 - TECH-3D-009 · analysis.md · B-takeaways · inferred · matched `particles`: atmospheric scattering, volumetric clouds, GPU particles, and motion
 - TECH-3D-011 · analysis.md · D-technical · demonstrated · matched `motion blur`: - Motion blur + color grading: post-processing that sells 900 km/h speed
+
+### Core reel DhnLVbFulnZ
+
+- TECH-3D-011 · analysis.md · B-takeaways · inferred · matched `motion blur`: - The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal 
+- TECH-UX-008 · analysis.md · B-takeaways · inferred · matched `spring`: - The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal 
+- TECH-UX-008 · analysis.md · B-takeaways · inferred · matched `spring physics`: - The list splits cleanly in two: how interfaces move (morphing, spring physics, stagger, parallax, sticky stacking, motion blur, masked reveal, scroll-linked motion, magnetic buttons, origin-aware popups, skeleton loading) and how minds judge them (Von Restorff, proximity, goal 
 
 ### Core reel iUY_UQDmDqA
 
@@ -47,6 +53,7 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: Dgq1
 - [DhcSMF-xDhd](../../../reels/DhcSMF-xDhd/analysis.md)
 - [Dhg8-5JRfm2](../../../reels/Dhg8-5JRfm2/analysis.md)
 - [DhjIW3_olfu](../../../reels/DhjIW3_olfu/analysis.md)
+- [DhnLVbFulnZ](../../../reels/DhnLVbFulnZ/analysis.md)
 - [OpiCVDQjotc](../../../reels/OpiCVDQjotc/analysis.md)
 - [RsUVvO-knGo](../../../reels/RsUVvO-knGo/analysis.md)
 - [iUY_UQDmDqA](../../../reels/iUY_UQDmDqA/analysis.md)

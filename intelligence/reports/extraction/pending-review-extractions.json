@@ -1,5 +1,5 @@
 {
-  "count": 111,
+  "count": 112,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1583,6 +1583,32 @@
         }
       ],
       "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhnLVbFulnZ",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "claude skill"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "claude skill",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "Close — spoken offer of a Claude skill for commenting \"UX\", with matching on-screen text.",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

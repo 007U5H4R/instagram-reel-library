@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-117 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+118 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Deh1rz5AQFl](../reels/Deh1rz5AQFl/)** — 9 animation pattern names to prompt precisely: gooey to tilt · @davidm_ai · 2026-10-15
+  - 3x3 grid of nine named UI animation patterns with looping demos, framed as exact names to use when prompting AI to code animations.
+  - Tags: animation-patterns, ui-animation, micro-interactions, prompting, frontend, reference-grid
 - **[Dhm_UvsKgUm](../reels/Dhm_UvsKgUm/)** — 10 Claude animation styles: cat pushes Earth, cozy painting to white studio 3D (comment Animation) · @aisenseii · 2026-12-31
   - Same scene — an orange tabby slowly pushing planet Earth off a table — rendered in ten named code-animated styles (cozy painting, whiteboard, space film, news collage, math animation, pastel machine, stat cards, black and white, paint doodle, white studio 3D) against a starry background, ending on a grid recap with all 10 prompts offered for commenting Animation.
   - Tags: claude, animation-styles, style-menu, specimen-reel, cat, explainer

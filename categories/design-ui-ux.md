@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-119 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+120 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhsMVslhFRH](../reels/DhsMVslhFRH/)** — 10 page transitions: curved wipe to liquid type (comment TRANSITIONS) · @crownzdesigns · 2027-01-01
+  - Showcase of ten named website page-transition effects in a browser window, full list offered for commenting TRANSITIONS.
+  - Tags: page-transitions, web-animation, motion-design, style-menu, specimen-grid, comment-gated
 - **[DfesaB7BVyV](../reels/DfesaB7BVyV/)** — 20 graphic design styles: neon cyberpunk to pixel illustration (comment STYLE) · @ericdoestech · 2026-11-08
   - Numbered list of 20 graphic and illustration styles with example artwork for each, full prompt list offered for commenting STYLE; caption claims 21 different looks.
   - Tags: graphic-design-styles, illustration-styles, ai-art-prompts, style-menu, reference-list

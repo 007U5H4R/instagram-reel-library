@@ -3,8 +3,8 @@
 Presenting N named variants in a grid turns taste into a selectable, promptable menu.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 55 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 36 reels / 27 creators / 27 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.97
-- **Discovery:** existing-pattern-matching: 3 techniques, 36 reels / 27 creators / 27 source clusters, 2 core reels, dominant share 0.97.
+- **Recurrence:** 37 reels / 28 creators / 28 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.97
+- **Discovery:** existing-pattern-matching: 3 techniques, 37 reels / 28 creators / 28 source clusters, 2 core reels, dominant share 0.97.
 
 ## Proof — shared mechanism
 
@@ -40,6 +40,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: Df3B
 ## Source reels
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
+- [DfCbUlAOyY7](../../../reels/DfCbUlAOyY7/analysis.md)
 - [Dfrkv2Ch90q](../../../reels/Dfrkv2Ch90q/analysis.md)
 - [Dfym_jPRnH7](../../../reels/Dfym_jPRnH7/analysis.md)
 - [Dg1jqd8v6k8](../../../reels/Dg1jqd8v6k8/analysis.md)

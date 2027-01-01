@@ -1,5 +1,5 @@
 {
-  "count": 109,
+  "count": 111,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -259,6 +259,28 @@
           "section": "A",
           "evidence_type": "mentioned",
           "context": "@pixelift.studio presents one dashboard, Fluxboard, as a motion showcase claiming 15 animations in HTML, CSS and JS, organised into five labelled scenes: skeleton loading resolving into live KPI data, animated charts (weekly throughput line, task-status donut), a drag-and-drop Ka",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DfCbUlAOyY7",
+      "technique_id": "TECH-UX-016",
+      "technique_name": "Skeuomorphic Delight Microinteractions",
+      "matched_aliases": [
+        "skeuomorphic"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "skeuomorphic",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "- **0** — Examples as described in stored narrative: skeuomorphic app icon, neumorphic UI, Art Nouveau floral poster, liquid-chrome iridescent waves, De Stijl geometric collage, Memphis 80s patterns, psychedelic swirling eyes, vaporwave statue with sunglasses, steampunk gears, gr",
           "technologies": []
         }
       ],
@@ -1513,6 +1535,28 @@
           "section": "A",
           "evidence_type": "inferred",
           "context": "An Organization view manages the whole team by drag-and-drop, with companies, teams and connections; each agent gets tools (Gmail, Google Calendar, CRM named), skills (finding companies, writing emails) and even a computer.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhm3u1RhzOA",
+      "technique_id": "TECH-UX-012",
+      "technique_name": "Glassmorphism Navigation",
+      "matched_aliases": [
+        "glassmorphism"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "glassmorphism",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@ofuqlabs (OFUQ Labs) runs one music player — track \"Afterglow\" by NOVA — through five named UI styles without the song stopping: 01 Glassmorphism (artwork visible through translucent controls), 02 Claymorphism (soft puffy 3D purple buttons, bouncing heart), 03 Neubrutalism (bold",
           "technologies": []
         }
       ],

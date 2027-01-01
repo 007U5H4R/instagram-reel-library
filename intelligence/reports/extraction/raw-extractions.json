@@ -1,5 +1,5 @@
 {
-  "count": 291,
+  "count": 294,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -780,6 +780,48 @@
       ],
       "technologies": [],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "DfCbUlAOyY7",
+      "technique_id": "TECH-AI-001",
+      "technique_name": "Named-Technique Prompting",
+      "matched_aliases": [
+        "named technique"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "named technique",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Specificity over adjectives: the underlying lesson matches the library's recurring pattern that named techniques outperform vague quality words in prompts.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DfCbUlAOyY7",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Presentation is a specimen grid in motion: numbered list populates on the left while an example image illustrates each term on the right, making the list saveable as a reference.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DfFGLzcon-T",
@@ -2759,6 +2801,36 @@
           "section": "metadata",
           "evidence_type": "mentioned",
           "context": "19 editing styles every video editor should know (comment Style).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dgz_ubgTxxv",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "commenting"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The full checklist, playground and build prompt are DM-gated behind commenting MENU; the Reel itself names the mistakes and steps.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The full checklist, playground and build prompt are DM-gated behind commenting MENU; the Reel itself names the mistakes and steps.",
           "technologies": []
         }
       ],

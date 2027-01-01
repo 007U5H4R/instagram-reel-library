@@ -3,8 +3,8 @@
 One scene/character, many named styles: style is a promptable layer independent of content.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 55 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 38 reels / 29 creators / 29 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.92
-- **Discovery:** existing-pattern-matching: 3 techniques, 38 reels / 29 creators / 29 source clusters, 2 core reels, dominant share 0.92.
+- **Recurrence:** 39 reels / 30 creators / 30 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.92
+- **Discovery:** existing-pattern-matching: 3 techniques, 39 reels / 30 creators / 30 source clusters, 2 core reels, dominant share 0.92.
 
 ## Proof — shared mechanism
 
@@ -37,6 +37,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: DhQU
 ## Source reels
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
+- [DfCbUlAOyY7](../../../reels/DfCbUlAOyY7/analysis.md)
 - [Dfrkv2Ch90q](../../../reels/Dfrkv2Ch90q/analysis.md)
 - [Dfym_jPRnH7](../../../reels/Dfym_jPRnH7/analysis.md)
 - [Dg1jqd8v6k8](../../../reels/Dg1jqd8v6k8/analysis.md)

@@ -3,8 +3,8 @@
 One scene/character, many named styles: style is a promptable layer independent of content.
 
 - **Maturity:** recurring · **Review state:** published · **Confidence:** 55 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 39 reels / 30 creators / 30 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.92
-- **Discovery:** existing-pattern-matching: 3 techniques, 39 reels / 30 creators / 30 source clusters, 2 core reels, dominant share 0.92.
+- **Recurrence:** 40 reels / 30 creators / 30 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.93
+- **Discovery:** existing-pattern-matching: 3 techniques, 40 reels / 30 creators / 30 source clusters, 2 core reels, dominant share 0.93.
 
 ## Proof — shared mechanism
 
@@ -71,6 +71,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: DhQU
 - [Dhg-qB0MXNS](../../../reels/Dhg-qB0MXNS/analysis.md)
 - [DhhcQmERW7L](../../../reels/DhhcQmERW7L/analysis.md)
 - [DhkBUknxsc1](../../../reels/DhkBUknxsc1/analysis.md)
+- [DhniJeFAi8K](../../../reels/DhniJeFAi8K/analysis.md)
 - [OtbLL6OBNE4](../../../reels/OtbLL6OBNE4/analysis.md)
 - [g9xoKm5DEeU](../../../reels/g9xoKm5DEeU/analysis.md)
 - [kEXtgrjOxlM](../../../reels/kEXtgrjOxlM/analysis.md)

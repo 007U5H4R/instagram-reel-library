@@ -4421,10 +4421,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 7/36 sources demonstrated, 1 mentioned-only; 27 source clusters (capped per source cluster); independence: 36 reels / 27 creators / 36 content families / 27 source clusters (capped per source cluster; states {'likely-related': 17, 'not-detected-as-related': 19})",
+      "confidence_reason": "best evidence demonstrated; 7/37 sources demonstrated, 1 mentioned-only; 27 source clusters (capped per source cluster); independence: 37 reels / 27 creators / 37 content families / 27 source clusters (capped per source cluster; states {'likely-related': 18, 'not-detected-as-related': 19})",
       "evidence_quality": {
         "demonstrated": 7,
-        "inferred": 28,
+        "inferred": 29,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4464,25 +4464,26 @@
         "Dhg-qB0MXNS",
         "DhhcQmERW7L",
         "DhkBUknxsc1",
+        "DhniJeFAi8K",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 36,
+        "unique_reels": 37,
         "unique_creators": 27,
         "unknown_creator_reels": 0,
-        "unique_content_families": 36,
+        "unique_content_families": 37,
         "source_clusters": 27,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.25,
+        "repeated_content_share": 0.27,
         "creator_concentration": 0.19,
         "independence_states": {
-          "likely-related": 17,
+          "likely-related": 18,
           "not-detected-as-related": 19
         },
         "uncertainty_flags": [
-          "17 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 36 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 37 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5327,6 +5328,24 @@
               "section": "C",
               "evidence_type": "inferred",
               "context": "Static infographic frame for the whole Reel: title, specimen volume/credit line, 6x6 numbered grid with each cell animating its fold cycle, footer line \"Every cell: one sheet, folded a different way.\" Licensed music only, no presenter, no speech.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhniJeFAi8K",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "inferred",
+              "context": "Title card — \"42 Ways to Open a Menu\" over the full specimen grid.",
               "technologies": []
             }
           ]

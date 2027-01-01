@@ -7,11 +7,11 @@
 - PATTERN-AI-003 Checked Autonomy: emerging, 7 reels/7 clusters, core 1, conf 53
 - PATTERN-AI-004 Reference-Grounded Generation: recurring, 17 reels/14 clusters, core 2, conf 44
 - PATTERN-ANIM-001 Code as Animation Medium: emerging, 10 reels/10 clusters, core 1, conf 56
-- PATTERN-ANIM-002 Style as Swappable Layer: recurring, 39 reels/30 clusters, core 2, conf 55
+- PATTERN-ANIM-002 Style as Swappable Layer: recurring, 40 reels/30 clusters, core 2, conf 55
 - PATTERN-MK-001 Comment-Gated Distribution: emerging, 89 reels/72 clusters, core 1, conf 46
 - PATTERN-UX-001 Stateful Interaction Design: emerging, 10 reels/8 clusters, core 1, conf 54
 - PATTERN-UX-002 Pointer as Designed Surface: emerging, 5 reels/5 clusters, core 2, conf 50
-- PATTERN-UX-003 Named-Menu Specimen Design: recurring, 37 reels/28 clusters, core 2, conf 55
+- PATTERN-UX-003 Named-Menu Specimen Design: recurring, 38 reels/28 clusters, core 2, conf 55
 
 ## Process B — review-decision acceptances published
 

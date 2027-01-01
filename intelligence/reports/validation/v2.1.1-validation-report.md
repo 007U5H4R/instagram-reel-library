@@ -1,10 +1,10 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 177/177
+- Indexed/processed reels: 178/178
 - Incomplete source: 7 ['UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
-- Raw extractions: 294 (+111 pending-review below alias floor, not counted)
-- Saturated-formula reels: 22
+- Raw extractions: 295 (+111 pending-review below alias floor, not counted)
+- Saturated-formula reels: 23
 - Techniques: 70 (63 with evidence)
 - Patterns: 12 {'emerging': 5, 'recurring': 7}; pending review: 18
 
@@ -23,7 +23,7 @@
 - PATTERN-3D-001 Layered Realism Stack: dominant share 1.0
 - PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.88
 - PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.88
-- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.92
+- PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.93
 - PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.98
 - PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.8
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.97

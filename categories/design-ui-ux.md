@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-115 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+116 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhoq31mo_7j](../reels/Dhoq31mo_7j/)** — 17 video effects Claude can create, second posting: orbit to glass type (comment CODE) · @charliecumming_ · 2026-12-31
+  - Talking-head Reel cycling a yellow numbered list of 17 named Claude-built video effects — orbit, couch wall, ui world, frame break, digital zoom, phone mockup, checklist, headline wall, zoom-through cut, chart grow, pull-back reveal, green screen, paper cut, doodle boil, vertigo, cover story, glass type — each demoed in a side inset, closing '100% made by Claude' with the build offered for commenting CODE; same list as his earlier DheqiA8s40g Reel.
+  - Tags: claude, video-effects, video-editing, effects-menu, talking-head, repost
 - **[Dhiad6IKG7b](../reels/Dhiad6IKG7b/)** — 10 effects Claude made in one talking-head reel: letter stack to typed prompt (comment PROMPTS) · @alexmediacrafts · 2026-12-29
   - Talking-head tutorial demonstrating ten named motion effects — letter stack, eye box, vanishing act, phone zoom, map route, glass card, text behind, outline swap, folder burst and typed prompt — then a three-step Claude desktop setup (download app, Code tab, Video Editor folder, paste prompt) with presets offered for commenting PROMPTS.
   - Tags: claude, video-editing, talking-head, motion-design, effects, presets

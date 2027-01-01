@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-184 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+185 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (114)
+## Design, UI & UX (`design-ui-ux`) (115)
 
+- [10 effects Claude made in one talking-head reel: letter stack to typed prompt (comment PROMPTS)](https://www.instagram.com/reel/Dhiad6IKG7b/) — @alexmediacrafts · [Package](reels/Dhiad6IKG7b/)
 - [10 VOX animations Claude made in one talking-head reel: marker swipe to late stamp (comment VOX)](https://www.instagram.com/reel/DhnvGAaKCCh/) — @alexmediacrafts · [Package](reels/DhnvGAaKCCh/)
 - [15 fixes for AI-slop websites in under 25 seconds: mono restraint to specific titles (comment Design)](https://www.instagram.com/reel/DhVJ0Ncuetr/) — @sal.growth_ · [Package](reels/DhVJ0Ncuetr/)
 - [20 loader animations worth waiting for: gooey merge to grid ripple](https://www.instagram.com/reel/DhdibLTSNy0/) — @shiv.remastered · [Package](reels/DhdibLTSNy0/)

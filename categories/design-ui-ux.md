@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-114 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+115 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhiad6IKG7b](../reels/Dhiad6IKG7b/)** — 10 effects Claude made in one talking-head reel: letter stack to typed prompt (comment PROMPTS) · @alexmediacrafts · 2026-12-29
+  - Talking-head tutorial demonstrating ten named motion effects — letter stack, eye box, vanishing act, phone zoom, map route, glass card, text behind, outline swap, folder burst and typed prompt — then a three-step Claude desktop setup (download app, Code tab, Video Editor folder, paste prompt) with presets offered for commenting PROMPTS.
+  - Tags: claude, video-editing, talking-head, motion-design, effects, presets
 - **[DhnvGAaKCCh](../reels/DhnvGAaKCCh/)** — 10 VOX animations Claude made in one talking-head reel: marker swipe to late stamp (comment VOX) · @alexmediacrafts · 2026-12-31
   - Talking-head Reel demonstrating ten named Vox-style paper animation treatments — marker swipe, paper cut-out, ink words, red circle, torn captions, red tear, typed form, steam train, label tape and late stamp — over a pitch that AI editing outpaces hiring Premiere/After Effects editors, closing with a Motion Library Studio promo and a comment-VOX guide offer.
   - Tags: vox-style, paper-animation, talking-head, video-editing, claude, motion-design, captions

@@ -6301,11 +6301,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 10/88 sources demonstrated, 30 mentioned-only; 71 source clusters (capped per source cluster); independence: 88 reels / 71 creators / 88 content families / 71 source clusters (capped per source cluster; states {'likely-related': 32, 'not-detected-as-related': 55, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 10/89 sources demonstrated, 31 mentioned-only; 71 source clusters (capped per source cluster); independence: 89 reels / 71 creators / 89 content families / 71 source clusters (capped per source cluster; states {'likely-related': 34, 'not-detected-as-related': 54, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 10,
         "inferred": 48,
-        "mentioned": 30,
+        "mentioned": 31,
         "unknown": 0
       },
       "source_reels": [
@@ -6330,6 +6330,7 @@
         "Dg7h7ablNUd",
         "DgGaMp_DCp4",
         "DgKneS2s-pc",
+        "DgMyYqWT9Tx",
         "Dg_baJ5BTxf",
         "Dg_fx46zGXO",
         "Dg_mSjVsBZR",
@@ -6399,24 +6400,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 88,
+        "unique_reels": 89,
         "unique_creators": 71,
         "unknown_creator_reels": 1,
-        "unique_content_families": 88,
+        "unique_content_families": 89,
         "source_clusters": 71,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.19,
+        "repeated_content_share": 0.2,
         "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 32,
-          "not-detected-as-related": 55,
+          "likely-related": 34,
+          "not-detected-as-related": 54,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "32 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "34 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 88 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 89 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6966,6 +6967,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Distribution is comment-gated lead generation aimed at real-estate agents,",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DgMyYqWT9Tx",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "mentioned",
+              "context": "9 things to study if you create content: storytelling to captions that convert (comment STORY).",
               "technologies": []
             }
           ]

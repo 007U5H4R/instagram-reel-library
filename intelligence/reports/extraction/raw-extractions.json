@@ -1,5 +1,5 @@
 {
-  "count": 305,
+  "count": 306,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1858,6 +1858,27 @@
       ],
       "technologies": [],
       "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "DgMyYqWT9Tx",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "9 things to study if you create content: storytelling to captions that convert (comment STORY).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "Dg_baJ5BTxf",

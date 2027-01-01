@@ -6,11 +6,11 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - **Mechanism:** trigger: comparison → output: named, reusable style options
 - **Technologies (evidence-passage level only):** chatgpt, claude, higgsfield
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 8, 'inferred': 33, 'mentioned': 1, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 8/42 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 42 reels / 29 creators / 42 content families / 29 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 20}))
+- **Evidence:** demonstrated {'demonstrated': 8, 'inferred': 35, 'mentioned': 1, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 8/44 sources demonstrated, 1 mentioned-only; 31 source clusters (capped per source cluster); independence: 44 reels / 31 creators / 44 content families / 31 source clusters (capped per source cluster; states {'likely-related': 23, 'not-detected-as-related': 21}))
 - **Status:** discovered
 - **Aliases:** specimen grid, style menu, named styles, animation styles, style sampler, numbered grid, named variants
 
-## Source reels (42)
+## Source reels (44)
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [DfCbUlAOyY7](../../../reels/DfCbUlAOyY7/analysis.md)
@@ -25,6 +25,7 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - [DgqJP-6H4_r](../../../reels/DgqJP-6H4_r/analysis.md)
 - [Dgve4ZjCj-L](../../../reels/Dgve4ZjCj-L/analysis.md)
 - [DgxRKk4BAQF](../../../reels/DgxRKk4BAQF/analysis.md)
+- [DhA24itSyf4](../../../reels/DhA24itSyf4/analysis.md)
 - [DhDBLu5SsVq](../../../reels/DhDBLu5SsVq/analysis.md)
 - [DhDRcVjN9AM](../../../reels/DhDRcVjN9AM/analysis.md)
 - [DhESFFfhT0P](../../../reels/DhESFFfhT0P/analysis.md)
@@ -51,6 +52,7 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - [DhhcQmERW7L](../../../reels/DhhcQmERW7L/analysis.md)
 - [DhkBUknxsc1](../../../reels/DhkBUknxsc1/analysis.md)
 - [Dhm_UvsKgUm](../../../reels/Dhm_UvsKgUm/analysis.md)
+- [Dhn0kfFBjBj](../../../reels/Dhn0kfFBjBj/analysis.md)
 - [DhniJeFAi8K](../../../reels/DhniJeFAi8K/analysis.md)
 - [DhsMVslhFRH](../../../reels/DhsMVslhFRH/analysis.md)
 - [ol51oxOzOi4](../../../reels/ol51oxOzOi4/analysis.md)

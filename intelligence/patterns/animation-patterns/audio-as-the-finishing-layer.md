@@ -2,9 +2,9 @@
 
 Motion/video work is finished by a designed audio pass: SFX/music, voiceover timing and sound-last sequencing make generated motion feel professional.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 67 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 9 reels / 9 creators / 9 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 0.67
-- **Discovery:** co-occurrence-discovery-reviewed: 4 techniques, 9 reels / 9 creators / 9 source clusters, 4 core reels, dominant share 0.67.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 68 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 10 reels / 10 creators / 10 source clusters · **Core reels:** 4 across 4 source clusters · **Dominant share:** 0.7
+- **Discovery:** co-occurrence-discovery-reviewed: 4 techniques, 10 reels / 10 creators / 10 source clusters, 4 core reels, dominant share 0.7.
 
 ## Proof — shared mechanism
 
@@ -54,6 +54,7 @@ Co-occurrence: 4 core reel(s) evidence ≥2 supporting techniques together: ZxaM
 ## Source reels
 
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
+- [DhA24itSyf4](../../../reels/DhA24itSyf4/analysis.md)
 - [DhH2XMYCUnW](../../../reels/DhH2XMYCUnW/analysis.md)
 - [DhaBjAkBo-L](../../../reels/DhaBjAkBo-L/analysis.md)
 - [ZxaMmG71g8c](../../../reels/ZxaMmG71g8c/analysis.md)

@@ -1,5 +1,5 @@
 {
-  "count": 321,
+  "count": 326,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -2962,6 +2962,48 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhA24itSyf4",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "numbered grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "numbered grid",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "inferred",
+          "context": "- Body: static numbered grid 01–15, grouped implicitly by pipeline",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhA24itSyf4",
+      "technique_id": "TECH-ANIM-007",
+      "technique_name": "Sound Design for Motion Graphics",
+      "matched_aliases": [
+        "sound effects"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "sound effects",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "Best for: animated explainers', '10 Motion Graphics — one-job skills: B-roll, captions, sound effects.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DhDBLu5SsVq",
@@ -6722,6 +6764,87 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dhn0kfFBjBj",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Style-menu specimen grids again: ten numbered named concepts, one",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "Dhn0kfFBjBj",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated",
+        "lead magnet"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "comment-gated lead magnets style, with a paid-community upsell.",
+          "technologies": []
+        },
+        {
+          "alias": "lead magnet",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "comment-gated lead magnets style, with a paid-community upsell.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "comment-gated lead magnets style, with a paid-community upsell.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "Dhn0kfFBjBj",
+      "technique_id": "TECH-MK-005",
+      "technique_name": "Prompt Libraries With Previews",
+      "matched_aliases": [
+        "prompt library"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "prompt library",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "prompt library, not a tutorial; no prompts or process are shown.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DhnLVbFulnZ",

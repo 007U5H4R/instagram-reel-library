@@ -2,27 +2,34 @@
 
 Keyword comments gate resources, converting content views into engagement and leads.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 46 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 99 reels / 76 creators / 76 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.98
-- **Discovery:** existing-pattern-matching: 2 techniques, 99 reels / 76 creators / 76 source clusters, 1 core reels, dominant share 0.98.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 50 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 100 reels / 77 creators / 77 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.98
+- **Discovery:** existing-pattern-matching: 2 techniques, 100 reels / 77 creators / 77 source clusters, 2 core reels, dominant share 0.98.
 
 ## Proof — shared mechanism
 
 - **Comment-Gated Lead Magnets** (TECH-MK-001): Gate prompts/resources behind a keyword comment to drive engagement and capture leads. (trigger: post publish → comments + lead capture)
 - **Prompt Libraries With Previews** (TECH-MK-005): Curated prompt galleries organised by use case with result previews before spending tokens. (trigger: browsing → faster style selection)
 
-Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DfLKZF7usQe
+Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: DfLKZF7usQe, Dhn0kfFBjBj
 
 ## Differences
 
 - Gated prompts vs gated tools/guides
 
-## Evidence grouped by core reel (complete in JSON: 2 excerpts across 1 core reels; Markdown may sample per reel)
+## Evidence grouped by core reel (complete in JSON: 6 excerpts across 2 core reels; Markdown may sample per reel)
 
 ### Core reel DfLKZF7usQe
 
 - TECH-MK-001 · analysis.md · other · inferred · matched `__comment_gate__`: The transcript simply lists the fifteen codes and the comment call to action.
 - TECH-MK-005 · analysis.md · B-takeaways · inferred · matched `prompt library`: - Slash naming makes the set memorable and reusable as a personal prompt library.
+
+### Core reel Dhn0kfFBjBj
+
+- TECH-MK-001 · analysis.md · A · mentioned · matched `__comment_gate__`: comment-gated lead magnets style, with a paid-community upsell.
+- TECH-MK-001 · analysis.md · A · mentioned · matched `comment-gated`: comment-gated lead magnets style, with a paid-community upsell.
+- TECH-MK-001 · analysis.md · A · mentioned · matched `lead magnet`: comment-gated lead magnets style, with a paid-community upsell.
+- TECH-MK-005 · analysis.md · B-takeaways · inferred · matched `prompt library`: prompt library, not a tutorial; no prompts or process are shown.
 
 ## Source reels
 
@@ -110,6 +117,7 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DfLK
 - [DhlMz7ohGBd](../../../reels/DhlMz7ohGBd/analysis.md)
 - [Dhm_UvsKgUm](../../../reels/Dhm_UvsKgUm/analysis.md)
 - [DhmcrS2toI2](../../../reels/DhmcrS2toI2/analysis.md)
+- [Dhn0kfFBjBj](../../../reels/Dhn0kfFBjBj/analysis.md)
 - [DhnvGAaKCCh](../../../reels/DhnvGAaKCCh/analysis.md)
 - [Dhoq31mo_7j](../../../reels/Dhoq31mo_7j/analysis.md)
 - [DhsMVslhFRH](../../../reels/DhsMVslhFRH/analysis.md)

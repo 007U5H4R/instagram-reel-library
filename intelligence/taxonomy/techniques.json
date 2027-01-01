@@ -4499,10 +4499,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/42 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 42 reels / 29 creators / 42 content families / 29 source clusters (capped per source cluster; states {'likely-related': 22, 'not-detected-as-related': 20})",
+      "confidence_reason": "best evidence demonstrated; 8/44 sources demonstrated, 1 mentioned-only; 31 source clusters (capped per source cluster); independence: 44 reels / 31 creators / 44 content families / 31 source clusters (capped per source cluster; states {'likely-related': 23, 'not-detected-as-related': 21})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 33,
+        "inferred": 35,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4520,6 +4520,7 @@
         "DgqJP-6H4_r",
         "Dgve4ZjCj-L",
         "DgxRKk4BAQF",
+        "DhA24itSyf4",
         "DhDBLu5SsVq",
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
@@ -4546,27 +4547,28 @@
         "DhhcQmERW7L",
         "DhkBUknxsc1",
         "Dhm_UvsKgUm",
+        "Dhn0kfFBjBj",
         "DhniJeFAi8K",
         "DhsMVslhFRH",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 42,
-        "unique_creators": 29,
+        "unique_reels": 44,
+        "unique_creators": 31,
         "unknown_creator_reels": 0,
-        "unique_content_families": 42,
-        "source_clusters": 29,
+        "unique_content_families": 44,
+        "source_clusters": 31,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.31,
-        "creator_concentration": 0.17,
+        "repeated_content_share": 0.3,
+        "creator_concentration": 0.16,
         "independence_states": {
-          "likely-related": 22,
-          "not-detected-as-related": 20
+          "likely-related": 23,
+          "not-detected-as-related": 21
         },
         "uncertainty_flags": [
-          "22 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "23 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 42 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 44 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4904,6 +4906,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Example-per-label pairing is the teaching device: each name is anchored to one concrete poster, so the list is browsable as a specimen grid rather than abstract vocabulary.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhA24itSyf4",
+          "matched": [
+            "numbered grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "numbered grid",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "inferred",
+              "context": "- Body: static numbered grid 01–15, grouped implicitly by pipeline",
               "technologies": []
             }
           ]
@@ -5497,6 +5517,24 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhn0kfFBjBj",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- Style-menu specimen grids again: ten numbered named concepts, one",
+              "technologies": []
             }
           ]
         },
@@ -6143,15 +6181,16 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 4})",
+      "confidence": 83,
+      "confidence_reason": "best evidence demonstrated; 2/7 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 5})",
       "evidence_quality": {
-        "demonstrated": 1,
+        "demonstrated": 2,
         "inferred": 4,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
+        "DhA24itSyf4",
         "DhH2XMYCUnW",
         "DhaBjAkBo-L",
         "ZxaMmG71g8c",
@@ -6160,17 +6199,17 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 6,
+        "unique_reels": 7,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 6,
+        "unique_content_families": 7,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.14,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 4
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -6185,6 +6224,24 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "DhA24itSyf4",
+          "matched": [
+            "sound effects"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "sound effects",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "Best for: animated explainers', '10 Motion Graphics — one-job skills: B-roll, captions, sound effects.",
+              "technologies": []
+            }
+          ]
+        },
         {
           "reel_id": "DhH2XMYCUnW",
           "matched": [
@@ -6411,11 +6468,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/97 sources demonstrated, 35 mentioned-only; 74 source clusters (capped per source cluster); independence: 97 reels / 74 creators / 95 content families / 74 source clusters (capped per source cluster; states {'likely-related': 43, 'not-detected-as-related': 53, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/98 sources demonstrated, 36 mentioned-only; 75 source clusters (capped per source cluster); independence: 98 reels / 75 creators / 96 content families / 75 source clusters (capped per source cluster; states {'likely-related': 44, 'not-detected-as-related': 53, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 50,
-        "mentioned": 35,
+        "mentioned": 36,
         "unknown": 0
       },
       "source_reels": [
@@ -6502,6 +6559,7 @@
         "DhlMz7ohGBd",
         "Dhm_UvsKgUm",
         "DhmcrS2toI2",
+        "Dhn0kfFBjBj",
         "DhnvGAaKCCh",
         "Dhoq31mo_7j",
         "DhsMVslhFRH",
@@ -6518,24 +6576,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 97,
-        "unique_creators": 74,
+        "unique_reels": 98,
+        "unique_creators": 75,
         "unknown_creator_reels": 1,
-        "unique_content_families": 95,
-        "source_clusters": 74,
+        "unique_content_families": 96,
+        "source_clusters": 75,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.24,
+        "repeated_content_share": 0.23,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 43,
+          "likely-related": 44,
           "not-detected-as-related": 53,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "43 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "44 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 97 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 98 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8625,6 +8683,42 @@
           ]
         },
         {
+          "reel_id": "Dhn0kfFBjBj",
+          "matched": [
+            "__comment_gate__",
+            "comment-gated",
+            "lead magnet"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "comment-gated",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "comment-gated lead magnets style, with a paid-community upsell.",
+              "technologies": []
+            },
+            {
+              "alias": "lead magnet",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "comment-gated lead magnets style, with a paid-community upsell.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "comment-gated lead magnets style, with a paid-community upsell.",
+              "technologies": []
+            }
+          ]
+        },
+        {
           "reel_id": "DhnvGAaKCCh",
           "matched": [
             "__comment_gate__",
@@ -9247,33 +9341,34 @@
       "reusability": "high",
       "evidence_type": "inferred",
       "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
+      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 3,
+        "inferred": 4,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "0phrAAtpfiY",
         "DfLKZF7usQe",
+        "Dhn0kfFBjBj",
         "RaGn-CAHCPo"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 1,
+          "likely-related": 2,
           "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -9343,6 +9438,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Slash naming makes the set memorable and reusable as a personal prompt library.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhn0kfFBjBj",
+          "matched": [
+            "prompt library"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "prompt library",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "prompt library, not a tutorial; no prompts or process are shown.",
               "technologies": []
             }
           ]

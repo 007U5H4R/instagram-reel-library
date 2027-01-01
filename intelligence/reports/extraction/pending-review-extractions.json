@@ -1,5 +1,5 @@
 {
-  "count": 116,
+  "count": 117,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -719,6 +719,36 @@
         }
       ],
       "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhA24itSyf4",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "skills"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "skills",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "transcribe (Whisper), edit (FFmpeg skills, Ghost Editor, Claude Shorts),",
+          "technologies": [
+            "claude",
+            "ffmpeg",
+            "whisper"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude",
+        "ffmpeg",
+        "whisper"
+      ],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

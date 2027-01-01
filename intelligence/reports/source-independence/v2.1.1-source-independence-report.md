@@ -1,8 +1,8 @@
 # Source Independence Report (v2.1.1)
 
-- Reels: 191 · unique creators: 143 · unknown-creator reels: 1
-- Content families: 189 (multi-reel families: 2) · source clusters: 143 · human-confirmed independent reels: 0
-- Independence states: {'likely-related': 77, 'not-detected-as-related': 113, 'unknown-independence': 1}
+- Reels: 193 · unique creators: 144 · unknown-creator reels: 1
+- Content families: 191 (multi-reel families: 2) · source clusters: 144 · human-confirmed independent reels: 0
+- Independence states: {'likely-related': 78, 'not-detected-as-related': 114, 'unknown-independence': 1}
 - `confirmed-independent` is never auto-assigned: absence of detected similarity is not proof of independence. It requires an explicit human approval record in `taxonomy/independence-approvals.json` (approver, reason, evidence, date). Singleton families are `not-detected-as-related`; multi-reel families and same-creator siblings are `likely-related`; missing creator metadata is `unknown-independence` and forms no source cluster.
 
 ## Largest source clusters
@@ -14,14 +14,14 @@
 - @ali.builds.things: 3 reels
 - @codewithimrannn: 3 reels
 - @crownzdesigns: 3 reels
+- @edita.visuals: 3 reels
 - @uiximran: 3 reels
 - @wyattfeaster: 3 reels
-- @aiwithabhijay: 2 reels
 
 ## Content families (multi-reel only)
 
-- FAM-122: DheqiA8s40g, Dhoq31mo_7j
-- FAM-131: Dhiad6IKG7b, DhnvGAaKCCh
+- FAM-123: DheqiA8s40g, Dhoq31mo_7j
+- FAM-132: Dhiad6IKG7b, DhnvGAaKCCh
 
 ## Method & uncertainty
 

@@ -1066,9 +1066,9 @@
       "creator": "charliecumming_",
       "source_cluster": "SRC-097",
       "content_family": "FAM-119",
-      "family_size": 1,
-      "creator_reel_count": 1,
-      "independence": "not-detected-as-related",
+      "family_size": 2,
+      "creator_reel_count": 2,
+      "independence": "likely-related",
       "independence_approval": null
     },
     "Dhf06tMuef9": {
@@ -1273,6 +1273,15 @@
       "creator": "alexmediacrafts",
       "source_cluster": "SRC-105",
       "content_family": "FAM-128",
+      "family_size": 2,
+      "creator_reel_count": 2,
+      "independence": "likely-related",
+      "independence_approval": null
+    },
+    "Dhoq31mo_7j": {
+      "creator": "charliecumming_",
+      "source_cluster": "SRC-097",
+      "content_family": "FAM-119",
       "family_size": 2,
       "creator_reel_count": 2,
       "independence": "likely-related",
@@ -1802,7 +1811,8 @@
       "jjpwTEEsIEE"
     ],
     "charliecumming_": [
-      "DheqiA8s40g"
+      "DheqiA8s40g",
+      "Dhoq31mo_7j"
     ],
     "chineseaimaster": [
       "GtUjxhVbmro"
@@ -2493,7 +2503,8 @@
       "Dhehftsh1CG"
     ],
     "FAM-119": [
-      "DheqiA8s40g"
+      "DheqiA8s40g",
+      "Dhoq31mo_7j"
     ],
     "FAM-120": [
       "Dhf06tMuef9"
@@ -2693,21 +2704,24 @@
     ]
   },
   "family_link_reasons": {
+    "DheqiA8s40g|Dhoq31mo_7j": [
+      "same creator + title/summary similarity 0.62"
+    ],
     "Dhiad6IKG7b|DhnvGAaKCCh": [
       "near-duplicate/repost similarity title=0.15 caption=1.00 transcript=0.23"
     ]
   },
   "summary": {
-    "reels": 185,
+    "reels": 186,
     "unique_creators": 141,
     "unknown_creator_reels": 1,
     "content_families": 184,
-    "multi_reel_families": 1,
+    "multi_reel_families": 2,
     "source_clusters": 141,
     "confirmed_independent_reels": 0,
     "independence_states": {
-      "likely-related": 71,
-      "not-detected-as-related": 113,
+      "likely-related": 73,
+      "not-detected-as-related": 112,
       "unknown-independence": 1
     },
     "largest_creators": [

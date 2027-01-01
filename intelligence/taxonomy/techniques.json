@@ -6303,11 +6303,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/92 sources demonstrated, 32 mentioned-only; 73 source clusters (capped per source cluster); independence: 92 reels / 73 creators / 91 content families / 73 source clusters (capped per source cluster; states {'likely-related': 37, 'not-detected-as-related': 54, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/93 sources demonstrated, 33 mentioned-only; 73 source clusters (capped per source cluster); independence: 93 reels / 73 creators / 91 content families / 73 source clusters (capped per source cluster; states {'likely-related': 39, 'not-detected-as-related': 53, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 48,
-        "mentioned": 32,
+        "mentioned": 33,
         "unknown": 0
       },
       "source_reels": [
@@ -6392,6 +6392,7 @@
         "DhlMz7ohGBd",
         "DhmcrS2toI2",
         "DhnvGAaKCCh",
+        "Dhoq31mo_7j",
         "GtUjxhVbmro",
         "Meun2jweYZo",
         "RsUVvO-knGo",
@@ -6405,24 +6406,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 92,
+        "unique_reels": 93,
         "unique_creators": 73,
         "unknown_creator_reels": 1,
         "unique_content_families": 91,
         "source_clusters": 73,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.21,
+        "repeated_content_share": 0.22,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 37,
-          "not-detected-as-related": 54,
+          "likely-related": 39,
+          "not-detected-as-related": 53,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "37 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "39 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 92 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 93 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8472,6 +8473,28 @@
               "evidence_type": "inferred",
               "context": "It closes with a grid recap and a promo for his Motion Library Studio via link in bio, while on-screen text offers a full guide for commenting \"VOX\" and the caption points to a free guide in highlights.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhoq31mo_7j",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "He closes by claiming the video was entirely made by Claude and offers the build to viewers who comment CODE.",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },

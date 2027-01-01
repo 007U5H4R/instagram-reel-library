@@ -1,5 +1,5 @@
 {
-  "count": 311,
+  "count": 312,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6748,6 +6748,31 @@
       ],
       "technologies": [],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "Dhoq31mo_7j",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "He closes by claiming the video was entirely made by Claude and offers the build to viewers who comment CODE.",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "GtUjxhVbmro",

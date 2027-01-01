@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-111 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+112 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhdibLTSNy0](../reels/DhdibLTSNy0/)** — 20 loader animations worth waiting for: gooey merge to grid ripple · @shiv.remastered · 2026-12-27
+  - Static numbered grid of 20 named loading animations (gooey merge, gyroscope, hourglass, infinity, endless stairs, dot sphere, liquid fill, folding square, Newton's cradle, odometer, shape morph, DNA helix, heartbeat, iso shuffle, pendulum wave, button morph, rolling square, spirograph, bending bar, grid ripple) cycling in red, black and white, background flipping white to black midway, framed as alternatives to the default spinner for websites and apps.
+  - Tags: loading-animation, loader, micro-interaction, ui-animation, css-animation, frontend, specimen-grid, spinner-alternatives
 - **[DgxRKk4BAQF](../reels/DgxRKk4BAQF/)** — 20 poster design styles: movie to architectural, Google Flow prompt pack (comment POSTER) · @ericdoestech · 2026-12-10
   - Numbered menu of 20 poster styles from movie, vintage travel and typography-based to anime, abstract and architectural, each with an example poster; caption workflow uses Google Flow in 9:16 with Nano Banana image model, swapping headlines and fixing spelling in a follow-up, with the prompt pack offered for commenting POSTER.
   - Tags: poster-design, graphic-design, ai-image-generation, google-flow, nano-banana, prompt-pack, typography, visual-styles

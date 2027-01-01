@@ -1,0 +1,45 @@
+{
+  "reel_id": "DgMyYqWT9Tx",
+  "source_url": "https://www.instagram.com/reel/DgMyYqWT9Tx/",
+  "title": "9 things to study if you create content: storytelling to captions that convert (comment STORY)",
+  "category": "marketing-content",
+  "summary": "Slide-style Reel on a white grid naming nine content-creation skills to study — storytelling, hook psychology, editing rhythm, pattern interrupts, curiosity gaps, emotional triggers, retention tactics, open loops and captions that convert — each with a small illustrative card, closing with a detailed guide offered for commenting STORY.",
+  "tags": [
+    "content-creation",
+    "storytelling",
+    "hook-psychology",
+    "retention",
+    "short-form-video",
+    "instagram-growth",
+    "captions",
+    "editing-rhythm"
+  ],
+  "notes": "",
+  "creator_username": "ig.aryaman",
+  "caption": "Caption (summarised, not verbatim): creator presents himself as specialising in helping creators, brands and businesses grow their Instagram presence organically, claims 200+ accounts managed and grown, and invites viewers to book a free consultation call via the bio link.",
+  "published_at": "2026-11-26 01:31:03 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": 14,
+  "audio_info": "Original audio with spoken narration naming the nine items and the closing guide offer; duration from original-audio length (14.0s).",
+  "metrics": {
+    "comments": 33404,
+    "likes": 30409,
+    "plays": 870603
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing returned; segment times approximate across 14s original-audio length, labelled in provenance; stored transcript repeats the list twice with two speaker labels — recorded once)",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-01T12:11:34+00:00",
+  "provenance": {
+    "attribution": "posted by @ig.aryaman (Aryaman Mahajan, Instagram Coach; verified as returned); handle discrepancy preserved: stored narrative once renders attribution as @garyaman, on-screen text and account read @ig.aryaman",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction",
+    "categorisation": "Jev auto-categorised marketing-content at confidence 1.00 (>=0.85 threshold, criteria v2.1); Muse did not override",
+    "duration": "14s from original-audio length (14000ms as returned)",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video) + media-understanding 2027-01-01",
+    "format": "Instagram Reel, slide-carousel style on white grid background, nine numbered skill slides plus guide-offer close",
+    "frames": "none — no authorised media bytes; visual observations from stored narrative and on-screen text, not independently frame-checked",
+    "guide": "detailed guide offered for commenting STORY not returned or inspected; only the nine topic names and card labels recorded, none reconstructed; slide 9 card also shows comment 'GUIDE' wording, discrepancy preserved",
+    "transcript": "stored transcript present without timing; lists the nine items then the closing offer, repeated under a second speaker label in the stored record — deduplicated in transcript.md, noted here"
+  },
+  "schema_version": 1
+}

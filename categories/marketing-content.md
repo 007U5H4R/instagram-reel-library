@@ -2,8 +2,11 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-16 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+17 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DgMyYqWT9Tx](../reels/DgMyYqWT9Tx/)** — 9 things to study if you create content: storytelling to captions that convert (comment STORY) · @ig.aryaman · 2026-11-26
+  - Slide-style Reel on a white grid naming nine content-creation skills to study — storytelling, hook psychology, editing rhythm, pattern interrupts, curiosity gaps, emotional triggers, retention tactics, open loops and captions that convert — each with a small illustrative card, closing with a detailed guide offered for commenting STORY.
+  - Tags: content-creation, storytelling, hook-psychology, retention, short-form-video, instagram-growth, captions, editing-rhythm
 - **[DhkGh0yP6PF](../reels/DhkGh0yP6PF/)** — 12 visual hooks that stop scrolling: slide-in to break something (reply HOOK) · @ig.aryaman · 2026-12-29
   - Twelve opening visual hooks named and demonstrated with inset examples — slide into frame, text behind person, quick zoom out, hand reveal, object-as-mic, camera pull back, stack montage, walk to camera, unexpected environment, laptop turn, timer countdown, break something — with more offered for replying HOOK; retention claims unverified.
   - Tags: visual-hooks, content-strategy, instagram-growth, video-hooks, retention, short-form-video, creator-tips

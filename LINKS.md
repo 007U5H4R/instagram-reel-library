@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-179 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+180 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (110)
+## Design, UI & UX (`design-ui-ux`) (111)
 
+- [20 poster design styles: movie to architectural, Google Flow prompt pack (comment POSTER)](https://www.instagram.com/reel/DgxRKk4BAQF/) — @ericdoestech · [Package](reels/DgxRKk4BAQF/)
 - [20 UX principles for websites in under 20 seconds: shape morphing to peak-end rule (comment UX)](https://www.instagram.com/reel/DhnLVbFulnZ/) — @sal.growth_ · [Package](reels/DhnLVbFulnZ/)
 - [42 ways to open a menu: Classic X to Drawer specimen grid (hamburger, kebab, meatballs)](https://www.instagram.com/reel/DhniJeFAi8K/) — @uiximran · [Package](reels/DhniJeFAi8K/)
 - [Secret Keywords Part 2: 19 graphic design styles to add to AI prompts](https://www.instagram.com/reel/DfCbUlAOyY7/) — @itxaiguy · [Package](reels/DfCbUlAOyY7/)

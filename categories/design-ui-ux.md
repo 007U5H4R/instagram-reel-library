@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-110 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+111 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DgxRKk4BAQF](../reels/DgxRKk4BAQF/)** — 20 poster design styles: movie to architectural, Google Flow prompt pack (comment POSTER) · @ericdoestech · 2026-12-10
+  - Numbered menu of 20 poster styles from movie, vintage travel and typography-based to anime, abstract and architectural, each with an example poster; caption workflow uses Google Flow in 9:16 with Nano Banana image model, swapping headlines and fixing spelling in a follow-up, with the prompt pack offered for commenting POSTER.
+  - Tags: poster-design, graphic-design, ai-image-generation, google-flow, nano-banana, prompt-pack, typography, visual-styles
 - **[DhnLVbFulnZ](../reels/DhnLVbFulnZ/)** — 20 UX principles for websites in under 20 seconds: shape morphing to peak-end rule (comment UX) · @sal.growth_ · 2026-12-31
   - Rapid-fire presenter demo naming 20 website UX principles from shape morphing, spring physics and parallax depth to Von Restorff, Zeigarnik and peak-end rule, each with a graphic overlay and a running timer; a Claude skill for recreating it is offered for commenting UX.
   - Tags: ux-design, web-design, interaction-design, motion-design, ux-principles, claude-skill, design-psychology

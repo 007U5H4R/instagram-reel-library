@@ -1,5 +1,5 @@
 {
-  "count": 306,
+  "count": 309,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -4166,6 +4166,69 @@
         "whisper"
       ],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "DhVJ0Ncuetr",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "mentioned",
+          "context": "15 fixes for AI-slop websites in under 25 seconds: mono restraint to specific titles (comment Design).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhVJ0Ncuetr",
+      "technique_id": "TECH-UX-003",
+      "technique_name": "Animated Loading States",
+      "matched_aliases": [
+        "loading state"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "loading state",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Feedback quality: better contrast, loading states, and motion only where it gives the user feedback.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhVJ0Ncuetr",
+      "technique_id": "TECH-UX-018",
+      "technique_name": "Accent Discipline (60-30-10)",
+      "matched_aliases": [
+        "one accent"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "one accent",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Hierarchy and specificity: show the real product, make the main feature bigger, one accent colour, clear CTA, and a specific title — the closing example rewrites a generic English headline into specific local copy.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DhVayFsq9ly",

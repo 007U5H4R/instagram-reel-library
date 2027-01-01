@@ -6,7 +6,7 @@ Elements move with spring/gravity/fluid simulation so interfaces feel physical.
 - **Mechanism:** trigger: interaction → output: tactile, weighty motion
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 86 (best evidence demonstrated; 3/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 2}))
+- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 2, 'mentioned': 0, 'unknown': 0} · **Confidence:** 86 (best evidence demonstrated; 3/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 1}))
 - **Status:** discovered
 - **Aliases:** spring physics, physics-based, spring, gravity, liquid distortion, gooey
 

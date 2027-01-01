@@ -6,7 +6,7 @@ Directional blur on fast movement to sell speed.
 - **Mechanism:** trigger: fast motion → output: perceived velocity
 - **Technologies (evidence-passage level only):** none evidenced
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 4, 'mentioned': 0, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 3/7 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 5}))
+- **Evidence:** demonstrated {'demonstrated': 3, 'inferred': 4, 'mentioned': 0, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 3/7 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 4}))
 - **Status:** discovered
 - **Aliases:** motion blur
 

@@ -1,6 +1,37 @@
 {
   "reels": [
     {
+      "reel_id": "DhSxZ2PMs8j",
+      "title": "Turn Claude into a video editor: 15 free GitHub repos, import to full edit (comment VIDEO EDITOR)",
+      "creator_username": "thinkscaleaiii",
+      "source_url": "https://www.instagram.com/p/DhSxZ2PMs8j/",
+      "published_at": "2026-12-23 05:48:46 (as returned by Instagram; timezone not specified in source)",
+      "processed_at": "2027-01-01T13:44:36+00:00",
+      "category": "ai-coding",
+      "summary": "Single-image infographic maps 15 GitHub repos onto five editing stages — import, cut, caption, animate, full edit — so Claude edits from a timestamped transcript instead of a timeline; links gated behind a comment.",
+      "tags": [
+        "claude",
+        "video-editing",
+        "github-repos",
+        "yt-dlp",
+        "whisper",
+        "ffmpeg",
+        "threejs",
+        "infographic",
+        "comment-gate"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/DhSxZ2PMs8j/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "Dhm_UvsKgUm",
       "title": "10 Claude animation styles: cat pushes Earth, cozy painting to white studio 3D (comment Animation)",
       "creator_username": "aisenseii",
@@ -5679,5 +5710,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-01T13:41:32+00:00"
+  "updated_at": "2027-01-01T13:44:36+00:00"
 }

@@ -2,8 +2,11 @@
 
 Claude Code / AI pair-programming, code generation, dev workflows, building with AI.
 
-17 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+18 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhSxZ2PMs8j](../reels/DhSxZ2PMs8j/)** — Turn Claude into a video editor: 15 free GitHub repos, import to full edit (comment VIDEO EDITOR) · @thinkscaleaiii · 2026-12-23
+  - Single-image infographic maps 15 GitHub repos onto five editing stages — import, cut, caption, animate, full edit — so Claude edits from a timestamped transcript instead of a timeline; links gated behind a comment.
+  - Tags: claude, video-editing, github-repos, yt-dlp, whisper, ffmpeg, threejs, infographic, comment-gate
 - **[Dhg-qB0MXNS](../reels/Dhg-qB0MXNS/)** — 5 free GitHub repos that turn Claude into an illustration studio (comment DRAW) · @theadnaankhan · 2026-12-28
   - Five named GitHub repos (/anidoodle, /anatomy, /claude-drawing, /orange-line-illustration, /illo) encode illustration house styles for Claude; 4 more gated behind comment DRAW.
   - Tags: claude, github-repos, illustration, animation-studio, skill-files, comment-gate, watercolour, isometric, editorial-illustration, mascot

@@ -1,0 +1,45 @@
+{
+  "reel_id": "DhSxZ2PMs8j",
+  "source_url": "https://www.instagram.com/p/DhSxZ2PMs8j/",
+  "title": "Turn Claude into a video editor: 15 free GitHub repos, import to full edit (comment VIDEO EDITOR)",
+  "category": "ai-coding",
+  "summary": "Single-image infographic maps 15 GitHub repos onto five editing stages — import, cut, caption, animate, full edit — so Claude edits from a timestamped transcript instead of a timeline; links gated behind a comment.",
+  "tags": [
+    "claude",
+    "video-editing",
+    "github-repos",
+    "yt-dlp",
+    "whisper",
+    "ffmpeg",
+    "threejs",
+    "infographic",
+    "comment-gate"
+  ],
+  "notes": "",
+  "creator_username": "thinkscaleaiii",
+  "caption": "Caption (summarised, not verbatim): comment the stated phrase to receive all the repos free; Claude cannot watch a video but can edit one once given tools that turn video into text and commands — yt-dlp grabs the footage, Whisper turns speech into a timestamped transcript, FFmpeg skills let Claude cut, trim and caption from that transcript, and Motion and Three.js skills add graphics on top; instead of dragging clips on a timeline you instruct it in words, e.g. cut every pause over two seconds and add captions. Hashtags cover Claude AI, Claude Code, video editing and GitHub.",
+  "published_at": "2026-12-23 05:48:46 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Music only ('EGO (Slowed)' by quietshadow, as returned), no speech; stored transcript null.",
+  "metrics": {
+    "comments": 1068,
+    "likes": 1186
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "none — music only, no speech; stored transcript null",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-01T13:44:36+00:00",
+  "provenance": {
+    "attribution": "posted by @thinkscaleaiii (Think Scale AI - Claude Automation Expert; verified), co-authored/tagged @theaiupdatess (The AI Updates; not verified); stored narrative instead attributes the infographic design to 'alexaiupdates' (@alexaiupdates, branded 'THE CLAUDE AI GUY') — discrepancy preserved, original designer not independently verified",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction; comment count shaped by the comment mechanic",
+    "duration": "single-image post, not applicable",
+    "extraction": "instagram-cli post --url (public, visibility_verified, image, no children) + media-understanding 2027-01-01; on_screen_text empty in returned record, detail rests on stored narrative + caption",
+    "format": "Instagram single-image infographic post, repo-list / workflow-map",
+    "frames": "none — no authorised media bytes committed",
+    "gate": "caption says comment VIDEO EDITOR for all repos free; stored narrative says image says comment EDITOR for all 15 links — both preserved as returned; repo links gated, none returned or reconstructed",
+    "transcript": "no speech; stored transcript null, transcript.md states this plainly",
+    "jev": "Jev confidence 0.24 <0.85 (leaned design-ui-ux) — Muse categorised ai-coding on fallback per criteria v2.1 (GitHub repo/tool list for a Claude coding workflow)"
+  },
+  "schema_version": 1
+}

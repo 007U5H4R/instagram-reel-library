@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-187 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+188 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -18,8 +18,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 - [Six prompts that make a Claude jet game look realistic](https://www.instagram.com/reel/Dha4nHfovpc/) — @adilet.fndr · [Package](reels/Dha4nHfovpc/)
 - [Twelve words that make an AI game look real (snow rally)](https://www.instagram.com/reel/DhbFapateJF/) — @holcdenis · [Package](reels/DhbFapateJF/)
 
-## AI Coding (`ai-coding`) (17)
+## AI Coding (`ai-coding`) (18)
 
+- [Turn Claude into a video editor: 15 free GitHub repos, import to full edit (comment VIDEO EDITOR)](https://www.instagram.com/p/DhSxZ2PMs8j/) — @thinkscaleaiii · [Package](reels/DhSxZ2PMs8j/)
 - [5 free GitHub repos that turn Claude into an illustration studio (comment DRAW)](https://www.instagram.com/reel/Dhg-qB0MXNS/) — @theadnaankhan · [Package](reels/Dhg-qB0MXNS/)
 - [17 video effects Claude can create: orbit to glass type (comment CODE)](https://www.instagram.com/reel/DheqiA8s40g/) — @charliecumming_ · [Package](reels/DheqiA8s40g/)
 - [5 free Claude skills for posters, websites, 3D models, cartoons and games (comment SKILLS)](https://youtube.com/post/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i) — creator unknown (needs review) · [Package](reels/UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i/)

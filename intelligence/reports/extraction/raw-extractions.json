@@ -1,5 +1,5 @@
 {
-  "count": 309,
+  "count": 310,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6684,6 +6684,36 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhnvGAaKCCh",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "commenting"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "['10 VOX animations / Claude / (in one talking head reel)', '01 Marker Swipe; 02 Paper Cut-Out; 03 Ink Words; 04 Red Circle; 05 Torn Captions; 06 Red Tear; 07 Typed Form; 08 Steam Train; 09 Label Tape; 10 Late Stamp (names 02-10 from stored narrative; opening list shows numbers)'",
+          "technologies": []
+        },
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "It closes with a grid recap and a promo for his Motion Library Studio via link in bio, while on-screen text offers a full guide for commenting \"VOX\" and the caption points to a free guide in highlights.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
     },
     {
       "reel_id": "GtUjxhVbmro",

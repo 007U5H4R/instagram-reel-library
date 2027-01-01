@@ -6303,9 +6303,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 11/91 sources demonstrated, 32 mentioned-only; 73 source clusters (capped per source cluster); independence: 91 reels / 73 creators / 91 content families / 73 source clusters (capped per source cluster; states {'likely-related': 35, 'not-detected-as-related': 55, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/92 sources demonstrated, 32 mentioned-only; 73 source clusters (capped per source cluster); independence: 92 reels / 73 creators / 91 content families / 73 source clusters (capped per source cluster; states {'likely-related': 37, 'not-detected-as-related': 54, 'unknown-independence': 1})",
       "evidence_quality": {
-        "demonstrated": 11,
+        "demonstrated": 12,
         "inferred": 48,
         "mentioned": 32,
         "unknown": 0
@@ -6384,6 +6384,7 @@
         "Dhg-qB0MXNS",
         "Dhg8-5JRfm2",
         "DhhGTdOE-yP",
+        "Dhiad6IKG7b",
         "DhjIW3_olfu",
         "Dhk4JkkoACs",
         "DhkBUknxsc1",
@@ -6404,24 +6405,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 91,
+        "unique_reels": 92,
         "unique_creators": 73,
         "unknown_creator_reels": 1,
         "unique_content_families": 91,
         "source_clusters": 73,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.2,
+        "repeated_content_share": 0.21,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 35,
-          "not-detected-as-related": 55,
+          "likely-related": 37,
+          "not-detected-as-related": 54,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "35 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "37 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 91 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 92 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8286,6 +8287,37 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- **Distribution is comment-gated:** prompt displayed on-slide *and* offered via comment \"PROMPT\" DM/download, with a follow CTA — the visible prompt builds trust, the gate builds the funnel (308 comments at extraction).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhiad6IKG7b",
+          "matched": [
+            "__comment_gate__",
+            "commenting"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "visual_analysis.md",
+              "section": "visual",
+              "evidence_type": "demonstrated",
+              "context": "['10 effects Claude (in one talking head reel)', '01 Letter Stack; 02 Eye Box; 03 Vanishing Act; 04 Phone Zoom; 05 Map Route; 06 Glass Card; 07 Text Behind; 08 Outline Swap; 09 Folder Burst; 10 Typed Prompt', 'Comment PROMPTS for the full guide', 'everyone knows that you can edit",
+              "technologies": [
+                "claude"
+              ]
+            },
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The framing is anti-paywall — other creators allegedly hide the full setup behind a \"$97/month\" wall — while his presets sit in a free document offered for commenting \"PROMPTS\", the caption points to a free guide in highlights, and the close promotes his Motion Library Style Box ",
               "technologies": []
             }
           ]

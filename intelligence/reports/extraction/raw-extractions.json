@@ -1,5 +1,5 @@
 {
-  "count": 310,
+  "count": 311,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6278,6 +6278,40 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhiad6IKG7b",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "commenting"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "['10 effects Claude (in one talking head reel)', '01 Letter Stack; 02 Eye Box; 03 Vanishing Act; 04 Phone Zoom; 05 Map Route; 06 Glass Card; 07 Text Behind; 08 Outline Swap; 09 Folder Burst; 10 Typed Prompt', 'Comment PROMPTS for the full guide', 'everyone knows that you can edit",
+          "technologies": [
+            "claude"
+          ]
+        },
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The framing is anti-paywall — other creators allegedly hide the full setup behind a \"$97/month\" wall — while his presets sit in a free document offered for commenting \"PROMPTS\", the caption points to a free guide in highlights, and the close promotes his Motion Library Style Box ",
+          "technologies": []
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "two independent alias hits"
     },
     {
       "reel_id": "DhjIW3_olfu",

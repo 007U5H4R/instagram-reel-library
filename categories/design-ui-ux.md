@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-109 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+110 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhnLVbFulnZ](../reels/DhnLVbFulnZ/)** — 20 UX principles for websites in under 20 seconds: shape morphing to peak-end rule (comment UX) · @sal.growth_ · 2026-12-31
+  - Rapid-fire presenter demo naming 20 website UX principles from shape morphing, spring physics and parallax depth to Von Restorff, Zeigarnik and peak-end rule, each with a graphic overlay and a running timer; a Claude skill for recreating it is offered for commenting UX.
+  - Tags: ux-design, web-design, interaction-design, motion-design, ux-principles, claude-skill, design-psychology
 - **[DhniJeFAi8K](../reels/DhniJeFAi8K/)** — 42 ways to open a menu: Classic X to Drawer specimen grid (hamburger, kebab, meatballs) · @uiximran · 2026-12-31
   - Music-only specimen grid of 42 named menu-open icon treatments (Classic X to Drawer) with seven UX rules: morph to close, arrow back vs X close, fewer lines, dots for extra actions, label over icon, slide from tap, fun but readable.
   - Tags: ui-design, ux-design, hamburger-menu, menu-icon, micro-interactions, specimen-grid, navigation, icon-design

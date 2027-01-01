@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-118 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+119 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DfesaB7BVyV](../reels/DfesaB7BVyV/)** — 20 graphic design styles: neon cyberpunk to pixel illustration (comment STYLE) · @ericdoestech · 2026-11-08
+  - Numbered list of 20 graphic and illustration styles with example artwork for each, full prompt list offered for commenting STYLE; caption claims 21 different looks.
+  - Tags: graphic-design-styles, illustration-styles, ai-art-prompts, style-menu, reference-list
 - **[Deh1rz5AQFl](../reels/Deh1rz5AQFl/)** — 9 animation pattern names to prompt precisely: gooey to tilt · @davidm_ai · 2026-10-15
   - 3x3 grid of nine named UI animation patterns with looping demos, framed as exact names to use when prompting AI to code animations.
   - Tags: animation-patterns, ui-animation, micro-interactions, prompting, frontend, reference-grid

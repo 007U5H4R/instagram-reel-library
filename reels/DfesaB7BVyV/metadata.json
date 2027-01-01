@@ -1,0 +1,42 @@
+{
+  "reel_id": "DfesaB7BVyV",
+  "source_url": "https://www.instagram.com/reel/DfesaB7BVyV/",
+  "title": "20 graphic design styles: neon cyberpunk to pixel illustration (comment STYLE)",
+  "category": "design-ui-ux",
+  "summary": "Numbered list of 20 graphic and illustration styles with example artwork for each, full prompt list offered for commenting STYLE; caption claims 21 different looks.",
+  "tags": [
+    "graphic-design-styles",
+    "illustration-styles",
+    "ai-art-prompts",
+    "style-menu",
+    "reference-list"
+  ],
+  "notes": "",
+  "creator_username": "ericdoestech",
+  "caption": "Caption (summarised, not verbatim): comment STYLE for the full list and prompts; same idea, 21 different looks; try neon cyberpunk, 3D clay, dreamcore or stained glass; pick a style, add it to your prompt; follow @ericdoestech for more quick tips.",
+  "published_at": "2026-11-08 03:55:42 (as returned by Instagram; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Original audio by @ericdoestech as returned (23.424s track length, not recorded as Reel duration); narration lists the 20 styles then the comment call to action.",
+  "metrics": {
+    "likes": 4470,
+    "comments": 1252,
+    "plays": 137664
+  },
+  "thumbnail": null,
+  "extraction_provider": "muse-instagram-connector (post + media-understanding, summarised)",
+  "transcription_provider": "instagram-stored-transcript (no timing; segment times approximate across 23.424s original-audio length, labelled)",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-01T14:02:01+00:00",
+  "provenance": {
+    "attribution": "posted by @ericdoestech (Eric Suerez, 14,404 followers at extraction); bio contact details omitted",
+    "caption": "summarised, not stored verbatim; metrics point-in-time at extraction; caption claims 21 looks vs 20 named on screen, discrepancy preserved",
+    "duration": "Reel duration not returned; original-audio track length 23.424s not recorded as duration",
+    "extraction": "instagram-cli post --url (public, visibility_verified, video, no children) + media-understanding 2027-01-01; 20 style names from returned on-screen text, stored transcript and narrative",
+    "format": "Instagram Reel, numbered style-menu list with example artwork per style, talking-head close",
+    "frames": "none — no authorised media bytes committed",
+    "transcript": "stored transcript without timing, repeats the list under two speaker labels (S1/S2) — deduplicated to one reading plus call to action, noted here; segment times approximate across 23.424s original-audio length",
+    "jev": "Jev categorised design-ui-ux, confidence 1.00, auto-accepted at threshold 0.85 per criteria v2.1",
+    "prompts": "full list and prompt texts behind commenting STYLE not returned or reconstructed; only the 20 style names recorded"
+  },
+  "schema_version": 1
+}

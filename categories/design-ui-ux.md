@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-116 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+117 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhm_UvsKgUm](../reels/Dhm_UvsKgUm/)** — 10 Claude animation styles: cat pushes Earth, cozy painting to white studio 3D (comment Animation) · @aisenseii · 2026-12-31
+  - Same scene — an orange tabby slowly pushing planet Earth off a table — rendered in ten named code-animated styles (cozy painting, whiteboard, space film, news collage, math animation, pastel machine, stat cards, black and white, paint doodle, white studio 3D) against a starry background, ending on a grid recap with all 10 prompts offered for commenting Animation.
+  - Tags: claude, animation-styles, style-menu, specimen-reel, cat, explainer
 - **[Dhoq31mo_7j](../reels/Dhoq31mo_7j/)** — 17 video effects Claude can create, second posting: orbit to glass type (comment CODE) · @charliecumming_ · 2026-12-31
   - Talking-head Reel cycling a yellow numbered list of 17 named Claude-built video effects — orbit, couch wall, ui world, frame break, digital zoom, phone mockup, checklist, headline wall, zoom-through cut, chart grow, pull-back reveal, green screen, paper cut, doodle boil, vertigo, cover story, glass type — each demoed in a side inset, closing '100% made by Claude' with the build offered for commenting CODE; same list as his earlier DheqiA8s40g Reel.
   - Tags: claude, video-effects, video-editing, effects-menu, talking-head, repost

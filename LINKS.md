@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-186 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+187 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (116)
+## Design, UI & UX (`design-ui-ux`) (117)
 
+- [10 Claude animation styles: cat pushes Earth, cozy painting to white studio 3D (comment Animation)](https://www.instagram.com/reel/Dhm_UvsKgUm/) — @aisenseii · [Package](reels/Dhm_UvsKgUm/)
 - [17 video effects Claude can create, second posting: orbit to glass type (comment CODE)](https://www.instagram.com/reel/Dhoq31mo_7j/) — @charliecumming_ · [Package](reels/Dhoq31mo_7j/)
 - [10 effects Claude made in one talking-head reel: letter stack to typed prompt (comment PROMPTS)](https://www.instagram.com/reel/Dhiad6IKG7b/) — @alexmediacrafts · [Package](reels/Dhiad6IKG7b/)
 - [10 VOX animations Claude made in one talking-head reel: marker swipe to late stamp (comment VOX)](https://www.instagram.com/reel/DhnvGAaKCCh/) — @alexmediacrafts · [Package](reels/DhnvGAaKCCh/)

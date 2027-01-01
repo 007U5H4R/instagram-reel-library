@@ -1,5 +1,5 @@
 {
-  "count": 114,
+  "count": 116,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -219,6 +219,37 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Deh1rz5AQFl",
+      "technique_id": "TECH-UX-008",
+      "technique_name": "Physics-Based UI Motion",
+      "matched_aliases": [
+        "gooey",
+        "spring"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "spring",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A 3x3 reference grid from @davidm_ai (David Mráz) naming nine common UI animation patterns — Gooey, Slide in, Spring pop, Stagger, Shared element, Ripple, Path draw, Marquee, Tilt — each with a one-line description and a looping micro-animation demo.",
+          "technologies": []
+        },
+        {
+          "alias": "gooey",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A 3x3 reference grid from @davidm_ai (David Mráz) naming nine common UI animation patterns — Gooey, Slide in, Spring pop, Stagger, Shared element, Ripple, Path draw, Marquee, Tilt — each with a one-line description and a looping micro-animation demo.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },
@@ -883,6 +914,38 @@
         }
       ],
       "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhSxZ2PMs8j",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "skills"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "skills",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The caption gives the mechanism in four steps: yt-dlp grabs the footage, Whisper turns speech into a timestamped transcript, FFmpeg skills let Claude cut, trim and caption from that transcript, and Motion and Three.js skills add graphics.",
+          "technologies": [
+            "claude",
+            "ffmpeg",
+            "three.js",
+            "whisper"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude",
+        "ffmpeg",
+        "three.js",
+        "whisper"
+      ],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

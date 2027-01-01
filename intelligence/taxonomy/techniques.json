@@ -4238,14 +4238,15 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 4})",
+      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 5})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 5,
+        "inferred": 6,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
+        "Deh1rz5AQFl",
         "Dg0ibimkkPI",
         "DgGaMp_DCp4",
         "DhDRcVjN9AM",
@@ -4255,17 +4256,17 @@
         "Dhm_UvsKgUm"
       ],
       "independence": {
-        "unique_reels": 7,
-        "unique_creators": 7,
+        "unique_reels": 8,
+        "unique_creators": 8,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
-        "source_clusters": 7,
+        "unique_content_families": 8,
+        "source_clusters": 8,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.14,
+        "creator_concentration": 0.12,
         "independence_states": {
           "likely-related": 3,
-          "not-detected-as-related": 4
+          "not-detected-as-related": 5
         },
         "uncertainty_flags": [
           "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -4282,6 +4283,24 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "Deh1rz5AQFl",
+          "matched": [
+            "code animation"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "code animation",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "inferred",
+              "context": "3x3 grid of nine named UI animation patterns with looping demos, framed as exact names to use when prompting AI to code animations..",
+              "technologies": []
+            }
+          ]
+        },
         {
           "reel_id": "Dg0ibimkkPI",
           "matched": [

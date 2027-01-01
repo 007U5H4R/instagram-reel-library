@@ -1,5 +1,5 @@
 {
-  "count": 316,
+  "count": 317,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -600,6 +600,27 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Deh1rz5AQFl",
+      "technique_id": "TECH-ANIM-001",
+      "technique_name": "Code-Rendered Animation (No Video Model)",
+      "matched_aliases": [
+        "code animation"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "code animation",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "inferred",
+          "context": "3x3 grid of nine named UI animation patterns with looping demos, framed as exact names to use when prompting AI to code animations..",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "Df3BsGshhwq",

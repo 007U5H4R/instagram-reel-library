@@ -1,5 +1,5 @@
 {
-  "count": 317,
+  "count": 319,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1031,6 +1031,48 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "- **00:22** — Prompt shown instructing the AI to follow the file, build a site for the business and ask questions first; AI replies asking what is sold, for whom, and the desired visitor action; comment call to action follows (approximate)",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DfesaB7BVyV",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "named styles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "named styles",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The 20 named styles: neon cyberpunk, vaporwave, glitch art, surrealism, psychedelic art, pop surrealism, Memphis design, isometric illustration, 3D clay art, voxel art, retro futurism, gothic illustration, dark fantasy, dreamcore, vaporwave collage, stained glass, mosaic art, p",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DfesaB7BVyV",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is a comment-word gate: commenting STYLE is promised the full list and prompts; the prompt texts themselves are not in the Reel.",
           "technologies": []
         }
       ],

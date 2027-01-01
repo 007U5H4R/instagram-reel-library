@@ -6,14 +6,15 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - **Mechanism:** trigger: comparison → output: named, reusable style options
 - **Technologies (evidence-passage level only):** chatgpt, claude, higgsfield
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 7, 'inferred': 31, 'mentioned': 1, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 7/39 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 39 reels / 29 creators / 39 content families / 29 source clusters (capped per source cluster; states {'likely-related': 18, 'not-detected-as-related': 21}))
+- **Evidence:** demonstrated {'demonstrated': 8, 'inferred': 32, 'mentioned': 1, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 8/41 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 41 reels / 29 creators / 41 content families / 29 source clusters (capped per source cluster; states {'likely-related': 21, 'not-detected-as-related': 20}))
 - **Status:** discovered
 - **Aliases:** specimen grid, style menu, named styles, animation styles, style sampler, numbered grid, named variants
 
-## Source reels (39)
+## Source reels (41)
 
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [DfCbUlAOyY7](../../../reels/DfCbUlAOyY7/analysis.md)
+- [DfesaB7BVyV](../../../reels/DfesaB7BVyV/analysis.md)
 - [Dfrkv2Ch90q](../../../reels/Dfrkv2Ch90q/analysis.md)
 - [Dfym_jPRnH7](../../../reels/Dfym_jPRnH7/analysis.md)
 - [Dg1jqd8v6k8](../../../reels/Dg1jqd8v6k8/analysis.md)
@@ -49,5 +50,6 @@ Present N named variants of one thing in a numbered grid so style becomes a sele
 - [Dhg-qB0MXNS](../../../reels/Dhg-qB0MXNS/analysis.md)
 - [DhhcQmERW7L](../../../reels/DhhcQmERW7L/analysis.md)
 - [DhkBUknxsc1](../../../reels/DhkBUknxsc1/analysis.md)
+- [Dhm_UvsKgUm](../../../reels/Dhm_UvsKgUm/analysis.md)
 - [DhniJeFAi8K](../../../reels/DhniJeFAi8K/analysis.md)
 - [ol51oxOzOi4](../../../reels/ol51oxOzOi4/analysis.md)

@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-177 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+178 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (108)
+## Design, UI & UX (`design-ui-ux`) (109)
 
+- [42 ways to open a menu: Classic X to Drawer specimen grid (hamburger, kebab, meatballs)](https://www.instagram.com/reel/DhniJeFAi8K/) — @uiximran · [Package](reels/DhniJeFAi8K/)
 - [Secret Keywords Part 2: 19 graphic design styles to add to AI prompts](https://www.instagram.com/reel/DfCbUlAOyY7/) — @itxaiguy · [Package](reels/DfCbUlAOyY7/)
 - [7 navigation patterns: tab bar to stack nav (drop your number)](https://www.instagram.com/reel/DgLbB_lNiAd/) — @design_withazhar · [Package](reels/DgLbB_lNiAd/)
 - [Your thumb exposes AI apps: 20 mobile mistakes + 6 native iOS rebuild steps (comment MENU)](https://www.instagram.com/reel/Dgz_ubgTxxv/) — @ali.builds.things · [Package](reels/Dgz_ubgTxxv/)

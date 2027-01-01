@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-108 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+109 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhniJeFAi8K](../reels/DhniJeFAi8K/)** — 42 ways to open a menu: Classic X to Drawer specimen grid (hamburger, kebab, meatballs) · @uiximran · 2026-12-31
+  - Music-only specimen grid of 42 named menu-open icon treatments (Classic X to Drawer) with seven UX rules: morph to close, arrow back vs X close, fewer lines, dots for extra actions, label over icon, slide from tap, fun but readable.
+  - Tags: ui-design, ux-design, hamburger-menu, menu-icon, micro-interactions, specimen-grid, navigation, icon-design
 - **[DfCbUlAOyY7](../reels/DfCbUlAOyY7/)** — Secret Keywords Part 2: 19 graphic design styles to add to AI prompts · @itxaiguy · 2026-10-28
   - Hindi/English listicle of 19 named graphic-design style keywords (skeuomorphism to mid-century modern) to add to AI image prompts, each with an example image; save/share framing, output claims unverified.
   - Tags: prompt-keywords, design-styles, style-menu, specimen-grid, ai-image-generation, saveable-list

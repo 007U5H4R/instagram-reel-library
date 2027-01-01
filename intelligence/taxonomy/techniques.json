@@ -6354,11 +6354,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/94 sources demonstrated, 33 mentioned-only; 73 source clusters (capped per source cluster); independence: 94 reels / 73 creators / 92 content families / 73 source clusters (capped per source cluster; states {'likely-related': 40, 'not-detected-as-related': 53, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/95 sources demonstrated, 34 mentioned-only; 74 source clusters (capped per source cluster); independence: 95 reels / 74 creators / 93 content families / 74 source clusters (capped per source cluster; states {'likely-related': 40, 'not-detected-as-related': 54, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 49,
-        "mentioned": 33,
+        "mentioned": 34,
         "unknown": 0
       },
       "source_reels": [
@@ -6407,6 +6407,7 @@
         "DhQU2FijVt1",
         "DhQY0CMCJjS",
         "DhSZ8pizkZl",
+        "DhSxZ2PMs8j",
         "DhSy0fKzI93",
         "DhTZ5Gayl9F",
         "DhUfLNXBP1G",
@@ -6458,24 +6459,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 94,
-        "unique_creators": 73,
+        "unique_reels": 95,
+        "unique_creators": 74,
         "unknown_creator_reels": 1,
-        "unique_content_families": 92,
-        "source_clusters": 73,
+        "unique_content_families": 93,
+        "source_clusters": 74,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.22,
         "creator_concentration": 0.05,
         "independence_states": {
           "likely-related": 40,
-          "not-detected-as-related": 53,
+          "not-detected-as-related": 54,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "40 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 94 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 95 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7659,6 +7660,33 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "Pull the cord'), return to seatbelt yank/lock payoff, BUCKLE comment CTA.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhSxZ2PMs8j",
+          "matched": [
+            "__comment_gate__",
+            "commenting"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The 15 links are distributed by commenting the stated phrase; only five repo names were returned in extraction.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The 15 links are distributed by commenting the stated phrase; only five repo names were returned in extraction.",
               "technologies": []
             }
           ]

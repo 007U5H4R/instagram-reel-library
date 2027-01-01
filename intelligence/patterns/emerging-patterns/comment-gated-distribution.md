@@ -3,8 +3,8 @@
 Keyword comments gate resources, converting content views into engagement and leads.
 
 - **Maturity:** emerging · **Review state:** published · **Confidence:** 46 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 96 reels / 75 creators / 75 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.98
-- **Discovery:** existing-pattern-matching: 2 techniques, 96 reels / 75 creators / 75 source clusters, 1 core reels, dominant share 0.98.
+- **Recurrence:** 97 reels / 76 creators / 76 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.98
+- **Discovery:** existing-pattern-matching: 2 techniques, 97 reels / 76 creators / 76 source clusters, 1 core reels, dominant share 0.98.
 
 ## Proof — shared mechanism
 
@@ -72,6 +72,7 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DfLK
 - [DhQU2FijVt1](../../../reels/DhQU2FijVt1/analysis.md)
 - [DhQY0CMCJjS](../../../reels/DhQY0CMCJjS/analysis.md)
 - [DhSZ8pizkZl](../../../reels/DhSZ8pizkZl/analysis.md)
+- [DhSxZ2PMs8j](../../../reels/DhSxZ2PMs8j/analysis.md)
 - [DhSy0fKzI93](../../../reels/DhSy0fKzI93/analysis.md)
 - [DhTZ5Gayl9F](../../../reels/DhTZ5Gayl9F/analysis.md)
 - [DhUfLNXBP1G](../../../reels/DhUfLNXBP1G/analysis.md)

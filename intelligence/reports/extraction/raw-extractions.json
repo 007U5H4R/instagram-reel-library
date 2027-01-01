@@ -1,5 +1,5 @@
 {
-  "count": 315,
+  "count": 316,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3761,6 +3761,36 @@
           "section": "C",
           "evidence_type": "mentioned",
           "context": "Pull the cord'), return to seatbelt yank/lock payoff, BUCKLE comment CTA.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhSxZ2PMs8j",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "commenting"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The 15 links are distributed by commenting the stated phrase; only five repo names were returned in extraction.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The 15 links are distributed by commenting the stated phrase; only five repo names were returned in extraction.",
           "technologies": []
         }
       ],

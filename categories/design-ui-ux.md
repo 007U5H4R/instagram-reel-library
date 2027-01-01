@@ -2,8 +2,23 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-103 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+108 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DfCbUlAOyY7](../reels/DfCbUlAOyY7/)** — Secret Keywords Part 2: 19 graphic design styles to add to AI prompts · @itxaiguy · 2026-10-28
+  - Hindi/English listicle of 19 named graphic-design style keywords (skeuomorphism to mid-century modern) to add to AI image prompts, each with an example image; save/share framing, output claims unverified.
+  - Tags: prompt-keywords, design-styles, style-menu, specimen-grid, ai-image-generation, saveable-list
+- **[DgLbB_lNiAd](../reels/DgLbB_lNiAd/)** — 7 navigation patterns: tab bar to stack nav (drop your number) · @design_withazhar · 2026-11-25
+  - Seven mobile navigation patterns with one-line jobs and example apps: tab bar, hamburger, top tabs, bottom sheet (creator pick), hub & spoke, gesture nav, stack nav.
+  - Tags: ux-design, navigation, tab-bar, hamburger-menu, bottom-sheet, hub-and-spoke, gesture-nav, stack-nav, app-design
+- **[Dgz_ubgTxxv](../reels/Dgz_ubgTxxv/)** — Your thumb exposes AI apps: 20 mobile mistakes + 6 native iOS rebuild steps (comment MENU) · @ali.builds.things · 2026-12-11
+  - Teardown of an AI-built food app: claimed 20 mobile mistakes (17 labelled in accessible text) then 6 native iOS steps — safe-area bleed, concentric cards, thumb-zone bag, recessed sheet, slide-to-pay, Live Activity; checklist/prompt DM-gated.
+  - Tags: mobile-ui, ios-design, thumb-zone, safe-area, bottom-sheet, live-activity, app-design, ai-built-apps, teardown
+- **[Dgig3Y7J2PI](../reels/Dgig3Y7J2PI/)** — UI spacing: 5 rules — one scale 8/16/24, grouping, one margin, equal padding, thumb room · @aletmp.design · 2026-12-04
+  - Five spacing rules on a booking screen: 8/16/24 scale, 8-in/24-between grouping, one margin line, equal card padding, 48px buttons with 8px between; same content before/after.
+  - Tags: ui-design, spacing, spacing-grid, layout, padding, touch-targets, app-design, before-after
+- **[Dhm3u1RhzOA](../reels/Dhm3u1RhzOA/)** — Same app, five UI styles: glassmorphism to spatial UI (one music player) · @ofuqlabs · 2026-12-31
+  - One music player restyled five ways — glassmorphism, claymorphism, neubrutalism, retro OS, spatial UI — same track playing, all five side by side at 0:18.
+  - Tags: ui-design, glassmorphism, claymorphism, neubrutalism, retro-os, spatial-ui, music-player, style-menu, app-design
 - **[Dhk04B5SjkH](../reels/Dhk04B5SjkH/)** — Stop asking for modern and beautiful: five UI rules — hierarchy, 8-point grid, 4 font sizes, layered glass, ambient light (comment UI) · @kartikeysinggh · 2026-12-30
   - Hindi split-screen demo: replace make-it-modern requests with five named UI rules — visual hierarchy, 8-point grid, 4-size type scale, layered glass, ambient light — shown as a same-data finance-app before/after, master prompt offered for commenting UI.
   - Tags: ui-design, visual-hierarchy, spacing-grid, type-scale, glassmorphism, ambient-light, vibe-coding, prompting, app-design, before-after

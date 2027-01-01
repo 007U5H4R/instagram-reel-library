@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-172 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+177 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -69,8 +69,13 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (103)
+## Design, UI & UX (`design-ui-ux`) (108)
 
+- [Secret Keywords Part 2: 19 graphic design styles to add to AI prompts](https://www.instagram.com/reel/DfCbUlAOyY7/) — @itxaiguy · [Package](reels/DfCbUlAOyY7/)
+- [7 navigation patterns: tab bar to stack nav (drop your number)](https://www.instagram.com/reel/DgLbB_lNiAd/) — @design_withazhar · [Package](reels/DgLbB_lNiAd/)
+- [Your thumb exposes AI apps: 20 mobile mistakes + 6 native iOS rebuild steps (comment MENU)](https://www.instagram.com/reel/Dgz_ubgTxxv/) — @ali.builds.things · [Package](reels/Dgz_ubgTxxv/)
+- [UI spacing: 5 rules — one scale 8/16/24, grouping, one margin, equal padding, thumb room](https://www.instagram.com/reel/Dgig3Y7J2PI/) — @aletmp.design · [Package](reels/Dgig3Y7J2PI/)
+- [Same app, five UI styles: glassmorphism to spatial UI (one music player)](https://www.instagram.com/reel/Dhm3u1RhzOA/) — @ofuqlabs · [Package](reels/Dhm3u1RhzOA/)
 - [Stop asking for modern and beautiful: five UI rules — hierarchy, 8-point grid, 4 font sizes, layered glass, ambient light (comment UI)](https://www.instagram.com/reel/Dhk04B5SjkH/) — @kartikeysinggh · [Package](reels/Dhk04B5SjkH/)
 - [594 tickets, 594 dots: one dot per seat regrouping into seats, days and sources](https://www.instagram.com/p/DhUdN18E3x0/) — @edi.snrd · [Package](reels/DhUdN18E3x0/)
 - [Funnel that shows where visitors drop off: particle flow, Lost view, biggest loss in orange](https://www.instagram.com/reel/DhWAyBNJSfa/) — @zellapui · [Package](reels/DhWAyBNJSfa/)

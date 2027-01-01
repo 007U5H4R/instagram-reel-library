@@ -1,5 +1,5 @@
 {
-  "count": 112,
+  "count": 114,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1293,6 +1293,50 @@
           "section": "B-takeaways",
           "evidence_type": "inferred",
           "context": "- Companion piece to the loader specimen (DhcFn48gVcJ): same named-grid vocabulary approach for a different UI moment.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhdibLTSNy0",
+      "technique_id": "TECH-UX-006",
+      "technique_name": "Animated Number Counters",
+      "matched_aliases": [
+        "odometer"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "odometer",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The menu splits into families: physics toys (Newton's cradle, pendulum wave, gyroscope, rolling square), progress metaphors (liquid fill, hourglass, odometer, bending bar), morphing forms (gooey merge, shape morph, button morph, folding square), and ambient loops (DNA helix, he",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhdibLTSNy0",
+      "technique_id": "TECH-UX-008",
+      "technique_name": "Physics-Based UI Motion",
+      "matched_aliases": [
+        "gooey"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "gooey",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The menu splits into families: physics toys (Newton's cradle, pendulum wave, gyroscope, rolling square), progress metaphors (liquid fill, hourglass, odometer, bending bar), morphing forms (gooey merge, shape morph, button morph, folding square), and ambient loops (DNA helix, he",
           "technologies": []
         }
       ],

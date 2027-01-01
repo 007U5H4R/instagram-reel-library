@@ -1,5 +1,5 @@
 {
-  "count": 303,
+  "count": 305,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5739,6 +5739,75 @@
         "claude"
       ],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhdibLTSNy0",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "numbered grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "numbered grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhdibLTSNy0",
+      "technique_id": "TECH-UX-003",
+      "technique_name": "Animated Loading States",
+      "matched_aliases": [
+        "loader",
+        "loaders",
+        "loading animation",
+        "loading animations"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "loading animation",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
+          "technologies": []
+        },
+        {
+          "alias": "loader",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
+          "technologies": []
+        },
+        {
+          "alias": "loading animations",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
+          "technologies": []
+        },
+        {
+          "alias": "loaders",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "Specimen run — all 20 loaders cycling in their preview windows, red/black/white palette, names numbered 1–20 underneath.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
     },
     {
       "reel_id": "Dhe0CjSpqeD",

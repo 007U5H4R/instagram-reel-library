@@ -4459,10 +4459,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 7/38 sources demonstrated, 1 mentioned-only; 28 source clusters (capped per source cluster); independence: 38 reels / 28 creators / 38 content families / 28 source clusters (capped per source cluster; states {'likely-related': 18, 'not-detected-as-related': 20})",
+      "confidence_reason": "best evidence demonstrated; 7/39 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 39 reels / 29 creators / 39 content families / 29 source clusters (capped per source cluster; states {'likely-related': 18, 'not-detected-as-related': 21})",
       "evidence_quality": {
         "demonstrated": 7,
-        "inferred": 30,
+        "inferred": 31,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4495,6 +4495,7 @@
         "DhcFn48gVcJ",
         "DhcSMF-xDhd",
         "DhciChNFEeB",
+        "DhdibLTSNy0",
         "Dhe0CjSpqeD",
         "Dhe3LcHRSDH",
         "Dhehftsh1CG",
@@ -4507,22 +4508,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 38,
-        "unique_creators": 28,
+        "unique_reels": 39,
+        "unique_creators": 29,
         "unknown_creator_reels": 0,
-        "unique_content_families": 38,
-        "source_clusters": 28,
+        "unique_content_families": 39,
+        "source_clusters": 29,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.26,
         "creator_concentration": 0.18,
         "independence_states": {
           "likely-related": 18,
-          "not-detected-as-related": 20
+          "not-detected-as-related": 21
         },
         "uncertainty_flags": [
           "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 38 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 39 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5219,6 +5220,24 @@
               "section": "A",
               "evidence_type": "mentioned",
               "context": "An 8-slide carousel by @syntx_global (SYNTX.AI) showcasing seven AI cartoon animation styles as short festive clips, plus a static closing CTA slide: painterly (teddy bear in striped pajamas placing a golden star on a Christmas tree), 1980s Disney-style (blonde woman in a fur coa",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhdibLTSNy0",
+          "matched": [
+            "numbered grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "numbered grid",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
               "technologies": []
             }
           ]
@@ -9758,10 +9777,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 84,
-      "confidence_reason": "best evidence demonstrated; 2/6 sources demonstrated, 0 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 3})",
+      "confidence_reason": "best evidence demonstrated; 2/7 sources demonstrated, 0 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 2,
-        "inferred": 4,
+        "inferred": 5,
         "mentioned": 0,
         "unknown": 0
       },
@@ -9770,21 +9789,22 @@
         "Df5EhGLBHL5",
         "DhR-3qwxFGy",
         "DhcFn48gVcJ",
+        "DhdibLTSNy0",
         "DhnLVbFulnZ",
         "OpiCVDQjotc"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 6,
+        "unique_reels": 7,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 6,
+        "unique_content_families": 7,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.14,
         "independence_states": {
           "likely-related": 3,
-          "not-detected-as-related": 3
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
           "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -9915,6 +9935,51 @@
               "section": "C",
               "evidence_type": "mentioned",
               "context": "- Conclusion: footer \"Save this for your next loading state.\"",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhdibLTSNy0",
+          "matched": [
+            "loader",
+            "loaders",
+            "loading animation",
+            "loading animations"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "loading animation",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
+              "technologies": []
+            },
+            {
+              "alias": "loader",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
+              "technologies": []
+            },
+            {
+              "alias": "loading animations",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@shiv.remastered (Shiv | Design and Dev) shows a static numbered grid of 20 named loading animations cycling simultaneously — gooey merge through grid ripple — under the question \"Which loader would you wait for?\".",
+              "technologies": []
+            },
+            {
+              "alias": "loaders",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "mentioned",
+              "context": "Specimen run — all 20 loaders cycling in their preview windows, red/black/white palette, names numbered 1–20 underneath.",
               "technologies": []
             }
           ]

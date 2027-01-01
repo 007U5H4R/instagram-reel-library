@@ -4237,11 +4237,11 @@
       "complexity": "medium",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 82,
-      "confidence_reason": "best evidence demonstrated; 1/6 sources demonstrated, 1 mentioned-only; 6 source clusters (capped per source cluster); independence: 6 reels / 6 creators / 6 content families / 6 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 4})",
+      "confidence": 81,
+      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 1 mentioned-only; 7 source clusters (capped per source cluster); independence: 7 reels / 7 creators / 7 content families / 7 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 4,
+        "inferred": 5,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4251,23 +4251,24 @@
         "DhDRcVjN9AM",
         "DhR-3qwxFGy",
         "DhYsjx5P5zY",
-        "DhcFn48gVcJ"
+        "DhcFn48gVcJ",
+        "Dhm_UvsKgUm"
       ],
       "independence": {
-        "unique_reels": 6,
-        "unique_creators": 6,
+        "unique_reels": 7,
+        "unique_creators": 7,
         "unknown_creator_reels": 0,
-        "unique_content_families": 6,
-        "source_clusters": 6,
+        "unique_content_families": 7,
+        "source_clusters": 7,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.14,
         "independence_states": {
-          "likely-related": 2,
+          "likely-related": 3,
           "not-detected-as-related": 4
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -4439,6 +4440,24 @@
               ]
             }
           ]
+        },
+        {
+          "reel_id": "Dhm_UvsKgUm",
+          "matched": [
+            "code-animated"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "code-animated",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "inferred",
+              "context": "Same scene — an orange tabby slowly pushing planet Earth off a table — rendered in ten named code-animated styles (cozy painting, whiteboard, space film, news collage, math animation, pastel machine, stat cards, black and white, paint doodle, white studio 3D) against a starry bac",
+              "technologies": []
+            }
+          ]
         }
       ]
     },
@@ -4461,9 +4480,9 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 7/39 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 39 reels / 29 creators / 39 content families / 29 source clusters (capped per source cluster; states {'likely-related': 18, 'not-detected-as-related': 21})",
+      "confidence_reason": "best evidence demonstrated; 8/40 sources demonstrated, 1 mentioned-only; 29 source clusters (capped per source cluster); independence: 40 reels / 29 creators / 40 content families / 29 source clusters (capped per source cluster; states {'likely-related': 19, 'not-detected-as-related': 21})",
       "evidence_quality": {
-        "demonstrated": 7,
+        "demonstrated": 8,
         "inferred": 31,
         "mentioned": 1,
         "unknown": 0
@@ -4506,26 +4525,27 @@
         "Dhg-qB0MXNS",
         "DhhcQmERW7L",
         "DhkBUknxsc1",
+        "Dhm_UvsKgUm",
         "DhniJeFAi8K",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 39,
+        "unique_reels": 40,
         "unique_creators": 29,
         "unknown_creator_reels": 0,
-        "unique_content_families": 39,
+        "unique_content_families": 40,
         "source_clusters": 29,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.26,
-        "creator_concentration": 0.18,
+        "repeated_content_share": 0.28,
+        "creator_concentration": 0.17,
         "independence_states": {
-          "likely-related": 18,
+          "likely-related": 19,
           "not-detected-as-related": 21
         },
         "uncertainty_flags": [
-          "18 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "19 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 39 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 40 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5407,6 +5427,37 @@
               "evidence_type": "inferred",
               "context": "Static infographic frame for the whole Reel: title, specimen volume/credit line, 6x6 numbered grid with each cell animating its fold cycle, footer line \"Every cell: one sheet, folded a different way.\" Licensed music only, no presenter, no speech.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhm_UvsKgUm",
+          "matched": [
+            "animation styles",
+            "style menu"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Format: single-scene style menu, starry backdrop, numbered list rail, grid recap; ~17s.",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "@aisenseii (AI Sensei) re-renders one joke scene — an orange tabby slowly pushing planet Earth off a table, \"why do they always do this?\" — in ten named animation styles said to be animated in code with Claude: cozy painting, whiteboard, space film, news collage, math animation, ",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },
@@ -6303,10 +6354,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/93 sources demonstrated, 33 mentioned-only; 73 source clusters (capped per source cluster); independence: 93 reels / 73 creators / 91 content families / 73 source clusters (capped per source cluster; states {'likely-related': 39, 'not-detected-as-related': 53, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/94 sources demonstrated, 33 mentioned-only; 73 source clusters (capped per source cluster); independence: 94 reels / 73 creators / 92 content families / 73 source clusters (capped per source cluster; states {'likely-related': 40, 'not-detected-as-related': 53, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
-        "inferred": 48,
+        "inferred": 49,
         "mentioned": 33,
         "unknown": 0
       },
@@ -6390,6 +6441,7 @@
         "DhkBUknxsc1",
         "DhkGh0yP6PF",
         "DhlMz7ohGBd",
+        "Dhm_UvsKgUm",
         "DhmcrS2toI2",
         "DhnvGAaKCCh",
         "Dhoq31mo_7j",
@@ -6406,24 +6458,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 93,
+        "unique_reels": 94,
         "unique_creators": 73,
         "unknown_creator_reels": 1,
-        "unique_content_families": 91,
+        "unique_content_families": 92,
         "source_clusters": 73,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.22,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 39,
+          "likely-related": 40,
           "not-detected-as-related": 53,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "39 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "40 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 93 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 94 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8427,6 +8479,24 @@
               "section": "visual",
               "evidence_type": "demonstrated",
               "context": "Part 2 / How I create my AI agents; Good morning.; Organization; Choose its face; Its name and its job — Name: Leo, Business Developer; Its team, and how it works; and that's it, he's in; but he's new; he knows nothing; so he reads the Brain; it's all our notes in one place; and ",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhm_UvsKgUm",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A voiceover names each style as it appears against a starry background with a numbered list, ending on a six-example grid and an offer of all 10 prompts for commenting Animation.",
               "technologies": []
             }
           ]

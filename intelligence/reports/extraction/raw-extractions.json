@@ -1,5 +1,5 @@
 {
-  "count": 312,
+  "count": 315,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6532,6 +6532,82 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhm_UvsKgUm",
+      "technique_id": "TECH-ANIM-001",
+      "technique_name": "Code-Rendered Animation (No Video Model)",
+      "matched_aliases": [
+        "code-animated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "code-animated",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "inferred",
+          "context": "Same scene — an orange tabby slowly pushing planet Earth off a table — rendered in ten named code-animated styles (cozy painting, whiteboard, space film, news collage, math animation, pastel machine, stat cards, black and white, paint doodle, white studio 3D) against a starry bac",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhm_UvsKgUm",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "style menu"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Format: single-scene style menu, starry backdrop, numbered list rail, grid recap; ~17s.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "@aisenseii (AI Sensei) re-renders one joke scene — an orange tabby slowly pushing planet Earth off a table, \"why do they always do this?\" — in ten named animation styles said to be animated in code with Claude: cozy painting, whiteboard, space film, news collage, math animation, ",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "Dhm_UvsKgUm",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A voiceover names each style as it appears against a starry background with a numbered list, ending on a six-example grid and an offer of all 10 prompts for commenting Animation.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "DhmcrS2toI2",

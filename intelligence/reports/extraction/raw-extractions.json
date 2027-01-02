@@ -1,5 +1,5 @@
 {
-  "count": 342,
+  "count": 344,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -3561,6 +3561,48 @@
           "section": "transcript",
           "evidence_type": "mentioned",
           "context": "S1: Comment sound and I'll send you all three tools plus the setup guide.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhIeG4mBdIy",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Specimen-style Reel, \"10 animation styles — Kling 4.5 Preview\": one base scene — a young boy with curly hair in a red hoodie and green backpack walking a corgi on a leash down a suburban sidewalk — rendered sequentially in 10 named looks: Anime cel, Pixar 3D, Claymation, Rubber H",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhIeG4mBdIy",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption states it was made with Kling 4.5 and offers all 10 prompts to viewers who comment STYLES.",
           "technologies": []
         }
       ],

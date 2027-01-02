@@ -4522,10 +4522,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/49 sources demonstrated, 1 mentioned-only; 34 source clusters (capped per source cluster); independence: 49 reels / 34 creators / 49 content families / 34 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 23})",
+      "confidence_reason": "best evidence demonstrated; 8/50 sources demonstrated, 1 mentioned-only; 35 source clusters (capped per source cluster); independence: 50 reels / 35 creators / 50 content families / 35 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 24})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 40,
+        "inferred": 41,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4550,6 +4550,7 @@
         "DhDRcVjN9AM",
         "DhESFFfhT0P",
         "DhF2nXYCF1b",
+        "DhIeG4mBdIy",
         "DhND1kpkWpT",
         "DhQU2FijVt1",
         "DhR-3qwxFGy",
@@ -4581,22 +4582,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 49,
-        "unique_creators": 34,
+        "unique_reels": 50,
+        "unique_creators": 35,
         "unknown_creator_reels": 0,
-        "unique_content_families": 49,
-        "source_clusters": 34,
+        "unique_content_families": 50,
+        "source_clusters": 35,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.31,
+        "repeated_content_share": 0.3,
         "creator_concentration": 0.16,
         "independence_states": {
           "likely-related": 26,
-          "not-detected-as-related": 23
+          "not-detected-as-related": 24
         },
         "uncertainty_flags": [
           "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 8 of 49 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 8 of 50 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5100,6 +5101,24 @@
               "section": "A",
               "evidence_type": "mentioned",
               "context": "An 8-slide carousel by @tudormorari.ai (Morari Tudor) demonstrating six 2D animation styles he attributes to Kling 4.5 (as stated), one prompt per style, 15 seconds per clip: Flat cut-out (restaurant dumpling scene), Manga ink (black line art, one spot colour, scooter hero vs pin",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhIeG4mBdIy",
+          "matched": [
+            "animation styles"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Specimen-style Reel, \"10 animation styles — Kling 4.5 Preview\": one base scene — a young boy with curly hair in a red hoodie and green backpack walking a corgi on a leash down a suburban sidewalk — rendered sequentially in 10 named looks: Anime cel, Pixar 3D, Claymation, Rubber H",
               "technologies": []
             }
           ]
@@ -6603,11 +6622,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/108 sources demonstrated, 41 mentioned-only; 80 source clusters (capped per source cluster); independence: 108 reels / 80 creators / 106 content families / 80 source clusters (capped per source cluster; states {'likely-related': 51, 'not-detected-as-related': 56, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/109 sources demonstrated, 42 mentioned-only; 81 source clusters (capped per source cluster); independence: 109 reels / 81 creators / 107 content families / 81 source clusters (capped per source cluster; states {'likely-related': 51, 'not-detected-as-related': 57, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 55,
-        "mentioned": 41,
+        "mentioned": 42,
         "unknown": 0
       },
       "source_reels": [
@@ -6655,6 +6674,7 @@
         "DhF2nXYCF1b",
         "DhGoJJCqIb_",
         "DhH2XMYCUnW",
+        "DhIeG4mBdIy",
         "DhKxel4ylwi",
         "DhND1kpkWpT",
         "DhQBjUriP9D",
@@ -6721,24 +6741,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 108,
-        "unique_creators": 80,
+        "unique_reels": 109,
+        "unique_creators": 81,
         "unknown_creator_reels": 1,
-        "unique_content_families": 106,
-        "source_clusters": 80,
+        "unique_content_families": 107,
+        "source_clusters": 81,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.26,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 51,
-          "not-detected-as-related": 56,
+          "not-detected-as-related": 57,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "51 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 6 of 108 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 6 of 109 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7841,6 +7861,24 @@
               "section": "transcript",
               "evidence_type": "mentioned",
               "context": "S1: Comment sound and I'll send you all three tools plus the setup guide.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhIeG4mBdIy",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Caption states it was made with Kling 4.5 and offers all 10 prompts to viewers who comment STYLES.",
               "technologies": []
             }
           ]

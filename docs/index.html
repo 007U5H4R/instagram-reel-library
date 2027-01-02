@@ -14,7 +14,7 @@
 <!-- Lenis smooth scroll, official build pinned to an exact version.
      If unpkg is unreachable the page falls back to native scrolling. -->
 <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.32/dist/lenis.css">
-<link rel="stylesheet" href="styles.css?v=clean-art-1">
+<link rel="stylesheet" href="styles.css?v=hero-desktop-match-mobile-1">
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
@@ -22,13 +22,8 @@
   <header class="hero panel">
     <!-- Original pixel-sunset scene (inline SVG: the publishing connector is
          text-only, so hero art ships as SVG/CSS, never a binary image). -->
-    <svg class="hero-scene" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true" shape-rendering="crispEdges">
+    <svg class="hero-scene" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet" aria-hidden="true" shape-rendering="crispEdges">
       <defs>
-        <linearGradient id="hero-sky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#160b45"/><stop offset=".42" stop-color="#4c1d95"/>
-          <stop offset=".68" stop-color="#c026d3"/><stop offset=".86" stop-color="#ff7a59"/>
-          <stop offset="1" stop-color="#ffb347"/>
-        </linearGradient>
         <linearGradient id="hero-sun" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff8c42"/>
         </linearGradient>
@@ -38,7 +33,6 @@
           <stop offset="1" stop-color="#4f5bd5"/>
         </linearGradient>
       </defs>
-      <rect width="1200" height="460" fill="url(#hero-sky)"/>
       <g fill="#ffffff" opacity=".75"><rect x="70" y="36" width="4" height="4"/><rect x="330" y="24" width="4" height="4"/><rect x="560" y="48" width="4" height="4"/><rect x="760" y="28" width="4" height="4"/><rect x="1020" y="40" width="4" height="4"/><rect x="460" y="86" width="3" height="3"/><rect x="900" y="78" width="3" height="3"/></g>
       <g fill="#ff8fbf" opacity=".85">
         <rect x="250" y="150" width="150" height="14"/><rect x="285" y="136" width="80" height="14"/><rect x="320" y="164" width="110" height="10"/>

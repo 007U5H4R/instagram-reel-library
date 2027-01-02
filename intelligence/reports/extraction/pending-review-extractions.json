@@ -1,5 +1,5 @@
 {
-  "count": 125,
+  "count": 126,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -2604,6 +2604,37 @@
           "section": "C",
           "evidence_type": "mentioned",
           "context": "Hook claim (removed from hundreds of sites) -> prompt 1 discovery -> prompt 2 removal drafts -> Chrome connector trick -> prompt 3 submit -> prompt 4 weekly recheck -> comment-'Erase' CTA.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "github-cli-kit",
+      "technique_id": "TECH-UX-003",
+      "technique_name": "Animated Loading States",
+      "matched_aliases": [
+        "loader",
+        "loaders"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "loader",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "cli-kit is a GitHub repository of 300+ copy-in UI/UX assets for the terminal: agent states, spinners, progress bars, loaders, controls, visual effects and minigames.",
+          "technologies": []
+        },
+        {
+          "alias": "loaders",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "cli-kit is a GitHub repository of 300+ copy-in UI/UX assets for the terminal: agent states, spinners, progress bars, loaders, controls, visual effects and minigames.",
           "technologies": []
         }
       ],

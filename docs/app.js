@@ -31,8 +31,8 @@ const TOPIC_IMG=new Set(["ui-motion","animation-style-menus","ui-ux-patterns","p
 const DOMAIN_IMG={"animation-motion":"animation-style-menus","design-ux":"ui-ux-patterns","design":"design-ui-ux","video":"video-editing","product-management":"other","business-startups":"other"};
 function topicImg(topic){const t=TOPIC_IMG.has(topic)?topic:(DOMAIN_IMG[topic]||"other");return `assets/${t}.svg`;}
 function thumb(e){const[icon,bg]=THUMB[hash(e.reel_id)%THUMB.length];const topic=e.subcategory||e.category;
- return `<div class="thumb" style="background:${bg}" role="img" aria-label="Retro pixel placeholder for ${esc(topic||"entry")} (not the Reel thumbnail)"><span aria-hidden="true">${icon}</span><img src="${topicImg(topic)}" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true">▶</span><small>placeholder</small></div>`;}
-function domainThumb(domain,icon,bg){return `<div class="thumb" style="background:${bg}" role="img" aria-label="Retro pixel placeholder for ${esc(domain||"topic")}"><span aria-hidden="true">${icon}</span><img src="${topicImg(domain)}" alt="" loading="lazy" onerror="this.remove()"><small>placeholder</small></div>`;}
+ return `<div class="thumb" style="background:${bg}" role="img" aria-label="Retro pixel art for ${esc(topic||"entry")}"><span aria-hidden="true">${icon}</span><img src="${topicImg(topic)}" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true">▶</span></div>`;}
+function domainThumb(domain,icon,bg){return `<div class="thumb" style="background:${bg}" role="img" aria-label="Retro pixel art for ${esc(domain||"topic")}"><span aria-hidden="true">${icon}</span><img src="${topicImg(domain)}" alt="" loading="lazy" onerror="this.remove()"></div>`;}
 function engage(e){const g=e.engagement||{};if(g.likes==null&&g.views==null)return"";
  return `<span class="chip engage">💗 ${compact(g.likes)}${g.views!=null?" · 👁 "+compact(g.views):""}</span>`;}
 function entryCard(e,rank){

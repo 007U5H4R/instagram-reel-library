@@ -92,6 +92,12 @@ edit them by hand; both regenerate on every ingest.</sub>
 
 ## 🔄 How It Works
 
+<div align="center">
+
+![Reel Library architecture workflow: paste a URL in Muse chat or WhatsApp, extract accessible content, keep transcript and visual analysis separate, analyse and fact-check, categorise with Jev at 0.85 confidence or Muse fallback with design subcategories and a blind audit every 25 auto decisions, commit a structured package to GitHub with index, LINKS and category pages, mine techniques and patterns in the intelligence layer, and serve the private Space and public GitHub Pages dashboards live from the repo](assets/architecture.svg)
+
+</div>
+
 ```mermaid
 flowchart LR
     A["📎 Paste a URL"] --> B["🔍 Extract accessible content"]

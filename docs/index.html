@@ -11,26 +11,104 @@
 <!-- Cache-busting: bump ?v= whenever styles.css/app.js change, otherwise
      browsers/CDN may keep serving the old assets after a Pages deploy.
      Stale view? Hard-refresh: Cmd/Ctrl+Shift+R (or clear site data). -->
-<link rel="stylesheet" href="styles.css?v=retro-music-1">
+<link rel="stylesheet" href="styles.css?v=hero-rearrange-1">
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
 <main class="wrap">
   <header class="hero panel">
-    <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="mountains"></div><div class="hero-cat">🐱</div></div>
-    <div class="hero-copy">
-      <p class="eyebrow">007U5H4R / instagram-reel-library</p>
-      <h1>REEL LIBRARY</h1>
-      <p class="sub">Every Reel worth remembering — extracted, structured, queryable. Live from the repo.</p>
-      <div class="hud-row">
-        <div class="hud" id="hud" aria-live="polite"></div>
-        <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Play background music">
-          <svg class="music-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" shape-rendering="crispEdges" fill="currentColor"><rect x="2" y="9" width="4" height="6"/><rect x="6" y="7" width="2" height="10"/><rect x="8" y="5" width="2" height="14"/><rect x="10" y="3" width="2" height="18"/><g class="music-waves"><rect x="15" y="8" width="2" height="8"/><rect x="18" y="5" width="2" height="14"/><rect x="21" y="2" width="2" height="20"/></g><g class="music-slash"><rect x="15" y="15" width="2" height="2"/><rect x="17" y="13" width="2" height="2"/><rect x="19" y="11" width="2" height="2"/><rect x="21" y="9" width="2" height="2"/></g></svg>
-          <span id="music-label">MUSIC OFF</span>
-        </button>
+    <!-- Original pixel-sunset scene (inline SVG: the publishing connector is
+         text-only, so hero art ships as SVG/CSS, never a binary image). -->
+    <svg class="hero-scene" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true" shape-rendering="crispEdges">
+      <defs>
+        <linearGradient id="hero-sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#160b45"/><stop offset=".42" stop-color="#4c1d95"/>
+          <stop offset=".68" stop-color="#c026d3"/><stop offset=".86" stop-color="#ff7a59"/>
+          <stop offset="1" stop-color="#ffb347"/>
+        </linearGradient>
+        <linearGradient id="hero-sun" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff8c42"/>
+        </linearGradient>
+        <linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0">
+          <stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/>
+          <stop offset=".62" stop-color="#d62976"/><stop offset=".85" stop-color="#962fbf"/>
+          <stop offset="1" stop-color="#4f5bd5"/>
+        </linearGradient>
+      </defs>
+      <rect width="1200" height="460" fill="url(#hero-sky)"/>
+      <g fill="#ffffff" opacity=".75"><rect x="70" y="36" width="4" height="4"/><rect x="330" y="24" width="4" height="4"/><rect x="560" y="48" width="4" height="4"/><rect x="760" y="28" width="4" height="4"/><rect x="1020" y="40" width="4" height="4"/><rect x="460" y="86" width="3" height="3"/><rect x="900" y="78" width="3" height="3"/></g>
+      <g fill="#ff8fbf" opacity=".85">
+        <rect x="250" y="150" width="150" height="14"/><rect x="285" y="136" width="80" height="14"/><rect x="320" y="164" width="110" height="10"/>
+        <rect x="520" y="178" width="170" height="14"/><rect x="565" y="164" width="85" height="14"/>
+        <rect x="930" y="128" width="150" height="12"/><rect x="970" y="116" width="75" height="12"/>
+        <rect x="60" y="196" width="120" height="12"/><rect x="95" y="184" width="60" height="12"/>
+      </g>
+      <circle cx="815" cy="252" r="82" fill="url(#hero-sun)"/>
+      <g fill="#c026d3" opacity=".55"><rect x="738" y="282" width="154" height="6"/><rect x="744" y="298" width="142" height="8"/><rect x="756" y="316" width="118" height="9"/></g>
+      <polygon points="0,330 130,238 240,318 360,222 500,330 620,246 740,332 860,258 980,334 1200,262 1200,460 0,460" fill="#5b21b6"/>
+      <g fill="#e9d5ff"><polygon points="338,244 360,222 384,246 368,240 356,252 346,240"/><polygon points="112,258 130,238 150,260 134,252 124,264"/><polygon points="602,266 620,246 640,268 624,260 614,272"/></g>
+      <polygon points="0,372 180,292 330,374 500,300 680,380 850,312 1020,382 1200,322 1200,460 0,460" fill="#2e1065"/>
+      <!-- castle + waterfall, right -->
+      <g fill="#1b1040">
+        <rect x="1006" y="238" width="118" height="96"/><rect x="1022" y="196" width="34" height="60"/>
+        <rect x="1072" y="178" width="40" height="80"/><rect x="984" y="262" width="30" height="72"/>
+        <polygon points="1016,198 1039,162 1062,198"/><polygon points="1064,180 1092,138 1120,180"/>
+        <polygon points="978,264 999,232 1020,264"/>
+      </g>
+      <g fill="#ffd23f"><rect x="1034" y="218" width="8" height="12"/><rect x="1088" y="204" width="8" height="12"/><rect x="1052" y="262" width="8" height="12"/><rect x="1096" y="272" width="8" height="12"/><rect x="994" y="288" width="7" height="10"/></g>
+      <g fill="#160b38"><polygon points="950,356 972,300 994,356"/><polygon points="1128,362 1152,302 1176,362"/><polygon points="920,368 940,322 960,368"/></g>
+      <g><rect x="1136" y="352" width="34" height="108" fill="#7dd3fc"/><rect x="1144" y="352" width="7" height="108" fill="#e0f2fe"/><rect x="1158" y="352" width="5" height="108" fill="#38bdf8"/><rect x="1126" y="442" width="62" height="12" fill="#bae6fd"/></g>
+      <rect x="0" y="414" width="1200" height="46" fill="#14532d"/>
+      <g fill="#052e16"><polygon points="330,430 352,382 374,430"/><polygon points="620,434 644,384 668,434"/><polygon points="880,432 902,386 924,432"/><rect x="348" y="424" width="8" height="18"/><rect x="640" y="428" width="8" height="18"/><rect x="898" y="426" width="8" height="18"/></g>
+      <!-- grass cliff + hero with red scarf, left -->
+      <polygon points="0,352 268,352 238,398 252,460 0,460" fill="#3f2a18"/>
+      <g fill="#5b3a1e"><rect x="30" y="392" width="52" height="12"/><rect x="120" y="416" width="64" height="12"/><rect x="52" y="436" width="46" height="10"/></g>
+      <polygon points="0,338 282,338 268,360 0,360" fill="#22c55e"/>
+      <g fill="#4ade80"><rect x="8" y="330" width="10" height="12"/><rect x="52" y="326" width="10" height="16"/><rect x="226" y="328" width="10" height="14"/><rect x="258" y="332" width="10" height="10"/></g>
+      <g fill="#ffd23f"><rect x="34" y="344" width="6" height="6"/><rect x="238" y="346" width="6" height="6"/></g>
+      <g fill="#ff5da2"><rect x="70" y="346" width="6" height="6"/><rect x="210" y="342" width="6" height="6"/></g>
+      <g>
+        <polygon points="158,232 62,252 24,238 88,268 40,282 120,282 160,262" fill="#dc2626"/>
+        <polygon points="158,244 96,272 150,276" fill="#991b1b"/>
+        <rect x="150" y="196" width="46" height="42" fill="#1f2937"/>
+        <rect x="142" y="206" width="14" height="30" fill="#111827"/><rect x="190" y="202" width="14" height="34" fill="#111827"/>
+        <rect x="160" y="222" width="28" height="26" fill="#b45309"/>
+        <rect x="152" y="246" width="44" height="52" fill="#1d4ed8"/>
+        <rect x="136" y="252" width="30" height="44" fill="#92400e"/><rect x="142" y="262" width="18" height="16" fill="#b45309"/>
+        <rect x="192" y="252" width="14" height="42" fill="#1e40af"/>
+        <rect x="154" y="296" width="16" height="38" fill="#1f2937"/><rect x="180" y="296" width="16" height="38" fill="#111827"/>
+        <rect x="148" y="332" width="24" height="10" fill="#451a03"/><rect x="178" y="332" width="24" height="10" fill="#451a03"/>
+        <rect x="150" y="238" width="48" height="14" fill="#ef4444"/>
+      </g>
+      <g><polygon points="252,342 264,316 276,342" fill="#f97316"/><polygon points="258,342 264,326 271,342" fill="#ffd23f"/><rect x="248" y="342" width="32" height="6" fill="#451a03"/></g>
+    </svg>
+    <div class="hero-top">
+      <div class="ig-tile" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="52" height="52"><rect x="5" y="5" width="38" height="38" rx="11" fill="none" stroke="url(#ig-grad)" stroke-width="4"/><circle cx="24" cy="24" r="9" fill="none" stroke="url(#ig-grad)" stroke-width="4"/><circle cx="36.5" cy="11.5" r="3" fill="url(#ig-grad)"/></svg>
+      </div>
+      <div class="hero-divider" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">007U5H4R / instagram-reel-library</p>
+        <h1><span class="title-white">Instagram Reel</span><span class="title-gold">Knowledge Library</span></h1>
+        <p class="sub">Every Reel worth remembering — extracted, structured, queryable. Live from the repo.</p>
+      </div>
+      <div class="hero-side">
+        <div class="hero-hearts" id="hero-hearts" role="img" aria-label="Library health loading"><svg class="heart" viewBox="0 0 24 20" aria-hidden="true" shape-rendering="crispEdges"><path d="M4 2h6v2h4V2h6v2h2v6h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2V4h2z"/><rect class="heart-shine" x="5" y="4" width="3" height="3"/></svg><svg class="heart" viewBox="0 0 24 20" aria-hidden="true" shape-rendering="crispEdges"><path d="M4 2h6v2h4V2h6v2h2v6h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2V4h2z"/><rect class="heart-shine" x="5" y="4" width="3" height="3"/></svg><svg class="heart" viewBox="0 0 24 20" aria-hidden="true" shape-rendering="crispEdges"><path d="M4 2h6v2h4V2h6v2h2v6h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2V4h2z"/><rect class="heart-shine" x="5" y="4" width="3" height="3"/></svg></div>
+        <a class="plaque" href="https://github.com/007U5H4R/instagram-reel-library" target="_blank" rel="noopener"><span id="plaque-count">…</span><small>ENTRIES CATALOGUED</small></a>
       </div>
     </div>
-    <a class="plaque" href="https://github.com/007U5H4R/instagram-reel-library" target="_blank" rel="noopener"><span id="plaque-count">…</span><small>ENTRIES CATALOGUED</small></a>
+    <div class="hero-spacer" aria-hidden="true"></div>
+    <div class="hero-hud" id="hud" aria-live="polite">
+      <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Play background music">
+        <svg class="music-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" shape-rendering="crispEdges" fill="currentColor"><rect x="2" y="9" width="4" height="6"/><rect x="6" y="7" width="2" height="10"/><rect x="8" y="5" width="2" height="14"/><rect x="10" y="3" width="2" height="18"/><g class="music-waves"><rect x="15" y="8" width="2" height="8"/><rect x="18" y="5" width="2" height="14"/><rect x="21" y="2" width="2" height="20"/></g><g class="music-slash"><rect x="15" y="15" width="2" height="2"/><rect x="17" y="13" width="2" height="2"/><rect x="19" y="11" width="2" height="2"/><rect x="21" y="9" width="2" height="2"/></g></svg>
+        <span id="music-label">MUSIC OFF</span>
+      </button>
+      <div class="xp-wrap">
+        <div class="xp-meta"><span id="xp-label">XP …/50</span><span id="xp-next">to Lv.…</span></div>
+        <div class="xp-track" id="xp-bar" role="progressbar" aria-label="Experience points to next level" aria-valuemin="0" aria-valuemax="50" aria-valuenow="0"><div class="xp-fill" id="xp-fill"></div></div>
+      </div>
+      <div class="level-box" id="level-box">Lv.…</div>
+    </div>
   </header>
 
   <nav class="tabs panel" aria-label="Sections">
@@ -129,7 +207,7 @@
     <p>Live data from <a href="https://github.com/007U5H4R/instagram-reel-library">007U5H4R/instagram-reel-library</a> · thumbnails are labelled pixel placeholders, not entry thumbnails · engagement captured at extraction time.</p>
   </footer>
 </main>
-<script src="app.js?v=08fca36"></script>
+<script src="app.js?v=hero-rearrange-1"></script>
 <script src="music.js?v=retro-music-1"></script>
 </body>
 </html>

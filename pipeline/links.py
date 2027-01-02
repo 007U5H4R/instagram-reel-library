@@ -9,7 +9,7 @@ produces byte-identical LINKS.md.
 from __future__ import annotations
 import json
 from pathlib import Path
-from .categories import CATEGORIES, valid_category
+from .categories import CATEGORIES, SUBCATEGORIES, valid_category, valid_subcategory
 
 def escape_markdown_text(text: str) -> str:
     """Escape characters that would break a Markdown link label / list line."""
@@ -46,10 +46,25 @@ def render_links(reels: list[dict]) -> str:
     for slug, (name, _desc, _kw) in CATEGORIES.items():
         entries = grouped[slug]
         lines += [f"## {name} (`{slug}`) ({len(entries)})", ""]
-        if entries:
-            lines += [_entry_line(r) for r in entries]
-        else:
+        if not entries:
             lines.append("_No entries yet._")
+        elif slug == "design-ui-ux":
+            for sub, (sub_name, _sub_desc) in SUBCATEGORIES.items():
+                sub_entries = [r for r in entries
+                               if valid_subcategory(slug, r.get("subcategory")) == sub]
+                if not sub_entries:
+                    continue
+                lines += [f"### {sub_name} (`{sub}`) ({len(sub_entries)})", ""]
+                lines += [_entry_line(r) for r in sub_entries]
+                lines.append("")
+            unlabelled = [r for r in entries
+                          if not valid_subcategory(slug, r.get("subcategory"))]
+            if unlabelled:
+                lines += [f"### Unlabelled ({len(unlabelled)})", ""]
+                lines += [_entry_line(r) for r in unlabelled]
+                lines.append("")
+        else:
+            lines += [_entry_line(r) for r in entries]
         lines.append("")
     return "\n".join(lines).rstrip("\n") + "\n"
 

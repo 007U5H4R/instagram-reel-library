@@ -53,6 +53,7 @@ class ReelPackage:
     source_url: str
     title: str = ""
     category: str = "other"  # one primary category, see pipeline/categories.py
+    subcategory: str | None = None  # design-ui-ux only; null otherwise
     summary: str = ""  # one-line summary for category pages
     tags: list = field(default_factory=list)
     notes: str = ""
@@ -86,7 +87,8 @@ def index_entry(pkg: ReelPackage) -> dict:
         "reel_id": pkg.reel_id, "title": pkg.title or pkg.reel_id,
         "creator_username": pkg.creator_username, "source_url": pkg.source_url,
         "published_at": pkg.published_at, "processed_at": pkg.processed_at,
-        "category": pkg.category, "summary": pkg.summary,
+        "category": pkg.category, "subcategory": pkg.subcategory,
+        "summary": pkg.summary,
         "tags": pkg.tags, "status": pkg.status,
         "path": f"reels/{pkg.reel_id}/",
         "files": ["source.md", "metadata.json", "transcript.md",

@@ -2,9 +2,9 @@
 
 Reusable skill/style files package expertise so agents behave consistently across tasks and tools.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 48 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 17 reels / 14 creators / 14 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.88
-- **Discovery:** existing-pattern-matching: 3 techniques, 17 reels / 14 creators / 14 source clusters, 3 core reels, dominant share 0.88.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 49 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 18 reels / 15 creators / 15 source clusters · **Core reels:** 3 across 3 source clusters · **Dominant share:** 0.89
+- **Discovery:** existing-pattern-matching: 3 techniques, 18 reels / 15 creators / 15 source clusters, 3 core reels, dominant share 0.89.
 
 ## Proof — shared mechanism
 
@@ -44,6 +44,7 @@ Co-occurrence: 3 core reel(s) evidence ≥2 supporting techniques together: 2OCR
 
 ## Source reels
 
+- [2139068861723169214](../../../reels/2139068861723169214/analysis.md)
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [9289-uJnAwQ](../../../reels/9289-uJnAwQ/analysis.md)
 - [DfYJGHxKsL2](../../../reels/DfYJGHxKsL2/analysis.md)

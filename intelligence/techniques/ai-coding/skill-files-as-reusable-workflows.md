@@ -6,12 +6,13 @@ Package instructions/design rules into reusable skill/style files the agent load
 - **Mechanism:** trigger: task start → output: consistent agent behaviour
 - **Technologies (evidence-passage level only):** blender, claude, claude code, codex, swift, swiftui
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 6, 'inferred': 7, 'mentioned': 2, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 6/15 sources demonstrated, 2 mentioned-only; 12 source clusters (capped per source cluster); independence: 15 reels / 12 creators / 15 content families / 12 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 8, 'unknown-independence': 1}))
+- **Evidence:** demonstrated {'demonstrated': 6, 'inferred': 8, 'mentioned': 2, 'unknown': 0} · **Confidence:** 85 (best evidence demonstrated; 6/16 sources demonstrated, 2 mentioned-only; 13 source clusters (capped per source cluster); independence: 16 reels / 13 creators / 16 content families / 13 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 9, 'unknown-independence': 1}))
 - **Status:** discovered
 - **Aliases:** skill file, claude skill, skills, skill.md, design.md, landing-page-design, agent skill
 
-## Source reels (15)
+## Source reels (16)
 
+- [2139068861723169214](../../../reels/2139068861723169214/analysis.md)
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [9289-uJnAwQ](../../../reels/9289-uJnAwQ/analysis.md)
 - [DfYJGHxKsL2](../../../reels/DfYJGHxKsL2/analysis.md)

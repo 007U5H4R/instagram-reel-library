@@ -1,5 +1,5 @@
 {
-  "count": 347,
+  "count": 349,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -102,6 +102,57 @@
       ],
       "technologies": [],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "2139068861723169214",
+      "technique_id": "TECH-3D-005",
+      "technique_name": "Soft Shadows",
+      "matched_aliases": [
+        "soft shadow",
+        "soft shadows"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "soft shadow",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "Video: 32s, 1920x1440, no audio codec or captions returned; thumbnail frame is a static collage of roughly fifteen rounded white widgets with soft shadows, black pill buttons and small colour accents.",
+          "technologies": []
+        },
+        {
+          "alias": "soft shadows",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "Video: 32s, 1920x1440, no audio codec or captions returned; thumbnail frame is a static collage of roughly fifteen rounded white widgets with soft shadows, black pill buttons and small colour accents.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "exact technique name"
+    },
+    {
+      "reel_id": "2139068861723169214",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "skill file"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "skill file",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The remedy is packaged as a skill file: motion-design judgement encoded as instructions an AI coding tool can load, rather than a tutorial a human must apply manually.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "2OCR_Cxlq_4",

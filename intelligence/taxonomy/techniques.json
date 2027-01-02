@@ -535,31 +535,32 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 1/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
+      "confidence": 80,
+      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 1 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 2,
-        "mentioned": 0,
+        "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
+        "2139068861723169214",
         "DhXmjpEADmv",
         "DhbFapateJF",
         "RsUVvO-knGo"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -572,6 +573,33 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "2139068861723169214",
+          "matched": [
+            "soft shadow",
+            "soft shadows"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "soft shadow",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "mentioned",
+              "context": "Video: 32s, 1920x1440, no audio codec or captions returned; thumbnail frame is a static collage of roughly fifteen rounded white widgets with soft shadows, black pill buttons and small colour accents.",
+              "technologies": []
+            },
+            {
+              "alias": "soft shadows",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "mentioned",
+              "context": "Video: 32s, 1920x1440, no audio codec or captions returned; thumbnail frame is a static collage of roughly fifteen rounded white widgets with soft shadows, black pill buttons and small colour accents.",
+              "technologies": []
+            }
+          ]
+        },
         {
           "reel_id": "DhXmjpEADmv",
           "matched": [
@@ -2498,14 +2526,15 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 6/15 sources demonstrated, 2 mentioned-only; 12 source clusters (capped per source cluster); independence: 15 reels / 12 creators / 15 content families / 12 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 8, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 6/16 sources demonstrated, 2 mentioned-only; 13 source clusters (capped per source cluster); independence: 16 reels / 13 creators / 16 content families / 13 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 9, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 6,
-        "inferred": 7,
+        "inferred": 8,
         "mentioned": 2,
         "unknown": 0
       },
       "source_reels": [
+        "2139068861723169214",
         "2OCR_Cxlq_4",
         "9289-uJnAwQ",
         "DfYJGHxKsL2",
@@ -2523,24 +2552,24 @@
         "vbNXhtxBNUc"
       ],
       "independence": {
-        "unique_reels": 15,
-        "unique_creators": 12,
+        "unique_reels": 16,
+        "unique_creators": 13,
         "unknown_creator_reels": 1,
-        "unique_content_families": 15,
-        "source_clusters": 12,
+        "unique_content_families": 16,
+        "source_clusters": 13,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.2,
-        "creator_concentration": 0.13,
+        "repeated_content_share": 0.19,
+        "creator_concentration": 0.12,
         "independence_states": {
           "likely-related": 6,
-          "not-detected-as-related": 8,
+          "not-detected-as-related": 9,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "6 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 15 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 16 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -2554,6 +2583,24 @@
       ],
       "status": "discovered",
       "evidence": [
+        {
+          "reel_id": "2139068861723169214",
+          "matched": [
+            "skill file"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "skill file",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- The remedy is packaged as a skill file: motion-design judgement encoded as instructions an AI coding tool can load, rather than a tutorial a human must apply manually.",
+              "technologies": []
+            }
+          ]
+        },
         {
           "reel_id": "2OCR_Cxlq_4",
           "matched": [

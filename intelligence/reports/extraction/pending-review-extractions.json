@@ -1,5 +1,5 @@
 {
-  "count": 124,
+  "count": 125,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -16,6 +16,28 @@
           "section": "transcript",
           "evidence_type": "mentioned",
           "context": "So, basically it needs to get a recording of the app, and then make any sound effects, basically.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "2139068861723169214",
+      "technique_id": "TECH-AI-003",
+      "technique_name": "Anti-Slop Design Audits",
+      "matched_aliases": [
+        "ai slop"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "ai slop",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "X post by @UxDamini_ (Damini Maurya) arguing that AI-generated UI animations read as \"AI slop\" — generic transitions, random purple glows, unnatural robotic movements — and offering a free updated motion skill (link resolves to uxdamini-skills.pages.dev) that \"teaches AI to anima",
           "technologies": []
         }
       ],

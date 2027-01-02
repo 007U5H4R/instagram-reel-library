@@ -1,8 +1,9 @@
 {
-  "indexed_reels": 207,
-  "processed": 207,
-  "incomplete_source": 8,
+  "indexed_reels": 208,
+  "processed": 208,
+  "incomplete_source": 9,
   "needs_review_reels": [
+    "2139068861723169214",
     "2138995157236138239",
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
     "DhXnvnPBoR1",
@@ -50,8 +51,8 @@
     "3Bqda-M-9mc",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 347,
-  "pending_review_extractions": 124,
+  "raw_extractions": 349,
+  "pending_review_extractions": 125,
   "saturated_formula_reels": [
     "DhIeG4mBdIy",
     "DfFGp5tOv7w",
@@ -109,8 +110,8 @@
     "TECH-AI-010 mentioned-only evidence",
     "TECH-AI-010 low confidence 40",
     "PATTERN-3D-001 Layered Realism Stack: dominant share 1.0",
-    "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.88",
-    "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.88",
+    "PATTERN-AI-002 Skills as Portable Expertise: dominant share 0.89",
+    "PATTERN-AI-004 Reference-Grounded Generation: dominant share 0.89",
     "PATTERN-ANIM-002 Style as Swappable Layer: dominant share 0.94",
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.98",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.83",
@@ -125,6 +126,7 @@
     "TECH-UX-014 Visual Product Builder With Live Price: needs-review",
     "TECH-UX-023 Mascot-Led Onboarding: needs-review",
     "TECH-UX-024 Reference-Driven Design Generation: needs-review",
+    "reel 2139068861723169214: incomplete source",
     "reel 2138995157236138239: incomplete source",
     "reel UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i: incomplete source",
     "reel DhXnvnPBoR1: incomplete source",
@@ -163,7 +165,7 @@
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 124 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 125 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

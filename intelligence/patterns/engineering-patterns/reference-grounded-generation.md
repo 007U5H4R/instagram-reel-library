@@ -2,9 +2,9 @@
 
 Grounding generation in real references (screens, frames, sites) prevents generic AI output.
 
-- **Maturity:** recurring · **Review state:** published · **Confidence:** 44 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 17 reels / 14 creators / 14 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.88
-- **Discovery:** existing-pattern-matching: 2 techniques, 17 reels / 14 creators / 14 source clusters, 2 core reels, dominant share 0.88.
+- **Maturity:** recurring · **Review state:** published · **Confidence:** 45 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 18 reels / 15 creators / 15 source clusters · **Core reels:** 2 across 2 source clusters · **Dominant share:** 0.89
+- **Discovery:** existing-pattern-matching: 2 techniques, 18 reels / 15 creators / 15 source clusters, 2 core reels, dominant share 0.89.
 
 ## Proof — shared mechanism
 
@@ -35,6 +35,7 @@ Co-occurrence: 2 core reel(s) evidence ≥2 supporting techniques together: g9xo
 
 ## Source reels
 
+- [2139068861723169214](../../../reels/2139068861723169214/analysis.md)
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [9289-uJnAwQ](../../../reels/9289-uJnAwQ/analysis.md)
 - [DfYJGHxKsL2](../../../reels/DfYJGHxKsL2/analysis.md)

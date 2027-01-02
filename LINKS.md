@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-204 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+205 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -71,7 +71,7 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (132)
+## Design, UI & UX (`design-ui-ux`) (133)
 
 ### Animation Style Menus (`animation-style-menus`) (31)
 
@@ -107,8 +107,9 @@ _No entries yet._
 - [Bookmark this if you're learning AI motion design](https://www.youtube.com/watch?v=RaGn-CAHCPo) — @100xEngineers · [Package](reels/RaGn-CAHCPo/)
 - [Four AI animation styles that survive losing colour: Higgsfield Anime Studio test](https://www.instagram.com/p/DhQU2FijVt1/) — @grafikcem · [Package](reels/DhQU2FijVt1/)
 
-### UI Motion (`ui-motion`) (40)
+### UI Motion (`ui-motion`) (41)
 
+- [Fairsy: skeuomorphic bill-split receipt printer UI concept](https://www.instagram.com/reel/DhkaGzDRkVb/) — @naimurrahman008 · [Package](reels/DhkaGzDRkVb/)
 - [10 page transitions: curved wipe to liquid type (comment TRANSITIONS)](https://www.instagram.com/reel/DhsMVslhFRH/) — @crownzdesigns · [Package](reels/DhsMVslhFRH/)
 - [9 animation pattern names to prompt precisely: gooey to tilt](https://www.instagram.com/reel/Deh1rz5AQFl/) — @davidm_ai · [Package](reels/Deh1rz5AQFl/)
 - [20 loader animations worth waiting for: gooey merge to grid ripple](https://www.instagram.com/reel/DhdibLTSNy0/) — @shiv.remastered · [Package](reels/DhdibLTSNy0/)

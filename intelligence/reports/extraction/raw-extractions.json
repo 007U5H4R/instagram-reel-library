@@ -1,5 +1,5 @@
 {
-  "count": 350,
+  "count": 352,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -5000,6 +5000,57 @@
       ],
       "technologies": [],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "DhXvEyjA-x0",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Branded \"AI Builder Components\" (builder.atheros.ai on screen); caption offers the link to viewers who comment Code.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhXvEyjA-x0",
+      "technique_id": "TECH-UX-004",
+      "technique_name": "AI Thinking Indicators",
+      "matched_aliases": [
+        "ai thinking",
+        "token stream"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "ai thinking",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "UI component showcase, \"AI Thinking States: 8 ways to show an AI is working\": a vertical list of eight animated patterns for visualising an AI system mid-task — 1 Sub-agents (animated progress bars), 2 Shimmer text (cycling status phrases), 3 Token stream (character-by-character ",
+          "technologies": []
+        },
+        {
+          "alias": "token stream",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "UI component showcase, \"AI Thinking States: 8 ways to show an AI is working\": a vertical list of eight animated patterns for visualising an AI system mid-task — 1 Sub-agents (animated progress bars), 2 Shimmer text (cycling status phrases), 3 Token stream (character-by-character ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "DhYsjx5P5zY",

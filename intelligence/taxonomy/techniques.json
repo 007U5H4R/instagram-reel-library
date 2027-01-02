@@ -6716,11 +6716,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/109 sources demonstrated, 42 mentioned-only; 81 source clusters (capped per source cluster); independence: 109 reels / 81 creators / 107 content families / 81 source clusters (capped per source cluster; states {'likely-related': 51, 'not-detected-as-related': 57, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/110 sources demonstrated, 43 mentioned-only; 81 source clusters (capped per source cluster); independence: 110 reels / 81 creators / 108 content families / 81 source clusters (capped per source cluster; states {'likely-related': 52, 'not-detected-as-related': 57, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 55,
-        "mentioned": 42,
+        "mentioned": 43,
         "unknown": 0
       },
       "source_reels": [
@@ -6785,6 +6785,7 @@
         "DhVayFsq9ly",
         "DhXnZ0qgwlm",
         "DhXnvnPBoR1",
+        "DhXvEyjA-x0",
         "DhYsjx5P5zY",
         "DhZwbMQxax0",
         "Dha4nHfovpc",
@@ -6835,24 +6836,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 109,
+        "unique_reels": 110,
         "unique_creators": 81,
         "unknown_creator_reels": 1,
-        "unique_content_families": 107,
+        "unique_content_families": 108,
         "source_clusters": 81,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.26,
-        "creator_concentration": 0.06,
+        "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 51,
+          "likely-related": 52,
           "not-detected-as-related": 57,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "51 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "52 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 6 of 109 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 6 of 110 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8365,6 +8366,24 @@
               "section": "metadata",
               "evidence_type": "mentioned",
               "context": "Zeitgeist-only record (no media understanding/transcript): codewithimrannn caption promotes tracking habits, water, sleep, books, goals and money in 2027 on 'one cozy screen' with 5 themes, link via commenting PLANNER..",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhXvEyjA-x0",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Branded \"AI Builder Components\" (builder.atheros.ai on screen); caption offers the link to viewers who comment Code.",
               "technologies": []
             }
           ]
@@ -10996,34 +11015,35 @@
       "complexity": "low",
       "reusability": "high",
       "evidence_type": "demonstrated",
-      "confidence": 83,
-      "confidence_reason": "best evidence demonstrated; 1/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 1})",
+      "confidence": 82,
+      "confidence_reason": "best evidence demonstrated; 1/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 1})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 2,
+        "inferred": 3,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "2138995157236138239",
         "DhR-3qwxFGy",
+        "DhXvEyjA-x0",
         "jjpwTEEsIEE"
       ],
       "independence": {
-        "unique_reels": 3,
-        "unique_creators": 3,
+        "unique_reels": 4,
+        "unique_creators": 4,
         "unknown_creator_reels": 0,
-        "unique_content_families": 3,
-        "source_clusters": 3,
+        "unique_content_families": 4,
+        "source_clusters": 4,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.33,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 2,
+          "likely-related": 3,
           "not-detected-as-related": 1
         },
         "uncertainty_flags": [
-          "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -11094,6 +11114,33 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- The 25 named styles: Pulse Core, Token Stream, Matrix Scan, Orbital Pair, Neural Spark, Waveform, Phase Dial, Pendulum, Cube Wire, Folding Grid, Ripple Ping, Cipher Lock, Shimmer Bar, Liquid Merge, Radar Sweep, Step Ladder, Prism Split, Morph Poly, Elastic Dots, Type Cursor, Fo",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhXvEyjA-x0",
+          "matched": [
+            "ai thinking",
+            "token stream"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "ai thinking",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "UI component showcase, \"AI Thinking States: 8 ways to show an AI is working\": a vertical list of eight animated patterns for visualising an AI system mid-task — 1 Sub-agents (animated progress bars), 2 Shimmer text (cycling status phrases), 3 Token stream (character-by-character ",
+              "technologies": []
+            },
+            {
+              "alias": "token stream",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "UI component showcase, \"AI Thinking States: 8 ways to show an AI is working\": a vertical list of eight animated patterns for visualising an AI system mid-task — 1 Sub-agents (animated progress bars), 2 Shimmer text (cycling status phrases), 3 Token stream (character-by-character ",
               "technologies": []
             }
           ]

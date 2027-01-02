@@ -4,14 +4,15 @@ Connect agents to external tools/data via MCP servers/connectors instead of besp
 
 - **Domain:** ai-coding
 - **Mechanism:** trigger: setup → output: agent access to tools/data
-- **Technologies (evidence-passage level only):** apify, claude, composio, figma, firecrawl, higgsfield, mobbin, perplexity, playwright, posthog
+- **Technologies (evidence-passage level only):** apify, claude, composio, figma, firecrawl, higgsfield, mobbin, perplexity, playwright, posthog, react
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 2, 'unknown': 0} · **Confidence:** 80 (best evidence demonstrated; 1/8 sources demonstrated, 2 mentioned-only; 6 source clusters (capped per source cluster); independence: 8 reels / 6 creators / 8 content families / 6 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 2}))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 5, 'mentioned': 3, 'unknown': 0} · **Confidence:** 79 (best evidence demonstrated; 1/9 sources demonstrated, 3 mentioned-only; 7 source clusters (capped per source cluster); independence: 9 reels / 7 creators / 9 content families / 7 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 3}))
 - **Status:** discovered
 - **Aliases:** mcp, connector, connectors
 
-## Source reels (8)
+## Source reels (9)
 
+- [2138995157236138239](../../../reels/2138995157236138239/analysis.md)
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
 - [6yzYmd2aMVM](../../../reels/6yzYmd2aMVM/analysis.md)
 - [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)

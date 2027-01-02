@@ -1,5 +1,5 @@
 {
-  "count": 345,
+  "count": 347,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -46,6 +46,61 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "2138995157236138239",
+      "technique_id": "TECH-AI-008",
+      "technique_name": "MCP Tool Integration",
+      "matched_aliases": [
+        "mcp"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "mcp",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Devault (devault.design) — 100+ React components with MCP; 3.",
+          "technologies": [
+            "react"
+          ]
+        }
+      ],
+      "technologies": [
+        "react"
+      ],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "2138995157236138239",
+      "technique_id": "TECH-UX-004",
+      "technique_name": "AI Thinking Indicators",
+      "matched_aliases": [
+        "ai thinking",
+        "thinking indicator"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "ai thinking",
+          "source_file": "visual_analysis.md",
+          "section": "visual",
+          "evidence_type": "demonstrated",
+          "context": "- **None** — Top-left card: dotted-sphere AI thinking indicator above the text 'Thinking it over'.",
+          "technologies": []
+        },
+        {
+          "alias": "thinking indicator",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The demo video sells feel, not inventory: thinking indicator, nav card, radial menu and waveform are motion/micro-interaction specimens, implying these libraries differentiate on interaction polish.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "two independent alias hits"
     },
     {

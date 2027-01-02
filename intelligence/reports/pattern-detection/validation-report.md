@@ -1,9 +1,9 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 206/206
-- Incomplete source: 7 ['UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
+- Indexed/processed reels: 207/207
+- Incomplete source: 8 ['2138995157236138239', 'UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['De2pb1lgvYM', 'DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
-- Raw extractions: 345 (+124 pending-review below alias floor, not counted)
+- Raw extractions: 347 (+124 pending-review below alias floor, not counted)
 - Saturated-formula reels: 31
 - Techniques: 70 (63 with evidence)
 - Patterns: 12 {'emerging': 3, 'recurring': 9}; pending review: 19
@@ -29,7 +29,7 @@
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.98
 - reels with zero techniques: ['De2pb1lgvYM', 'DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
 
-## Human review items (45)
+## Human review items (46)
 
 - TECH-3D-010 Bloom & Post-Processing Grade: needs-review
 - TECH-3D-012 Caustics & Fresnel Effects: needs-review
@@ -38,6 +38,7 @@
 - TECH-UX-014 Visual Product Builder With Live Price: needs-review
 - TECH-UX-023 Mascot-Led Onboarding: needs-review
 - TECH-UX-024 Reference-Driven Design Generation: needs-review
+- reel 2138995157236138239: incomplete source
 - reel UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i: incomplete source
 - reel DhXnvnPBoR1: incomplete source
 - reel DfoKAmLO2Oj: incomplete source

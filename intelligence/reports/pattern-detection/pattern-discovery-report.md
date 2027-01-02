@@ -9,7 +9,7 @@
 - PATTERN-ANIM-001 Code as Animation Medium: emerging, 12 reels/12 clusters, core 1, conf 58
 - PATTERN-ANIM-002 Style as Swappable Layer: recurring, 53 reels/38 clusters, core 2, conf 55
 - PATTERN-MK-001 Comment-Gated Distribution: recurring, 111 reels/83 clusters, core 2, conf 50
-- PATTERN-UX-001 Stateful Interaction Design: emerging, 13 reels/10 clusters, core 1, conf 56
+- PATTERN-UX-001 Stateful Interaction Design: emerging, 14 reels/11 clusters, core 1, conf 57
 - PATTERN-UX-002 Pointer as Designed Surface: recurring, 6 reels/6 clusters, core 3, conf 55
 - PATTERN-UX-003 Named-Menu Specimen Design: recurring, 51 reels/36 clusters, core 2, conf 55
 

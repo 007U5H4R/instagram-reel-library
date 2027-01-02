@@ -2,9 +2,9 @@
 
 Interfaces communicate changes in interaction, processing and content state through visual/motion feedback.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 56 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 13 reels / 10 creators / 10 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.62
-- **Discovery:** existing-pattern-matching: 5 techniques, 13 reels / 10 creators / 10 source clusters, 1 core reels, dominant share 0.62.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 57 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 14 reels / 11 creators / 11 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.57
+- **Discovery:** existing-pattern-matching: 5 techniques, 14 reels / 11 creators / 11 source clusters, 1 core reels, dominant share 0.57.
 
 ## Proof — shared mechanism
 
@@ -34,6 +34,7 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: DhR-
 
 ## Source reels
 
+- [2138995157236138239](../../../reels/2138995157236138239/analysis.md)
 - [8JsFi_ZOvio](../../../reels/8JsFi_ZOvio/analysis.md)
 - [Df5EhGLBHL5](../../../reels/Df5EhGLBHL5/analysis.md)
 - [DfybnbITXu0](../../../reels/DfybnbITXu0/analysis.md)

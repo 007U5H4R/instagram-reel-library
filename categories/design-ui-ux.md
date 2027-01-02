@@ -2,13 +2,13 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-129 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+130 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 ## Subcategories
 
 | Subcategory | Reels | What belongs here |
 |---|---|---|
-| Animation Style Menus (`animation-style-menus`) | 29 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
+| Animation Style Menus (`animation-style-menus`) | 30 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
 | UI Motion (`ui-motion`) | 40 | Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens |
 | UI/UX Patterns (`ui-ux-patterns`) | 14 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
 | Poster & Graphic Styles (`poster-graphic`) | 11 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
@@ -17,10 +17,13 @@ Product/website/UI/UX design, design systems, Figma, visual design.
 | Dashboards & Data Viz (`dashboard-dataviz`) | 9 | Dashboard design/concepts, charts, funnels, animated data displays |
 | Other Design (`other-design`) | 8 | Escape hatch: templates, planners, app tours/showcases, misc design-adjacent items |
 
-## Animation Style Menus (`animation-style-menus`) — 29
+## Animation Style Menus (`animation-style-menus`) — 30
 
 Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats.
 
+- **[Dg2xq-xTvET](../reels/Dg2xq-xTvET/)** — One astronaut, 10 animation styles via Claude + Artlist MCP (comment ASTRO) · @aiwithchad · 2026-12-12
+  - Same child-astronaut scene restyled in 10 named animation styles with pose locked and one motion prompt, prompts offered for commenting ASTRO.
+  - Tags: animation-styles, style-menu, claude, artlist, mcp, character-lock, pose-lock, comment-gate, ai-video, astronaut
 - **[Dhrwr3sROBj](../reels/Dhrwr3sROBj/)** — 36 ways to show sound: one song, 36 visualizer cells (comment SOUND) · @builtbyzeroth · 2027-01-01
   - Specimen grid of 36 named audio visualizer styles reacting to one song, with eight open-source libraries offered for commenting SOUND.
   - Tags: audio-visualizer, sound-design, creative-coding, specimen-grid, style-menu, web-audio, comment-gate, builtbyzeroth

@@ -1,6 +1,45 @@
 {
   "reels": [
     {
+      "reel_id": "Dg2xq-xTvET",
+      "title": "One astronaut, 10 animation styles via Claude + Artlist MCP (comment ASTRO)",
+      "creator_username": "aiwithchad",
+      "source_url": "https://www.instagram.com/reel/Dg2xq-xTvET/",
+      "platform": "instagram",
+      "engagement": {
+        "likes": 742,
+        "views": 43025,
+        "comments": 888
+      },
+      "published_at": "2026-12-12 08:53:01 (as returned by Instagram; timezone not specified in source)",
+      "processed_at": "2027-01-02T08:22:26+00:00",
+      "category": "design-ui-ux",
+      "subcategory": "animation-style-menus",
+      "summary": "Same child-astronaut scene restyled in 10 named animation styles with pose locked and one motion prompt, prompts offered for commenting ASTRO.",
+      "tags": [
+        "animation-styles",
+        "style-menu",
+        "claude",
+        "artlist",
+        "mcp",
+        "character-lock",
+        "pose-lock",
+        "comment-gate",
+        "ai-video",
+        "astronaut"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/Dg2xq-xTvET/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "Dhrwr3sROBj",
       "title": "36 ways to show sound: one song, 36 visualizer cells (comment SOUND)",
       "creator_username": "builtbyzeroth",
@@ -7517,5 +7556,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T08:06:42+00:00"
+  "updated_at": "2027-01-02T08:22:26+00:00"
 }

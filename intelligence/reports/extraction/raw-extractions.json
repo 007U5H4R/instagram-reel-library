@@ -1,5 +1,5 @@
 {
-  "count": 326,
+  "count": 327,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -7010,6 +7010,36 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhnr1qXj0u3",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "comment-gated"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "comment-gated",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is comment-gated (PREMIUM → DM with links and prompts), with pricing disclosed on-slide — free tools named alongside two freemium ones.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Distribution is comment-gated (PREMIUM → DM with links and prompts), with pricing disclosed on-slide — free tools named alongside two freemium ones.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "DhnvGAaKCCh",

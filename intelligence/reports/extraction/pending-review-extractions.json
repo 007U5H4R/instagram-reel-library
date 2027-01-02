@@ -1,5 +1,5 @@
 {
-  "count": 123,
+  "count": 124,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -219,6 +219,28 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "De2pb1lgvYM",
+      "technique_id": "TECH-UX-021",
+      "technique_name": "Dashboard Data Visualisation Patterns",
+      "matched_aliases": [
+        "dashboards"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "dashboards",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Static educational infographic, \"Types of Web Page Layouts — VOCABULARY FOR AGENTIC CODING\", presented as a 4x3 grid of 12 named layout patterns, each with a grey wireframe diagram and a one-line use case: Single Column (long reads, blogs, mobile), Two Column (docs, dashboards, a",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

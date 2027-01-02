@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 204,
-  "processed": 204,
+  "indexed_reels": 205,
+  "processed": 205,
   "incomplete_source": 7,
   "needs_review_reels": [
     "UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i",
@@ -48,8 +48,8 @@
     "3Bqda-M-9mc",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 344,
-  "pending_review_extractions": 122,
+  "raw_extractions": 345,
+  "pending_review_extractions": 123,
   "saturated_formula_reels": [
     "DhIeG4mBdIy",
     "DfFGp5tOv7w",
@@ -160,7 +160,7 @@
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 122 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 123 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

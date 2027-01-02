@@ -1,5 +1,5 @@
 {
-  "count": 122,
+  "count": 123,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1716,6 +1716,28 @@
           "section": "metadata",
           "evidence_type": "mentioned",
           "context": "ai-assistant app-design ui-design product-design onboarding permissions motion-design 3d-character booking-flow proactive-reminders",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhkaGzDRkVb",
+      "technique_id": "TECH-UX-006",
+      "technique_name": "Animated Number Counters",
+      "matched_aliases": [
+        "odometer"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "odometer",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "Each beat is a physical metaphor (printer, odometer, rubber stamp) mapped onto a computation step.",
           "technologies": []
         }
       ],

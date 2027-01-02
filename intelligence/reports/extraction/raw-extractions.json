@@ -1,5 +1,5 @@
 {
-  "count": 344,
+  "count": 345,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6937,6 +6937,36 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DhkaGzDRkVb",
+      "technique_id": "TECH-UX-016",
+      "technique_name": "Skeuomorphic Delight Microinteractions",
+      "matched_aliases": [
+        "receipt print",
+        "skeuomorphic"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "receipt print",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Motion beats: receipt print-out, rolling total to $96.00 each, stamp impact, button state flip, seamless loop reset.",
+          "technologies": []
+        },
+        {
+          "alias": "skeuomorphic",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption frames it as skeuomorphic UI with tactile motion and printer sound, and asks viewers to save it for their next UI animation idea.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
     },
     {
       "reel_id": "DhlMz7ohGBd",

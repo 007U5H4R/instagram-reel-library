@@ -12146,30 +12146,31 @@
       "complexity": "medium",
       "reusability": "context-dependent",
       "evidence_type": "demonstrated",
-      "confidence": 89,
-      "confidence_reason": "best evidence demonstrated; 2/2 sources demonstrated, 0 mentioned-only; 2 source clusters (capped per source cluster); independence: 2 reels / 2 creators / 2 content families / 2 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 1})",
+      "confidence": 90,
+      "confidence_reason": "best evidence demonstrated; 3/3 sources demonstrated, 0 mentioned-only; 3 source clusters (capped per source cluster); independence: 3 reels / 3 creators / 3 content families / 3 source clusters (capped per source cluster; states {'likely-related': 1, 'not-detected-as-related': 2})",
       "evidence_quality": {
-        "demonstrated": 2,
+        "demonstrated": 3,
         "inferred": 0,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "DgdYBSSPhPP",
-        "DhX6N4coHyk"
+        "DhX6N4coHyk",
+        "DhkaGzDRkVb"
       ],
       "independence": {
-        "unique_reels": 2,
-        "unique_creators": 2,
+        "unique_reels": 3,
+        "unique_creators": 3,
         "unknown_creator_reels": 0,
-        "unique_content_families": 2,
-        "source_clusters": 2,
+        "unique_content_families": 3,
+        "source_clusters": 3,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.5,
+        "creator_concentration": 0.33,
         "independence_states": {
           "likely-related": 1,
-          "not-detected-as-related": 1
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
           "1 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -12233,6 +12234,33 @@
               "section": "visual",
               "evidence_type": "demonstrated",
               "context": "['Receipt print\\nAnimation', \"Payment Successful\\nYou're all set—now let the receipt roll!\", 'Print receipt', 'Printing...', 'WEBLIX STUDIO\\nORDER #0482 - PAID\\n$18.50\\n22 DEC 2024 | 10:42 AM\\n1X Iced Spanish Latte $5.50\\n1X Matcha Oat Cortado $6.00\\n2X Almond Croissant $7.00\\nSu",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhkaGzDRkVb",
+          "matched": [
+            "receipt print",
+            "skeuomorphic"
+          ],
+          "evidence_type": "demonstrated",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "receipt print",
+              "source_file": "analysis.md",
+              "section": "D-technical",
+              "evidence_type": "demonstrated",
+              "context": "- Motion beats: receipt print-out, rolling total to $96.00 each, stamp impact, button state flip, seamless loop reset.",
+              "technologies": []
+            },
+            {
+              "alias": "skeuomorphic",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Caption frames it as skeuomorphic UI with tactile motion and printer sound, and asks viewers to save it for their next UI animation idea.",
               "technologies": []
             }
           ]

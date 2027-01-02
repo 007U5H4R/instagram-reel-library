@@ -4499,10 +4499,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/46 sources demonstrated, 1 mentioned-only; 32 source clusters (capped per source cluster); independence: 46 reels / 32 creators / 46 content families / 32 source clusters (capped per source cluster; states {'likely-related': 24, 'not-detected-as-related': 22})",
+      "confidence_reason": "best evidence demonstrated; 8/47 sources demonstrated, 1 mentioned-only; 32 source clusters (capped per source cluster); independence: 47 reels / 32 creators / 47 content families / 32 source clusters (capped per source cluster; states {'likely-related': 25, 'not-detected-as-related': 22})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 37,
+        "inferred": 38,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4551,26 +4551,27 @@
         "Dhm_UvsKgUm",
         "Dhn0kfFBjBj",
         "DhniJeFAi8K",
+        "Dhrwr3sROBj",
         "DhsMVslhFRH",
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 46,
+        "unique_reels": 47,
         "unique_creators": 32,
         "unknown_creator_reels": 0,
-        "unique_content_families": 46,
+        "unique_content_families": 47,
         "source_clusters": 32,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.3,
-        "creator_concentration": 0.15,
+        "repeated_content_share": 0.32,
+        "creator_concentration": 0.17,
         "independence_states": {
-          "likely-related": 24,
+          "likely-related": 25,
           "not-detected-as-related": 22
         },
         "uncertainty_flags": [
-          "24 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "25 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 46 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 8 of 47 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5608,6 +5609,24 @@
           ]
         },
         {
+          "reel_id": "Dhrwr3sROBj",
+          "matched": [
+            "specimen grid"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "specimen grid",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Specimen grid, \"36 Ways to Show Sound\" (Sound Visualizer Specimen, Vol.",
+              "technologies": []
+            }
+          ]
+        },
+        {
           "reel_id": "DhsMVslhFRH",
           "matched": [
             "specimen grid"
@@ -6519,11 +6538,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/105 sources demonstrated, 39 mentioned-only; 79 source clusters (capped per source cluster); independence: 105 reels / 79 creators / 103 content families / 79 source clusters (capped per source cluster; states {'likely-related': 48, 'not-detected-as-related': 56, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/106 sources demonstrated, 40 mentioned-only; 79 source clusters (capped per source cluster); independence: 106 reels / 79 creators / 104 content families / 79 source clusters (capped per source cluster; states {'likely-related': 49, 'not-detected-as-related': 56, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 54,
-        "mentioned": 39,
+        "mentioned": 40,
         "unknown": 0
       },
       "source_reels": [
@@ -6620,6 +6639,7 @@
         "DhnvGAaKCCh",
         "Dhoq31mo_7j",
         "Dhq310hgI0c",
+        "Dhrwr3sROBj",
         "DhsMVslhFRH",
         "GtUjxhVbmro",
         "Meun2jweYZo",
@@ -6634,24 +6654,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 105,
+        "unique_reels": 106,
         "unique_creators": 79,
         "unknown_creator_reels": 1,
-        "unique_content_families": 103,
+        "unique_content_families": 104,
         "source_clusters": 79,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.25,
-        "creator_concentration": 0.05,
+        "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 48,
+          "likely-related": 49,
           "not-detected-as-related": 56,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "48 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "49 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 105 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 6 of 106 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8983,6 +9003,24 @@
               "section": "A",
               "evidence_type": "mentioned",
               "context": "Caption offers a link for commenting Learn; on-screen promo points to learning.atheros.ai (v2 coming).",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhrwr3sROBj",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "The caption offers eight open-source libraries for building interactive audio visuals to viewers who comment SOUND.",
               "technologies": []
             }
           ]

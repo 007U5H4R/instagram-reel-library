@@ -1,5 +1,5 @@
 {
-  "count": 335,
+  "count": 337,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -7298,6 +7298,48 @@
           "section": "A",
           "evidence_type": "mentioned",
           "context": "Caption offers a link for commenting Learn; on-screen promo points to learning.atheros.ai (v2 coming).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dhrwr3sROBj",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "specimen grid"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "specimen grid",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Specimen grid, \"36 Ways to Show Sound\" (Sound Visualizer Specimen, Vol.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhrwr3sROBj",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "The caption offers eight open-source libraries for building interactive audio visuals to viewers who comment SOUND.",
           "technologies": []
         }
       ],

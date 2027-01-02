@@ -1,5 +1,5 @@
 {
-  "count": 121,
+  "count": 122,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1830,6 +1830,28 @@
           "section": "D-technical",
           "evidence_type": "demonstrated",
           "context": "- Card Grid: uniform tiles in rows/columns; dashboards, galleries, marketplaces.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhrwr3sROBj",
+      "technique_id": "TECH-UX-016",
+      "technique_name": "Skeuomorphic Delight Microinteractions",
+      "matched_aliases": [
+        "skeuomorphic"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "skeuomorphic",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The taxonomy mixes signal views (spectrum, spectrogram, oscilloscope), level meters (VU meter, peak hold, volume), and skeuomorphic objects; that mix is the creative-coding vocabulary on offer.",
           "technologies": []
         }
       ],

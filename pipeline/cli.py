@@ -21,7 +21,8 @@ from pathlib import Path
 from .core import ReelError, ReelPackage, Status, parse_reel_url, canonical_url, is_duplicate, validate_package
 from .package import write_package
 from .frames import extract_frames
-from .categories import classify, valid_category, regenerate_category_pages, CATEGORIES
+from .categories import (classify, valid_category, regenerate_category_pages,
+                         CATEGORIES, subcategory_problems)
 from .links import regenerate_links
 
 def main(argv=None) -> int:
@@ -35,6 +36,7 @@ def main(argv=None) -> int:
     p.add_argument("--tags", default=""); p.add_argument("--notes", default="")
     p.add_argument("--analysis"); p.add_argument("--video"); p.add_argument("--force", action="store_true")
     p.add_argument("--category", default=""); p.add_argument("--summary", default="")
+    p.add_argument("--subcategory", default="")
     p = sub.add_parser("recategorise"); p.add_argument("--root", default=".")
     p = sub.add_parser("links"); p.add_argument("--root", default=".")
     a = ap.parse_args(argv)
@@ -46,6 +48,11 @@ def main(argv=None) -> int:
             print(json.dumps({"reel_id": rid, "duplicate": is_duplicate(Path(a.root), rid)}))
         elif a.cmd == "validate":
             problems = validate_package(Path(a.root), a.reel_id)
+            from .core import load_index as _load_index
+            for _r in _load_index(Path(a.root))["reels"]:
+                if _r["reel_id"] == a.reel_id:
+                    problems += subcategory_problems(_r.get("category"),
+                                                     _r.get("subcategory"))
             print(json.dumps({"reel_id": a.reel_id, "valid": not problems, "problems": problems}))
             return 0 if not problems else 1
         elif a.cmd == "recategorise":
@@ -75,9 +82,13 @@ def main(argv=None) -> int:
             tags = [t.strip() for t in a.tags.split(",") if t.strip()]
             category = valid_category(a.category) if a.category else classify(
                 a.title, tags, analysis_text + " " + str(payload.get("caption") or ""))
+            subcategory = a.subcategory or None
+            problems = subcategory_problems(category, subcategory)
+            if problems:
+                raise ReelError("; ".join(problems))
             pkg = ReelPackage(
                 reel_id=rid, source_url=canonical_url(rid), title=a.title,
-                category=category, summary=a.summary, tags=tags, notes=a.notes,
+                category=category, subcategory=subcategory, summary=a.summary, tags=tags, notes=a.notes,
                 creator_username=payload.get("creator_username"), caption=payload.get("caption"),
                 published_at=payload.get("published_at"), duration_seconds=payload.get("duration_seconds"),
                 audio_info=payload.get("audio_info"), metrics=payload.get("metrics") or {},
@@ -93,7 +104,7 @@ def main(argv=None) -> int:
                               force=a.force)
             counts = regenerate_category_pages(root)
             links_entries = regenerate_links(root)
-            print(json.dumps({"status": Status.COMPLETED.value, "reel_id": rid, "path": str(d), "category": category, "category_counts": counts, "links_entries": links_entries}))
+            print(json.dumps({"status": Status.COMPLETED.value, "reel_id": rid, "path": str(d), "category": category, "subcategory": subcategory, "category_counts": counts, "links_entries": links_entries}))
         return 0
     except ReelError as e:
         print(json.dumps({"status": Status.FAILED.value, "error": str(e)}), file=sys.stderr)

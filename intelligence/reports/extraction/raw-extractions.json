@@ -1,5 +1,5 @@
 {
-  "count": 333,
+  "count": 334,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6981,6 +6981,27 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DhnI-qdurd1",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption gives a five-step workflow and offers tutorial + 20 camera prompts for commenting MOVE.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "DhnLVbFulnZ",

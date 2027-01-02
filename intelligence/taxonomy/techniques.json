@@ -6519,11 +6519,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/103 sources demonstrated, 37 mentioned-only; 78 source clusters (capped per source cluster); independence: 103 reels / 78 creators / 101 content families / 78 source clusters (capped per source cluster; states {'likely-related': 47, 'not-detected-as-related': 55, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/104 sources demonstrated, 38 mentioned-only; 79 source clusters (capped per source cluster); independence: 104 reels / 79 creators / 102 content families / 79 source clusters (capped per source cluster; states {'likely-related': 47, 'not-detected-as-related': 56, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 54,
-        "mentioned": 37,
+        "mentioned": 38,
         "unknown": 0
       },
       "source_reels": [
@@ -6614,6 +6614,7 @@
         "Dhm_UvsKgUm",
         "DhmcrS2toI2",
         "Dhn0kfFBjBj",
+        "DhnI-qdurd1",
         "Dhnr1qXj0u3",
         "DhnvGAaKCCh",
         "Dhoq31mo_7j",
@@ -6632,24 +6633,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 103,
-        "unique_creators": 78,
+        "unique_reels": 104,
+        "unique_creators": 79,
         "unknown_creator_reels": 1,
-        "unique_content_families": 101,
-        "source_clusters": 78,
+        "unique_content_families": 102,
+        "source_clusters": 79,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.24,
         "creator_concentration": 0.05,
         "independence_states": {
           "likely-related": 47,
-          "not-detected-as-related": 55,
+          "not-detected-as-related": 56,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "47 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 103 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 104 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8842,6 +8843,24 @@
               "section": "A",
               "evidence_type": "mentioned",
               "context": "comment-gated lead magnets style, with a paid-community upsell.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DhnI-qdurd1",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Caption gives a five-step workflow and offers tutorial + 20 camera prompts for commenting MOVE.",
               "technologies": []
             }
           ]

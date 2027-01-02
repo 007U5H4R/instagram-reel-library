@@ -39,6 +39,7 @@ def main(argv=None) -> int:
     p.add_argument("--subcategory", default="")
     p = sub.add_parser("recategorise"); p.add_argument("--root", default=".")
     p = sub.add_parser("links"); p.add_argument("--root", default=".")
+    p = sub.add_parser("backfill-index"); p.add_argument("--root", default=".")
     a = ap.parse_args(argv)
     try:
         if a.cmd == "validate-url":
@@ -68,6 +69,17 @@ def main(argv=None) -> int:
             (root / "index.json").write_text(json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             counts = regenerate_category_pages(root)
             print(json.dumps({"category_counts": counts, "links_entries": regenerate_links(root)}))
+        elif a.cmd == "backfill-index":
+            from .core import backfill_index
+            import collections
+            idx = backfill_index(Path(a.root))
+            reels = idx["reels"]
+            print(json.dumps({
+                "entries": len(reels),
+                "platform": dict(collections.Counter(r.get("platform") for r in reels)),
+                "engagement_known": {k: sum(1 for r in reels if (r.get("engagement") or {}).get(k) is not None)
+                                      for k in ("likes", "views", "comments")},
+            }))
         elif a.cmd == "links":
             print(json.dumps({"links_entries": regenerate_links(Path(a.root))}))
         elif a.cmd == "ingest":
@@ -94,6 +106,7 @@ def main(argv=None) -> int:
                 audio_info=payload.get("audio_info"), metrics=payload.get("metrics") or {},
                 extraction_provider=payload.get("provider", "muse-instagram-connector"),
                 transcription_provider=payload.get("transcription_provider", "instagram-stored-transcript"),
+                platform=payload.get("platform"),
                 status=Status.ANALYZING.value, provenance=payload.get("provenance") or {})
             d = write_package(root, pkg, transcript_segments=payload.get("transcript_segments"),
                               transcript_language=payload.get("transcript_language"),

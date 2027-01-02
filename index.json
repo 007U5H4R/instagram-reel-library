@@ -1,6 +1,42 @@
 {
   "reels": [
     {
+      "reel_id": "github-cli-kit",
+      "title": "cli-kit: 300+ terminal UI assets, agent states, spinners and loaders",
+      "creator_username": "AbhimanyuAryan",
+      "source_url": "https://github.com/AbhimanyuAryan/cli-kit",
+      "platform": "github",
+      "engagement": {
+        "likes": null,
+        "views": null,
+        "comments": null
+      },
+      "published_at": "Latest commit 2027-01-02 (1.83.0) as returned by GitHub; repo creation date not returned",
+      "processed_at": "2027-01-02T09:20:22+00:00",
+      "category": "design-ui-ux",
+      "subcategory": "ui-motion",
+      "summary": "GitHub repo of copy-in terminal UI/UX pieces: agent states, spinners, progress bars, controls and minigames for Python, Node, Rust and shell.",
+      "tags": [
+        "terminal-ui",
+        "spinners",
+        "loaders",
+        "agent-states",
+        "cli",
+        "copy-in",
+        "github-repo"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/github-cli-kit/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "Dhn-0bbAHB0",
       "title": "Claude plans a full week of business content for review and approval",
       "creator_username": "karima.digital",
@@ -7818,5 +7854,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T09:17:53+00:00"
+  "updated_at": "2027-01-02T09:20:22+00:00"
 }

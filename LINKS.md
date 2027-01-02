@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-209 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+210 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -71,7 +71,7 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (136)
+## Design, UI & UX (`design-ui-ux`) (137)
 
 ### Animation Style Menus (`animation-style-menus`) (31)
 
@@ -107,8 +107,9 @@ _No entries yet._
 - [Bookmark this if you're learning AI motion design](https://www.youtube.com/watch?v=RaGn-CAHCPo) — @100xEngineers · [Package](reels/RaGn-CAHCPo/)
 - [Four AI animation styles that survive losing colour: Higgsfield Anime Studio test](https://www.instagram.com/p/DhQU2FijVt1/) — @grafikcem · [Package](reels/DhQU2FijVt1/)
 
-### UI Motion (`ui-motion`) (42)
+### UI Motion (`ui-motion`) (43)
 
+- [cli-kit: 300+ terminal UI assets, agent states, spinners and loaders](https://github.com/AbhimanyuAryan/cli-kit) — @AbhimanyuAryan · [Package](reels/github-cli-kit/)
 - [Free motion skill to stop AI UI animations looking like slop](https://x.com/uxdamini_/status/2139068861723169214) — @UxDamini_ · [Package](reels/2139068861723169214/)
 - [Fairsy: skeuomorphic bill-split receipt printer UI concept](https://www.instagram.com/reel/DhkaGzDRkVb/) — @naimurrahman008 · [Package](reels/DhkaGzDRkVb/)
 - [10 page transitions: curved wipe to liquid type (comment TRANSITIONS)](https://www.instagram.com/reel/DhsMVslhFRH/) — @crownzdesigns · [Package](reels/DhsMVslhFRH/)

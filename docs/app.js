@@ -41,10 +41,22 @@ function entryCard(e,rank){
  </div></article>`;}
 
 function renderHero(){
- const n=entries.length,level=Math.max(1,Math.floor(n/50)),xp=n%50;
+ // Level/XP from the live entry count: 200 entries = Lv.05, XP 0/50 to Lv.6.
+ const n=entries.length,level=Math.floor(n/50)+1,xp=n%50;
  const hard=(validation.hard_failures||[]).length;
- $("hud").innerHTML=`<span>⭐ Lv.${String(level).padStart(2,"0")}</span><span>XP ${xp}/50</span><span>${hard===0?"❤️❤️❤️":"💔"} ${hard} hard failures</span>`;
+ // 3 pink hearts = 0 hard failures; each hard failure costs a heart.
+ const filled=hard===0?3:Math.max(0,3-hard);
+ const heart=lost=>`<svg class="heart${lost?" lost":""}" viewBox="0 0 24 20" aria-hidden="true" shape-rendering="crispEdges"><path d="M4 2h6v2h4V2h6v2h2v6h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2V4h2z"/><rect class="heart-shine" x="5" y="4" width="3" height="3"/></svg>`;
+ const hearts=$("hero-hearts");
+ hearts.innerHTML=[0,1,2].map(i=>heart(i>=filled)).join("");
+ hearts.setAttribute("aria-label",`${filled} of 3 hearts · ${hard} hard failure${hard===1?"":"s"}`);
+ hearts.title=hearts.getAttribute("aria-label");
  $("plaque-count").textContent=fmt(n);
+ $("xp-label").textContent=`XP ${xp}/50`;
+ $("xp-next").textContent=`to Lv.${level+1}`;
+ $("xp-fill").style.width=(xp/50*100)+"%";
+ $("xp-bar").setAttribute("aria-valuenow",xp);
+ $("level-box").textContent=`Lv.${String(level).padStart(2,"0")}`;
 }
 function renderSnapshot(){
  const design=entries.filter(e=>e.category==="design-ui-ux").length;

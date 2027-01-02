@@ -51,25 +51,31 @@ function renderSnapshot(){
  $("design-share").textContent=entries.length?Math.round(design/entries.length*100)+"% design":"";
  const ig=entries.filter(e=>e.platform==="instagram").length,yt=entries.filter(e=>e.platform==="youtube").length;
  $("snapshot-meta").textContent=`${fmt(entries.length)} entries · 📸 Instagram ${fmt(ig)} · ▶️ YouTube ${fmt(yt)} · live from index.json`;
- // heatmap last 12 weeks, GitHub-contribution style; local date keys (toISOString is UTC and shifts counts a day in IST)
+ // heatmap last 12 weeks; local date keys (toISOString is UTC and shifts counts a day in IST)
  const dayKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
  const counts={};entries.forEach(e=>{const d=dateOf(e);if(d){const k=dayKey(d);counts[k]=(counts[k]||0)+1;}});
  const today=new Date();today.setHours(0,0,0,0);
+ const bucket=c=>c===0?0:c<=4?1:c<=9?2:c<=19?3:c<=49?4:5;
+ // mobile / original: Sun–Sat columns
  const end=new Date(today);end.setDate(end.getDate()+(6-end.getDay()));
  const start=new Date(end);start.setDate(start.getDate()-83);
- const weeks=[];let sum=0;
- for(let w=0;w<12;w++){const col=[];for(let r=0;r<7;r++){const d=new Date(start);d.setDate(d.getDate()+w*7+r);
-   const c=d>today?0:(counts[dayKey(d)]||0);sum+=c;col.push({d,c});}weeks.push(col);}
- const months=weeks.map((col,i)=>{const m=col[0].d.getMonth();
-   return (i===0||m!==weeks[i-1][0].d.getMonth())?col[0].d.toLocaleDateString("en-GB",{month:"short"}):"";});
- let html=`<span class="hm-corner"></span>`+months.map(m=>`<span class="hm-month">${m}</span>`).join("");
- const dayLabels=["","Mon","","Wed","","Fri",""];
- for(let r=0;r<7;r++){html+=`<span class="hm-day">${dayLabels[r]}</span>`;
-   for(let w=0;w<12;w++){const{d,c}=weeks[w][r];
-     const t=c===0?0:c<=4?1:c<=9?2:c<=19?3:c<=49?4:5;
-     const label=d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
-     html+=`<span class="tile t${t}" title="${label}: ${c} ${c===1?"entry":"entries"}"></span>`;}}
+ let html="";
+ for(let d=new Date(start);d<=end;d.setDate(d.getDate()+1)){
+   const k=dayKey(d),c=d>today?0:(counts[k]||0);
+   html+=`<span class="tile t${bucket(c)}" title="${k}: ${c} entries"></span>`;
+ }
  $("heatmap").innerHTML=html;
+ // desktop: Mon–Sun rows, full-width grid (CSS >=860px; hidden on mobile)
+ const endD=new Date(today);endD.setDate(endD.getDate()+((7-endD.getDay())%7));
+ const startD=new Date(endD);startD.setDate(startD.getDate()-83);
+ let htmlD="",sum=0;
+ const dayLabels=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+ for(let r=0;r<7;r++){htmlD+=`<span class="hm-daylabel">${dayLabels[r]}</span>`;
+   for(let w=0;w<12;w++){const d=new Date(startD);d.setDate(d.getDate()+w*7+r);
+     const c=d>today?0:(counts[dayKey(d)]||0);sum+=c;
+     const label=d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+     htmlD+=`<span class="tile t${bucket(c)}" title="${label}: ${c} ${c===1?"entry":"entries"}"></span>`;}}
+ $("heatmap-desktop").innerHTML=htmlD;
  $("heatmap-pill").textContent=sum===entries.length
    ?`Last 12 weeks · ${fmt(sum)} entries`
    :`Last 12 weeks · ${fmt(sum)} of ${fmt(entries.length)} entries`;

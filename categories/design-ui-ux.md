@@ -2,7 +2,7 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-139 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+140 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 ## Subcategories
 
@@ -13,7 +13,7 @@ Product/website/UI/UX design, design systems, Figma, visual design.
 | UI/UX Patterns (`ui-ux-patterns`) | 17 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
 | Poster & Graphic Styles (`poster-graphic`) | 12 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
 | Video Editing & Effects (`video-editing`) | 9 | Effects on source footage/talking-head: editing styles, VOX, camera moves, video transitions |
-| Web Design (`web-design`) | 10 | Whole-site/page design: landing pages, website styles/templates, hero sections, anti-slop website fixes |
+| Web Design (`web-design`) | 11 | Whole-site/page design: landing pages, website styles/templates, hero sections, anti-slop website fixes |
 | Dashboards & Data Viz (`dashboard-dataviz`) | 9 | Dashboard design/concepts, charts, funnels, animated data displays |
 | Other Design (`other-design`) | 8 | Escape hatch: templates, planners, app tours/showcases, misc design-adjacent items |
 
@@ -378,10 +378,13 @@ Effects on source footage/talking-head: editing styles, VOX, camera moves, video
   - 19 named editing styles in split-screen list-plus-example format, regrouped in caption into Pace/Story/Design/Content/Brand families; master one, then mix for a signature look.
   - Tags: video-editing, editing-styles, style-menu, specimen-reel, short-form, fast-paced, storytelling, cinematic, motion-graphics, kinetic-typography, faceless-content, talking-head, documentary, explainer, minimalist, collage, comment-gate
 
-## Web Design (`web-design`) — 10
+## Web Design (`web-design`) — 11
 
 Whole-site/page design: landing pages, website styles/templates, hero sections, anti-slop website fixes.
 
+- **[Dhq-aTUgiPX](../reels/Dhq-aTUgiPX/)** — Hero concept for 2027 (Threads video) · @kaolti · 2027-01-01
+  - Threads video post presenting a hero-section concept to start 2027; caption gives no further detail.
+  - Tags: hero-section, web-design, threads-post, needs-review
 - **[DhnEiajPUsu](../reels/DhnEiajPUsu/)** — Once UI: every landing a whole new style, built from real components · @once_ui · 2026-12-31
   - Threads video post showing landing-page levels restyled wholesale (colours, corners, font, hero) built from real Once UI components.
   - Tags: once-ui, theming, landing-page, components, threads-post

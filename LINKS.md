@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-213 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+214 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -72,7 +72,7 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (139)
+## Design, UI & UX (`design-ui-ux`) (140)
 
 ### Animation Style Menus (`animation-style-menus`) (31)
 
@@ -201,8 +201,9 @@ _No entries yet._
 - [14 effects hiding in one New York edit: low shutter to match cut, numbered breakdown](https://www.instagram.com/reel/Dhg8-5JRfm2/) — @daniielkoh · [Package](reels/Dhg8-5JRfm2/)
 - [19 editing styles every video editor should know (comment Style)](https://www.instagram.com/reel/Dgve4ZjCj-L/) — @mykyta.videoediting · [Package](reels/Dgve4ZjCj-L/)
 
-### Web Design (`web-design`) (10)
+### Web Design (`web-design`) (11)
 
+- [Hero concept for 2027 (Threads video)](https://www.threads.com/@kaolti/post/Dhq-aTUgiPX) — @kaolti · [Package](reels/Dhq-aTUgiPX/)
 - [Once UI: every landing a whole new style, built from real components](https://www.threads.com/@once_ui/post/DhnEiajPUsu) — @once_ui · [Package](reels/DhnEiajPUsu/)
 - [15 fixes for AI-slop websites in under 25 seconds: mono restraint to specific titles (comment Design)](https://www.instagram.com/reel/DhVJ0Ncuetr/) — @sal.growth_ · [Package](reels/DhVJ0Ncuetr/)
 - [20 signs a design is AI slop, in under 25 seconds](https://www.instagram.com/reel/DhjZkqyAuIc/) — @miles.yooon · [Package](reels/DhjZkqyAuIc/)

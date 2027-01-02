@@ -1,6 +1,39 @@
 {
   "reels": [
     {
+      "reel_id": "Dhq-aTUgiPX",
+      "title": "Hero concept for 2027 (Threads video)",
+      "creator_username": "kaolti",
+      "source_url": "https://www.threads.com/@kaolti/post/Dhq-aTUgiPX",
+      "platform": "threads",
+      "engagement": {
+        "likes": 112,
+        "views": null,
+        "comments": null
+      },
+      "published_at": "2027-01-01 15:25:25 (as returned by Threads; timezone not specified)",
+      "processed_at": "2027-01-02T09:25:21+00:00",
+      "category": "design-ui-ux",
+      "subcategory": "web-design",
+      "summary": "Threads video post presenting a hero-section concept to start 2027; caption gives no further detail.",
+      "tags": [
+        "hero-section",
+        "web-design",
+        "threads-post",
+        "needs-review"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/Dhq-aTUgiPX/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "DhnEiajPUsu",
       "title": "Once UI: every landing a whole new style, built from real components",
       "creator_username": "once_ui",
@@ -7958,5 +7991,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T09:24:48+00:00"
+  "updated_at": "2027-01-02T09:25:21+00:00"
 }

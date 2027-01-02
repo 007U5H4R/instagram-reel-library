@@ -2,7 +2,7 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-133 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+134 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 ## Subcategories
 
@@ -10,7 +10,7 @@ Product/website/UI/UX design, design systems, Figma, visual design.
 |---|---|---|
 | Animation Style Menus (`animation-style-menus`) | 31 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
 | UI Motion (`ui-motion`) | 41 | Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens |
-| UI/UX Patterns (`ui-ux-patterns`) | 14 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
+| UI/UX Patterns (`ui-ux-patterns`) | 15 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
 | Poster & Graphic Styles (`poster-graphic`) | 12 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
 | Video Editing & Effects (`video-editing`) | 9 | Effects on source footage/talking-head: editing styles, VOX, camera moves, video transitions |
 | Web Design (`web-design`) | 9 | Whole-site/page design: landing pages, website styles/templates, hero sections, anti-slop website fixes |
@@ -243,10 +243,13 @@ Implementable interface motion: loaders, micro-interactions, toggles, UI transit
   - Sixteen code-drawn loading animations (rings, skeleton sweep, button/check morphs, Newton's cradle) as a numbered specimen grid — waiting states as designed microinteractions.
   - Tags: ui-design, ux-design, microinteractions, loading-states, motion-design, creative-coding, design-system
 
-## UI/UX Patterns (`ui-ux-patterns`) — 14
+## UI/UX Patterns (`ui-ux-patterns`) — 15
 
 Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design.
 
+- **[De2pb1lgvYM](../reels/De2pb1lgvYM/)** — 12 web page layout types: agentic coding vocabulary grid · @davidm_ai · 2026-10-23
+  - Static 4x3 infographic naming 12 web layouts with wireframes and use cases, cursor highlighting each in turn.
+  - Tags: web-layout, layout-patterns, wireframe, agentic-coding, vocabulary, f-pattern, z-pattern, holy-grail, masonry, hero-landing
 - **[Dhq310hgI0c](../reels/Dhq310hgI0c/)** — 12 web page layouts behind famous apps: card grid to centered chat (comment Learn) · @davidm_ai · 2027-01-01
   - Static 3x4 grid naming 12 UI layout patterns — card grid, multi-pane, masonry, sidebar + page, docked player, split view, hero + rows, infinite canvas, kanban board, time grid, swipe feed, centered chat — as vocabulary for agentic coding, cursor pointing to each wireframe, comment Learn for the link.
   - Tags: layout-patterns, web-layout, ui-vocabulary, agentic-coding, card-grid, masonry, sidebar, kanban, infinite-canvas, centered-chat, wireframe, comment-gate

@@ -47,6 +47,38 @@ def retry(fn, *, attempts=3, base_delay=1.0, retryable=(TimeoutError, Connection
                 sleep(base_delay * (2 ** i))
     raise ReelError(f"Failed after {attempts} attempts: {last}")
 
+def platform_from_url(url: str | None) -> str | None:
+    """Derive platform from source URL host; None if unrecognised."""
+    if not url:
+        return None
+    host = urlparse(url.strip()).netloc.lower()
+    if host in ("instagram.com", "www.instagram.com", "m.instagram.com"):
+        return "instagram"
+    if host in ("youtube.com", "www.youtube.com", "m.youtube.com", "youtu.be"):
+        return "youtube"
+    return None
+
+# Metric key aliases seen across Instagram/YouTube extractions, in priority order.
+METRIC_ALIASES = {
+    "likes": ("likes", "like_count"),
+    "views": ("views", "view_count", "play_count", "plays", "views_play_count"),
+    "comments": ("comments", "comment_count"),
+}
+
+def normalise_metrics(metrics: dict | None) -> dict:
+    """Canonical {likes, views, comments}; null where unknown, never fake zeros."""
+    metrics = metrics or {}
+    out = {}
+    for name, aliases in METRIC_ALIASES.items():
+        value = None
+        for key in aliases:
+            v = metrics.get(key)
+            if isinstance(v, (int, float)) and not isinstance(v, bool):
+                value = int(v)
+                break
+        out[name] = value
+    return out
+
 @dataclass
 class ReelPackage:
     reel_id: str
@@ -54,6 +86,7 @@ class ReelPackage:
     title: str = ""
     category: str = "other"  # one primary category, see pipeline/categories.py
     subcategory: str | None = None  # design-ui-ux only; null otherwise
+    platform: str | None = None  # instagram|youtube; derived from source_url if unset
     summary: str = ""  # one-line summary for category pages
     tags: list = field(default_factory=list)
     notes: str = ""
@@ -72,6 +105,7 @@ class ReelPackage:
 
     def metadata(self) -> dict:
         d = asdict(self)
+        d["platform"] = self.platform or platform_from_url(self.source_url)
         d["schema_version"] = 1
         return d
 
@@ -86,6 +120,8 @@ def index_entry(pkg: ReelPackage) -> dict:
     return {
         "reel_id": pkg.reel_id, "title": pkg.title or pkg.reel_id,
         "creator_username": pkg.creator_username, "source_url": pkg.source_url,
+        "platform": pkg.platform or platform_from_url(pkg.source_url),
+        "engagement": normalise_metrics(pkg.metrics),
         "published_at": pkg.published_at, "processed_at": pkg.processed_at,
         "category": pkg.category, "subcategory": pkg.subcategory,
         "summary": pkg.summary,
@@ -112,6 +148,37 @@ def upsert_index(root: Path, pkg: ReelPackage, *, allow_overwrite=False) -> dict
 def is_duplicate(root: Path, reel_id: str) -> bool:
     return (root / "reels" / reel_id / "metadata.json").exists() or any(
         r["reel_id"] == reel_id for r in load_index(root)["reels"])
+
+def backfill_index(root: Path) -> dict:
+    """Fill platform + engagement on every index entry from source_url and
+    reels/{id}/metadata.json metrics. Preserves all other fields/order."""
+    idx = load_index(root)
+    for entry in idx["reels"]:
+        meta_path = root / entry.get("path", f"reels/{entry['reel_id']}/") / "metadata.json"
+        meta = {}
+        if meta_path.exists():
+            try:
+                meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            except json.JSONDecodeError:
+                meta = {}
+        platform = (meta.get("platform") or platform_from_url(entry.get("source_url"))
+                    or platform_from_url(meta.get("source_url")))
+        engagement = normalise_metrics(meta.get("metrics"))
+        rebuilt = {}
+        for key, value in entry.items():
+            if key in ("platform", "engagement"):
+                continue
+            rebuilt[key] = value
+            if key == "source_url":
+                rebuilt["platform"] = platform
+                rebuilt["engagement"] = engagement
+        if "platform" not in rebuilt:
+            rebuilt["platform"] = platform
+            rebuilt["engagement"] = engagement
+        entry.clear(); entry.update(rebuilt)
+    idx["updated_at"] = utcnow()
+    (root / "index.json").write_text(json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return idx
 
 # ---------- validation ----------
 REQUIRED = ["source.md", "metadata.json", "transcript.md", "visual_analysis.md", "analysis.md", "timestamps.json"]

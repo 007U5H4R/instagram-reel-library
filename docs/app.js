@@ -24,8 +24,12 @@ const dateStr=e=>{const d=dateOf(e);return d?d.toLocaleDateString("en-GB",{day:"
 function hash(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h;}
 function avatar(name){const n=(name||"?").replace(/^@/,"");const ini=n.split(/[._-]/).filter(Boolean).slice(0,2).map(x=>x[0].toUpperCase()).join("")||"?";
  return `<span class="avatar" style="background:${AV_COLORS[hash(n)%8]}" aria-hidden="true">${esc(ini)}</span>`;}
-function thumb(e){const[icon,bg]=THUMB[hash(e.reel_id)%THUMB.length];
- return `<div class="thumb" style="background:${bg}" role="img" aria-label="Pixel placeholder thumbnail"><span aria-hidden="true">${icon}</span><span class="play" aria-hidden="true">▶</span><small>placeholder</small></div>`;}
+const TOPIC_IMG=new Set(["ui-motion","animation-style-menus","ui-ux-patterns","poster-graphic","video-editing","web-design","dashboard-dataviz","other-design","ai-coding","ai-agents","ai-models-tools","marketing-content","3d-rendering","design-ui-ux","parenting-childcare","other"]);
+const DOMAIN_IMG={"animation-motion":"animation-style-menus","design-ux":"ui-ux-patterns","design":"design-ui-ux","video":"video-editing","product-management":"other","business-startups":"other"};
+function topicImg(topic){const t=TOPIC_IMG.has(topic)?topic:(DOMAIN_IMG[topic]||"other");return `assets/${t}.svg`;}
+function thumb(e){const[icon,bg]=THUMB[hash(e.reel_id)%THUMB.length];const topic=e.subcategory||e.category;
+ return `<div class="thumb" style="background:${bg}" role="img" aria-label="Retro pixel placeholder for ${esc(topic||"entry")} (not the Reel thumbnail)"><span aria-hidden="true">${icon}</span><img src="${topicImg(topic)}" alt="" loading="lazy" onerror="this.remove()"><span class="play" aria-hidden="true">▶</span><small>placeholder</small></div>`;}
+function domainThumb(domain,icon,bg){return `<div class="thumb" style="background:${bg}" role="img" aria-label="Retro pixel placeholder for ${esc(domain||"topic")}"><span aria-hidden="true">${icon}</span><img src="${topicImg(domain)}" alt="" loading="lazy" onerror="this.remove()"><small>placeholder</small></div>`;}
 function engage(e){const g=e.engagement||{};if(g.likes==null&&g.views==null)return"";
  return `<span class="chip engage">💗 ${compact(g.likes)}${g.views!=null?" · 👁 "+compact(g.views):""}</span>`;}
 function entryCard(e,rank){
@@ -47,19 +51,28 @@ function renderSnapshot(){
  $("design-share").textContent=entries.length?Math.round(design/entries.length*100)+"% design":"";
  const ig=entries.filter(e=>e.platform==="instagram").length,yt=entries.filter(e=>e.platform==="youtube").length;
  $("snapshot-meta").textContent=`${fmt(entries.length)} entries · 📸 Instagram ${fmt(ig)} · ▶️ YouTube ${fmt(yt)} · live from index.json`;
- // heatmap last 12 weeks Sun-Sat columns
- const counts={};entries.forEach(e=>{const d=dateOf(e);if(d){const k=d.toISOString().slice(0,10);counts[k]=(counts[k]||0)+1;}});
+ // heatmap last 12 weeks, GitHub-contribution style; local date keys (toISOString is UTC and shifts counts a day in IST)
+ const dayKey=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+ const counts={};entries.forEach(e=>{const d=dateOf(e);if(d){const k=dayKey(d);counts[k]=(counts[k]||0)+1;}});
  const today=new Date();today.setHours(0,0,0,0);
  const end=new Date(today);end.setDate(end.getDate()+(6-end.getDay()));
  const start=new Date(end);start.setDate(start.getDate()-83);
- let html="",sum=0;
- for(let d=new Date(start);d<=end;d.setDate(d.getDate()+1)){
-   const k=d.toISOString().slice(0,10),c=d>today?0:(counts[k]||0);sum+=c;
-   const t=c===0?0:c<=4?1:c<=9?2:c<=19?3:c<=49?4:5;
-   html+=`<span class="tile t${t}" title="${k}: ${c} entries"></span>`;
- }
+ const weeks=[];let sum=0;
+ for(let w=0;w<12;w++){const col=[];for(let r=0;r<7;r++){const d=new Date(start);d.setDate(d.getDate()+w*7+r);
+   const c=d>today?0:(counts[dayKey(d)]||0);sum+=c;col.push({d,c});}weeks.push(col);}
+ const months=weeks.map((col,i)=>{const m=col[0].d.getMonth();
+   return (i===0||m!==weeks[i-1][0].d.getMonth())?col[0].d.toLocaleDateString("en-GB",{month:"short"}):"";});
+ let html=`<span class="hm-corner"></span>`+months.map(m=>`<span class="hm-month">${m}</span>`).join("");
+ const dayLabels=["","Mon","","Wed","","Fri",""];
+ for(let r=0;r<7;r++){html+=`<span class="hm-day">${dayLabels[r]}</span>`;
+   for(let w=0;w<12;w++){const{d,c}=weeks[w][r];
+     const t=c===0?0:c<=4?1:c<=9?2:c<=19?3:c<=49?4:5;
+     const label=d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+     html+=`<span class="tile t${t}" title="${label}: ${c} ${c===1?"entry":"entries"}"></span>`;}}
  $("heatmap").innerHTML=html;
- $("heatmap-pill").textContent=`Last 12 weeks · ${fmt(sum)} entries`;
+ $("heatmap-pill").textContent=sum===entries.length
+   ?`Last 12 weeks · ${fmt(sum)} entries`
+   :`Last 12 weeks · ${fmt(sum)} of ${fmt(entries.length)} entries`;
 }
 function renderKpis(){
  const creators=new Set(entries.map(e=>e.creator_username).filter(Boolean)).size;
@@ -191,13 +204,13 @@ function renderIntelligence(){
  $("tab-techniques").textContent=`🧱 ${techniques.length} Techniques`;
  const sorted=[...patterns].sort((a,b)=>(b.source_reels||[]).length-(a.source_reels||[]).length);
  $("pattern-list").innerHTML=sorted.map(p=>`<article class="card">
-   <div class="thumb" style="background:linear-gradient(180deg,#581c87,#db2777)" role="img" aria-label="Pixel placeholder"><span aria-hidden="true">🔁</span><small>placeholder</small></div>
+   ${domainThumb(p.domain,"🔁","linear-gradient(180deg,#581c87,#db2777)")}
    <div class="card-body"><div class="row"><span class="chip gold">${esc((p.status||"recurring").toUpperCase())}</span><span class="chip">${esc(p.domain)}</span></div>
    <h3 class="pattern-title">${esc(p.name)}</h3><p>${esc(p.description)}</p>
    <div class="row"><span class="chip pink">🧱 ${fmt((p.source_reels||[]).length)} sources</span></div></div></article>`).join("");
  const ts=[...techniques].sort((a,b)=>(b.source_reels||[]).length-(a.source_reels||[]).length);
  $("technique-list").innerHTML=ts.map(t=>`<article class="card">
-   <div class="thumb" style="background:linear-gradient(180deg,#1e3a8a,#0891b2)" role="img" aria-label="Pixel placeholder"><span aria-hidden="true">🧩</span><small>placeholder</small></div>
+   ${domainThumb(t.domain,"🧩","linear-gradient(180deg,#1e3a8a,#0891b2)")}
    <div class="card-body"><div class="row"><span class="chip">${esc(t.domain)}</span>${(t.source_reels||[]).length<=2?'<span class="chip gold">thin evidence</span>':""}</div>
    <h3>${esc(t.name)}</h3><p>${esc(t.description)}</p>
    <div class="row"><button type="button" data-tech="${esc(t.id)}">🧱 ${fmt((t.source_reels||[]).length)} evidence entries ›</button>

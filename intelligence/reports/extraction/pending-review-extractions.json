@@ -1,5 +1,5 @@
 {
-  "count": 118,
+  "count": 119,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -334,6 +334,28 @@
           "section": "D-technical",
           "evidence_type": "demonstrated",
           "context": "The interface shown is a chat with slash commands; rendering is presented as automated (4K, 30fps, captions, grade, SFX, pause removal per on-screen text).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DfMyJH7CIpx",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption frames a different offer — 10 animation styles, same character, stitched 30-second video — which does not match what is shown.",
           "technologies": []
         }
       ],

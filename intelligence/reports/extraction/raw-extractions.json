@@ -1,5 +1,5 @@
 {
-  "count": 330,
+  "count": 331,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -956,6 +956,27 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DfMyJH7CIpx",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Voiceover reads the list; talking-head close offers the full list with prompts for commenting STYLE.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "DfYJGHxKsL2",

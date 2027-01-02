@@ -6491,10 +6491,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/101 sources demonstrated, 37 mentioned-only; 78 source clusters (capped per source cluster); independence: 101 reels / 78 creators / 99 content families / 78 source clusters (capped per source cluster; states {'likely-related': 45, 'not-detected-as-related': 55, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/102 sources demonstrated, 37 mentioned-only; 78 source clusters (capped per source cluster); independence: 102 reels / 78 creators / 100 content families / 78 source clusters (capped per source cluster; states {'likely-related': 46, 'not-detected-as-related': 55, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
-        "inferred": 52,
+        "inferred": 53,
         "mentioned": 37,
         "unknown": 0
       },
@@ -6506,6 +6506,7 @@
         "Df5EhGLBHL5",
         "DfFGLzcon-T",
         "DfLKZF7usQe",
+        "DfMyJH7CIpx",
         "DfYJGHxKsL2",
         "DfesaB7BVyV",
         "Dfrkv2Ch90q",
@@ -6602,24 +6603,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 101,
+        "unique_reels": 102,
         "unique_creators": 78,
         "unknown_creator_reels": 1,
-        "unique_content_families": 99,
+        "unique_content_families": 100,
         "source_clusters": 78,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.23,
+        "repeated_content_share": 0.24,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 45,
+          "likely-related": 46,
           "not-detected-as-related": 55,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "45 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "46 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 101 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 102 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6772,6 +6773,24 @@
               "section": "other",
               "evidence_type": "inferred",
               "context": "The transcript simply lists the fifteen codes and the comment call to action.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DfMyJH7CIpx",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Voiceover reads the list; talking-head close offers the full list with prompts for commenting STYLE.",
               "technologies": []
             }
           ]

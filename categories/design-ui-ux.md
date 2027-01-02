@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-126 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+127 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DhnI-qdurd1](../reels/DhnI-qdurd1/)** — 12 AI camera moves on one retro cel Tokyo scene: rack focus to bird's eye (comment MOVE) · @ahmadiesamir · 2026-12-31
+  - Static grid of twelve named virtual camera moves — rack focus, foreground reveal, snap zoom, dolly in, forward tracking, dolly out, 180 orbit, spiral in, helix orbit, top down, FPV, bird's eye — applied to one 1980s Japanese cel-animation Tokyo street scene, character and location reference sheets below, tutorial and 20 camera prompts offered for commenting MOVE.
+  - Tags: camera-moves, ai-video, retro-anime, cel-animation, character-sheet, location-sheet, openart, cinematography, comment-gate
 - **[Dhk4AmBS48j](../reels/Dhk4AmBS48j/)** — 10 Claude animation styles: snail story, 3D documentary to cozy painting (comment ANIMATION) · @aisenseii · 2026-12-30
   - Same snail-approaching-human story told in ten named animation styles — 3D documentary, whiteboard, stat cards, cut-open 3D, math animation, flying map, purple dusk, ink brush, phone suspense, cozy painting — distance counter closing 100m to 1cm, prompts offered for commenting ANIMATION.
   - Tags: animation-styles, style-menu, claude, explainer, whiteboard, stat-cards, math-animation, ink-brush, storytelling, comment-gate

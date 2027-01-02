@@ -2,14 +2,14 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-141 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+142 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 ## Subcategories
 
 | Subcategory | Reels | What belongs here |
 |---|---|---|
 | Animation Style Menus (`animation-style-menus`) | 31 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
-| UI Motion (`ui-motion`) | 43 | Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens |
+| UI Motion (`ui-motion`) | 44 | Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens |
 | UI/UX Patterns (`ui-ux-patterns`) | 18 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
 | Poster & Graphic Styles (`poster-graphic`) | 12 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
 | Video Editing & Effects (`video-editing`) | 9 | Effects on source footage/talking-head: editing styles, VOX, camera moves, video transitions |
@@ -115,10 +115,13 @@ Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer
   - Seven-slide carousel testing four Higgsfield Anime Studio styles — Dry Ink Print (12fps), Neon Angular (24fps), Layered Paper (8fps), Pixel Grid (16fps) — each with own character, world, lens and palette: style identity beyond colour. Sponsored.
   - Tags: ai-animation, 2d-animation, art-direction, style-menu, higgsfield, frame-rate, palette, creative-coding
 
-## UI Motion (`ui-motion`) — 43
+## UI Motion (`ui-motion`) — 44
 
 Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens.
 
+- **[DhXvEyjA-x0](../reels/DhXvEyjA-x0/)** — AI thinking states: 8 ways to show an AI is working (comment Code) · @davidm_ai · 2026-12-25
+  - UI showcase of eight animated components for visualising AI thinking states: sub-agents, shimmer text, token stream, reasoning steps, tool calls, image generation, file progress and voice orb.
+  - Tags: ai-thinking-states, ui-motion, loading-states, shimmer, token-stream, reasoning-ui, tool-calls, voice-orb, ai-interfaces, comment-gate
 - **[github-cli-kit](../reels/github-cli-kit/)** — cli-kit: 300+ terminal UI assets, agent states, spinners and loaders · @AbhimanyuAryan · Latest com
   - GitHub repo of copy-in terminal UI/UX pieces: agent states, spinners, progress bars, controls and minigames for Python, Node, Rust and shell.
   - Tags: terminal-ui, spinners, loaders, agent-states, cli, copy-in, github-repo

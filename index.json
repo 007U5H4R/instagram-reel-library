@@ -1,6 +1,40 @@
 {
   "reels": [
     {
+      "reel_id": "DhngX3ajCtF",
+      "title": "Kill the slop in 2027: five design resources",
+      "creator_username": "dannystuart",
+      "source_url": "https://www.threads.com/@dannystuart/post/DhngX3ajCtF",
+      "platform": "threads",
+      "engagement": {
+        "likes": 1051,
+        "views": null,
+        "comments": null
+      },
+      "published_at": "2026-12-31 07:07:52 (as returned by Threads; timezone not specified)",
+      "processed_at": "2027-01-02T09:23:36+00:00",
+      "category": "design-ui-ux",
+      "subcategory": "ui-ux-patterns",
+      "summary": "Threads post listing five anti-slop design resources: animated visual library, React UI components, live design-tuning sliders, design.md library and UX/UI skills directory.",
+      "tags": [
+        "anti-slop",
+        "design-resources",
+        "ui-components",
+        "design-md",
+        "threads-post"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/DhngX3ajCtF/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "github-wet-pixels",
       "title": "Wet Pixels: pixel art with dynamic lighting, AI skill and Python toolkit",
       "creator_username": "DeadInternetStudios",
@@ -7890,5 +7924,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T09:22:43+00:00"
+  "updated_at": "2027-01-02T09:23:36+00:00"
 }

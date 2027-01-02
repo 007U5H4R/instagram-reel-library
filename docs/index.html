@@ -8,7 +8,10 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231b1040'/><text y='72' x='18' font-size='64'>🎬</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<!-- Cache-busting: bump ?v= whenever styles.css/app.js change, otherwise
+     browsers/CDN may keep serving the old assets after a Pages deploy.
+     Stale view? Hard-refresh: Cmd/Ctrl+Shift+R (or clear site data). -->
+<link rel="stylesheet" href="styles.css?v=08fca36">
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
@@ -120,6 +123,6 @@
     <p>Live data from <a href="https://github.com/007U5H4R/instagram-reel-library">007U5H4R/instagram-reel-library</a> · thumbnails are labelled pixel placeholders, not entry thumbnails · engagement captured at extraction time.</p>
   </footer>
 </main>
-<script src="app.js"></script>
+<script src="app.js?v=08fca36"></script>
 </body>
 </html>

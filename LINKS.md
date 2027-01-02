@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-208 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+209 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -234,8 +234,9 @@ _No entries yet._
 - [6 iPhone Apps. Zero Regrets.](https://www.youtube.com/watch?v=Duv4RQZVtSo) — @mobiscrub · [Package](reels/Duv4RQZVtSo/)
 
 
-## Marketing & Content (`marketing-content`) (17)
+## Marketing & Content (`marketing-content`) (18)
 
+- [Claude plans a full week of business content for review and approval](https://www.threads.com/@karima.digital/post/Dhn-0bbAHB0) — @karima.digital · [Package](reels/Dhn-0bbAHB0/)
 - [9 things to study if you create content: storytelling to captions that convert (comment STORY)](https://www.instagram.com/reel/DgMyYqWT9Tx/) — @ig.aryaman · [Package](reels/DgMyYqWT9Tx/)
 - [12 visual hooks that stop scrolling: slide-in to break something (reply HOOK)](https://www.instagram.com/reel/DhkGh0yP6PF/) — @ig.aryaman · [Package](reels/DhkGh0yP6PF/)
 - [50 viral LinkedIn graphic formats you can steal: Wrapped to heatmap, swipe file (comment SWIPE)](https://www.instagram.com/reel/DhdVc_CgNvR/) — @dibratto · [Package](reels/DhdVc_CgNvR/)

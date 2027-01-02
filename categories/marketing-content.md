@@ -2,8 +2,11 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-17 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+18 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhn-0bbAHB0](../reels/Dhn-0bbAHB0/)** — Claude plans a full week of business content for review and approval · @karima.digital · 2026-12-31
+  - Threads video post pitching Claude planning an entire week of content for a business owner, who only reviews, rearranges and approves it.
+  - Tags: claude, content-planning, business-owners, approval-workflow, ai-content, threads-post
 - **[DgMyYqWT9Tx](../reels/DgMyYqWT9Tx/)** — 9 things to study if you create content: storytelling to captions that convert (comment STORY) · @ig.aryaman · 2026-11-26
   - Slide-style Reel on a white grid naming nine content-creation skills to study — storytelling, hook psychology, editing rhythm, pattern interrupts, curiosity gaps, emotional triggers, retention tactics, open loops and captions that convert — each with a small illustrative card, closing with a detailed guide offered for commenting STORY.
   - Tags: content-creation, storytelling, hook-psychology, retention, short-form-video, instagram-growth, captions, editing-rhythm

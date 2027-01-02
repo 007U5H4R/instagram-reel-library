@@ -1,0 +1,33 @@
+{
+  "reel_id": "Dhn-0bbAHB0",
+  "source_url": "https://www.threads.com/@karima.digital/post/Dhn-0bbAHB0",
+  "title": "Claude plans a full week of business content for review and approval",
+  "category": "marketing-content",
+  "subcategory": null,
+  "platform": "threads",
+  "summary": "Threads video post pitching Claude planning an entire week of content for a business owner, who only reviews, rearranges and approves it.",
+  "tags": [
+    "claude",
+    "content-planning",
+    "business-owners",
+    "approval-workflow",
+    "ai-content",
+    "threads-post"
+  ],
+  "notes": "Limited extraction: Threads connector returned caption/metadata only; video not frame-inspected, no transcript returned. Needs review if video content becomes accessible. Share link https://www.threads.com/share/EJ8d2OpWZ resolved to canonical post.",
+  "creator_username": "karima.digital",
+  "caption": "Post text (summarised, not verbatim): imagine Claude planned your entire week of content and all you have to do is review it, move a few things around and approve it; this is the kind of stuff business owners should be building.",
+  "published_at": "2026-12-31 11:30:00 (as returned by Threads; timezone not specified in source)",
+  "duration_seconds": null,
+  "audio_info": "Unknown: no transcript, captions or audio information returned by Threads connector.",
+  "metrics": {
+    "likes": 2207
+  },
+  "thumbnail": null,
+  "extraction_provider": "threads-cli-post-url",
+  "transcription_provider": "none-no-transcript-returned",
+  "status": "COMPLETED",
+  "processed_at": "2027-01-02T09:17:53+00:00",
+  "provenance": "Threads item adapted into Reel library package under reels/Dhn-0bbAHB0/ (canonical post shortcode from share link resolution); platform 'threads' in metadata/index via pipeline internals (CLI URL parser is Instagram-only, platform_from_url does not know threads.com). Duplicate-checked first (index 208, id absent). Accessible public content only via threads-cli post --url. Limited extraction: caption + metadata (likes 2,207 point-in-time 2027-01-02; views/comments not returned, recorded null). No media/signed URLs committed.",
+  "schema_version": 1
+}

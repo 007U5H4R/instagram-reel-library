@@ -4238,7 +4238,7 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 5})",
+      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4})",
       "evidence_quality": {
         "demonstrated": 1,
         "inferred": 6,
@@ -4265,11 +4265,11 @@
         "repeated_content_share": 0.0,
         "creator_concentration": 0.12,
         "independence_states": {
-          "likely-related": 3,
-          "not-detected-as-related": 5
+          "likely-related": 4,
+          "not-detected-as-related": 4
         },
         "uncertainty_flags": [
-          "3 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)"
         ]
       },
@@ -6468,11 +6468,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/99 sources demonstrated, 36 mentioned-only; 76 source clusters (capped per source cluster); independence: 99 reels / 76 creators / 97 content families / 76 source clusters (capped per source cluster; states {'likely-related': 44, 'not-detected-as-related': 54, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/100 sources demonstrated, 37 mentioned-only; 77 source clusters (capped per source cluster); independence: 100 reels / 77 creators / 98 content families / 77 source clusters (capped per source cluster; states {'likely-related': 45, 'not-detected-as-related': 54, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 51,
-        "mentioned": 36,
+        "mentioned": 37,
         "unknown": 0
       },
       "source_reels": [
@@ -6563,6 +6563,7 @@
         "Dhnr1qXj0u3",
         "DhnvGAaKCCh",
         "Dhoq31mo_7j",
+        "Dhq310hgI0c",
         "DhsMVslhFRH",
         "GtUjxhVbmro",
         "Meun2jweYZo",
@@ -6577,24 +6578,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 99,
-        "unique_creators": 76,
+        "unique_reels": 100,
+        "unique_creators": 77,
         "unknown_creator_reels": 1,
-        "unique_content_families": 97,
-        "source_clusters": 76,
+        "unique_content_families": 98,
+        "source_clusters": 77,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.23,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 44,
+          "likely-related": 45,
           "not-detected-as-related": 54,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "44 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "45 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 99 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 100 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8792,6 +8793,33 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhq310hgI0c",
+          "matched": [
+            "__comment_gate__",
+            "commenting"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Caption offers a link for commenting Learn; on-screen promo points to learning.atheros.ai (v2 coming).",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Caption offers a link for commenting Learn; on-screen promo points to learning.atheros.ai (v2 coming).",
+              "technologies": []
             }
           ]
         },

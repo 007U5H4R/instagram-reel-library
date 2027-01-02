@@ -1,5 +1,5 @@
 {
-  "count": 117,
+  "count": 118,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1746,6 +1746,28 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhq310hgI0c",
+      "technique_id": "TECH-UX-021",
+      "technique_name": "Dashboard Data Visualisation Patterns",
+      "matched_aliases": [
+        "dashboards"
+      ],
+      "evidence_type": "demonstrated",
+      "evidence": [
+        {
+          "alias": "dashboards",
+          "source_file": "analysis.md",
+          "section": "D-technical",
+          "evidence_type": "demonstrated",
+          "context": "- Card Grid: uniform tiles in rows/columns; dashboards, galleries, marketplaces.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

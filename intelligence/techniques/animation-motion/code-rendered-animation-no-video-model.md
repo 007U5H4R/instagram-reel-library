@@ -6,7 +6,7 @@ Animation generated as code (Canvas/SVG/three.js/Remotion) and rendered, instead
 - **Mechanism:** trigger: prompt/script → output: deterministic animated video
 - **Technologies (evidence-passage level only):** canvas, claude, claude code, remotion
 - **Complexity:** medium · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 6, 'mentioned': 1, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 3, 'not-detected-as-related': 5}))
+- **Evidence:** demonstrated {'demonstrated': 1, 'inferred': 6, 'mentioned': 1, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 1/8 sources demonstrated, 1 mentioned-only; 8 source clusters (capped per source cluster); independence: 8 reels / 8 creators / 8 content families / 8 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 4}))
 - **Status:** discovered
 - **Aliases:** code-drawn, code animation, code-animated, rendered frame-by-frame, no video model, animation styles, all code
 

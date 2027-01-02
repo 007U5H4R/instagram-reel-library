@@ -1,5 +1,5 @@
 {
-  "count": 327,
+  "count": 328,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -7094,6 +7094,36 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dhq310hgI0c",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "commenting"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption offers a link for commenting Learn; on-screen promo points to learning.atheros.ai (v2 coming).",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption offers a link for commenting Learn; on-screen promo points to learning.atheros.ai (v2 coming).",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "canonical single-token identifier"
     },
     {

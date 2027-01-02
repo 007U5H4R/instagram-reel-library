@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-214 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+215 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -72,7 +72,7 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (140)
+## Design, UI & UX (`design-ui-ux`) (141)
 
 ### Animation Style Menus (`animation-style-menus`) (31)
 
@@ -154,8 +154,9 @@ _No entries yet._
 - [36 Ways to Change a Number: number motion specimen](https://www.instagram.com/reel/DhcSMF-xDhd/) — @builtbyzeroth · [Package](reels/DhcSMF-xDhd/)
 - [16 Ways to Make Waiting Feel Good: code-drawn loader specimen](https://www.instagram.com/reel/DhcFn48gVcJ/) — @uiximran · [Package](reels/DhcFn48gVcJ/)
 
-### UI/UX Patterns (`ui-ux-patterns`) (17)
+### UI/UX Patterns (`ui-ux-patterns`) (18)
 
+- [Cards don't have to be boring (Threads carousel)](https://www.threads.com/@aashir.21/post/DhnX09BEeCH) — @aashir.21 · [Package](reels/DhnX09BEeCH/)
 - [Kill the slop in 2027: five design resources](https://www.threads.com/@dannystuart/post/DhngX3ajCtF) — @dannystuart · [Package](reels/DhngX3ajCtF/)
 - [8 libraries to make every AI build better (React components, MCP, charts)](https://x.com/neropursue/status/2138995157236138239/video/1) — @neropursue · [Package](reels/2138995157236138239/)
 - [12 web page layout types: agentic coding vocabulary grid](https://www.instagram.com/reel/De2pb1lgvYM/) — @davidm_ai · [Package](reels/De2pb1lgvYM/)

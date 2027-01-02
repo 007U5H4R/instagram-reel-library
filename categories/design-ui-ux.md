@@ -2,7 +2,7 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-140 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+141 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 ## Subcategories
 
@@ -10,7 +10,7 @@ Product/website/UI/UX design, design systems, Figma, visual design.
 |---|---|---|
 | Animation Style Menus (`animation-style-menus`) | 31 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
 | UI Motion (`ui-motion`) | 43 | Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens |
-| UI/UX Patterns (`ui-ux-patterns`) | 17 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
+| UI/UX Patterns (`ui-ux-patterns`) | 18 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
 | Poster & Graphic Styles (`poster-graphic`) | 12 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
 | Video Editing & Effects (`video-editing`) | 9 | Effects on source footage/talking-head: editing styles, VOX, camera moves, video transitions |
 | Web Design (`web-design`) | 11 | Whole-site/page design: landing pages, website styles/templates, hero sections, anti-slop website fixes |
@@ -249,10 +249,13 @@ Implementable interface motion: loaders, micro-interactions, toggles, UI transit
   - Sixteen code-drawn loading animations (rings, skeleton sweep, button/check morphs, Newton's cradle) as a numbered specimen grid — waiting states as designed microinteractions.
   - Tags: ui-design, ux-design, microinteractions, loading-states, motion-design, creative-coding, design-system
 
-## UI/UX Patterns (`ui-ux-patterns`) — 17
+## UI/UX Patterns (`ui-ux-patterns`) — 18
 
 Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design.
 
+- **[DhnX09BEeCH](../reels/DhnX09BEeCH/)** — Cards don't have to be boring (Threads carousel) · @aashir.21 · 2026-12-31
+  - Threads carousel post by a design engineer showing card designs that are not boring; caption gives no further detail.
+  - Tags: card-design, ui-patterns, carousel, threads-post, needs-review
 - **[DhngX3ajCtF](../reels/DhngX3ajCtF/)** — Kill the slop in 2027: five design resources · @dannystuart · 2026-12-31
   - Threads post listing five anti-slop design resources: animated visual library, React UI components, live design-tuning sliders, design.md library and UX/UI skills directory.
   - Tags: anti-slop, design-resources, ui-components, design-md, threads-post

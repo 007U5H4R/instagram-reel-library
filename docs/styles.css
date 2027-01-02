@@ -6,6 +6,9 @@
  --spring:cubic-bezier(.34,1.56,.64,1);
 }
 *{box-sizing:border-box}
+/* [hidden] must win over component display rules (.cards flex/grid etc.)
+   at every width, otherwise toggled lists render while hidden. */
+[hidden]{display:none!important}
 /* Native smooth anchors only when Lenis is NOT driving the scroll (CDN
    failure). With Lenis active (html.lenis) CSS smooth would double-animate
    and fight its easing; reduced motion gets neither. */

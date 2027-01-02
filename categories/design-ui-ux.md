@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-123 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+124 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhjsro9hlIa](../reels/Dhjsro9hlIa/)** — One Claude scene, ten styles: glow sketch to 3D explainer (comment MAKEOVER) · @ultra.skills · 2026-12-29
+  - Single hot-air-balloon and windmill scene re-rendered in ten named styles — glow sketch, comic art, toy bricks, pixel art, chalkboard, low poly, flat vector, minimal line, cinematic light, 3D explainer — with terminal-style labels and prompts offered for commenting MAKEOVER.
+  - Tags: style-menu, one-scene-ten-styles, claude-code, glow-sketch, comic-art, pixel-art, low-poly, flat-vector, minimal-line, cinematic-light, 3d-explainer, comment-gate
 - **[Dhq310hgI0c](../reels/Dhq310hgI0c/)** — 12 web page layouts behind famous apps: card grid to centered chat (comment Learn) · @davidm_ai · 2027-01-01
   - Static 3x4 grid naming 12 UI layout patterns — card grid, multi-pane, masonry, sidebar + page, docked player, split view, hero + rows, infinite canvas, kanban board, time grid, swipe feed, centered chat — as vocabulary for agentic coding, cursor pointing to each wireframe, comment Learn for the link.
   - Tags: layout-patterns, web-layout, ui-vocabulary, agentic-coding, card-grid, masonry, sidebar, kanban, infinite-canvas, centered-chat, wireframe, comment-gate

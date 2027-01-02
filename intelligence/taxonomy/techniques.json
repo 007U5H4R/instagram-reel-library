@@ -4499,10 +4499,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/44 sources demonstrated, 1 mentioned-only; 31 source clusters (capped per source cluster); independence: 44 reels / 31 creators / 44 content families / 31 source clusters (capped per source cluster; states {'likely-related': 23, 'not-detected-as-related': 21})",
+      "confidence_reason": "best evidence demonstrated; 8/45 sources demonstrated, 1 mentioned-only; 32 source clusters (capped per source cluster); independence: 45 reels / 32 creators / 45 content families / 32 source clusters (capped per source cluster; states {'likely-related': 23, 'not-detected-as-related': 22})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 35,
+        "inferred": 36,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4545,6 +4545,7 @@
         "DhfXTfvhJf_",
         "Dhg-qB0MXNS",
         "DhhcQmERW7L",
+        "Dhjsro9hlIa",
         "DhkBUknxsc1",
         "Dhm_UvsKgUm",
         "Dhn0kfFBjBj",
@@ -4553,22 +4554,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 44,
-        "unique_creators": 31,
+        "unique_reels": 45,
+        "unique_creators": 32,
         "unknown_creator_reels": 0,
-        "unique_content_families": 44,
-        "source_clusters": 31,
+        "unique_content_families": 45,
+        "source_clusters": 32,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.3,
+        "repeated_content_share": 0.29,
         "creator_concentration": 0.16,
         "independence_states": {
           "likely-related": 23,
-          "not-detected-as-related": 21
+          "not-detected-as-related": 22
         },
         "uncertainty_flags": [
           "23 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 44 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 45 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5459,6 +5460,28 @@
               "evidence_type": "inferred",
               "context": "@builtbyzeroth shares a 6x6 specimen grid, \"36 Ways to Enter 2027\" (New Year Specimen Vol.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhjsro9hlIa",
+          "matched": [
+            "named styles"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "named styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A single landscape scene — red-and-white striped hot air balloon over a green hill with a windmill — re-rendered in ten named styles under the header \"ONE CLAUDE SCENE.",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },
@@ -6468,10 +6491,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/100 sources demonstrated, 37 mentioned-only; 77 source clusters (capped per source cluster); independence: 100 reels / 77 creators / 98 content families / 77 source clusters (capped per source cluster; states {'likely-related': 45, 'not-detected-as-related': 54, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/101 sources demonstrated, 37 mentioned-only; 78 source clusters (capped per source cluster); independence: 101 reels / 78 creators / 99 content families / 78 source clusters (capped per source cluster; states {'likely-related': 45, 'not-detected-as-related': 55, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
-        "inferred": 51,
+        "inferred": 52,
         "mentioned": 37,
         "unknown": 0
       },
@@ -6553,6 +6576,7 @@
         "DhhGTdOE-yP",
         "Dhiad6IKG7b",
         "DhjIW3_olfu",
+        "Dhjsro9hlIa",
         "Dhk4JkkoACs",
         "DhkBUknxsc1",
         "DhkGh0yP6PF",
@@ -6578,24 +6602,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 100,
-        "unique_creators": 77,
+        "unique_reels": 101,
+        "unique_creators": 78,
         "unknown_creator_reels": 1,
-        "unique_content_families": 98,
-        "source_clusters": 77,
+        "unique_content_families": 99,
+        "source_clusters": 78,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.23,
         "creator_concentration": 0.05,
         "independence_states": {
           "likely-related": 45,
-          "not-detected-as-related": 54,
+          "not-detected-as-related": 55,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "45 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 100 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 101 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8554,6 +8578,33 @@
               "section": "transcript",
               "evidence_type": "mentioned",
               "context": "Follow me and comment your favorite number, and I'll send you a breakdown of that effect.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhjsro9hlIa",
+          "matched": [
+            "__comment_gate__",
+            "commenting"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "commenting",
+              "source_file": "index.json",
+              "section": "metadata",
+              "evidence_type": "inferred",
+              "context": "Single hot-air-balloon and windmill scene re-rendered in ten named styles — glow sketch, comic art, toy bricks, pixel art, chalkboard, low poly, flat vector, minimal line, cinematic light, 3D explainer — with terminal-style labels and prompts offered for commenting MAKEOVER..",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Caption and close offer the full styles/prompts for commenting MAKEOVER.",
               "technologies": []
             }
           ]

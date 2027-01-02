@@ -1,5 +1,5 @@
 {
-  "count": 328,
+  "count": 330,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6489,6 +6489,61 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dhjsro9hlIa",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "named styles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "named styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A single landscape scene — red-and-white striped hot air balloon over a green hill with a windmill — re-rendered in ten named styles under the header \"ONE CLAUDE SCENE.",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dhjsro9hlIa",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "commenting"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "commenting",
+          "source_file": "index.json",
+          "section": "metadata",
+          "evidence_type": "inferred",
+          "context": "Single hot-air-balloon and windmill scene re-rendered in ten named styles — glow sketch, comic art, toy bricks, pixel art, chalkboard, low poly, flat vector, minimal line, cinematic light, 3D explainer — with terminal-style labels and prompts offered for commenting MAKEOVER..",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption and close offer the full styles/prompts for commenting MAKEOVER.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
     },
     {
       "reel_id": "Dhk4JkkoACs",

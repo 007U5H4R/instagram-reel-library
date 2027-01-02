@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-200 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+201 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -71,10 +71,11 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (128)
+## Design, UI & UX (`design-ui-ux`) (129)
 
-### Animation Style Menus (`animation-style-menus`) (28)
+### Animation Style Menus (`animation-style-menus`) (29)
 
+- [36 ways to show sound: one song, 36 visualizer cells (comment SOUND)](https://www.instagram.com/reel/Dhrwr3sROBj/) — @builtbyzeroth · [Package](reels/Dhrwr3sROBj/)
 - [10 Claude animation styles: snail story, 3D documentary to cozy painting (comment ANIMATION)](https://www.instagram.com/reel/Dhk4AmBS48j/) — @aisenseii · [Package](reels/Dhk4AmBS48j/)
 - [One Claude scene, ten styles: glow sketch to 3D explainer (comment MAKEOVER)](https://www.instagram.com/reel/Dhjsro9hlIa/) — @ultra.skills · [Package](reels/Dhjsro9hlIa/)
 - [10 Claude animations: Book City to Deep Dive (comment CLAUDE)](https://www.instagram.com/reel/Dhn0kfFBjBj/) — @edita.visuals · [Package](reels/Dhn0kfFBjBj/)

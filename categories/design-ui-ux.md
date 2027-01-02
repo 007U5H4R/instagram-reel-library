@@ -2,13 +2,13 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-128 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+129 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 ## Subcategories
 
 | Subcategory | Reels | What belongs here |
 |---|---|---|
-| Animation Style Menus (`animation-style-menus`) | 28 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
+| Animation Style Menus (`animation-style-menus`) | 29 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
 | UI Motion (`ui-motion`) | 40 | Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens |
 | UI/UX Patterns (`ui-ux-patterns`) | 14 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
 | Poster & Graphic Styles (`poster-graphic`) | 11 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
@@ -17,10 +17,13 @@ Product/website/UI/UX design, design systems, Figma, visual design.
 | Dashboards & Data Viz (`dashboard-dataviz`) | 9 | Dashboard design/concepts, charts, funnels, animated data displays |
 | Other Design (`other-design`) | 8 | Escape hatch: templates, planners, app tours/showcases, misc design-adjacent items |
 
-## Animation Style Menus (`animation-style-menus`) — 28
+## Animation Style Menus (`animation-style-menus`) — 29
 
 Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats.
 
+- **[Dhrwr3sROBj](../reels/Dhrwr3sROBj/)** — 36 ways to show sound: one song, 36 visualizer cells (comment SOUND) · @builtbyzeroth · 2027-01-01
+  - Specimen grid of 36 named audio visualizer styles reacting to one song, with eight open-source libraries offered for commenting SOUND.
+  - Tags: audio-visualizer, sound-design, creative-coding, specimen-grid, style-menu, web-audio, comment-gate, builtbyzeroth
 - **[Dhk4AmBS48j](../reels/Dhk4AmBS48j/)** — 10 Claude animation styles: snail story, 3D documentary to cozy painting (comment ANIMATION) · @aisenseii · 2026-12-30
   - Same snail-approaching-human story told in ten named animation styles — 3D documentary, whiteboard, stat cards, cut-open 3D, math animation, flying map, purple dusk, ink brush, phone suspense, cozy painting — distance counter closing 100m to 1cm, prompts offered for commenting ANIMATION.
   - Tags: animation-styles, style-menu, claude, explainer, whiteboard, stat-cards, math-animation, ink-brush, storytelling, comment-gate

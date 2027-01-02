@@ -1,5 +1,5 @@
 {
-  "count": 128,
+  "count": 129,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1878,6 +1878,37 @@
       "technologies": [
         "claude"
       ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DhngX3ajCtF",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "design.md",
+        "skills"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "skills",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A Threads video post by @dannystuart listing five design resources under an anti-slop banner for 2027: vanta.supply (animated visual library), bencho.dev (React UI components), dialkit.dev (live sliders for tuning designs), styles.refero.design (design.md library) and ui-skills.c",
+          "technologies": []
+        },
+        {
+          "alias": "design.md",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "A Threads video post by @dannystuart listing five design resources under an anti-slop banner for 2027: vanta.supply (animated visual library), bencho.dev (React UI components), dialkit.dev (live sliders for tuning designs), styles.refero.design (design.md library) and ui-skills.c",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

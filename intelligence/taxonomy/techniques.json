@@ -1917,31 +1917,32 @@
       "reusability": "high",
       "evidence_type": "inferred",
       "confidence": 64,
-      "confidence_reason": "best evidence inferred; 0/4 sources demonstrated, 0 mentioned-only; 4 source clusters (capped per source cluster); independence: 4 reels / 4 creators / 4 content families / 4 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 2})",
+      "confidence_reason": "best evidence inferred; 0/5 sources demonstrated, 0 mentioned-only; 5 source clusters (capped per source cluster); independence: 5 reels / 5 creators / 5 content families / 5 source clusters (capped per source cluster; states {'likely-related': 2, 'not-detected-as-related': 3})",
       "evidence_quality": {
         "demonstrated": 0,
-        "inferred": 4,
+        "inferred": 5,
         "mentioned": 0,
         "unknown": 0
       },
       "source_reels": [
         "6_MrVEXM06E",
+        "Dhn-0bbAHB0",
         "aq-qxoXvpes",
         "g9xoKm5DEeU",
         "oDaixpTfUHk"
       ],
       "independence": {
-        "unique_reels": 4,
-        "unique_creators": 4,
+        "unique_reels": 5,
+        "unique_creators": 5,
         "unknown_creator_reels": 0,
-        "unique_content_families": 4,
-        "source_clusters": 4,
+        "unique_content_families": 5,
+        "source_clusters": 5,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.0,
-        "creator_concentration": 0.25,
+        "creator_concentration": 0.2,
         "independence_states": {
           "likely-related": 2,
-          "not-detected-as-related": 2
+          "not-detected-as-related": 3
         },
         "uncertainty_flags": [
           "2 reel(s) likely-related: capped to content-family/source-cluster contribution",
@@ -1975,6 +1976,28 @@
               "evidence_type": "inferred",
               "context": "- Style library (8 styles) with preview + customisable prompt + optional storyboard approval before rendering.",
               "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhn-0bbAHB0",
+          "matched": [
+            "human approval"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "human approval",
+              "source_file": "analysis.md",
+              "section": "B-takeaways",
+              "evidence_type": "inferred",
+              "context": "- The value proposition is delegation of weekly content planning to Claude, with human approval as the final step.",
+              "technologies": [
+                "claude"
+              ]
             }
           ]
         },

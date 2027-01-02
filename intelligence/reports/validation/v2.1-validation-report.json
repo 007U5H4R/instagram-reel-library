@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 208,
-  "processed": 208,
+  "indexed_reels": 209,
+  "processed": 209,
   "incomplete_source": 9,
   "needs_review_reels": [
     "2139068861723169214",
@@ -51,7 +51,7 @@
     "3Bqda-M-9mc",
     "DgaprhGxfsr"
   ],
-  "raw_extractions": 349,
+  "raw_extractions": 350,
   "pending_review_extractions": 125,
   "saturated_formula_reels": [
     "DhIeG4mBdIy",
@@ -93,14 +93,14 @@
     "emerging": 3,
     "recurring": 9
   },
-  "pending_review_patterns": 19,
+  "pending_review_patterns": 20,
   "zero_core_published": 0,
   "candidates": 24,
   "candidates_by_state": {
-    "needs-review": 11,
-    "rejected": 13
+    "needs-review": 12,
+    "rejected": 12
   },
-  "rejected_candidates": 13,
+  "rejected_candidates": 12,
   "hard_failures": [],
   "warnings": [
     "TECH-AG-005 mentioned-only evidence",
@@ -155,6 +155,7 @@
     "pattern pending: Character as Guide & Companion — review-accepted in v2 but fails v2.1 core-evidence gate: fewer than two supporting techniques; zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged",
     "pattern pending: Preview Before Commitment — review-accepted in v2 but fails v2.1 core-evidence gate: zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged",
     "pattern pending: Procedural Texture & Geometry Generation + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
+    "pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Motion Blur + Web Performance Optimisation Checklist + Code-Rendered Animation (No Video Model) — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",

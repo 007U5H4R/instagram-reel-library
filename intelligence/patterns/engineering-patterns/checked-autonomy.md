@@ -2,9 +2,9 @@
 
 Agents act, but humans/adversarial reviewers gate external or consequential actions.
 
-- **Maturity:** emerging · **Review state:** published · **Confidence:** 53 · **Evidence:** inferred (core-evidenced)
-- **Recurrence:** 7 reels / 7 creators / 7 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.57
-- **Discovery:** existing-pattern-matching: 4 techniques, 7 reels / 7 creators / 7 source clusters, 1 core reels, dominant share 0.57.
+- **Maturity:** emerging · **Review state:** published · **Confidence:** 54 · **Evidence:** inferred (core-evidenced)
+- **Recurrence:** 8 reels / 8 creators / 8 source clusters · **Core reels:** 1 across 1 source clusters · **Dominant share:** 0.62
+- **Discovery:** existing-pattern-matching: 4 techniques, 8 reels / 8 creators / 8 source clusters, 1 core reels, dominant share 0.62.
 
 ## Proof — shared mechanism
 
@@ -34,6 +34,7 @@ Co-occurrence: 1 core reel(s) evidence ≥2 supporting techniques together: coR_
 
 - [5f6LW1V72Do](../../../reels/5f6LW1V72Do/analysis.md)
 - [6_MrVEXM06E](../../../reels/6_MrVEXM06E/analysis.md)
+- [Dhn-0bbAHB0](../../../reels/Dhn-0bbAHB0/analysis.md)
 - [aq-qxoXvpes](../../../reels/aq-qxoXvpes/analysis.md)
 - [coR_heX82LI](../../../reels/coR_heX82LI/analysis.md)
 - [g9xoKm5DEeU](../../../reels/g9xoKm5DEeU/analysis.md)

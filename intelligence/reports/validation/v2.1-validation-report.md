@@ -1,12 +1,12 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 208/208
+- Indexed/processed reels: 209/209
 - Incomplete source: 9 ['2139068861723169214', '2138995157236138239', 'UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['De2pb1lgvYM', 'DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
-- Raw extractions: 349 (+125 pending-review below alias floor, not counted)
+- Raw extractions: 350 (+125 pending-review below alias floor, not counted)
 - Saturated-formula reels: 31
 - Techniques: 70 (63 with evidence)
-- Patterns: 12 {'emerging': 3, 'recurring': 9}; pending review: 19
+- Patterns: 12 {'emerging': 3, 'recurring': 9}; pending review: 20
 
 ## Hard failures (0)
 
@@ -29,7 +29,7 @@
 - PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.98
 - reels with zero techniques: ['De2pb1lgvYM', 'DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
 
-## Human review items (47)
+## Human review items (48)
 
 - TECH-3D-010 Bloom & Post-Processing Grade: needs-review
 - TECH-3D-012 Caustics & Fresnel Effects: needs-review
@@ -67,6 +67,7 @@
 - pattern pending: Character as Guide & Companion — review-accepted in v2 but fails v2.1 core-evidence gate: fewer than two supporting techniques; zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged
 - pattern pending: Preview Before Commitment — review-accepted in v2 but fails v2.1 core-evidence gate: zero core reels: no reel evidences ≥2 supporting techniques (family-resemblance-only); preserved and flagged
 - pattern pending: Procedural Texture & Geometry Generation + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
+- pattern pending: Human-in-the-Loop Approval Gates + Skill Files as Reusable Workflows — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Motion Blur + Web Performance Optimisation Checklist + Code-Rendered Animation (No Video Model) — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: GPU Particle Systems + Before/After Comparison Divider — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance

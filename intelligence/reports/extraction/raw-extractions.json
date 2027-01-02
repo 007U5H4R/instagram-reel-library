@@ -1,5 +1,5 @@
 {
-  "count": 349,
+  "count": 350,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -7212,6 +7212,31 @@
       ],
       "technologies": [],
       "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dhn-0bbAHB0",
+      "technique_id": "TECH-AG-003",
+      "technique_name": "Human-in-the-Loop Approval Gates",
+      "matched_aliases": [
+        "human approval"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "human approval",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- The value proposition is delegation of weekly content planning to Claude, with human approval as the final step.",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
     },
     {
       "reel_id": "Dhn0kfFBjBj",

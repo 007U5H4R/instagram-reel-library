@@ -6519,17 +6519,18 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/104 sources demonstrated, 38 mentioned-only; 79 source clusters (capped per source cluster); independence: 104 reels / 79 creators / 102 content families / 79 source clusters (capped per source cluster; states {'likely-related': 47, 'not-detected-as-related': 56, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/105 sources demonstrated, 39 mentioned-only; 79 source clusters (capped per source cluster); independence: 105 reels / 79 creators / 103 content families / 79 source clusters (capped per source cluster; states {'likely-related': 48, 'not-detected-as-related': 56, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 54,
-        "mentioned": 38,
+        "mentioned": 39,
         "unknown": 0
       },
       "source_reels": [
         "2OCR_Cxlq_4",
         "4IYe3bZytgs",
         "De1g24PjT0-",
+        "DejhBrohaKD",
         "Df3BsGshhwq",
         "Df5EhGLBHL5",
         "DfFGLzcon-T",
@@ -6633,24 +6634,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 104,
+        "unique_reels": 105,
         "unique_creators": 79,
         "unknown_creator_reels": 1,
-        "unique_content_families": 102,
+        "unique_content_families": 103,
         "source_clusters": 79,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.24,
+        "repeated_content_share": 0.25,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 47,
+          "likely-related": 48,
           "not-detected-as-related": 56,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "47 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "48 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 104 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 105 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6731,6 +6732,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Distribution: comment-gated lead magnet (\"ART\") for more AI design styles; the 20 labels are the free preview, the extended set/prompts are gated.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DejhBrohaKD",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Caption offers the complete style guide for commenting STYLES.",
               "technologies": []
             }
           ]

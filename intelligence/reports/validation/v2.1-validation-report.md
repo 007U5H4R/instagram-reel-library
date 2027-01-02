@@ -1,9 +1,9 @@
 # Intelligence Validation Report (v2.1.1)
 
-- Indexed/processed reels: 199/199
+- Indexed/processed reels: 200/200
 - Incomplete source: 7 ['UgkxFXM1klwVNL7hurB-6IN8IUEML-YHeH_i', 'DhXnvnPBoR1', 'DfoKAmLO2Oj', 'Dg-OFQPIRVm', 'Dg26UzwBxGW', 'vIJBKMYRRxM', 'vbNXhtxBNUc']
 - Zero-technique reels: ['DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']
-- Raw extractions: 334 (+120 pending-review below alias floor, not counted)
+- Raw extractions: 335 (+121 pending-review below alias floor, not counted)
 - Saturated-formula reels: 28
 - Techniques: 70 (63 with evidence)
 - Patterns: 12 {'emerging': 3, 'recurring': 9}; pending review: 19
@@ -75,7 +75,7 @@
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
 - pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance
-- alias-floor pending-review extractions: 120 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
+- alias-floor pending-review extractions: 121 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)
 
 ## Passed checks
 

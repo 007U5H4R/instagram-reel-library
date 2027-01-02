@@ -1,5 +1,5 @@
 {
-  "count": 334,
+  "count": 335,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -621,6 +621,27 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DejhBrohaKD",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Caption offers the complete style guide for commenting STYLES.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "Df3BsGshhwq",

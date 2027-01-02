@@ -6,15 +6,16 @@ Gate prompts/resources behind a keyword comment to drive engagement and capture 
 - **Mechanism:** trigger: post publish → output: comments + lead capture
 - **Technologies (evidence-passage level only):** blender, chatgpt, claude, ffmpeg, framer motion, react, whisper
 - **Complexity:** low · **Reusability:** high
-- **Evidence:** demonstrated {'demonstrated': 12, 'inferred': 54, 'mentioned': 38, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 12/104 sources demonstrated, 38 mentioned-only; 79 source clusters (capped per source cluster); independence: 104 reels / 79 creators / 102 content families / 79 source clusters (capped per source cluster; states {'likely-related': 47, 'not-detected-as-related': 56, 'unknown-independence': 1}))
+- **Evidence:** demonstrated {'demonstrated': 12, 'inferred': 54, 'mentioned': 39, 'unknown': 0} · **Confidence:** 81 (best evidence demonstrated; 12/105 sources demonstrated, 39 mentioned-only; 79 source clusters (capped per source cluster); independence: 105 reels / 79 creators / 103 content families / 79 source clusters (capped per source cluster; states {'likely-related': 48, 'not-detected-as-related': 56, 'unknown-independence': 1}))
 - **Status:** discovered
 - **Aliases:** comment-gated, lead magnet, commenting, comment ', comment ", __comment_gate__
 
-## Source reels (104)
+## Source reels (105)
 
 - [2OCR_Cxlq_4](../../../reels/2OCR_Cxlq_4/analysis.md)
 - [4IYe3bZytgs](../../../reels/4IYe3bZytgs/analysis.md)
 - [De1g24PjT0-](../../../reels/De1g24PjT0-/analysis.md)
+- [DejhBrohaKD](../../../reels/DejhBrohaKD/analysis.md)
 - [Df3BsGshhwq](../../../reels/Df3BsGshhwq/analysis.md)
 - [Df5EhGLBHL5](../../../reels/Df5EhGLBHL5/analysis.md)
 - [DfFGLzcon-T](../../../reels/DfFGLzcon-T/analysis.md)

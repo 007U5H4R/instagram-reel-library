@@ -1,5 +1,5 @@
 {
-  "count": 120,
+  "count": 121,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -246,6 +246,28 @@
           "section": "A",
           "evidence_type": "inferred",
           "context": "A 3x3 reference grid from @davidm_ai (David Mráz) naming nine common UI animation patterns — Gooey, Slide in, Spring pop, Stagger, Shared element, Ripple, Path draw, Marquee, Tilt — each with a one-line description and a looping micro-animation demo.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "DejhBrohaKD",
+      "technique_id": "TECH-MK-002",
+      "technique_name": "Human-Voice / Anti-AI-Writing Editing",
+      "matched_aliases": [
+        "watermark"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "watermark",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "inferred",
+          "context": "Sequential slideshow: list builds 1–19 on left while corresponding example appears right; watermark throughout; stored narrative describes synthetic-voice naming, though no transcript text was returned.",
           "technologies": []
         }
       ],

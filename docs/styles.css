@@ -29,6 +29,9 @@ h2{font-size:clamp(13px,3.4vw,18px);color:var(--gold);text-shadow:2px 2px 0 #000
 .chip.gold{border-color:var(--gold);color:var(--gold)} .chip.pink{border-color:var(--pink);color:#ffb3d1}
 button,select,input{min-height:48px;border-radius:var(--radius-in);border:2px solid var(--purple);background:#2a1a5e;color:var(--ink);
  font:600 14px Inter,system-ui,sans-serif;padding:8px 12px}
+/* pixel icons are desktop-only; mobile keeps the emoji glyphs (.emo) */
+.px-ico{display:none}
+.ctl-lab{display:flex;align-items:center;gap:6px}
 button{cursor:pointer} button:hover,select:hover{border-color:var(--gold)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 /* hero: ONE layout at every width — the mobile composition, scaled
@@ -298,4 +301,52 @@ footer{color:var(--dim);font-size:14px;text-align:center}
  .xp-track{height:24px;border-width:3px}
  .level-box{min-height:64px;padding:10px 20px;border-width:3px;
   border-radius:16px;font-size:20px}
+}
+
+/* desktop icons (>=860px ONLY; mobile emoji above untouched): every
+   emoji glyph is swapped for the chunky drawn pixel icon matching it,
+   same style as the hero hearts/speaker (which already match on both).
+   .emo = mobile emoji, .px-ico = drawn icon from app.js PIXEL maps. */
+@media(min-width:860px){
+ .emo{display:none!important}
+ .px-ico{display:inline-flex;flex:none;align-items:center;justify-content:center;vertical-align:-4px}
+ .px-ico svg{width:20px;height:20px;display:block}
+ .tabs a .px-ico{color:var(--gold);filter:drop-shadow(2px 2px 0 #00000088)}
+ .tabs a .px-ico svg{width:28px;height:28px}
+ .tabs a:hover .px-ico{color:#241457;filter:none}
+ .banner>.px-ico{color:var(--gold);filter:drop-shadow(2px 2px 0 #00000088)}
+ .banner>.px-ico svg{width:28px;height:28px}
+ .kpi .icon{color:#241457}
+ .kpi .icon .px-ico{filter:drop-shadow(2px 2px 0 #ffffff88)}
+ .kpi .icon .px-ico svg{width:36px;height:36px}
+ .kpi .chev{color:#241457}
+ .kpi .chev .px-ico svg{width:22px;height:22px}
+ .jev-card .icon{color:var(--gold)}
+ .jev-card .icon .px-ico{filter:drop-shadow(2px 2px 0 #00000088)}
+ .jev-card .icon .px-ico svg{width:36px;height:36px}
+ .bar-lab .px-ico{color:var(--gold)}
+ .bar-lab .px-ico svg{width:22px;height:22px}
+ .chip .px-ico svg,.pill-btn .px-ico svg{width:16px;height:16px}
+ .chip .px-ico{color:var(--gold)}
+ .chip.gold .px-ico{color:var(--gold)}
+ .engage .px-ico{color:var(--pink)}
+ .engage .px-ico.eye{color:var(--gold)}
+ .thumb>.px-ico{color:var(--gold);filter:drop-shadow(3px 3px 0 #00000088)}
+ .thumb>.px-ico svg{width:48px;height:48px}
+ .thumb .play .px-ico{color:#fff;vertical-align:0}
+ .thumb .play .px-ico svg{width:16px;height:16px}
+ .rank .crown .px-ico{color:var(--gold);filter:drop-shadow(1px 2px 0 #000)}
+ .rank .crown .px-ico svg{width:22px;height:22px}
+ .pill-btn .px-ico{color:var(--gold);margin-right:6px}
+ .pill-btn[aria-pressed="true"] .px-ico{color:#241457}
+ .toggle button .px-ico{color:var(--gold)}
+ .toggle button .px-ico svg{width:20px;height:20px}
+ .toggle button[aria-pressed="true"] .px-ico{color:#fff}
+ .meta .px-ico{color:var(--gold)}
+ .meta .px-ico svg{width:16px;height:16px}
+ .ctl-lab .px-ico{color:var(--gold)}
+ .ctl-lab .px-ico svg{width:16px;height:16px}
+ .lb-row .px-ico{color:var(--gold)}
+ .card .row button .px-ico,.audit .px-ico{color:var(--gold)}
+ .audit .px-ico svg{width:20px;height:20px}
 }

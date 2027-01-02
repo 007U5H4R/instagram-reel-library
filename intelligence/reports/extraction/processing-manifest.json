@@ -1,6 +1,18 @@
 {
   "reels": [
     {
+      "reel_id": "github-wet-pixels",
+      "category": "3d-rendering",
+      "status": "no-techniques",
+      "techniques": [],
+      "pending_review_techniques": [
+        "TECH-AI-002",
+        "TECH-AI-009"
+      ],
+      "saturated_formula": false,
+      "incomplete_source": false
+    },
+    {
       "reel_id": "github-cli-kit",
       "category": "design-ui-ux",
       "status": "no-techniques",

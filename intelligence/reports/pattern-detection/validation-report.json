@@ -1,6 +1,6 @@
 {
-  "indexed_reels": 210,
-  "processed": 210,
+  "indexed_reels": 211,
+  "processed": 211,
   "incomplete_source": 9,
   "needs_review_reels": [
     "2139068861723169214",
@@ -14,6 +14,7 @@
     "vbNXhtxBNUc"
   ],
   "zero_technique_reels": [
+    "github-wet-pixels",
     "github-cli-kit",
     "De2pb1lgvYM",
     "DgLbB_lNiAd",
@@ -53,7 +54,7 @@
     "DgaprhGxfsr"
   ],
   "raw_extractions": 350,
-  "pending_review_extractions": 126,
+  "pending_review_extractions": 128,
   "saturated_formula_reels": [
     "DhIeG4mBdIy",
     "DfFGp5tOv7w",
@@ -117,7 +118,7 @@
     "PATTERN-MK-001 Comment-Gated Distribution: dominant share 0.98",
     "PATTERN-UX-002 Pointer as Designed Surface: dominant share 0.83",
     "PATTERN-UX-003 Named-Menu Specimen Design: dominant share 0.98",
-    "reels with zero techniques: ['github-cli-kit', 'De2pb1lgvYM', 'DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']"
+    "reels with zero techniques: ['github-wet-pixels', 'github-cli-kit', 'De2pb1lgvYM', 'DgLbB_lNiAd', 'Dgig3Y7J2PI', 'Dhm3u1RhzOA', 'Dhk04B5SjkH', 'DhUdN18E3x0', 'DhWAyBNJSfa', 'DhfSAczuZdp', 'DhW13jvixe8', 'DhPYfEYRDBQ', 'DhiI4NLO-N7', 'DhbsqUKh6FR', 'Dhk75wLqhhq', 'DhdCs7LjBxc', 'DhaiPl_MjmQ', 'DhjZkqyAuIc', 'DhXg4LbQBCe', 'eQEkqBqFF6s', 'DhUgonLgdmj', 'DhLxAIrhddp', 'DhNUfQFxLMq', 'DhNWBPUkk-u', 'DhOjdVPDbxu', 'DhB18uut7Kn', 'Dg4pTUNTSR7', 'DfZfHtXs31r', 'lI1MSx8LlLM', 'PQucl9LBAQ8', 'UUVVz6AmLn4', 'ag5ziGt4NR8', 'Duv4RQZVtSo', 'MTeMFkdNVNE', 'MxwJXt3sjwM', '1x38WvVdvO8', '3Bqda-M-9mc', 'DgaprhGxfsr']"
   ],
   "human_review_items": [
     "TECH-3D-010 Bloom & Post-Processing Grade: needs-review",
@@ -167,7 +168,7 @@
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Motion Blur — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
     "pattern pending: Physically Based Rendering + Procedural Texture & Geometry Generation + Ambient Occlusion — algorithmic candidate passes gates but has no review decision and does not meet strict auto-acceptance",
-    "alias-floor pending-review extractions: 126 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
+    "alias-floor pending-review extractions: 128 demoted below confidence floor (see reports/extraction/pending-review-extractions.json; not counted in techniques/patterns)"
   ],
   "passed_checks": [
     "schema compliance (techniques+patterns)",

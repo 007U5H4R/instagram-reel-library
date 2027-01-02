@@ -1,5 +1,5 @@
 {
-  "count": 126,
+  "count": 128,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -2639,6 +2639,58 @@
         }
       ],
       "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "github-wet-pixels",
+      "technique_id": "TECH-AI-002",
+      "technique_name": "Skill Files as Reusable Workflows",
+      "matched_aliases": [
+        "agent skill"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "agent skill",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Wet Pixels (DeadInternetStudios) is an AI agent skill plus Python toolkit for pixel art with dynamic lighting: real 2D pixel art whose pixels act as smart objects in a game engine, with real-time 3D lighting, weather and time of day in Godot.",
+          "technologies": [
+            "python"
+          ]
+        }
+      ],
+      "technologies": [
+        "python"
+      ],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "github-wet-pixels",
+      "technique_id": "TECH-AI-009",
+      "technique_name": "Web Performance Optimisation Checklist",
+      "matched_aliases": [
+        "webp"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "webp",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "mentioned",
+          "context": "- Agent skill install, then Try it: Python 3.10+ and Pillow 10+, export PNG/JSON/WebP.",
+          "technologies": [
+            "python"
+          ]
+        }
+      ],
+      "technologies": [
+        "python"
+      ],
       "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
       "status": "pending-review"
     },

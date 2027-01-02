@@ -3751,10 +3751,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 80,
-      "confidence_reason": "best evidence demonstrated; 1/7 sources demonstrated, 2 mentioned-only; 6 source clusters (capped per source cluster); independence: 7 reels / 6 creators / 7 content families / 6 source clusters (capped per source cluster; states {'likely-related': 4, 'not-detected-as-related': 3})",
+      "confidence_reason": "best evidence demonstrated; 1/8 sources demonstrated, 2 mentioned-only; 6 source clusters (capped per source cluster); independence: 8 reels / 6 creators / 8 content families / 6 source clusters (capped per source cluster; states {'likely-related': 6, 'not-detected-as-related': 2})",
       "evidence_quality": {
         "demonstrated": 1,
-        "inferred": 4,
+        "inferred": 5,
         "mentioned": 2,
         "unknown": 0
       },
@@ -3762,28 +3762,29 @@
         "4IYe3bZytgs",
         "6yzYmd2aMVM",
         "DfFGLzcon-T",
+        "Dg2xq-xTvET",
         "Dg_fx46zGXO",
         "Meun2jweYZo",
         "ZFMkX0WAiC4",
         "t0-chnMIDQM"
       ],
       "independence": {
-        "unique_reels": 7,
+        "unique_reels": 8,
         "unique_creators": 6,
         "unknown_creator_reels": 0,
-        "unique_content_families": 7,
+        "unique_content_families": 8,
         "source_clusters": 6,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.14,
-        "creator_concentration": 0.29,
+        "repeated_content_share": 0.25,
+        "creator_concentration": 0.25,
         "independence_states": {
-          "likely-related": 4,
-          "not-detected-as-related": 3
+          "likely-related": 6,
+          "not-detected-as-related": 2
         },
         "uncertainty_flags": [
-          "4 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "6 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 2 of 7 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 2 of 8 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -3849,6 +3850,28 @@
               "section": "D-technical",
               "evidence_type": "demonstrated",
               "context": "How Claude is wired to the renderer — skill, MCP, local scripts or a custom studio product — is not explained in the extraction.",
+              "technologies": [
+                "claude"
+              ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg2xq-xTvET",
+          "matched": [
+            "mcp"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "mcp",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Caption states the workflow: one strong base character, restyled 10 times with the same pose locked in, then animated with the exact same motion prompt, made inside Claude using the Artlist MCP.",
               "technologies": [
                 "claude"
               ]
@@ -4499,10 +4522,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/47 sources demonstrated, 1 mentioned-only; 32 source clusters (capped per source cluster); independence: 47 reels / 32 creators / 47 content families / 32 source clusters (capped per source cluster; states {'likely-related': 25, 'not-detected-as-related': 22})",
+      "confidence_reason": "best evidence demonstrated; 8/48 sources demonstrated, 1 mentioned-only; 33 source clusters (capped per source cluster); independence: 48 reels / 33 creators / 48 content families / 33 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 22})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 38,
+        "inferred": 39,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4513,6 +4536,7 @@
         "Dfrkv2Ch90q",
         "Dfym_jPRnH7",
         "Dg1jqd8v6k8",
+        "Dg2xq-xTvET",
         "Dg5ep0Sxod9",
         "DgGaMp_DCp4",
         "Dg_baJ5BTxf",
@@ -4556,22 +4580,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 47,
-        "unique_creators": 32,
+        "unique_reels": 48,
+        "unique_creators": 33,
         "unknown_creator_reels": 0,
-        "unique_content_families": 47,
-        "source_clusters": 32,
+        "unique_content_families": 48,
+        "source_clusters": 33,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.32,
+        "repeated_content_share": 0.31,
         "creator_concentration": 0.17,
         "independence_states": {
-          "likely-related": 25,
+          "likely-related": 26,
           "not-detected-as-related": 22
         },
         "uncertainty_flags": [
-          "25 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 8 of 47 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 8 of 48 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4735,6 +4759,28 @@
               "section": "A",
               "evidence_type": "inferred",
               "context": "A Reel by @aisenseii (AI Sensei, verified), \"10 Claude Animation styles (To Go Viral).\" One scene — a green dragon with orange wings flying over mountains — is held constant and rendered in ten named styles in sequence: Cinematic Realism, Stained Glass, Illuminated Manuscript, Ce",
+              "technologies": [
+                "claude"
+              ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg2xq-xTvET",
+          "matched": [
+            "animation styles"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [
+            "claude"
+          ],
+          "provenance": [
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Specimen-style Reel, \"10 Claude Animation styles (To Go Viral)\": one base scene — a cartoon child astronaut pulling a small red rocket toy down a suburban street at night under a full moon — restyled sequentially in 10 named art styles: Papercraft, Watercolor, Comic Book, Ukiyo-e",
               "technologies": [
                 "claude"
               ]
@@ -6538,11 +6584,11 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/106 sources demonstrated, 40 mentioned-only; 79 source clusters (capped per source cluster); independence: 106 reels / 79 creators / 104 content families / 79 source clusters (capped per source cluster; states {'likely-related': 49, 'not-detected-as-related': 56, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/107 sources demonstrated, 41 mentioned-only; 79 source clusters (capped per source cluster); independence: 107 reels / 79 creators / 105 content families / 79 source clusters (capped per source cluster; states {'likely-related': 51, 'not-detected-as-related': 55, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
         "inferred": 54,
-        "mentioned": 40,
+        "mentioned": 41,
         "unknown": 0
       },
       "source_reels": [
@@ -6565,6 +6611,7 @@
         "Dg1V4wevdvG",
         "Dg1jqd8v6k8",
         "Dg2GAkOh_MM",
+        "Dg2xq-xTvET",
         "Dg4nQjHnSHT",
         "Dg5ep0Sxod9",
         "Dg7h7ablNUd",
@@ -6654,24 +6701,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 106,
+        "unique_reels": 107,
         "unique_creators": 79,
         "unknown_creator_reels": 1,
-        "unique_content_families": 104,
+        "unique_content_families": 105,
         "source_clusters": 79,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.25,
+        "repeated_content_share": 0.26,
         "creator_concentration": 0.06,
         "independence_states": {
-          "likely-related": 49,
-          "not-detected-as-related": 56,
+          "likely-related": 51,
+          "not-detected-as-related": 55,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "49 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "51 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 6 of 106 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 6 of 107 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -7140,6 +7187,24 @@
               "section": "other",
               "evidence_type": "inferred",
               "context": "The thesis is that AI coding tools can build these but default to conventional layouts unless explicitly prompted; the prompt for all ten is gated behind a comment keyword.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dg2xq-xTvET",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "mentioned",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "mentioned",
+              "context": "Prompts plus a step-by-step workflow are offered to viewers who comment ASTRO.",
               "technologies": []
             }
           ]

@@ -1,5 +1,5 @@
 {
-  "count": 337,
+  "count": 340,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -1641,6 +1641,77 @@
       ],
       "technologies": [],
       "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dg2xq-xTvET",
+      "technique_id": "TECH-AI-008",
+      "technique_name": "MCP Tool Integration",
+      "matched_aliases": [
+        "mcp"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "mcp",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Caption states the workflow: one strong base character, restyled 10 times with the same pose locked in, then animated with the exact same motion prompt, made inside Claude using the Artlist MCP.",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "Dg2xq-xTvET",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Specimen-style Reel, \"10 Claude Animation styles (To Go Viral)\": one base scene — a cartoon child astronaut pulling a small red rocket toy down a suburban street at night under a full moon — restyled sequentially in 10 named art styles: Papercraft, Watercolor, Comic Book, Ukiyo-e",
+          "technologies": [
+            "claude"
+          ]
+        }
+      ],
+      "technologies": [
+        "claude"
+      ],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "Dg2xq-xTvET",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "mentioned",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "mentioned",
+          "context": "Prompts plus a step-by-step workflow are offered to viewers who comment ASTRO.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "Dg4nQjHnSHT",

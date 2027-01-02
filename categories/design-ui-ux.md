@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-121 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+122 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhnr1qXj0u3](../reels/Dhnr1qXj0u3/)** — Stop telling AI to make it premium: 5 tools that stop apps looking AI-made (comment PREMIUM) · @theaiautomationsociety · 2026-12-31
+  - 10-slide carousel demoing ThinkUI, Animatix, Taste, Impeccable and Emil Kowalski's skills — before/after UI, drop-in animations, taste generation, AI-slop checks and animation-feel demos, with pricing and a comment-PREMIUM DM gate for links and prompts.
+  - Tags: ai-design-tools, thinkui, animatix, taste, impeccable, emil-kowalski, anti-ai-look, before-after, drop-in-animation, design-checks, animation-feel, carousel, comment-gate, web-design, ui-design
 - **[Dhn0kfFBjBj](../reels/Dhn0kfFBjBj/)** — 10 Claude animations: Book City to Deep Dive (comment CLAUDE) · @edita.visuals · 2026-12-31
   - Fast-paced showcase of ten named AI animation concepts attributed to Claude Opus 5.6, closing thumbnail grid, full guide gated behind commenting CLAUDE and a paid community for prompts.
   - Tags: claude, ai-animation, motion-design, style-menu, specimen-grid, comment-gated, transformation-reveal

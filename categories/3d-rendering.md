@@ -2,8 +2,11 @@
 
 three.js/WebGL/Blender, shaders, lighting, materials, visual realism techniques.
 
-11 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+12 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[github-wet-pixels](../reels/github-wet-pixels/)** — Wet Pixels: pixel art with dynamic lighting, AI skill and Python toolkit · @DeadInternetStudios · Created 20
+  - GitHub repo: AI agent skill and Python toolkit for pixel art with real-time 3D lighting, weather and normal-mapped sprites in Godot or any engine.
+  - Tags: pixel-art, dynamic-lighting, normal-mapping, godot, agent-skill, python, github-repo
 - **[Dhc2RgeoZrY](../reels/Dhc2RgeoZrY/)** — Konark Sun Temple in Blender: six keywords from grey boxes to reconstruction · @suyash.tldr · 2026-12-27
   - Same Claude/Blender Konark Sun Temple twice: grey boxes vs six keywords (point cloud, meshing, stone wear, fracture, reverse physics, rigging) rebuilding the lost tower, file gated behind comment SUN.
   - Tags: blender, claude-code, point-cloud, meshing, stone-wear, fracture, reverse-physics, rigging, konark, heritage-reconstruction, comment-gate

@@ -1,6 +1,42 @@
 {
   "reels": [
     {
+      "reel_id": "github-wet-pixels",
+      "title": "Wet Pixels: pixel art with dynamic lighting, AI skill and Python toolkit",
+      "creator_username": "DeadInternetStudios",
+      "source_url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "platform": "github",
+      "engagement": {
+        "likes": 5665,
+        "views": null,
+        "comments": null
+      },
+      "published_at": "Created 2026-12-30, updated 2027-01-02 (GitHub search at extraction)",
+      "processed_at": "2027-01-02T09:22:43+00:00",
+      "category": "3d-rendering",
+      "subcategory": null,
+      "summary": "GitHub repo: AI agent skill and Python toolkit for pixel art with real-time 3D lighting, weather and normal-mapped sprites in Godot or any engine.",
+      "tags": [
+        "pixel-art",
+        "dynamic-lighting",
+        "normal-mapping",
+        "godot",
+        "agent-skill",
+        "python",
+        "github-repo"
+      ],
+      "status": "COMPLETED",
+      "path": "reels/github-wet-pixels/",
+      "files": [
+        "source.md",
+        "metadata.json",
+        "transcript.md",
+        "visual_analysis.md",
+        "analysis.md",
+        "timestamps.json"
+      ]
+    },
+    {
       "reel_id": "github-cli-kit",
       "title": "cli-kit: 300+ terminal UI assets, agent states, spinners and loaders",
       "creator_username": "AbhimanyuAryan",
@@ -7854,5 +7890,5 @@
     }
   ],
   "schema_version": 1,
-  "updated_at": "2027-01-02T09:20:22+00:00"
+  "updated_at": "2027-01-02T09:22:43+00:00"
 }

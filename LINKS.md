@@ -1,11 +1,12 @@
 # Reel Library — every original link
 
-210 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+211 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
-## 3D & Rendering (`3d-rendering`) (11)
+## 3D & Rendering (`3d-rendering`) (12)
 
+- [Wet Pixels: pixel art with dynamic lighting, AI skill and Python toolkit](https://github.com/DeadInternetStudios/wet-pixels) — @DeadInternetStudios · [Package](reels/github-wet-pixels/)
 - [Konark Sun Temple in Blender: six keywords from grey boxes to reconstruction](https://www.instagram.com/reel/Dhc2RgeoZrY/) — @suyash.tldr · [Package](reels/Dhc2RgeoZrY/)
 - [Six named prompts that make an AI game look real (horse in the rain)](https://www.instagram.com/reel/Dha7VQXqbCS/) — @mift.creativos · [Package](reels/Dha7VQXqbCS/)
 - [He Built This Playable 3D Game With AI in 24 Hours](https://www.youtube.com/watch?v=wJmfPQi9IwE) — @beinginvested · [Package](reels/wJmfPQi9IwE/)

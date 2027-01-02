@@ -1,5 +1,5 @@
 {
-  "count": 331,
+  "count": 333,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -6565,6 +6565,66 @@
       ],
       "technologies": [],
       "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "Dhk4AmBS48j",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "animation styles",
+        "style menu"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "style menu",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "A distance readout closes from 100 m to 1 cm across the ten beats, so the style menu doubles as a countdown.",
+          "technologies": []
+        },
+        {
+          "alias": "animation styles",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "One story — a snail slowly approaching a human, framed in the caption as Gavin Free's \"10 million dollar snail\" question — told in ten named animation styles: 3D Documentary, Whiteboard, Stat Cards, Cut-Open 3D, Math Animation, Flying Map, Purple Dusk, Ink Brush, Phone Suspense, ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "two independent alias hits"
+    },
+    {
+      "reel_id": "Dhk4AmBS48j",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__",
+        "commenting"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "commenting",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Grid recap close offers all 10 prompts by DM for commenting ANIMATION.",
+          "technologies": []
+        },
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "Grid recap close offers all 10 prompts by DM for commenting ANIMATION.",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
     },
     {
       "reel_id": "Dhk4JkkoACs",

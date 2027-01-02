@@ -4499,10 +4499,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/45 sources demonstrated, 1 mentioned-only; 32 source clusters (capped per source cluster); independence: 45 reels / 32 creators / 45 content families / 32 source clusters (capped per source cluster; states {'likely-related': 23, 'not-detected-as-related': 22})",
+      "confidence_reason": "best evidence demonstrated; 8/46 sources demonstrated, 1 mentioned-only; 32 source clusters (capped per source cluster); independence: 46 reels / 32 creators / 46 content families / 32 source clusters (capped per source cluster; states {'likely-related': 24, 'not-detected-as-related': 22})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 36,
+        "inferred": 37,
         "mentioned": 1,
         "unknown": 0
       },
@@ -4546,6 +4546,7 @@
         "Dhg-qB0MXNS",
         "DhhcQmERW7L",
         "Dhjsro9hlIa",
+        "Dhk4AmBS48j",
         "DhkBUknxsc1",
         "Dhm_UvsKgUm",
         "Dhn0kfFBjBj",
@@ -4554,22 +4555,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 45,
+        "unique_reels": 46,
         "unique_creators": 32,
         "unknown_creator_reels": 0,
-        "unique_content_families": 45,
+        "unique_content_families": 46,
         "source_clusters": 32,
         "confirmed_independent_reels": 0,
-        "repeated_content_share": 0.29,
-        "creator_concentration": 0.16,
+        "repeated_content_share": 0.3,
+        "creator_concentration": 0.15,
         "independence_states": {
-          "likely-related": 23,
+          "likely-related": 24,
           "not-detected-as-related": 22
         },
         "uncertainty_flags": [
-          "23 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "24 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 7 of 45 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 7 of 46 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -5482,6 +5483,33 @@
               "technologies": [
                 "claude"
               ]
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhk4AmBS48j",
+          "matched": [
+            "animation styles",
+            "style menu"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "style menu",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "A distance readout closes from 100 m to 1 cm across the ten beats, so the style menu doubles as a countdown.",
+              "technologies": []
+            },
+            {
+              "alias": "animation styles",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "One story — a snail slowly approaching a human, framed in the caption as Gavin Free's \"10 million dollar snail\" question — told in ten named animation styles: 3D Documentary, Whiteboard, Stat Cards, Cut-Open 3D, Math Animation, Flying Map, Purple Dusk, Ink Brush, Phone Suspense, ",
+              "technologies": []
             }
           ]
         },
@@ -6491,10 +6519,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/102 sources demonstrated, 37 mentioned-only; 78 source clusters (capped per source cluster); independence: 102 reels / 78 creators / 100 content families / 78 source clusters (capped per source cluster; states {'likely-related': 46, 'not-detected-as-related': 55, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/103 sources demonstrated, 37 mentioned-only; 78 source clusters (capped per source cluster); independence: 103 reels / 78 creators / 101 content families / 78 source clusters (capped per source cluster; states {'likely-related': 47, 'not-detected-as-related': 55, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
-        "inferred": 53,
+        "inferred": 54,
         "mentioned": 37,
         "unknown": 0
       },
@@ -6578,6 +6606,7 @@
         "Dhiad6IKG7b",
         "DhjIW3_olfu",
         "Dhjsro9hlIa",
+        "Dhk4AmBS48j",
         "Dhk4JkkoACs",
         "DhkBUknxsc1",
         "DhkGh0yP6PF",
@@ -6603,24 +6632,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 102,
+        "unique_reels": 103,
         "unique_creators": 78,
         "unknown_creator_reels": 1,
-        "unique_content_families": 100,
+        "unique_content_families": 101,
         "source_clusters": 78,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.24,
         "creator_concentration": 0.05,
         "independence_states": {
-          "likely-related": 46,
+          "likely-related": 47,
           "not-detected-as-related": 55,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
-          "46 reel(s) likely-related: capped to content-family/source-cluster contribution",
+          "47 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 5 of 102 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 5 of 103 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -8624,6 +8653,33 @@
               "section": "A",
               "evidence_type": "mentioned",
               "context": "Caption and close offer the full styles/prompts for commenting MAKEOVER.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "Dhk4AmBS48j",
+          "matched": [
+            "__comment_gate__",
+            "commenting"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "commenting",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Grid recap close offers all 10 prompts by DM for commenting ANIMATION.",
+              "technologies": []
+            },
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "Grid recap close offers all 10 prompts by DM for commenting ANIMATION.",
               "technologies": []
             }
           ]

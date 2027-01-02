@@ -1,5 +1,5 @@
 {
-  "count": 119,
+  "count": 120,
   "pending_review_extractions": [
     {
       "reel_id": "1x38WvVdvO8",
@@ -1650,6 +1650,28 @@
           "section": "metadata",
           "evidence_type": "inferred",
           "context": "ui-design visual-hierarchy spacing-grid type-scale glassmorphism ambient-light vibe-coding prompting app-design before-after",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "below alias confidence floor: single generic/mentioned-only alias hit; demoted to pending-review",
+      "status": "pending-review"
+    },
+    {
+      "reel_id": "Dhk4AmBS48j",
+      "technique_id": "TECH-MK-006",
+      "technique_name": "Faceless Documentary/Explainer Pipelines",
+      "matched_aliases": [
+        "documentary"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "documentary",
+          "source_file": "analysis.md",
+          "section": "B-takeaways",
+          "evidence_type": "inferred",
+          "context": "- Styles span explainer formats (whiteboard, stat cards, cut-open 3D, math animation, flying map) and mood formats (purple dusk, ink brush, phone suspense, cozy painting) — same content, documentary-to-horror range.",
           "technologies": []
         }
       ],

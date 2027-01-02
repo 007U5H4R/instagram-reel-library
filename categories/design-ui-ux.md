@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-127 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+128 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DejhBrohaKD](../reels/DejhBrohaKD/)** — 19 graphic design styles with examples, titled 15: retro to Memphis (comment STYLES) · @ig.aryaman · 2026-10-16
+  - Numbered slideshow of graphic design styles with example posters — retro, minimalism, experimental typography, collage, typography-focused, doodle, duotone, risograph, Y2K, grunge, 3D inflated, vaporwave, bauhaus, art nouveau, brutalism, deconstructivism, Frutiger Aero, liquid chrome, Memphis — titled 15 but listing 19, complete style guide offered for commenting STYLES.
+  - Tags: graphic-design-styles, style-menu, retro, minimalism, risograph, y2k, vaporwave, bauhaus, memphis, frutiger-aero, comment-gate
 - **[DhnI-qdurd1](../reels/DhnI-qdurd1/)** — 12 AI camera moves on one retro cel Tokyo scene: rack focus to bird's eye (comment MOVE) · @ahmadiesamir · 2026-12-31
   - Static grid of twelve named virtual camera moves — rack focus, foreground reveal, snap zoom, dolly in, forward tracking, dolly out, 180 orbit, spiral in, helix orbit, top down, FPV, bird's eye — applied to one 1980s Japanese cel-animation Tokyo street scene, character and location reference sheets below, tutorial and 20 camera prompts offered for commenting MOVE.
   - Tags: camera-moves, ai-video, retro-anime, cel-animation, character-sheet, location-sheet, openart, cinematography, comment-gate

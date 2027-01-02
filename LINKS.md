@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-199 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+200 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -71,8 +71,9 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (127)
+## Design, UI & UX (`design-ui-ux`) (128)
 
+- [19 graphic design styles with examples, titled 15: retro to Memphis (comment STYLES)](https://www.instagram.com/reel/DejhBrohaKD/) — @ig.aryaman · [Package](reels/DejhBrohaKD/)
 - [12 AI camera moves on one retro cel Tokyo scene: rack focus to bird's eye (comment MOVE)](https://www.instagram.com/reel/DhnI-qdurd1/) — @ahmadiesamir · [Package](reels/DhnI-qdurd1/)
 - [10 Claude animation styles: snail story, 3D documentary to cozy painting (comment ANIMATION)](https://www.instagram.com/reel/Dhk4AmBS48j/) — @aisenseii · [Package](reels/Dhk4AmBS48j/)
 - [20 graphic design styles: neon punk to low-poly 3D, risograph listed twice (comment STYLE)](https://www.instagram.com/reel/DfMyJH7CIpx/) — @ericdoestech · [Package](reels/DfMyJH7CIpx/)

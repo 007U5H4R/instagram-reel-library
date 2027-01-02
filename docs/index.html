@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel Library Dashboard</title>
+<meta name="description" content="Live dashboard for the Reel Library: 200+ extracted Reels and Shorts, techniques, patterns and Jev categorisation.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231b1040'/><text y='72' x='18' font-size='64'>🎬</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
+<main class="wrap">
+  <header class="hero panel">
+    <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="mountains"></div><div class="hero-cat">🐱</div></div>
+    <div class="hero-copy">
+      <p class="eyebrow">007U5H4R / instagram-reel-library</p>
+      <h1>REEL LIBRARY</h1>
+      <p class="sub">Every Reel worth remembering — extracted, structured, queryable. Live from the repo.</p>
+      <div class="hud" id="hud" aria-live="polite"></div>
+    </div>
+    <a class="plaque" href="https://github.com/007U5H4R/instagram-reel-library" target="_blank" rel="noopener"><span id="plaque-count">…</span><small>ENTRIES CATALOGUED</small></a>
+  </header>
+
+  <nav class="tabs panel" aria-label="Sections">
+    <a href="#overview">🏠<span>Overview</span></a>
+    <a href="#recent">🕐<span>Recent</span></a>
+    <a href="#entries">🗂️<span>Entries</span></a>
+    <a href="#intelligence">🧠<span>Intelligence</span></a>
+    <a href="#jev">🤖<span>Jev</span></a>
+  </nav>
+
+  <p id="status" class="status" role="status">Loading live data from GitHub…</p>
+  <div id="error" class="error" role="alert" hidden></div>
+
+  <section id="overview" class="panel snapshot">
+    <div class="banner"><span>📚</span><h2>LIBRARY SNAPSHOT</h2><span class="share-plaque" id="design-share">…</span></div>
+    <p class="meta" id="snapshot-meta"></p>
+    <h3 class="label">INGESTION ACTIVITY <span class="pill" id="heatmap-pill"></span></h3>
+    <div class="heatmap" id="heatmap" aria-label="Entries ingested per day, last 12 weeks"></div>
+    <p class="legend">Entries per day: <i class="t0"></i>0 <i class="t1"></i>1–4 <i class="t2"></i>5–9 <i class="t3"></i>10–19 <i class="t4"></i>20–49 <i class="t5"></i>50+</p>
+  </section>
+
+  <section class="kpis" id="kpis" aria-label="Key numbers"></section>
+
+  <section class="panel chart">
+    <div class="banner"><span>🔭</span><h2>WHERE THE LIBRARY LEANS</h2></div>
+    <div id="category-chart"></div>
+  </section>
+
+  <section class="panel chart">
+    <div class="banner"><span>🖥️</span><h2>INSIDE DESIGN-UI-UX</h2></div>
+    <div id="subcategory-chart"></div>
+  </section>
+
+  <section id="recent" class="panel">
+    <div class="banner"><span>🎬</span><h2>RECENTLY INGESTED</h2><a class="view-all" href="#entries">View all →</a></div>
+    <div id="recent-list" class="cards"></div>
+  </section>
+
+  <section class="panel">
+    <div class="banner"><span>💗</span><h2>MOST LOVED</h2><span aria-hidden="true">🏆</span></div>
+    <p class="meta" id="loved-meta"></p>
+    <div id="loved-list" class="cards"></div>
+  </section>
+
+  <section class="panel">
+    <div class="banner"><span>🏆</span><h2>CREATOR LEADERBOARD</h2></div>
+    <p class="meta" id="creator-meta"></p>
+    <div class="mini-stats" id="creator-stats"></div>
+    <div id="leaderboard"></div>
+  </section>
+
+  <section id="entries" class="panel">
+    <div class="banner"><span>📚</span><h2>BROWSE THE ENTRIES</h2><span class="pill" id="browse-count"></span></div>
+    <div class="controls">
+      <label>Sort <select id="sort"><option value="recent">Recent</option><option value="likes">Most liked</option><option value="views">Most viewed</option></select></label>
+      <div class="platform-pills" id="platform-pills" role="group" aria-label="Platform"></div>
+      <label class="grow">Search <input id="search" type="search" placeholder="Search title, summary, tag…"></label>
+      <label>Creator <select id="creator-filter"><option value="">@username</option></select></label>
+      <label>Tag <select id="tag-filter"><option value="">e.g. claude</option></select></label>
+      <label>Subcategory <select id="subcategory-filter"><option value="">All subcategories</option></select></label>
+    </div>
+    <div class="category-pills" id="category-pills"></div>
+    <div id="browse-list" class="cards"></div>
+    <div id="browse-empty" class="empty" hidden><p>No entries match those filters.</p><button id="clear-filters" type="button">Clear filters</button></div>
+    <button id="show-more" type="button" class="show-more" hidden>Show more</button>
+  </section>
+
+  <section id="intelligence" class="panel">
+    <div class="banner"><span>🧠</span><h2>INTELLIGENCE</h2><span aria-hidden="true">💡</span></div>
+    <p class="meta" id="intel-meta"></p>
+    <div class="toggle" role="group" aria-label="Intelligence view">
+      <button id="tab-patterns" type="button" aria-pressed="true">Patterns</button>
+      <button id="tab-techniques" type="button" aria-pressed="false">Techniques</button>
+    </div>
+    <div id="pattern-list" class="cards"></div>
+    <div id="technique-list" class="cards" hidden></div>
+    <div id="drilldown" hidden></div>
+  </section>
+
+  <section class="panel">
+    <div class="banner"><span>🧾</span><h2>QUALITY QUEUE</h2></div>
+    <div id="quality-list" class="cards"></div>
+    <div id="quality-detail" hidden></div>
+  </section>
+
+  <section id="jev" class="panel">
+    <div class="banner"><span>🤖</span><h2>JEV CATEGORISATION</h2></div>
+    <p class="meta" id="jev-meta"></p>
+    <div class="jev-grid" id="jev-grid"></div>
+    <div class="audit" id="jev-audit"></div>
+  </section>
+
+  <footer>
+    <div class="grass" aria-hidden="true"></div>
+    <p>Live data from <a href="https://github.com/007U5H4R/instagram-reel-library">007U5H4R/instagram-reel-library</a> · thumbnails are labelled pixel placeholders, not entry thumbnails · engagement captured at extraction time.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

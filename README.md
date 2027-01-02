@@ -4,22 +4,24 @@
 
 ### Every Reel worth remembering — extracted, structured, and queryable.
 
-**144 Instagram Reels, posts & YouTube Shorts** turned into a searchable
+**200 Instagram Reels, posts & YouTube Shorts** turned into a searchable
 knowledge base: what was **said**, what was **shown**, and what it **means** —
 retrievable by humans and AI assistants alike, without relying on the
 original URL.
 
 <br>
 
-[![Entries](https://img.shields.io/badge/entries-144-C9A227?style=for-the-badge&labelColor=1B2A4A)](index.json)
-[![Instagram](https://img.shields.io/badge/instagram-88-C9A227?style=for-the-badge&labelColor=1B2A4A)](LINKS.md)
+[![Entries](https://img.shields.io/badge/entries-200-C9A227?style=for-the-badge&labelColor=1B2A4A)](index.json)
+[![Instagram](https://img.shields.io/badge/instagram-144-C9A227?style=for-the-badge&labelColor=1B2A4A)](LINKS.md)
 [![YouTube](https://img.shields.io/badge/youtube-56-C9A227?style=for-the-badge&labelColor=1B2A4A)](LINKS.md)
 [![Techniques](https://img.shields.io/badge/techniques-70-C9A227?style=for-the-badge&labelColor=1B2A4A)](INTELLIGENCE_README.md)
 [![Patterns](https://img.shields.io/badge/patterns-12-C9A227?style=for-the-badge&labelColor=1B2A4A)](INTELLIGENCE_README.md)
 [![Validation](https://img.shields.io/badge/validation-hard%3D0-C9A227?style=for-the-badge&labelColor=1B2A4A)](intelligence/reports/validation/validation-report.md)
+[![Live Dashboard](https://img.shields.io/badge/live-dashboard-FF5DA2?style=for-the-badge&labelColor=1B2A4A)](https://007u5h4r.github.io/instagram-reel-library/)
 
 <br>
 
+[🎮 Live Dashboard](https://007u5h4r.github.io/instagram-reel-library/) ·
 [📊 At a Glance](#-library-at-a-glance) ·
 [🗂️ Categories](#️-explore-by-category) ·
 [🤖 Ask an AI](#-ask-an-ai-about-this-library) ·
@@ -49,18 +51,18 @@ categorised, cross-linked, and mined for reusable techniques and patterns.
 
 | 📥 Entries | 📸 Instagram | ▶️ YouTube | 🧩 Techniques | 🔁 Patterns | ✅ Validation |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| **144** | **88** | **56** | **70** | **12** published | **hard = 0** |
+| **200** | **144** | **56** | **70** | **12** published | **hard = 0** |
 
 </div>
 
 | Layer | What it holds | Count |
 |---|---|---:|
-| 📦 **Packages** | One structured folder per Reel / post / Short | 144 |
-| 🔎 **Raw extractions** | Evidence-graded technique mentions that passed the confidence floor | 266 |
-| 🕰️ **Pending review** | Below-floor alias hits — preserved, flagged, never counted | 96 |
+| 📦 **Packages** | One structured folder per Reel / post / Short | 200 |
+| 🔎 **Raw extractions** | Evidence-graded technique mentions that passed the confidence floor | 335 |
+| 🕰️ **Pending review** | Below-floor alias hits — preserved, flagged, never counted | 121 |
 | 🧩 **Techniques** | Consolidated, deduplicated, stable IDs | 70 |
-| 🔁 **Published patterns** | Cross-Reel patterns with core-Reel evidence (7 recurring · 5 emerging) | 12 |
-| 🏷️ **Saturated formula** | Style-menu + comment-gate items, flagged at ingest | 20 |
+| 🔁 **Published patterns** | Cross-Reel patterns with core-Reel evidence (9 recurring · 3 emerging) | 12 |
+| 🏷️ **Saturated formula** | Style-menu + comment-gate items, flagged at ingest | 28 |
 
 <sub>Snapshot of the library as of the latest ingest. Counts grow with every
 new entry; `index.json` and the
@@ -201,7 +203,7 @@ Above the packages sits a derived, regenerable knowledge layer in
 
 ## 🔗 Every Original Link
 
-[`LINKS.md`](LINKS.md) is the clickable catalogue: all 144 original
+[`LINKS.md`](LINKS.md) is the clickable catalogue: all 200 original
 Reel/Short/post URLs grouped by category, each linking back to its package
 here. It regenerates automatically on every ingest
 (`python -m pipeline.cli links --root .` to regenerate alone).

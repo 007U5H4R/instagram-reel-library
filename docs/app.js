@@ -1,0 +1,289 @@
+"use strict";
+const RAW="https://raw.githubusercontent.com/007U5H4R/instagram-reel-library/main/";
+const bust="?v="+new Date().toISOString().slice(0,13).replace(/[-T]/g,""); // hourly cache-bust
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n==null?"—":Number(n).toLocaleString("en-IN");
+const compact=n=>n==null?"—":Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1}).format(n);
+const JEV_FALLBACK={auto_categorised:20,fallback_to_claude:2,audit_progress:20,audit_target:25,confidence_threshold:0.85,criteria_version:"v2.1",as_of:"2027-01-02"};
+const CAT_ICON={"design-ui-ux":"🎨","ai-coding":"💻","marketing-content":"📣","ai-agents":"🤖","3d-rendering":"🧊","ai-models-tools":"🧪","product-management":"🧭","business-startups":"🚀","parenting-childcare":"👶",other:"📦"};
+const CAT_COLOR={"design-ui-ux":"#ff5da2","ai-coding":"#38bdf8","marketing-content":"#fbbf24","ai-agents":"#a78bfa","3d-rendering":"#22d3ee","ai-models-tools":"#4ade80",other:"#94a3b8"};
+const SUB_ICON={"ui-motion":"✨","animation-style-menus":"🎞️","ui-ux-patterns":"🧩","poster-graphic":"🖼️","video-editing":"✂️","web-design":"🌐","dashboard-dataviz":"📊","other-design":"🎭"};
+const THUMB=[["🌅","linear-gradient(180deg,#7c3aed,#ff9a3d)"],["🏙️","linear-gradient(180deg,#1e1b4b,#db2777)"],["🌳","linear-gradient(180deg,#38bdf8,#4ade80)"],["🏔️","linear-gradient(180deg,#bae6fd,#7c3aed)"],["💻","linear-gradient(180deg,#312e81,#0891b2)"],["📚","linear-gradient(180deg,#581c87,#b45309)"]];
+const AV_COLORS=["#fbcfe8","#bae6fd","#bbf7d0","#fde68a","#ddd6fe","#fecaca","#a5f3fc","#fed7aa"];
+let entries=[],techniques=[],patterns=[],validation={},pending=[],jev=JEV_FALLBACK;
+let filters={q:"",platform:"",category:"",subcategory:"",creator:"",tag:"",sort:"recent"},shown=30;
+
+async function getJSON(path,fallback){
+  try{const r=await fetch(RAW+path+bust);if(!r.ok)throw new Error(r.status);return await r.json();}
+  catch(e){if(fallback!==undefined)return fallback;throw new Error(path+": "+e.message);}
+}
+const byId=id=>entries.find(e=>e.reel_id===id);
+const dateOf=e=>{const d=new Date(e.processed_at||e.published_at);return isNaN(d)?null:d;};
+const dateStr=e=>{const d=dateOf(e);return d?d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"";};
+function hash(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))>>>0;return h;}
+function avatar(name){const n=(name||"?").replace(/^@/,"");const ini=n.split(/[._-]/).filter(Boolean).slice(0,2).map(x=>x[0].toUpperCase()).join("")||"?";
+ return `<span class="avatar" style="background:${AV_COLORS[hash(n)%8]}" aria-hidden="true">${esc(ini)}</span>`;}
+function thumb(e){const[icon,bg]=THUMB[hash(e.reel_id)%THUMB.length];
+ return `<div class="thumb" style="background:${bg}" role="img" aria-label="Pixel placeholder thumbnail"><span aria-hidden="true">${icon}</span><span class="play" aria-hidden="true">▶</span><small>placeholder</small></div>`;}
+function engage(e){const g=e.engagement||{};if(g.likes==null&&g.views==null)return"";
+ return `<span class="chip engage">💗 ${compact(g.likes)}${g.views!=null?" · 👁 "+compact(g.views):""}</span>`;}
+function entryCard(e,rank){
+ const rankHtml=rank?`<div class="rank ${rank===2?"silver":rank===3?"bronze":""}">${rank===1?'<span class="crown">👑</span>':""}${rank}</div>`:"";
+ return `<article class="card">${rankHtml}${thumb(e)}<div class="card-body">
+  <h3><a href="${esc(e.source_url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h3>
+  <div class="row">${avatar(e.creator_username)}<span>${e.creator_username?"@"+esc(e.creator_username):"creator unknown"} · ${esc(dateStr(e))} · ${esc(e.platform||"")}</span></div>
+  <div class="row">${engage(e)}<span class="chip">${esc(e.category)}</span>${e.subcategory?`<span class="chip gold">${esc(e.subcategory)}</span>`:""}</div>
+ </div></article>`;}
+
+function renderHero(){
+ const n=entries.length,level=Math.max(1,Math.floor(n/50)),xp=n%50;
+ const hard=(validation.hard_failures||[]).length;
+ $("hud").innerHTML=`<span>⭐ Lv.${String(level).padStart(2,"0")}</span><span>XP ${xp}/50</span><span>${hard===0?"❤️❤️❤️":"💔"} ${hard} hard failures</span>`;
+ $("plaque-count").textContent=fmt(n);
+}
+function renderSnapshot(){
+ const design=entries.filter(e=>e.category==="design-ui-ux").length;
+ $("design-share").textContent=entries.length?Math.round(design/entries.length*100)+"% design":"";
+ const ig=entries.filter(e=>e.platform==="instagram").length,yt=entries.filter(e=>e.platform==="youtube").length;
+ $("snapshot-meta").textContent=`${fmt(entries.length)} entries · 📸 Instagram ${fmt(ig)} · ▶️ YouTube ${fmt(yt)} · live from index.json`;
+ // heatmap last 12 weeks Sun-Sat columns
+ const counts={};entries.forEach(e=>{const d=dateOf(e);if(d){const k=d.toISOString().slice(0,10);counts[k]=(counts[k]||0)+1;}});
+ const today=new Date();today.setHours(0,0,0,0);
+ const end=new Date(today);end.setDate(end.getDate()+(6-end.getDay()));
+ const start=new Date(end);start.setDate(start.getDate()-83);
+ let html="",sum=0;
+ for(let d=new Date(start);d<=end;d.setDate(d.getDate()+1)){
+   const k=d.toISOString().slice(0,10),c=d>today?0:(counts[k]||0);sum+=c;
+   const t=c===0?0:c<=4?1:c<=9?2:c<=19?3:c<=49?4:5;
+   html+=`<span class="tile t${t}" title="${k}: ${c} entries"></span>`;
+ }
+ $("heatmap").innerHTML=html;
+ $("heatmap-pill").textContent=`Last 12 weeks · ${fmt(sum)} entries`;
+}
+function renderKpis(){
+ const creators=new Set(entries.map(e=>e.creator_username).filter(Boolean)).size;
+ const hard=(validation.hard_failures||[]).length;
+ const kpis=[
+  ["👥",creators,"Creators","purple",""], ["🧩",techniques.length,"Techniques","blue","intelligence"],
+  ["🔁",patterns.length,"Published patterns","teal","intelligence"],
+  ["🗄️",validation.raw_extractions??"—","Raw extractions","sand",""],
+  ["📋",validation.pending_review_extractions??pending.length,"Pending review","pink","quality-pending"],
+  ["⚠️",(validation.needs_review_reels||[]).length,"Needs review","amber","quality-needs"],
+  ["✅",(validation.saturated_formula_reels||[]).length,"Saturated formula","mint","quality-saturated"],
+  ["🛡️",hard,"Hard failures",hard?"hard-bad":"lilac",""]];
+ $("kpis").innerHTML=kpis.map(([icon,num,lab,cls,act])=>
+  `<button type="button" class="kpi ${cls}" data-act="${act}"><span class="icon" aria-hidden="true">${icon}</span>
+   <span><span class="num">${fmt(num)}</span><br><span class="lab">${lab}</span></span>${act?'<span class="chev" aria-hidden="true">›</span>':""}</button>`).join("");
+ $("kpis").querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>{
+   const a=b.dataset.act;if(!a)return;
+   if(a==="intelligence")document.querySelector("#intelligence").scrollIntoView();
+   else showQuality(a.replace("quality-",""));});
+}
+function barRows(el,rows,onPick){
+ const max=Math.max(1,...rows.map(r=>r.count));
+ el.innerHTML=rows.map(r=>`<button type="button" class="bar-row" data-v="${esc(r.value)}">
+  <span class="bar-lab">${r.icon||""} ${esc(r.label)}</span>
+  <span class="bar-track"><span class="bar-fill" style="display:block;width:${Math.max(2,r.count/max*100)}%;background:${r.color}"></span></span>
+  <span class="bar-val">${fmt(r.count)} · ${r.share}%</span></button>`).join("");
+ el.querySelectorAll(".bar-row").forEach(b=>b.onclick=()=>onPick(b.dataset.v));
+}
+function renderCharts(){
+ const cats={};entries.forEach(e=>cats[e.category]=(cats[e.category]||0)+1);
+ barRows($("category-chart"),Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([c,n])=>(
+  {value:c,label:c,icon:CAT_ICON[c]||"📦",count:n,share:Math.round(n/entries.length*100),color:CAT_COLOR[c]||"#a78bfa"})),
+  v=>{filters.category=v;syncControls();renderBrowse();$("entries").scrollIntoView();});
+ const design=entries.filter(e=>e.category==="design-ui-ux");
+ const subs={};design.forEach(e=>{if(e.subcategory)subs[e.subcategory]=(subs[e.subcategory]||0)+1;});
+ barRows($("subcategory-chart"),Object.entries(subs).sort((a,b)=>b[1]-a[1]).map(([c,n])=>(
+  {value:c,label:c,icon:SUB_ICON[c]||"🎨",count:n,share:design.length?Math.round(n/design.length*100):0,color:"#ff5da2"})),
+  v=>{filters.category="design-ui-ux";filters.subcategory=v;syncControls();renderBrowse();$("entries").scrollIntoView();});
+}
+function renderRecent(){
+ $("recent-list").innerHTML=[...entries].sort((a,b)=>dateOf(b)-dateOf(a)).slice(0,6).map(e=>entryCard(e)).join("");
+}
+function renderLoved(){
+ const liked=entries.filter(e=>e.engagement&&e.engagement.likes!=null);
+ const viewed=entries.filter(e=>e.engagement&&e.engagement.views!=null);
+ $("loved-meta").textContent=`Likes known for ${fmt(liked.length)} of ${fmt(entries.length)} entries · views for ${fmt(viewed.length)} of ${fmt(entries.length)} · metrics captured at extraction time.`;
+ $("loved-list").innerHTML=[...liked].sort((a,b)=>b.engagement.likes-a.engagement.likes).slice(0,6)
+   .map((e,i)=>entryCard(e,i+1)).join("");
+}
+function creatorStats(){
+ const map={};entries.forEach(e=>{if(e.creator_username)(map[e.creator_username]=map[e.creator_username]||[]).push(e);});
+ return Object.entries(map).map(([name,list])=>{
+   const focus={};list.forEach(e=>{const k=e.subcategory||e.category;focus[k]=(focus[k]||0)+1;});
+   const top=Object.entries(focus).sort((a,b)=>b[1]-a[1])[0];
+   return{name,list,count:list.length,focus:top?top[0]:"mixed",all:top&&top[1]===list.length};})
+  .sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name));
+}
+function renderLeaderboard(){
+ const cs=creatorStats(),repeat=cs.filter(c=>c.count>1),one=cs.filter(c=>c.count===1);
+ const repeatEntries=repeat.reduce((s,c)=>s+c.count,0),unknown=entries.filter(e=>!e.creator_username).length;
+ $("creator-meta").textContent=`${fmt(cs.length)} creators · ${fmt(repeat.length)} repeat creators hold ${fmt(repeatEntries)} of ${fmt(entries.length)} entries (${entries.length?Math.round(repeatEntries/entries.length*100):0}%) · ${fmt(one.length)} one-hit creators · ${fmt(unknown)} entr${unknown===1?"y has":"ies have"} no creator recorded.`;
+ $("creator-stats").innerHTML=[[cs.length,"Creators"],[repeat.length,"Repeat creators"],[one.length,"One-hit creators"],[unknown,"No creator recorded"]]
+   .map(([n,l])=>`<div class="mini"><b>${fmt(n)}</b>${l}</div>`).join("");
+ $("leaderboard").innerHTML=cs.slice(0,10).map((c,i)=>`<button type="button" class="lb-row" data-creator="${esc(c.name)}">
+   <span class="rank ${i===1?"silver":i===2?"bronze":""}">${i===0?'<span class="crown">👑</span>':""}${i+1}</span>${avatar(c.name)}
+   <span><span class="lb-name">@${esc(c.name)}</span><br><span class="lb-focus">${c.all?"all":"mostly"} ${esc(c.focus)}</span></span>
+   <span class="chip lb-chip">${esc(c.focus)}</span><span class="count">${c.count}</span><span aria-hidden="true">›</span></button>`).join("");
+ $("leaderboard").querySelectorAll("[data-creator]").forEach(b=>b.onclick=()=>{
+   filters.creator=b.dataset.creator;syncControls();renderBrowse();$("entries").scrollIntoView();});
+}
+function filtered(){
+ let list=entries.filter(e=>{
+  if(filters.platform&&e.platform!==filters.platform)return false;
+  if(filters.category&&e.category!==filters.category)return false;
+  if(filters.subcategory&&e.subcategory!==filters.subcategory)return false;
+  if(filters.creator&&e.creator_username!==filters.creator)return false;
+  if(filters.tag&&!(e.tags||[]).includes(filters.tag))return false;
+  if(filters.q){const hay=(e.title+" "+(e.summary||"")+" "+(e.tags||[]).join(" ")+" "+(e.creator_username||"")).toLowerCase();
+    if(!hay.includes(filters.q.toLowerCase()))return false;}
+  return true;});
+ if(filters.sort==="likes")list.sort((a,b)=>(b.engagement?.likes??-1)-(a.engagement?.likes??-1));
+ else if(filters.sort==="views")list.sort((a,b)=>(b.engagement?.views??-1)-(a.engagement?.views??-1));
+ else list.sort((a,b)=>dateOf(b)-dateOf(a));
+ return list;
+}
+function renderBrowse(){
+ const list=filtered();
+ $("browse-count").textContent=`${fmt(list.length)} of ${fmt(entries.length)} entries`;
+ $("browse-list").innerHTML=list.slice(0,shown).map(e=>entryCard(e)).join("");
+ $("browse-empty").hidden=list.length>0;
+ $("show-more").hidden=list.length<=shown;
+ $("show-more").textContent=`Show more (${fmt(list.length-shown)} remaining)`;
+}
+function syncControls(){
+ $("search").value=filters.q;$("sort").value=filters.sort;
+ $("creator-filter").value=filters.creator;$("tag-filter").value=filters.tag;$("subcategory-filter").value=filters.subcategory;
+ document.querySelectorAll("#platform-pills .pill-btn").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===filters.platform));
+ document.querySelectorAll("#category-pills .pill-btn").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===filters.category));
+}
+function buildControls(){
+ const ig=entries.filter(e=>e.platform==="instagram").length,yt=entries.filter(e=>e.platform==="youtube").length;
+ $("platform-pills").innerHTML=[["",`All Platforms · ${entries.length}`],["instagram",`📸 Instagram · ${ig}`],["youtube",`▶️ YouTube · ${yt}`]]
+  .map(([v,l])=>`<button type="button" class="pill-btn" data-v="${v}" aria-pressed="${v===""}">${l}</button>`).join("");
+ const cats=[...new Set(entries.map(e=>e.category))].sort();
+ $("category-pills").innerHTML=[["","All categories"],...cats.map(c=>[c,c])]
+  .map(([v,l])=>`<button type="button" class="pill-btn" data-v="${esc(v)}" aria-pressed="${v===""}">${esc(l)}</button>`).join("");
+ const creators=[...new Set(entries.map(e=>e.creator_username).filter(Boolean))].sort();
+ $("creator-filter").innerHTML='<option value="">@username</option>'+creators.map(c=>`<option>@${esc(c)}</option>`).join("");
+ // creator option values need bare names
+ [...$("creator-filter").options].forEach(o=>{if(o.text.startsWith("@")&&o.text!=="@username")o.value=o.text.slice(1);});
+ const tagCount={};entries.forEach(e=>(e.tags||[]).forEach(t=>tagCount[t]=(tagCount[t]||0)+1));
+ const tags=Object.entries(tagCount).sort((a,b)=>b[1]-a[1]).slice(0,80).map(x=>x[0]);
+ $("tag-filter").innerHTML='<option value="">e.g. claude</option>'+tags.map(t=>`<option>${esc(t)}</option>`).join("");
+ const subs=[...new Set(entries.map(e=>e.subcategory).filter(Boolean))].sort();
+ $("subcategory-filter").innerHTML='<option value="">All subcategories</option>'+subs.map(s=>`<option>${esc(s)}</option>`).join("");
+ document.querySelectorAll("#platform-pills .pill-btn").forEach(b=>b.onclick=()=>{filters.platform=b.dataset.v;shown=30;syncControls();renderBrowse();});
+ document.querySelectorAll("#category-pills .pill-btn").forEach(b=>b.onclick=()=>{filters.category=b.dataset.v;shown=30;syncControls();renderBrowse();});
+ $("search").oninput=e=>{filters.q=e.target.value;shown=30;renderBrowse();};
+ $("sort").onchange=e=>{filters.sort=e.target.value;renderBrowse();};
+ $("creator-filter").onchange=e=>{filters.creator=e.target.value;shown=30;renderBrowse();};
+ $("tag-filter").onchange=e=>{filters.tag=e.target.value;shown=30;renderBrowse();};
+ $("subcategory-filter").onchange=e=>{filters.subcategory=e.target.value;shown=30;renderBrowse();};
+ $("clear-filters").onclick=()=>{filters={q:"",platform:"",category:"",subcategory:"",creator:"",tag:"",sort:"recent"};shown=30;syncControls();renderBrowse();};
+ $("show-more").onclick=()=>{shown+=30;renderBrowse();};
+}
+function renderIntelligence(){
+ $("intel-meta").textContent=`${fmt(techniques.length)} consolidated techniques and ${fmt(patterns.length)} published patterns distilled from the entries.`;
+ $("tab-patterns").textContent=`🧩 ${patterns.length} Published Patterns`;
+ $("tab-techniques").textContent=`🧱 ${techniques.length} Techniques`;
+ const sorted=[...patterns].sort((a,b)=>(b.source_reels||[]).length-(a.source_reels||[]).length);
+ $("pattern-list").innerHTML=sorted.map(p=>`<article class="card">
+   <div class="thumb" style="background:linear-gradient(180deg,#581c87,#db2777)" role="img" aria-label="Pixel placeholder"><span aria-hidden="true">🔁</span><small>placeholder</small></div>
+   <div class="card-body"><div class="row"><span class="chip gold">${esc((p.status||"recurring").toUpperCase())}</span><span class="chip">${esc(p.domain)}</span></div>
+   <h3 class="pattern-title">${esc(p.name)}</h3><p>${esc(p.description)}</p>
+   <div class="row"><span class="chip pink">🧱 ${fmt((p.source_reels||[]).length)} sources</span></div></div></article>`).join("");
+ const ts=[...techniques].sort((a,b)=>(b.source_reels||[]).length-(a.source_reels||[]).length);
+ $("technique-list").innerHTML=ts.map(t=>`<article class="card">
+   <div class="thumb" style="background:linear-gradient(180deg,#1e3a8a,#0891b2)" role="img" aria-label="Pixel placeholder"><span aria-hidden="true">🧩</span><small>placeholder</small></div>
+   <div class="card-body"><div class="row"><span class="chip">${esc(t.domain)}</span>${(t.source_reels||[]).length<=2?'<span class="chip gold">thin evidence</span>':""}</div>
+   <h3>${esc(t.name)}</h3><p>${esc(t.description)}</p>
+   <div class="row"><button type="button" data-tech="${esc(t.id)}">🧱 ${fmt((t.source_reels||[]).length)} evidence entries ›</button>
+   <span class="chip">confidence ${esc(t.confidence)}</span><span class="chip">${esc(t.complexity||"")}</span></div></div></article>`).join("");
+ $("technique-list").querySelectorAll("[data-tech]").forEach(b=>b.onclick=()=>drillTechnique(b.dataset.tech));
+ $("tab-patterns").onclick=()=>setIntelTab(true);
+ $("tab-techniques").onclick=()=>setIntelTab(false);
+}
+function setIntelTab(patternsOn){
+ $("tab-patterns").setAttribute("aria-pressed",patternsOn);
+ $("tab-techniques").setAttribute("aria-pressed",!patternsOn);
+ $("pattern-list").hidden=!patternsOn;$("technique-list").hidden=patternsOn;$("drilldown").hidden=true;
+}
+function drillTechnique(id){
+ const t=techniques.find(x=>x.id===id);if(!t)return;
+ const list=(t.source_reels||[]).map(byId).filter(Boolean);
+ $("drilldown").hidden=false;
+ $("drilldown").innerHTML=`<h3>${esc(t.name)} — ${fmt(list.length)} evidence entries</h3><div class="cards">${list.map(e=>entryCard(e)).join("")||"<p>No evidence entries yet.</p>"}</div>`;
+ $("drilldown").scrollIntoView({behavior:"smooth"});
+}
+function qualitySets(){
+ return{needs:validation.needs_review_reels||[],zero:validation.zero_technique_reels||[],
+        saturated:validation.saturated_formula_reels||[]};
+}
+function renderQuality(){
+ const q=qualitySets();
+ const byTech={};pending.forEach(p=>byTech[p.technique_name]=(byTech[p.technique_name]||0)+1);
+ const topPending=Object.entries(byTech).sort((a,b)=>b[1]-a[1]).slice(0,5);
+ const cards=[["needs","⚠️","Needs review",q.needs.length,"Incomplete or limited-extraction sources."],
+  ["zero","🧩","No technique yet",q.zero.length,"Entries with zero consolidated techniques."],
+  ["saturated","✅","Saturated formula",q.saturated.length,"Style-menu / comment-gate formula entries."],
+  ["pending","📋","Pending review",validation.pending_review_extractions??pending.length,
+   "Below-floor alias hits, preserved not counted. Top: "+topPending.map(([n,c])=>`${n} ×${c}`).join(", ")]];
+ $("quality-list").innerHTML=cards.map(([key,icon,lab,n,blurb])=>`<article class="card">
+   <div class="thumb" style="background:linear-gradient(180deg,#3b1470,#7c3aed)" aria-hidden="true"><span>${icon}</span></div>
+   <div class="card-body"><h3>${lab}</h3><p>${esc(blurb)}</p>
+   <div class="row"><button type="button" data-q="${key}">${fmt(n)} entries ›</button></div></div></article>`).join("");
+ $("quality-list").querySelectorAll("[data-q]").forEach(b=>b.onclick=()=>showQuality(b.dataset.q));
+}
+function showQuality(key){
+ const q=qualitySets();const detail=$("quality-detail");detail.hidden=false;
+ if(key==="pending"){
+   const byTech={};pending.forEach(p=>byTech[p.technique_name]=(byTech[p.technique_name]||0)+1);
+   const rows=Object.entries(byTech).sort((a,b)=>b[1]-a[1]);
+   const max=Math.max(1,...rows.map(r=>r[1]));
+   detail.innerHTML=`<h3>Pending review by technique (${fmt(pending.length)})</h3>`+rows.map(([n,c])=>
+     `<div class="bar-row" style="cursor:default"><span class="bar-lab">${esc(n)}</span>
+      <span class="bar-track"><span class="bar-fill" style="display:block;width:${c/max*100}%;background:#ff5da2"></span></span>
+      <span class="bar-val">×${c}</span></div>`).join("");
+ }else{
+   const ids=q[key]||[];const list=ids.map(byId).filter(Boolean);
+   detail.innerHTML=`<h3>${esc(key)} — ${fmt(ids.length)} entries</h3><div class="cards">${list.map(e=>entryCard(e)).join("")}</div>`;
+ }
+ detail.scrollIntoView({behavior:"smooth"});
+}
+function renderJev(){
+ $("jev-meta").textContent=`as of ${jev.as_of||""} · view-only public snapshot, updated on each ingest`;
+ const cards=[["🧱",jev.auto_categorised,"Auto-categorised"],["⚡",jev.fallback_to_claude,"Fallback to Muse"],
+  ["🎯","≥"+Number(jev.confidence_threshold).toFixed(2),"Confidence threshold"],["</>",jev.criteria_version,"Criteria"]];
+ $("jev-grid").innerHTML=cards.map(([icon,num,lab])=>`<div class="jev-card"><span class="icon" aria-hidden="true">${esc(icon)}</span>
+   <span><span class="num">${esc(num)}</span><br><span class="lab">${lab}</span></span></div>`).join("");
+ const done=jev.audit_progress,target=jev.audit_target,pct=target?Math.round(done/target*100):0;
+ const segs=Array.from({length:target},(_,i)=>`<i class="${i<done?"on":""}"></i>`).join("");
+ $("jev-audit").innerHTML=`<div class="row"><span aria-hidden="true">📋</span><strong class="pixel" style="color:var(--gold)">BLIND AUDIT PROGRESS</strong>
+   <span class="chip pink" style="margin-left:auto">${done} / ${target} (${pct}%)</span></div>
+   <div class="segments" role="progressbar" aria-valuenow="${done}" aria-valuemax="${target}">${segs}</div>
+   <p class="meta" style="margin:0">🚩 ${Math.max(0,target-done)} more auto decisions until the blind accuracy audit.</p>`;
+}
+async function main(){
+ try{
+  const[index,tech,pat,val,pend,jevData]=await Promise.all([
+   getJSON("index.json"),getJSON("intelligence/taxonomy/techniques.json"),
+   getJSON("intelligence/taxonomy/patterns.json"),
+   getJSON("intelligence/reports/validation/validation-report.json",{}),
+   getJSON("intelligence/reports/extraction/pending-review-extractions.json",{pending_review_extractions:[]}),
+   getJSON("jev-stats.json",JEV_FALLBACK)]);
+  entries=index.reels||index.entries||[];
+  techniques=tech.techniques||[];patterns=pat.patterns||[];validation=val||{};
+  pending=pend.pending_review_extractions||[];jev=jevData||JEV_FALLBACK;
+  renderHero();renderSnapshot();renderKpis();renderCharts();renderRecent();renderLoved();
+  renderLeaderboard();buildControls();renderBrowse();renderIntelligence();renderQuality();renderJev();
+  $("status").textContent=`Live · ${fmt(entries.length)} entries · updated ${index.updated_at?new Date(index.updated_at).toLocaleString("en-IN",{timeZone:"Asia/Kolkata"})+" IST":""}`;
+ }catch(err){
+  $("status").textContent="";
+  const e=$("error");e.hidden=false;
+  e.innerHTML=`<strong>Couldn't load live data.</strong> ${esc(err.message)} <button type="button" onclick="location.reload()">Retry</button>`;
+ }
+}
+main();

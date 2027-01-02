@@ -1,5 +1,5 @@
 {
-  "count": 340,
+  "count": 342,
   "raw_extractions": [
     {
       "reel_id": "0phrAAtpfiY",
@@ -905,6 +905,48 @@
           "section": "visual",
           "evidence_type": "demonstrated",
           "context": "- **00:18** — /effects checklist overlays editing steps and /effects timeline shows render progress; ends with a grid of all 36 effects and comment call to action (approximate)",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "canonical single-token identifier"
+    },
+    {
+      "reel_id": "DfFGp5tOv7w",
+      "technique_id": "TECH-ANIM-002",
+      "technique_name": "Style-Menu Specimen Grids",
+      "matched_aliases": [
+        "named styles"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "named styles",
+          "source_file": "analysis.md",
+          "section": "C",
+          "evidence_type": "inferred",
+          "context": "Opening portrait under the first effect with the \"Steal these 20 AI lighting prompts\" title and an empty numbered list, then rapid sequential relighting through all 20 named styles as the list fills in, closing on the lightning-flash treatment with the man speaking to camera and ",
+          "technologies": []
+        }
+      ],
+      "technologies": [],
+      "alias_floor": "specific multiword alias with demonstrated/inferred evidence"
+    },
+    {
+      "reel_id": "DfFGp5tOv7w",
+      "technique_id": "TECH-MK-001",
+      "technique_name": "Comment-Gated Lead Magnets",
+      "matched_aliases": [
+        "__comment_gate__"
+      ],
+      "evidence_type": "inferred",
+      "evidence": [
+        {
+          "alias": "__comment_gate__",
+          "source_file": "analysis.md",
+          "section": "A",
+          "evidence_type": "inferred",
+          "context": "The full list and prompts are offered to viewers who comment LIGHT; the caption likewise offers the full prompt guide for commenting that word.",
           "technologies": []
         }
       ],

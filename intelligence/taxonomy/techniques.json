@@ -4522,16 +4522,17 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 85,
-      "confidence_reason": "best evidence demonstrated; 8/48 sources demonstrated, 1 mentioned-only; 33 source clusters (capped per source cluster); independence: 48 reels / 33 creators / 48 content families / 33 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 22})",
+      "confidence_reason": "best evidence demonstrated; 8/49 sources demonstrated, 1 mentioned-only; 34 source clusters (capped per source cluster); independence: 49 reels / 34 creators / 49 content families / 34 source clusters (capped per source cluster; states {'likely-related': 26, 'not-detected-as-related': 23})",
       "evidence_quality": {
         "demonstrated": 8,
-        "inferred": 39,
+        "inferred": 40,
         "mentioned": 1,
         "unknown": 0
       },
       "source_reels": [
         "Df3BsGshhwq",
         "DfCbUlAOyY7",
+        "DfFGp5tOv7w",
         "DfesaB7BVyV",
         "Dfrkv2Ch90q",
         "Dfym_jPRnH7",
@@ -4580,22 +4581,22 @@
         "ol51oxOzOi4"
       ],
       "independence": {
-        "unique_reels": 48,
-        "unique_creators": 33,
+        "unique_reels": 49,
+        "unique_creators": 34,
         "unknown_creator_reels": 0,
-        "unique_content_families": 48,
-        "source_clusters": 33,
+        "unique_content_families": 49,
+        "source_clusters": 34,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.31,
-        "creator_concentration": 0.17,
+        "creator_concentration": 0.16,
         "independence_states": {
           "likely-related": 26,
-          "not-detected-as-related": 22
+          "not-detected-as-related": 23
         },
         "uncertainty_flags": [
           "26 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 8 of 48 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 8 of 49 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -4650,6 +4651,24 @@
               "section": "B-takeaways",
               "evidence_type": "inferred",
               "context": "- Presentation is a specimen grid in motion: numbered list populates on the left while an example image illustrates each term on the right, making the list saveable as a reference.",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DfFGp5tOv7w",
+          "matched": [
+            "named styles"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "named styles",
+              "source_file": "analysis.md",
+              "section": "C",
+              "evidence_type": "inferred",
+              "context": "Opening portrait under the first effect with the \"Steal these 20 AI lighting prompts\" title and an empty numbered list, then rapid sequential relighting through all 20 named styles as the list fills in, closing on the lightning-flash treatment with the man speaking to camera and ",
               "technologies": []
             }
           ]
@@ -6584,10 +6603,10 @@
       "reusability": "high",
       "evidence_type": "demonstrated",
       "confidence": 81,
-      "confidence_reason": "best evidence demonstrated; 12/107 sources demonstrated, 41 mentioned-only; 79 source clusters (capped per source cluster); independence: 107 reels / 79 creators / 105 content families / 79 source clusters (capped per source cluster; states {'likely-related': 51, 'not-detected-as-related': 55, 'unknown-independence': 1})",
+      "confidence_reason": "best evidence demonstrated; 12/108 sources demonstrated, 41 mentioned-only; 80 source clusters (capped per source cluster); independence: 108 reels / 80 creators / 106 content families / 80 source clusters (capped per source cluster; states {'likely-related': 51, 'not-detected-as-related': 56, 'unknown-independence': 1})",
       "evidence_quality": {
         "demonstrated": 12,
-        "inferred": 54,
+        "inferred": 55,
         "mentioned": 41,
         "unknown": 0
       },
@@ -6599,6 +6618,7 @@
         "Df3BsGshhwq",
         "Df5EhGLBHL5",
         "DfFGLzcon-T",
+        "DfFGp5tOv7w",
         "DfLKZF7usQe",
         "DfMyJH7CIpx",
         "DfYJGHxKsL2",
@@ -6701,24 +6721,24 @@
         "wRQjaZg6RKk"
       ],
       "independence": {
-        "unique_reels": 107,
-        "unique_creators": 79,
+        "unique_reels": 108,
+        "unique_creators": 80,
         "unknown_creator_reels": 1,
-        "unique_content_families": 105,
-        "source_clusters": 79,
+        "unique_content_families": 106,
+        "source_clusters": 80,
         "confirmed_independent_reels": 0,
         "repeated_content_share": 0.26,
         "creator_concentration": 0.06,
         "independence_states": {
           "likely-related": 51,
-          "not-detected-as-related": 55,
+          "not-detected-as-related": 56,
           "unknown-independence": 1
         },
         "uncertainty_flags": [
           "1 reel(s) unknown-independence: excluded from source clusters",
           "51 reel(s) likely-related: capped to content-family/source-cluster contribution",
           "independence not established for not-detected-as-related reels (no positive evidence)",
-          "creator concentration: top creator contributes 6 of 107 reels, counted once per source cluster"
+          "creator concentration: top creator contributes 6 of 108 reels, counted once per source cluster"
         ]
       },
       "aliases": [
@@ -6871,6 +6891,24 @@
               "section": "visual",
               "evidence_type": "demonstrated",
               "context": "- **00:18** — /effects checklist overlays editing steps and /effects timeline shows render progress; ends with a grid of all 36 effects and comment call to action (approximate)",
+              "technologies": []
+            }
+          ]
+        },
+        {
+          "reel_id": "DfFGp5tOv7w",
+          "matched": [
+            "__comment_gate__"
+          ],
+          "evidence_type": "inferred",
+          "technologies": [],
+          "provenance": [
+            {
+              "alias": "__comment_gate__",
+              "source_file": "analysis.md",
+              "section": "A",
+              "evidence_type": "inferred",
+              "context": "The full list and prompts are offered to viewers who comment LIGHT; the caption likewise offers the full prompt guide for commenting that word.",
               "technologies": []
             }
           ]

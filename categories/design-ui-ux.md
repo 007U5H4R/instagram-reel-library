@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-122 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+123 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhq310hgI0c](../reels/Dhq310hgI0c/)** — 12 web page layouts behind famous apps: card grid to centered chat (comment Learn) · @davidm_ai · 2027-01-01
+  - Static 3x4 grid naming 12 UI layout patterns — card grid, multi-pane, masonry, sidebar + page, docked player, split view, hero + rows, infinite canvas, kanban board, time grid, swipe feed, centered chat — as vocabulary for agentic coding, cursor pointing to each wireframe, comment Learn for the link.
+  - Tags: layout-patterns, web-layout, ui-vocabulary, agentic-coding, card-grid, masonry, sidebar, kanban, infinite-canvas, centered-chat, wireframe, comment-gate
 - **[Dhnr1qXj0u3](../reels/Dhnr1qXj0u3/)** — Stop telling AI to make it premium: 5 tools that stop apps looking AI-made (comment PREMIUM) · @theaiautomationsociety · 2026-12-31
   - 10-slide carousel demoing ThinkUI, Animatix, Taste, Impeccable and Emil Kowalski's skills — before/after UI, drop-in animations, taste generation, AI-slop checks and animation-feel demos, with pricing and a comment-PREMIUM DM gate for links and prompts.
   - Tags: ai-design-tools, thinkui, animatix, taste, impeccable, emil-kowalski, anti-ai-look, before-after, drop-in-animation, design-checks, animation-feel, carousel, comment-gate, web-design, ui-design

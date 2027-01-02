@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-124 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+125 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[DfMyJH7CIpx](../reels/DfMyJH7CIpx/)** — 20 graphic design styles: neon punk to low-poly 3D, risograph listed twice (comment STYLE) · @ericdoestech · 2026-11-01
+  - Numbered list of 20 graphic design styles with example artwork — neon punk, comic grunge, graphic noir, superflat, risograph, neo-expressionism, cartoon modern, constructivism, caricature, anime, art deco, bauhaus, brutalism, minimal line art, paper cutout, watercolor, oil painting, Japanese ink, low-poly 3D — prompts offered for commenting STYLE.
+  - Tags: style-menu, graphic-design-styles, neon-punk, risograph, constructivism, bauhaus, art-deco, anime, paper-cutout, low-poly, comment-gate
 - **[Dhjsro9hlIa](../reels/Dhjsro9hlIa/)** — One Claude scene, ten styles: glow sketch to 3D explainer (comment MAKEOVER) · @ultra.skills · 2026-12-29
   - Single hot-air-balloon and windmill scene re-rendered in ten named styles — glow sketch, comic art, toy bricks, pixel art, chalkboard, low poly, flat vector, minimal line, cinematic light, 3D explainer — with terminal-style labels and prompts offered for commenting MAKEOVER.
   - Tags: style-menu, one-scene-ten-styles, claude-code, glow-sketch, comic-art, pixel-art, low-poly, flat-vector, minimal-line, cinematic-light, 3d-explainer, comment-gate

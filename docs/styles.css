@@ -6,7 +6,10 @@
  --spring:cubic-bezier(.34,1.56,.64,1);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+/* Native smooth anchors only when Lenis is NOT driving the scroll (CDN
+   failure). With Lenis active (html.lenis) CSS smooth would double-animate
+   and fight its easing; reduced motion gets neither. */
+@media (prefers-reduced-motion:no-preference){html:not(.lenis){scroll-behavior:smooth}}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Inter,system-ui,sans-serif;
  background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:32px 32px}
 a{color:var(--gold)}

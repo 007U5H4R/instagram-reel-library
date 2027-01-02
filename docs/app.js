@@ -2,6 +2,9 @@
 const RAW="https://raw.githubusercontent.com/007U5H4R/instagram-reel-library/main/";
 const bust="?v="+new Date().toISOString().slice(0,13).replace(/[-T]/g,""); // hourly cache-bust
 const $=id=>document.getElementById(id);
+// Route programmatic jumps through Lenis when active (smooth-scroll.js),
+// native scrollIntoView otherwise (reduced motion / CDN failure).
+const scrollToEl=el=>{if(window.ReelScroll)window.ReelScroll.to(el);else if(el)el.scrollIntoView();};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>n==null?"—":Number(n).toLocaleString("en-IN");
 const compact=n=>n==null?"—":Intl.NumberFormat("en",{notation:"compact",maximumFractionDigits:1}).format(n);
@@ -108,7 +111,7 @@ function renderKpis(){
    <span><span class="num">${fmt(num)}</span><br><span class="lab">${lab}</span></span>${act?'<span class="chev" aria-hidden="true">›</span>':""}</button>`).join("");
  $("kpis").querySelectorAll("[data-act]").forEach(b=>b.onclick=()=>{
    const a=b.dataset.act;if(!a)return;
-   if(a==="intelligence")document.querySelector("#intelligence").scrollIntoView();
+   if(a==="intelligence")scrollToEl(document.querySelector("#intelligence"));
    else showQuality(a.replace("quality-",""));});
 }
 function barRows(el,rows,onPick){
@@ -123,12 +126,12 @@ function renderCharts(){
  const cats={};entries.forEach(e=>cats[e.category]=(cats[e.category]||0)+1);
  barRows($("category-chart"),Object.entries(cats).sort((a,b)=>b[1]-a[1]).map(([c,n])=>(
   {value:c,label:c,icon:CAT_ICON[c]||"📦",count:n,share:Math.round(n/entries.length*100),color:CAT_COLOR[c]||"#a78bfa"})),
-  v=>{filters.category=v;syncControls();renderBrowse();$("entries").scrollIntoView();});
+  v=>{filters.category=v;syncControls();renderBrowse();scrollToEl($("entries"));});
  const design=entries.filter(e=>e.category==="design-ui-ux");
  const subs={};design.forEach(e=>{if(e.subcategory)subs[e.subcategory]=(subs[e.subcategory]||0)+1;});
  barRows($("subcategory-chart"),Object.entries(subs).sort((a,b)=>b[1]-a[1]).map(([c,n])=>(
   {value:c,label:c,icon:SUB_ICON[c]||"🎨",count:n,share:design.length?Math.round(n/design.length*100):0,color:"#ff5da2"})),
-  v=>{filters.category="design-ui-ux";filters.subcategory=v;syncControls();renderBrowse();$("entries").scrollIntoView();});
+  v=>{filters.category="design-ui-ux";filters.subcategory=v;syncControls();renderBrowse();scrollToEl($("entries"));});
 }
 function renderRecent(){
  $("recent-list").innerHTML=[...entries].sort((a,b)=>dateOf(b)-dateOf(a)).slice(0,6).map(e=>entryCard(e)).join("");
@@ -159,7 +162,7 @@ function renderLeaderboard(){
    <span><span class="lb-name">@${esc(c.name)}</span><br><span class="lb-focus">${c.all?"all":"mostly"} ${esc(c.focus)}</span></span>
    <span class="chip lb-chip">${esc(c.focus)}</span><span class="count">${c.count}</span><span aria-hidden="true">›</span></button>`).join("");
  $("leaderboard").querySelectorAll("[data-creator]").forEach(b=>b.onclick=()=>{
-   filters.creator=b.dataset.creator;syncControls();renderBrowse();$("entries").scrollIntoView();});
+   filters.creator=b.dataset.creator;syncControls();renderBrowse();scrollToEl($("entries"));});
 }
 function filtered(){
  let list=entries.filter(e=>{
@@ -247,7 +250,7 @@ function drillTechnique(id){
  const list=(t.source_reels||[]).map(byId).filter(Boolean);
  $("drilldown").hidden=false;
  $("drilldown").innerHTML=`<h3>${esc(t.name)} — ${fmt(list.length)} evidence entries</h3><div class="cards">${list.map(e=>entryCard(e)).join("")||"<p>No evidence entries yet.</p>"}</div>`;
- $("drilldown").scrollIntoView({behavior:"smooth"});
+ scrollToEl($("drilldown"));
 }
 function qualitySets(){
  return{needs:validation.needs_review_reels||[],zero:validation.zero_technique_reels||[],
@@ -282,7 +285,7 @@ function showQuality(key){
    const ids=q[key]||[];const list=ids.map(byId).filter(Boolean);
    detail.innerHTML=`<h3>${esc(key)} — ${fmt(ids.length)} entries</h3><div class="cards">${list.map(e=>entryCard(e)).join("")}</div>`;
  }
- detail.scrollIntoView({behavior:"smooth"});
+ scrollToEl(detail);
 }
 function renderJev(){
  $("jev-meta").textContent=`as of ${jev.as_of||""} · view-only public snapshot, updated on each ingest`;

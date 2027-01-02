@@ -11,7 +11,10 @@
 <!-- Cache-busting: bump ?v= whenever styles.css/app.js change, otherwise
      browsers/CDN may keep serving the old assets after a Pages deploy.
      Stale view? Hard-refresh: Cmd/Ctrl+Shift+R (or clear site data). -->
-<link rel="stylesheet" href="styles.css?v=hero-rearrange-1">
+<!-- Lenis smooth scroll, official build pinned to an exact version.
+     If unpkg is unreachable the page falls back to native scrolling. -->
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.32/dist/lenis.css">
+<link rel="stylesheet" href="styles.css?v=lenis-smooth-1">
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
@@ -126,7 +129,7 @@
     <div class="banner"><span>📚</span><h2>LIBRARY SNAPSHOT</h2><span class="share-plaque" id="design-share">…</span></div>
     <p class="meta" id="snapshot-meta"></p>
     <h3 class="label">INGESTION ACTIVITY <span class="pill" id="heatmap-pill"></span></h3>
-    <div class="heatmap heatmap-mobile" id="heatmap" aria-label="Entries ingested per day, last 12 weeks"></div>
+    <div class="heatmap heatmap-mobile" id="heatmap" data-lenis-prevent aria-label="Entries ingested per day, last 12 weeks"></div>
     <div class="heatmap-desktop" id="heatmap-desktop" role="img" aria-label="Entries ingested per day, last 12 weeks, Monday to Sunday"></div>
     <p class="legend">Entries per day: <i class="t0"></i>0 <i class="t1"></i>1–4 <i class="t2"></i>5–9 <i class="t3"></i>10–19 <i class="t4"></i>20–49 <i class="t5"></i>50+</p>
   </section>
@@ -207,7 +210,9 @@
     <p>Live data from <a href="https://github.com/007U5H4R/instagram-reel-library">007U5H4R/instagram-reel-library</a> · thumbnails are labelled pixel placeholders, not entry thumbnails · engagement captured at extraction time.</p>
   </footer>
 </main>
-<script src="app.js?v=hero-rearrange-1"></script>
+<script src="https://unpkg.com/lenis@1.3.32/dist/lenis.min.js"></script>
+<script src="smooth-scroll.js?v=lenis-smooth-1"></script>
+<script src="app.js?v=lenis-smooth-1"></script>
 <script src="music.js?v=retro-music-1"></script>
 </body>
 </html>

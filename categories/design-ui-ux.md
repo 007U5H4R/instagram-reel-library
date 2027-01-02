@@ -2,8 +2,11 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-125 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+126 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Dhk4AmBS48j](../reels/Dhk4AmBS48j/)** — 10 Claude animation styles: snail story, 3D documentary to cozy painting (comment ANIMATION) · @aisenseii · 2026-12-30
+  - Same snail-approaching-human story told in ten named animation styles — 3D documentary, whiteboard, stat cards, cut-open 3D, math animation, flying map, purple dusk, ink brush, phone suspense, cozy painting — distance counter closing 100m to 1cm, prompts offered for commenting ANIMATION.
+  - Tags: animation-styles, style-menu, claude, explainer, whiteboard, stat-cards, math-animation, ink-brush, storytelling, comment-gate
 - **[DfMyJH7CIpx](../reels/DfMyJH7CIpx/)** — 20 graphic design styles: neon punk to low-poly 3D, risograph listed twice (comment STYLE) · @ericdoestech · 2026-11-01
   - Numbered list of 20 graphic design styles with example artwork — neon punk, comic grunge, graphic noir, superflat, risograph, neo-expressionism, cartoon modern, constructivism, caricature, anime, art deco, bauhaus, brutalism, minimal line art, paper cutout, watercolor, oil painting, Japanese ink, low-poly 3D — prompts offered for commenting STYLE.
   - Tags: style-menu, graphic-design-styles, neon-punk, risograph, constructivism, bauhaus, art-deco, anime, paper-cutout, low-poly, comment-gate

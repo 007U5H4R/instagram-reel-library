@@ -11,7 +11,7 @@
 <!-- Cache-busting: bump ?v= whenever styles.css/app.js change, otherwise
      browsers/CDN may keep serving the old assets after a Pages deploy.
      Stale view? Hard-refresh: Cmd/Ctrl+Shift+R (or clear site data). -->
-<link rel="stylesheet" href="styles.css?v=08fca36">
+<link rel="stylesheet" href="styles.css?v=retro-music-1">
 </head>
 <body>
 <div class="sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
@@ -22,7 +22,13 @@
       <p class="eyebrow">007U5H4R / instagram-reel-library</p>
       <h1>REEL LIBRARY</h1>
       <p class="sub">Every Reel worth remembering — extracted, structured, queryable. Live from the repo.</p>
-      <div class="hud" id="hud" aria-live="polite"></div>
+      <div class="hud-row">
+        <div class="hud" id="hud" aria-live="polite"></div>
+        <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Play background music">
+          <svg class="music-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" shape-rendering="crispEdges" fill="currentColor"><rect x="2" y="9" width="4" height="6"/><rect x="6" y="7" width="2" height="10"/><rect x="8" y="5" width="2" height="14"/><rect x="10" y="3" width="2" height="18"/><g class="music-waves"><rect x="15" y="8" width="2" height="8"/><rect x="18" y="5" width="2" height="14"/><rect x="21" y="2" width="2" height="20"/></g><g class="music-slash"><rect x="15" y="15" width="2" height="2"/><rect x="17" y="13" width="2" height="2"/><rect x="19" y="11" width="2" height="2"/><rect x="21" y="9" width="2" height="2"/></g></svg>
+          <span id="music-label">MUSIC OFF</span>
+        </button>
+      </div>
     </div>
     <a class="plaque" href="https://github.com/007U5H4R/instagram-reel-library" target="_blank" rel="noopener"><span id="plaque-count">…</span><small>ENTRIES CATALOGUED</small></a>
   </header>
@@ -124,5 +130,6 @@
   </footer>
 </main>
 <script src="app.js?v=08fca36"></script>
+<script src="music.js?v=retro-music-1"></script>
 </body>
 </html>

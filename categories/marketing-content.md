@@ -2,8 +2,11 @@
 
 Content creation, social growth, video/Reels craft, distribution, SEO.
 
-18 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+19 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
+- **[Derc0b6hL-X](../reels/Derc0b6hL-X/)** — Background music by video mood: 12 tracks in 4 categories (comment SG) · @ig.aryaman · 2026-10-19
+  - Creator guide listing three background music tracks each for storytelling, emotional, educational and day-in-the-life videos, with the complete list offered for commenting SG.
+  - Tags: background-music, music-selection, video-mood, storytelling, content-creation, reels-tips, comment-gate, creator-guide
 - **[Dhn-0bbAHB0](../reels/Dhn-0bbAHB0/)** — Claude plans a full week of business content for review and approval · @karima.digital · 2026-12-31
   - Threads video post pitching Claude planning an entire week of content for a business owner, who only reviews, rearranges and approves it.
   - Tags: claude, content-planning, business-owners, approval-workflow, ai-content, threads-post

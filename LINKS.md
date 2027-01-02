@@ -1,6 +1,6 @@
 # Reel Library — every original link
 
-202 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
+203 entries. Generated from `index.json` — do not edit by hand; it is regenerated on every ingest (`python -m pipeline.cli links --root .`).
 
 Tap a title to open the original Reel/Short/post. “Package” opens the extracted knowledge package in this repo.
 
@@ -71,7 +71,7 @@ Tap a title to open the original Reel/Short/post. “Package” opens the extrac
 
 _No entries yet._
 
-## Design, UI & UX (`design-ui-ux`) (130)
+## Design, UI & UX (`design-ui-ux`) (131)
 
 ### Animation Style Menus (`animation-style-menus`) (30)
 
@@ -166,8 +166,9 @@ _No entries yet._
 - [Designing with AI? Save this](https://www.youtube.com/watch?v=ag5ziGt4NR8) — @charles.unemployed · [Package](reels/ag5ziGt4NR8/)
 - [5 Free Claude Design Plugins: Astryx, Hallmark, 21st.dev MCP, Hairline, Unslop](https://www.youtube.com/watch?v=4IYe3bZytgs) — @nickautomates · [Package](reels/4IYe3bZytgs/)
 
-### Poster & Graphic Styles (`poster-graphic`) (11)
+### Poster & Graphic Styles (`poster-graphic`) (12)
 
+- [20 AI lighting prompts on one portrait (comment LIGHT)](https://www.instagram.com/reel/DfFGp5tOv7w/) — @ai.volve.news · [Package](reels/DfFGp5tOv7w/)
 - [19 graphic design styles with examples, titled 15: retro to Memphis (comment STYLES)](https://www.instagram.com/reel/DejhBrohaKD/) — @ig.aryaman · [Package](reels/DejhBrohaKD/)
 - [20 graphic design styles: neon punk to low-poly 3D, risograph listed twice (comment STYLE)](https://www.instagram.com/reel/DfMyJH7CIpx/) — @ericdoestech · [Package](reels/DfMyJH7CIpx/)
 - [20 graphic design styles: neon cyberpunk to pixel illustration (comment STYLE)](https://www.instagram.com/reel/DfesaB7BVyV/) — @ericdoestech · [Package](reels/DfesaB7BVyV/)

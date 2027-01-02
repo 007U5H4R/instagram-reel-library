@@ -2,7 +2,7 @@
 
 Product/website/UI/UX design, design systems, Figma, visual design.
 
-130 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
+131 Reel(s), newest first. Read a Reel's `analysis.md` for the breakdown, `transcript.md` for what was said, `visual_analysis.md` for what was shown.
 
 ## Subcategories
 
@@ -11,7 +11,7 @@ Product/website/UI/UX design, design systems, Figma, visual design.
 | Animation Style Menus (`animation-style-menus`) | 30 | Aesthetic catalogues of animation/anime/cartoon/paper-animation looks, explainer/story animation formats |
 | UI Motion (`ui-motion`) | 40 | Implementable interface motion: loaders, micro-interactions, toggles, UI transitions, motion specimens |
 | UI/UX Patterns (`ui-ux-patterns`) | 14 | Static interface design: components, layouts, spacing/hierarchy rules, UX principles, app/screen design |
-| Poster & Graphic Styles (`poster-graphic`) | 11 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
+| Poster & Graphic Styles (`poster-graphic`) | 12 | Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments |
 | Video Editing & Effects (`video-editing`) | 9 | Effects on source footage/talking-head: editing styles, VOX, camera moves, video transitions |
 | Web Design (`web-design`) | 9 | Whole-site/page design: landing pages, website styles/templates, hero sections, anti-slop website fixes |
 | Dashboards & Data Viz (`dashboard-dataviz`) | 9 | Dashboard design/concepts, charts, funnels, animated data displays |
@@ -284,10 +284,13 @@ Static interface design: components, layouts, spacing/hierarchy rules, UX princi
   - A 41s rundown of five free design add-ons for Claude Code: Meta's Astryx system, Hallmark themes, 21st.dev component MCP, Hairline animation rules, and Unslop's AI-tell cleanup.
   - Tags: claude-code, design-plugins, design-system, mcp, ui-components, anti-ai-slop
 
-## Poster & Graphic Styles (`poster-graphic`) — 11
+## Poster & Graphic Styles (`poster-graphic`) — 12
 
 Static visual styles: poster/graphic/illustration/art styles, typographic and print treatments.
 
+- **[DfFGp5tOv7w](../reels/DfFGp5tOv7w/)** — 20 AI lighting prompts on one portrait (comment LIGHT) · @ai.volve.news · 2026-10-29
+  - Same seated portrait relit in 20 named AI lighting styles from dappled light to lightning flash, full prompt list offered for commenting LIGHT.
+  - Tags: lighting-prompts, ai-image, portrait-lighting, style-menu, prompt-list, comment-gate, dappled-light, golden-hour, rim-light, ai-portrait
 - **[DejhBrohaKD](../reels/DejhBrohaKD/)** — 19 graphic design styles with examples, titled 15: retro to Memphis (comment STYLES) · @ig.aryaman · 2026-10-16
   - Numbered slideshow of graphic design styles with example posters — retro, minimalism, experimental typography, collage, typography-focused, doodle, duotone, risograph, Y2K, grunge, 3D inflated, vaporwave, bauhaus, art nouveau, brutalism, deconstructivism, Frutiger Aero, liquid chrome, Memphis — titled 15 but listing 19, complete style guide offered for commenting STYLES.
   - Tags: graphic-design-styles, style-menu, retro, minimalism, risograph, y2k, vaporwave, bauhaus, memphis, frutiger-aero, comment-gate
